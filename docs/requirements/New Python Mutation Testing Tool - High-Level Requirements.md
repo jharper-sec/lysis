@@ -1,0 +1,282 @@
+# lysis — Python Mutation Testing Tool: High-Level Requirements
+
+**Source:** *Python Mutation Testing Tools in Late 2026: Weaknesses, Limitations and Open Problems* (this project)
+**Status:** Draft v0.3 · 4 December 2026 (v0.2 adds §3.11 AI-assisted components; v0.3 adopts the name *lysis*)
+**Name:** lysis — a cell being broken apart, mapping onto a mutant being *killed*. CLI: `lysis run`, `lysis explain <mutant-id>`. The PyPI name appeared unregistered on 4 December 2026 (to be confirmed at registration); GitHub organisation availability not yet checked.
+
+## 1. Purpose and guiding principle
+
+The research concludes that the binding constraint on Python mutation testing is no longer speed but **trustworthiness of verdicts**: every maintained tool (mutmut 3.x, cosmic-ray, pytest-gremlins, fermut) produces mis-scored mutants under realistic conditions, and no tool combines the coverage of source rewriting with the speed and isolation of mutant schemata.
+
+lysis therefore follows five principles, in priority order:
+
+1. **A verdict must be defensible.** Every killed/survived result is evidence-backed and auditable; anything doubtful is labelled as doubtful, never silently scored.
+2. **The user's project is never altered.** Not by a crash, a signal, or a bug in lysis.
+3. **Full language coverage over partial speed.** Module-level, class-level and import-time code are mutated, not declared out of scope.
+4. **Fast enough for every pull request.** Speed comes from architecture (schemata, selection, incrementality, sharding), never by trading away principles 1–3 silently.
+5. **Models assist; execution decides.** Learned models (LLMs, classifiers, extractors) may change what runs, in what order, on which path and how results are labelled — never a verdict without execution evidence (§3.11).
+
+Priority key: **M** = must (v1.0), **S** = should (v1.x), **C** = could (later).
+
+## 2. Target architecture (reference)
+
+```mermaid
+flowchart LR
+    A[Parse & analyse<br/>source tree] --> B[Generate mutants<br/>tiered operators]
+    B --> C[Filter<br/>syntax · types · equivalence · duplicates]
+    C --> D[Plan<br/>coverage map · diff scope · shard · cache]
+    D --> E{Route by<br/>mutant location}
+    E -->|function body| F[Schemata + clean<br/>fork server]
+    E -->|module / class /<br/>decorator / import-time| G[Fresh-import<br/>worker]
+    E -->|fork-unsafe or<br/>flagged suite| H[Spawn pool with<br/>warmed imports]
+    F --> I[Verdict audit layer]
+    G --> I
+    H --> I
+    I --> J[Reports<br/>mutation-testing-elements · SARIF · JUnit · HTML]
+```
+
+## 3. Requirements
+
+### 3.1 Verdict correctness and auditing (VER) — addresses Key Findings 1 and 5
+
+| ID | Requirement | Pri |
+|---|---|---|
+| VER-1 | Use an explicit verdict taxonomy: *killed (assertion)*, *killed (exception)*, *crashed (signal)*, *timeout*, *survived*, *no coverage*, *unviable* (syntax/import/type), *suspect*, *tool error*. No category may be merged into another without the user opting in. | M |
+| VER-2 | Never count crashes (SIGSEGV, SIGKILL, OOM), tool exceptions or worker failures as kills. Any non-zero crash or tool-error count fails the run by default. | M |
+| VER-3 | Confirm every kill: the killing test must pass against the unmutated code in an equivalent worker state; otherwise the mutant is *suspect*, not *killed*. | M |
+| VER-4 | Confirm survivors (configurable: all, sample, or off) by re-running the full relevant suite in a pristine interpreter. | M |
+| VER-5 | Prove activation: record evidence that the mutated code was actually executed by the test run. A mutant whose activation is not observed cannot be *killed*. | M |
+| VER-6 | Mutant selection must use a private channel that tests cannot accidentally clear or alter (not plain environment variables or other test-visible process state). | M |
+| VER-7 | Detect flaky tests in the baseline (repeat runs) and quarantine or flag them; verdicts that depend on a flaky test are marked *suspect*. | M |
+| VER-8 | Re-confirm timeout verdicts at least once under reduced contention before reporting them. | S |
+| VER-9 | Emit a per-run **trust report**: verdicts reclassified by auditing, crash counts, flaky tests, fallbacks taken, and the reason for each. | M |
+
+### 3.2 Execution model and isolation (EXE) — addresses Key Findings 1 and 6
+
+| ID | Requirement | Pri |
+|---|---|---|
+| EXE-1 | Hybrid execution: schemata with a clean fork server for function bodies; a fresh-import worker path for module-, class- and decorator-level mutants; a spawn pool as the correctness fallback. | M |
+| EXE-2 | Fork snapshots are taken at a defined, controlled point (post-import, pre-fixture), from a process with no live non-main threads, event loops, sockets or GPU contexts. | M |
+| EXE-3 | Detect fork-unsafe conditions (live threads at fork time, known modules such as torch, grpc, gevent, macOS SystemConfiguration proxy lookups) and automatically switch to the safe path, recording the reason in the trust report. | M |
+| EXE-4 | Never write mutated code to the user's working tree. Mutation lives in memory, in an import overlay, or in a disposable copy, so that SIGTERM/SIGKILL of lysis cannot leave the project dirty. | M |
+| EXE-5 | Do not require copying the project tree; tests reading files anywhere in the repository (fixtures, front-end assets, data directories) must behave exactly as in a normal test run. | M |
+| EXE-6 | Propagate the active mutant into child interpreters spawned by tests (subprocess, multiprocessing), or report clearly that a mutant was exercised only out of process. | M |
+| EXE-7 | Give each worker its own temporary directory, environment and resource limits (CPU time, wall time, memory). | M |
+| EXE-8 | First-class support for Linux, macOS (including Apple Silicon) and Windows, with each platform's degraded modes documented and reported at run time. | M |
+| EXE-9 | Evaluate sub-interpreters (PEP 734) as an isolation path once ecosystem support allows. | C |
+
+### 3.3 Instrumentation transparency (INS) — addresses "trampolines breaking introspection"
+
+| ID | Requirement | Pri |
+|---|---|---|
+| INS-1 | Instrumentation is invisible to introspection: no tool-generated names in `vars()`, `dir()` or `inspect.getmembers()`; `__name__`, `__qualname__`, `__doc__`, `__module__`, `__file__`, signatures and `inspect.getsource()` return original values. | M |
+| INS-2 | Users must never need to edit their test suite to accommodate lysis. | M |
+| INS-3 | Preserve function identity semantics needed by `mock.patch`, monkeypatching, registries and `is` comparisons. | M |
+| INS-4 | Preserve semantics of generators (`yield from` return values), async functions, async generators (`aclose`/`athrow`), context managers, descriptors, metaclasses, dataclasses, enums and PEP 649 annotations — enforced by a conformance suite. | M |
+| INS-5 | Coexist with pytest assertion rewriting and with plugins loaded by any mechanism (`-p`, entry points, `PYTEST_PLUGINS`), without relying on private pytest APIs; where unavoidable, pin and test them per pytest release. | M |
+
+### 3.4 Mutation coverage (COV) — addresses Key Finding 2
+
+| ID | Requirement | Pri |
+|---|---|---|
+| COV-1 | Mutate all Python code, including module constants, class-body attributes, decorator arguments, default arguments, comprehensions, ternaries, lambdas, `match`/`case`, f-strings, `try`/`except`, `with`/`async with` and `await`. | M |
+| COV-2 | Support all CPython versions in their supported window (3.10–3.15 today), with new syntax supported within one minor release of lysis after a CPython release. | M |
+| COV-3 | Report a **mutation map**: which regions were mutated, which were excluded (and why), and which are unmutatable (C extensions, generated code, Cython). | M |
+| COV-4 | Support PyPy where the execution model allows. | C |
+
+### 3.5 Mutant quality (QUA) — addresses Key Finding 4
+
+| ID | Requirement | Pri |
+|---|---|---|
+| QUA-1 | Tiered operator catalogue (`default` / `stronger` / `all`), with the default tier calibrated for low equivalent-mutant rates and published equivalence measurements per operator. | M |
+| QUA-2 | Python-specific fault operators: `is not None` ↔ truthiness, exception-handler narrowing/widening, mutable default arguments, `await` removal, argument removal, attribute swap/removal, method-call removal, `async with` → `with`, `dict.get` default changes, `is` ↔ `==`. | M |
+| QUA-3 | Reject unviable mutants before execution: syntax validation, plus optional type-checker filtering that works with mypy, pyright, pyrefly and ty (filtering runs on original-shaped source, so instrumentation cannot break type inference). | M |
+| QUA-4 | Equivalent-mutant pipeline: deterministic static rules first, then optional LLM judge; every stage's precision/recall is measured on a published benchmark. Probable equivalents are labelled, never silently discarded. (Model layers specified in AI-11 and AI-18.) | S |
+| QUA-5 | Eliminate duplicate mutants and display subsumed/shadowed mutants grouped under their dominating survivor. | M |
+| QUA-6 | Pluggable operators via a stable entry-point API, including LLM-generated mutants, which are always labelled by origin and pass the same validity filters. (See AI-9.) | S |
+
+### 3.6 Performance (PERF) — addresses Key Finding 3
+
+| ID | Requirement | Pri |
+|---|---|---|
+| PERF-1 | Import and collect the test suite once per worker pool, not once per mutant, on every execution path that safely allows it. | M |
+| PERF-2 | Per-test, line-level coverage mapping for test selection; any recall-reducing optimisation (e.g. stack-depth limits) must report how many mutants it may have under-tested. | M |
+| PERF-3 | Prioritise tests: previously killing test first, then fastest covering tests; stop at the first confirmed kill. | M |
+| PERF-4 | Incremental runs via content hashes plus a dependency graph; on dependency or environment change the default is to **invalidate**, not warn. | M |
+| PERF-5 | Contention-aware timeouts: calibrated per test and per worker count, using CPU time where available; never a single global multiplier. | M |
+| PERF-6 | Publish performance results only alongside mutant counts, operator tier and verdict-correctness metrics, on an independent benchmark (see GOV-2). | M |
+
+### 3.7 CI/CD integration (CI) — addresses Key Finding 7
+
+| ID | Requirement | Pri |
+|---|---|---|
+| CI-1 | Deterministic, content-based mutant IDs that are stable across runs, machines and patch versions of lysis. | M |
+| CI-2 | Stateless sharding (`--shard k/n`) with a merge command; combinable with diff scoping. | M |
+| CI-3 | VCS-diff scoping (`--since <ref>` / `--in-diff <patch>`), with a defined policy for changes to non-Python files and tests. | M |
+| CI-4 | Output the mutation-testing-elements schema natively, plus JUnit XML, SARIF and machine-readable JSON. | M |
+| CI-5 | Native PR annotations for GitHub and GitLab (survivors on changed lines). | S |
+| CI-6 | Quality gates: score threshold, crash/tool-error gate, suspect-verdict gate and suppression ceilings, each mapped to distinct exit codes. | M |
+| CI-7 | Durable, resumable sessions that survive interruption without re-running finished mutants. | M |
+| CI-8 | Every report carries a reproducibility fingerprint (lysis version, operator tier, Python version, platform, seed); scores are only compared across runs with matching fingerprints. | M |
+| CI-9 | History files that feed incremental analysis and test prioritisation across CI runs. | S |
+
+### 3.8 Runner and ecosystem integration (ECO) — addresses Key Finding 6
+
+| ID | Requirement | Pri |
+|---|---|---|
+| ECO-1 | Runner-agnostic core with adapters: pytest (first-class), unittest, and an arbitrary-command fallback. | M |
+| ECO-2 | Full compatibility with pytest-xdist (including during the mutation phase), pytest-cov and common plugins. | M |
+| ECO-3 | Support monorepos, `src/` layouts, namespace packages and multiple packages per repository without manual copy lists. | M |
+| ECO-4 | Work with uv, poetry, pdm, pip and hatch environments without extra configuration. | M |
+| ECO-5 | Configuration in `pyproject.toml` (`[tool.lysis]`), with a dedicated config file as an alternative. | M |
+| ECO-6 | IDE integration (language server or VS Code/PyCharm extension) showing survivors inline. | C |
+
+### 3.9 Usability and triage (UX) — addresses Key Finding 5 and the usability findings
+
+| ID | Requirement | Pri |
+|---|---|---|
+| UX-1 | Zero-config first run that auto-detects runner, source and test paths, and the safe execution mode. | M |
+| UX-2 | Minimal configuration surface: workarounds for the execution model must be automatic, not user knobs. | M |
+| UX-3 | `lysis explain <mutant-id>`: shows the diff, tests run, activation evidence, audit steps and why the verdict was assigned. | M |
+| UX-4 | Survivor triage ranked by value ("next survivor worth a test"), with re-test, apply-to-scratch-copy and open-in-editor actions. | M |
+| UX-5 | Justified suppressions: inline pragmas that require a reason, work reliably on multi-line statements and `match` headers, and are capped by configurable ceilings. | M |
+| UX-6 | Agent-friendly CLI: JSON output on every command, stable IDs, and non-interactive modes. | S |
+| UX-7 | Interactive HTML report and a terminal UI. | S |
+
+### 3.10 Quality, governance and sustainability (GOV) — addresses Key Finding 8 and Open Problem 6
+
+| ID | Requirement | Pri |
+|---|---|---|
+| GOV-1 | Public conformance suite (signals, fork safety, introspection, generators/async, subprocesses, environment-clearing tests) run in CI across the full OS × Python matrix on every release. | M |
+| GOV-2 | Public, reproducible benchmark harness with fixed projects, operator-normalised mutant sets, real-fault coupling, wall-clock time **and** verdict-correctness rates. | S |
+| GOV-3 | Semantic versioning with a documented stability policy for configuration, mutant IDs and report formats; no "unstable" settings in the default path. | M |
+| GOV-4 | Multi-maintainer governance and a deprecation policy to avoid the abandonment pattern seen with MutPy and mutatest. | S |
+
+### 3.11 AI-assisted components (AI) — addresses Key Findings 1–8 and Open Problems 1–6
+
+Three classes of learned model are in scope:
+
+- **System 2 — Generation:** LLMs used deliberatively; slow and costly per call; open-ended output (code, tests, judgements with arguments, explanations).
+- **System 1 — Decision:** small, fast discriminative models (e.g. gradient-boosted trees, fine-tuned code encoders) emitting a score, class or rank in milliseconds; cheap enough to run per mutant or per test.
+- **System 1 — Extraction:** fast models that turn unstructured text (test output, tracebacks, crash reports, issues, commits, configuration) into structured fields.
+
+**Governing rule.** A model may change *what* runs, *in what order*, *on which execution path* and *how a result is labelled*. It may never assign or change a verdict without execution evidence. Every model error must therefore degrade into **extra cost**, an **advisory label**, or **escalation to a safer path** — never into a wrong *killed*/*survived*.
+
+```mermaid
+flowchart LR
+    subgraph OFF["Design time (offline)"]
+        O1["S2 + S1-X: mine bug-fix corpora<br/>→ draft operators (AI-12)"]
+        O2["S1-X: crash signatures<br/>→ detector rules (AI-24)"]
+        O3["S2: conformance cases (AI-13)"]
+    end
+    B[Rule-based mutants] --> C[Deterministic filters]
+    L2["S2: LLM mutants, locked (AI-9)"] --> C
+    C --> P1["S1-D: P(equiv/unviable), utility (AI-18)"]
+    P1 --> D[Plan]
+    P2["S1-D: test order · runtime · flaky ·<br/>fork risk · shards (AI-16, 17, 19, 20)"] --> D
+    D --> E[Execute]
+    E --> X["S1-X: normalise output, crash<br/>signatures (AI-23, AI-24)"]
+    X --> V[Deterministic verdict audit]
+    V --> S{Survivors}
+    S --> J["S2: killing-test synthesis +<br/>equivalence judge (AI-10, AI-11)"]
+    J -->|"test passes on original,<br/>fails on mutant"| V
+    V --> R["Reports · explain · PR text (AI-15)"]
+    V -. "audited labels (AI-27)" .-> P1
+    O1 -.-> B
+    O2 -.-> P2
+    O3 -.-> V
+```
+
+#### 3.11.1 Guardrails (apply to every model-assisted component)
+
+| ID | Requirement | Pri |
+|---|---|---|
+| AI-1 | **Optional.** lysis is fully functional with every model disabled; enabling models never becomes a prerequisite for any M-priority requirement. | M |
+| AI-2 | **Fail-safe direction.** Model outputs may only reorder work, add reruns or audits, escalate isolation (fork → forkserver → spawn), or add advisory labels. They may never downgrade an execution path, discard a mutant, or assign/change a verdict. | M |
+| AI-3 | **Asymmetric trust.** Claims that execution can check (a distinguishing input, a killing test) are executed, and only the execution result affects the verdict. Claims it cannot check (e.g. an equivalence argument) produce labels only — *probable equivalent* — which are reported and counted separately from the score. | M |
+| AI-4 | **Reproducibility.** Model identifier, version, prompt/template hash and decoding parameters are part of the reproducibility fingerprint (CI-8). Generated outputs are cached by content hash; LLM-generated mutants are persisted in a **mutant lockfile** so that their IDs remain stable (CI-1) and reruns do not regenerate different mutants. | M |
+| AI-5 | **Transparency.** The trust report (VER-9) lists every model-influenced decision (escalations, reorderings, labels, accepted synthesised tests) with the model and the evidence; `explain` (UX-3) shows model contributions for each mutant. | M |
+| AI-6 | **Privacy and locality.** System 1 models run on CPU, locally, inside CI. System 2 providers are pluggable, including local/self-hosted models; no source code leaves the machine without explicit opt-in configuration naming the provider. | M |
+| AI-7 | **Cost bounds.** System 2 is used only at the narrow end of the pipeline (survivors) or offline. Per-run budgets (calls, tokens, wall time) are configurable; any work skipped because a budget was exhausted is reported, never silent. | M |
+| AI-8 | **Measured.** Each model stage publishes precision, recall and calibration on the GOV-2 benchmark, extending QUA-4 beyond equivalence detection; a model without published measurements is not enabled by default. | S |
+
+#### 3.11.2 System 2 — Generation
+
+| ID | Requirement | Pri |
+|---|---|---|
+| AI-9 | **LLM mutant tier.** Optional context-aware mutants (QUA-6), labelled by origin, passing the same syntax, type and duplicate filters as rule-based mutants, and locked per AI-4. | S |
+| AI-10 | **Killing-test synthesis for survivors.** Generate a candidate test per survivor; accept it only if it passes on the original code N times (flake check), fails on the mutant, and fails by assertion rather than by an error in the test itself. An accepted test proves non-equivalence and is offered to the user as a suggestion (UX-4); it is never committed automatically. Tests that pin implementation details rather than observable behaviour are flagged for review. | S |
+| AI-11 | **Equivalence judge (final layer of QUA-4).** Run only on survivors that deterministic layers and AI-18 did not resolve. The judge must return either a distinguishing input — converted to a test and executed per AI-3 — or an argument, which yields the *probable equivalent* label only. | S |
+| AI-12 | **Operator distillation (design time).** Mine bug-fix corpora (with AI-25) for recurring Python fault patterns and draft candidate operators; maintainers review them and ship them as **deterministic** operators with measured equivalence rates (QUA-1, QUA-2). Runtime mutation remains rule-based unless AI-9 is enabled. | S |
+| AI-13 | **Conformance-case generation (design time).** Draft conformance tests for new CPython syntax (COV-2), newly reported fork-unsafe libraries and introspection patterns; maintainers review before cases enter the GOV-1 suite. | C |
+| AI-14 | **Crash-cluster diagnosis.** For each crash-signature cluster (AI-24), produce a diagnosis and minimal reproducer for the trust report; propose, for maintainer review, a deterministic detector to add to EXE-3. | C |
+| AI-15 | **Grounded narratives.** `explain` text, PR summaries (CI-5) and run summaries are generated only from recorded evidence, cite mutant IDs and evidence records, and introduce no claims absent from that evidence. | C |
+
+#### 3.11.3 System 1 — Decision
+
+| ID | Requirement | Pri |
+|---|---|---|
+| AI-16 | **Kill-likelihood test ordering.** Order covering tests per mutant so the predicted killer runs first (PERF-3); prediction never replaces execution (no predictive verdicts). | S |
+| AI-17 | **Runtime prediction.** Predict per-test runtime under the current worker count and platform to set contention-aware timeout budgets (PERF-5) and to balance shards and choose shard counts (CI-2). Timeout verdicts are still re-confirmed (VER-8). | S |
+| AI-18 | **Mutant triage scores (model layer of QUA-4).** Estimate P(equivalent), P(unviable) and mutant utility to order execution, gate System 2 calls (AI-7), and rank survivors (UX-4). Scores never discard a mutant. | S |
+| AI-19 | **Flaky-risk scoring.** Use predicted flakiness to set the number of baseline reruns per test (VER-7); a test is classified flaky only from observed rerun outcomes. | S |
+| AI-20 | **Fork-risk classification.** Supplement the deterministic EXE-3 detectors with a learned risk score over imports, conftest fixtures, live threads and platform; it can only escalate isolation (AI-2). | S |
+| AI-21 | **Risk-weighted audit sampling.** In VER-4 *sample* mode, draw survivors and kills for re-confirmation by predicted risk, keeping a uniform random floor and importance weights so that the reported verdict misclassification rate remains an unbiased estimate, published with a confidence interval. | S |
+| AI-22 | **Import-time mutant prioritisation.** Rank module-, class- and decorator-level mutants by predicted value to schedule the more expensive fresh-import path (EXE-1) under time budgets; unscheduled mutants are reported as *not run*, never dropped. | C |
+
+#### 3.11.4 System 1 — Extraction
+
+| ID | Requirement | Pri |
+|---|---|---|
+| AI-23 | **Output normalisation.** For the arbitrary-command runner (ECO-1) and other runners without structured hooks, map stdout/stderr and tracebacks onto the VER-1 taxonomy (assertion vs exception vs import error vs crash). Output that cannot be classified with high confidence becomes *suspect* or *tool error*, never *killed*. | S |
+| AI-24 | **Crash-signature extraction and clustering.** Extract signal, platform, top native frames, Python frame and module from crash output and OS crash reports; cluster them, and re-route mutants in clusters classified as environment-caused (e.g. fork-unsafe proxy lookups on macOS) to the safe execution path, recording the fallback (VER-9). | S |
+| AI-25 | **Project and corpus extraction.** (a) Extract runner, plugins, source/test paths and data directories read by tests from `pyproject.toml`, tox, CI YAML and test code to support zero-config runs (UX-1), validated by the baseline run. (b) At design time, mine bug-fix commits and issues into structured fault records for AI-12 and the GOV-2 real-fault benchmark. | S |
+| AI-26 | **Ecosystem watch (design time).** Monitor CPython and pytest changelogs and other mutation tools' issue trackers; extract changes relevant to syntax, import machinery, fork safety or plugins as candidate conformance cases (GOV-1, COV-2). | C |
+
+#### 3.11.5 Data
+
+| ID | Requirement | Pri |
+|---|---|---|
+| AI-27 | **Audit-label flywheel.** Store outcomes established by the deterministic audit layer (confirmed kills, re-confirmed timeouts, crash classes, non-equivalence proven by AI-10/AI-11) as per-project labelled data to calibrate System 1 models locally. Sharing labels or code outside the project is opt-in only. | C |
+
+## 4. Non-goals (v1.0)
+
+- Mutating compiled extension code (C, C++, Rust, Cython); the boundary is reported instead (COV-3).
+- Replacing the test runner; lysis drives existing runners.
+- Cross-tool score comparability; scores are comparable only within one fingerprint (CI-8).
+- Predictive verdicts: no model-predicted *killed*/*survived* substitutes for execution (AI-2, AI-16).
+- Using models to compensate for execution-model defects; fork safety, introspection transparency and signal safety are solved architecturally (EXE, INS), with models limited to detection, diagnosis and routing.
+
+## 5. Traceability to research findings
+
+| Research finding | Requirement groups |
+|---|---|
+| 1. False verdicts from the execution model | VER, EXE, INS; AI-14, AI-20, AI-24 |
+| 2. Structural coverage gaps | COV-1, EXE-1; AI-22 |
+| 3. Cost and weak benchmarks | PERF, GOV-2; AI-16, AI-17, AI-25 |
+| 4. Mutant quality vs Python faults | QUA; AI-9–AI-12, AI-18 |
+| 5. Verdict instability and silent data loss | VER-7–9, PERF-4–5, UX-5; AI-17, AI-19, AI-21, AI-23 |
+| 6. pytest lock-in and plugin conflicts | ECO, EXE-5, INS-5; AI-23, AI-25 |
+| 7. CI/CD gap vs PIT, Stryker, cargo-mutants | CI; AI-15, AI-17 |
+| 8. Maintenance risk | GOV; AI-13, AI-26 |
+| Open problem 1 — verdict auditing | VER-3–5, VER-9; AI-21 |
+| Open problem 2 — isolation without start-up cost | EXE-2, EXE-3, EXE-9; AI-20, AI-24 |
+| Open problem 3 — import-time mutation | EXE-1, COV-1; AI-22 |
+| Open problem 4 — Python-specific operators | QUA-2; AI-9, AI-12 |
+| Open problem 5 — equivalent-mutant reduction | QUA-3, QUA-4; AI-10, AI-11, AI-18 |
+| Open problem 6 — independent benchmarks | GOV-2, PERF-6; AI-8, AI-25 |
+| Open problem 7 — CI-native features | CI-1–CI-5 |
+
+## 6. Success criteria for v1.0
+
+- **Zero** mutants scored as killed by a crash, tool error, or unactivated mutant across the conformance suite.
+- **Zero** cases of a dirty working tree after SIGTERM/SIGKILL at any point in a run.
+- Module- and class-level mutants generated and executed on all supported platforms.
+- Default-tier equivalent-mutant rate published and at or below the best rule-based tool on the shared benchmark.
+- PR-scoped (`lysis run --since main`) run on a mid-sized project completes within a typical CI job budget when sharded.
+- All criteria above are met with every model disabled (AI-1), and enabling model-assisted components changes no verdict on the conformance suite (AI-2).
+
+## 7. Open items
+
+- Confirm `lysis` on PyPI at registration time, and check GitHub organisation and domain availability.
+- Review *titer* (PyPI, v0.2.0, 25 November 2026), a diff-scoped mutation and change-test-adequacy tool released after the research cut-off, against CI-3 and the PR-scoped workflow.

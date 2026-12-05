@@ -1,7 +1,7 @@
 # lysis — Python Mutation Testing Tool: High-Level Requirements
 
 **Source:** *Python Mutation Testing Tools in Late 2026: Weaknesses, Limitations and Open Problems* (this project)
-**Status:** Draft v0.4 · 4 December 2026 (v0.2 adds §3.11 AI-assisted components; v0.3 adopts the name *lysis*; v0.4 applies the findings of the schemata spike, branch `spike/schemata-2026-12-04`: warm-worker execution replaces the fork server as the default)
+**Status:** Draft v0.5 · 4 December 2026 (v0.2 adds §3.11 AI-assisted components; v0.3 adopts the name *lysis*; v0.4 applies the findings of the schemata spike, branch `spike/schemata-2026-12-04`: warm-worker execution replaces the fork server as the default; v0.5 applies the findings of the real-projects spike, branch `spike/real-projects-2026-12-04`: the warm-worker default is confirmed, and test-order safety, collection-time routing, budget calibration and survivor sampling are added)
 **Name:** lysis — a cell being broken apart, mapping onto a mutant being *killed*. CLI: `lysis run`, `lysis explain <mutant-id>`. The PyPI name appeared unregistered on 4 December 2026 (to be confirmed at registration); GitHub organisation availability not yet checked.
 
 ## 1. Purpose and guiding principle
@@ -27,7 +27,7 @@ flowchart LR
     C --> D[Plan<br/>coverage map · diff scope · shard · cache]
     D --> E{Route by<br/>mutant location}
     E -->|function body| F[Schemata: in-process<br/>switching in warm workers]
-    E -->|module / class /<br/>decorator / import-time| G[Fresh-import<br/>worker]
+    E -->|module / class /<br/>decorator / import-time /<br/>reached during collection| G[Fresh-import<br/>worker]
     F -->|"escalate: suspect · not activated ·<br/>crashed · timeout (VER-10)"| G
     E -.->|optional, POSIX| H[Fork-server<br/>accelerator]
     F --> I[Verdict audit layer]
@@ -42,25 +42,26 @@ flowchart LR
 
 | ID | Requirement | Pri |
 |---|---|---|
-| VER-1 | Use an explicit verdict taxonomy: *killed (assertion)*, *killed (exception)*, *crashed (signal)*, *crashed (unclassified)*, *timeout*, *survived*, *not activated*, *no coverage*, *unviable* (syntax/import/type), *suspect*, *tool error*. No category may be merged into another without the user opting in. Crashes are classified through a per-platform exit-code map (on Windows, for example, `raise(SIGSEGV)` and `abort()` both exit with code 3, while an access violation exits with `0xC0000005`); a code that is ambiguous on its platform is reported as *crashed (unclassified)*. | M |
+| VER-1 | Use an explicit verdict taxonomy: *killed (assertion)*, *killed (exception)*, *crashed (signal)*, *crashed (unclassified)*, *timeout*, *survived*, *not activated*, *no coverage*, *unviable* (syntax/import/type), *suspect*, *tool error*, *killed (collection)* (the mutant changes which tests are collected, e.g. a parametrize list built from the mutated module loses or gains a case; distinct from *unviable*, where collection fails). No category may be merged into another without the user opting in. Crashes are classified through a per-platform exit-code map (on Windows, for example, `raise(SIGSEGV)` and `abort()` both exit with code 3, while an access violation exits with `0xC0000005`); a code that is ambiguous on its platform is reported as *crashed (unclassified)*. | M |
 | VER-2 | Never count crashes (SIGSEGV, SIGKILL, OOM), tool exceptions or worker failures as kills. Any non-zero crash or tool-error count fails the run by default. | M |
-| VER-3 | Confirm every kill: the killing test must pass against the unmutated code in an equivalent worker state; otherwise the mutant is *suspect*, not *killed*. For a mutant applied at import time, which cannot be switched off in-process, the equivalent state is the pristine baseline run of the same tests. | M |
-| VER-4 | Confirm survivors (configurable: all, sample, or off) by re-running the full relevant suite in a pristine interpreter. | M |
+| VER-3 | Confirm every kill: the killing test must pass against the unmutated code in an equivalent worker state; otherwise the mutant is *suspect*, not *killed*. For a mutant applied at import time, or one escalated to a fresh-import worker, which cannot be switched off in-process, the equivalent state is a no-mutant run of the same tests **in the same order** in a fresh interpreter, not the baseline run, whose order may differ (a test can pass in suite order and fail in a reordered one). No-mutant runs are cached per distinct test order. | M |
+| VER-4 | Confirm survivors (configurable: all, sample, or off; default **sample**) by re-running the full relevant suite in a pristine interpreter. The re-run uses suite order, or an order that has passed the order-safety check (VER-7), and a time budget derived from lysis's own no-mutant run of that suite (PERF-5). A survivor that the re-run kills is reclassified only if the killing test passes in a no-mutant run in the same order; otherwise it is *suspect*. | M |
 | VER-5 | Prove activation: record evidence that the mutated code was actually executed by the test run. A mutant whose activation is not observed cannot be *killed*. | M |
 | VER-6 | Mutant selection must use a private channel that tests cannot accidentally clear or alter (not plain environment variables or other test-visible process state). | M |
-| VER-7 | Detect flaky tests in the baseline (repeat runs) and quarantine or flag them; verdicts that depend on a flaky test are marked *suspect*. | M |
+| VER-7 | Detect flaky tests in the baseline (repeat runs) and quarantine or flag them; verdicts that depend on a flaky test are marked *suspect*. The baseline also checks: (a) **re-runnability**: each test is run twice in one worker, and a test that passes once and then fails (e.g. it consumes an object created once at collection) is excluded from warm-worker covering sets and its mutants routed to the fresh-import path; (b) **order safety**: any test order lysis uses other than suite order (PERF-3, VER-4, escalations) must pass with no mutant, or lysis falls back to suite order. Both results are reported (VER-9). | M |
 | VER-8 | Re-confirm timeout verdicts at least once under reduced contention before reporting them. | S |
-| VER-9 | Emit a per-run **trust report**: verdicts reclassified by auditing, crash counts, flaky tests, fallbacks taken, and the reason for each. | M |
-| VER-10 | **Escalate, don't settle.** A warm-worker result that is *suspect* (VER-3), *not activated* (VER-5), *crashed* or *timeout* is never final: the warm worker is recycled when its state may be contaminated, the mutant is re-run in a fresh-import worker (EXE-1), and that run decides the verdict. Each escalation and its outcome is recorded in the trust report (VER-9). | M |
+| VER-9 | Emit a per-run **trust report**: verdicts reclassified by auditing, crash counts, flaky tests, non-re-runnable tests and the order-safety result (VER-7), mutation points routed fresh because they run during collection (EXE-1), survivor re-confirmations accepted and rejected (VER-4), fallbacks taken, and the reason for each. | M |
+| VER-10 | **Escalate, don't settle.** A warm-worker result that is *suspect* (VER-3), *not activated* (VER-5), *crashed* or *timeout* is never final: the warm worker is recycled when its state may be contaminated, the mutant is re-run in a fresh-import worker (EXE-1), and that run decides the verdict. Each escalation and its outcome is recorded in the trust report (VER-9), distinguishing **self-poisoning** (the kill was not confirmed in the warm worker but is confirmed fresh, typically because the mutant poisoned a cache its own killing test reads) from escalations that change the verdict. | M |
+| VER-11 | Deterministic randomness: seed Python's `random` (and `numpy.random` when loaded) per test, identically on every execution path; a mutant whose verdict changes between repeat runs is *suspect*. | S |
 
 ### 3.2 Execution model and isolation (EXE) — addresses Key Findings 1 and 6
 
 | ID | Requirement | Pri |
 |---|---|---|
-| EXE-1 | Hybrid execution: for function bodies, schemata with in-process mutant switching inside warm workers (imports and test collection done once per worker, no fork, the same design on Linux, macOS and Windows); for module-, class- and decorator-level mutants, a fresh-import worker, which is also the escalation path for doubtful warm-worker results (VER-10). A POSIX fork server may be offered as an optional accelerator (EXE-2, EXE-3), but is never required for correctness or for any M-priority requirement. | M |
+| EXE-1 | Hybrid execution: for function bodies, schemata with in-process mutant switching inside warm workers (imports and test collection done once per worker, no fork, the same design on Linux, macOS and Windows); for module-, class- and decorator-level mutants, and for function-body mutation points that the coverage run observes being executed during test collection (e.g. by module-level parametrize lists or test data built at import), a fresh-import worker, which is also the escalation path for doubtful warm-worker results (VER-10). A POSIX fork server may be offered as an optional accelerator (EXE-2, EXE-3), but is never required for correctness or for any M-priority requirement. | M |
 | EXE-2 | When the optional fork accelerator is used, fork snapshots are taken at a defined, controlled point (post-import, pre-fixture), from a process with no live non-main threads, event loops, sockets or GPU contexts. | M |
 | EXE-3 | When the optional fork accelerator is used, detect fork-unsafe conditions (live threads at fork time, known modules such as torch, grpc, gevent, macOS SystemConfiguration proxy lookups) and automatically switch to the warm-worker path, recording the reason in the trust report. | M |
-| EXE-4 | Never write mutated code to the user's working tree. Mutation lives in memory, in an import overlay, or in a disposable copy, so that SIGTERM/SIGKILL of lysis cannot leave the project dirty. This covers writes by the test runner lysis drives: lysis turns off runner-side caches and bytecode writes into the project (e.g. `.pytest_cache/`, `__pycache__/`), and the GOV-1 conformance suite checks that the tree is byte-identical after a run. | M |
+| EXE-4 | Never write mutated code to the user's working tree. Mutation lives in memory, in an import overlay, or in a disposable copy, so that SIGTERM/SIGKILL of lysis cannot leave the project dirty. This covers writes by the test runner lysis drives: lysis turns off runner-side caches and bytecode writes into the project (e.g. `.pytest_cache/`, `__pycache__/`). Bytecode writing is disabled with `-B` or `sys.dont_write_bytecode`, not only `PYTHONDONTWRITEBYTECODE`, which isolated mode (`-I`) ignores. The GOV-1 conformance suite checks that the tree is byte-identical after a run. | M |
 | EXE-5 | Do not require copying the project tree; tests reading files anywhere in the repository (fixtures, front-end assets, data directories) must behave exactly as in a normal test run. | M |
 | EXE-6 | Propagate the active mutant into child interpreters spawned by tests (subprocess, multiprocessing), or report clearly that a mutant was exercised only out of process. | M |
 | EXE-7 | Give each worker its own temporary directory, environment and resource limits (CPU time, wall time, memory). Workers terminate on their own when the lysis supervisor dies, including by SIGKILL and while a worker is stuck executing a mutant (e.g. an infinite loop), on every supported platform, so no worker outlives its run. | M |
@@ -75,14 +76,14 @@ flowchart LR
 | INS-2 | Users must never need to edit their test suite to accommodate lysis. | M |
 | INS-3 | Preserve function identity semantics needed by `mock.patch`, monkeypatching, registries and `is` comparisons. | M |
 | INS-4 | Preserve semantics of generators (`yield from` return values), async functions, async generators (`aclose`/`athrow`), context managers, descriptors, metaclasses, dataclasses, enums and PEP 649 annotations — enforced by a conformance suite. | M |
-| INS-5 | Coexist with pytest assertion rewriting and with plugins loaded by any mechanism (`-p`, entry points, `PYTEST_PLUGINS`), without relying on private pytest APIs; where unavoidable, pin and test them per pytest release. | M |
+| INS-5 | Coexist with pytest assertion rewriting and with plugins loaded by any mechanism (`-p`, entry points, `PYTEST_PLUGINS`), without relying on private pytest APIs; where unavoidable, pin and test them per pytest release. Tests are run through the public `pytest_runtest_protocol` hook and outcomes collected from `pytest_runtest_logreport`, so hook wrappers (e.g. `filterwarnings` marks, timeouts) apply and subtest failures are seen; the private `_pytest.runner.runtestprotocol` skips the former and drops the latter, scoring subtest-only kills as survivors. | M |
 | INS-6 | **Overhead budget.** Code with no active mutant runs within 1.1× of the original's execution time, as measured on the GOV-2 benchmark. Mutants are activated per function (for example by swapping the function's code object), not guarded inline throughout the program, so function objects keep their identity (INS-3). | S |
 
 ### 3.4 Mutation coverage (COV) — addresses Key Finding 2
 
 | ID | Requirement | Pri |
 |---|---|---|
-| COV-1 | Mutate all Python code, including module constants, class-body attributes, decorator arguments, default arguments, comprehensions, ternaries, lambdas, `match`/`case`, f-strings, `try`/`except`, `with`/`async with` and `await`. | M |
+| COV-1 | Mutate all Python code, including module constants, class-body attributes, decorator arguments, default arguments, comprehensions, ternaries, lambdas, `match`/`case`, f-strings, `try`/`except`, `with`/`async with` and `await`. Instrumentation never places a mutant switch where Python accepts only literals (e.g. `match` patterns: such mutants take the fresh-import path), and a point that cannot be instrumented is skipped and reported (COV-3) without leaving the rest of its module uninstrumented. Lazily evaluated code (e.g. PEP 695 `type` alias values) is classified by when it runs, not where it is written. | M |
 | COV-2 | Support all CPython versions in their supported window (3.10–3.15 today), with new syntax supported within one minor release of lysis after a CPython release. | M |
 | COV-3 | Report a **mutation map**: which regions were mutated, which were excluded (and why), and which are unmutatable (C extensions, generated code, Cython). | M |
 | COV-4 | Support PyPy where the execution model allows. | C |
@@ -102,11 +103,11 @@ flowchart LR
 
 | ID | Requirement | Pri |
 |---|---|---|
-| PERF-1 | Import and collect the test suite once per worker pool, not once per mutant, on every execution path that safely allows it. | M |
+| PERF-1 | Import and collect the test suite once per worker pool, not once per mutant, on every execution path that safely allows it. Within one mutant's test run, module- and session-scoped fixtures stay alive between consecutive tests and are torn down only at a mutant boundary; running each test as if it were the last (`nextitem=None`) can make a full-suite run several times slower than plain pytest. | M |
 | PERF-2 | Per-test, line-level coverage mapping for test selection; any recall-reducing optimisation (e.g. stack-depth limits) must report how many mutants it may have under-tested. | M |
-| PERF-3 | Prioritise tests: previously killing test first, then fastest covering tests; stop at the first confirmed kill. | M |
+| PERF-3 | Prioritise tests: previously killing test first, then fastest covering tests; stop at the first confirmed kill. Reordering is used only where the order-safety check (VER-7) passed; otherwise tests run in suite order. | M |
 | PERF-4 | Incremental runs via content hashes plus a dependency graph; on dependency or environment change the default is to **invalidate**, not warn. | M |
-| PERF-5 | Contention-aware timeouts: calibrated per test and per worker count, using CPU time where available; never a single global multiplier. | M |
+| PERF-5 | Contention-aware timeouts: calibrated per test and per worker count, using CPU time where available; never a single global multiplier. Budgets are calibrated on lysis's own no-mutant run of the same tests on the same execution path (not plain pytest, not coverage mode), and allow extra slack for failing tests, which can run far longer than when they pass (e.g. formatting thousands of subtest tracebacks). | M |
 | PERF-6 | Publish performance results only alongside mutant counts, operator tier and verdict-correctness metrics, on an independent benchmark (see GOV-2). | M |
 | PERF-7 | Test selection for import-time mutants: run only the tests whose import graph includes the mutated module, falling back to the full suite where the graph is unknown, and report each fallback. Without it, every import-time mutant costs a full suite in a new interpreter. | S |
 
@@ -259,7 +260,7 @@ flowchart LR
 | 2. Structural coverage gaps | COV-1, EXE-1; AI-22 |
 | 3. Cost and weak benchmarks | PERF, GOV-2; AI-16, AI-17, AI-25 |
 | 4. Mutant quality vs Python faults | QUA; AI-9–AI-12, AI-18 |
-| 5. Verdict instability and silent data loss | VER-7–9, PERF-4–5, UX-5; AI-17, AI-19, AI-21, AI-23 |
+| 5. Verdict instability and silent data loss | VER-7–9, VER-11, PERF-3–5, UX-5; AI-17, AI-19, AI-21, AI-23 |
 | 6. pytest lock-in and plugin conflicts | ECO, EXE-5, INS-5; AI-23, AI-25 |
 | 7. CI/CD gap vs PIT, Stryker, cargo-mutants | CI; AI-15, AI-17 |
 | 8. Maintenance risk | GOV; AI-13, AI-26 |
@@ -284,4 +285,5 @@ flowchart LR
 
 - Confirm `lysis` on PyPI at registration time, and check GitHub organisation and domain availability.
 - Review *titer* (PyPI, v0.2.0, 25 November 2026), a diff-scoped mutation and change-test-adequacy tool released after the research cut-off, against CI-3 and the PR-scoped workflow.
-- Follow up the schemata spike (4 December 2026; prototype and findings on branch `spike/schemata-2026-12-04`, `spikes/PROTOTYPE-2026-12-04-schemata/README.md`). It validated warm-worker switching plus escalation (EXE-1, VER-10) on a small sample under Windows; still open: leak rates and the warm/fresh mix on real projects, a correctness and speed comparison with the optional fork accelerator on Linux and macOS, an implementation of per-function code swapping (INS-6), and cheaper coverage recording (e.g. `sys.monitoring`).
+- Follow up the schemata spike (4 December 2026; prototype and findings on branch `spike/schemata-2026-12-04`, `spikes/PROTOTYPE-2026-12-04-schemata/README.md`). It validated warm-worker switching plus escalation (EXE-1, VER-10) on a small sample under Windows.
+- Follow up the real-projects spike (4 December 2026; branch `spike/real-projects-2026-12-04`, `spikes/PROTOTYPE-2026-12-04-real-projects/README.md`). On more-itertools, python-dateutil and werkzeug under Windows, audited warm verdicts missed no state leaks and never flipped killed/survived against a fresh-interpreter oracle in 750 body mutants; inline guards with no active mutant cost 1.03–1.10×. Still open: projects with heavier global state (e.g. a web application with a database fixture); Linux and macOS; an oracle that does not share lysis's instrumentation; how much of the harness's per-test overhead PERF-1's fixture rule recovers; a correctness and speed comparison with the optional fork accelerator; an implementation of per-function code swapping (INS-6); and cheaper coverage recording (e.g. `sys.monitoring`).

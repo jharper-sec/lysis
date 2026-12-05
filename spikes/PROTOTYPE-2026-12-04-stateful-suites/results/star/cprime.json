@@ -1,0 +1,585 @@
+{
+ "copy_hash_after": [
+  "f8a70578bf945bf7",
+  "f8a70578bf945bf7",
+  "f8a70578bf945bf7",
+  "f8a70578bf945bf7"
+ ],
+ "copy_hash_before": "f8a70578bf945bf7",
+ "elapsed": 140.37520999996923,
+ "results": {
+  "00fbc3483f": {
+   "activations": 0,
+   "cost": 2.515608699992299,
+   "detail": "assert 200 == 206",
+   "failures": [
+    "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]"
+   ],
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+   "startup": 2.190201200020965,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "11dff733ed": {
+   "activations": 0,
+   "cost": 3.366685300017707,
+   "detail": "TypeError: test_non_http_scopes_are_not_traced.<locals>.websocket_endpoint() takes 1 positional argument but 3 were given",
+   "failures": [
+    "tests/middleware/test_opentelemetry.py::test_non_http_scopes_are_not_traced"
+   ],
+   "killer": "tests/middleware/test_opentelemetry.py::test_non_http_scopes_are_not_traced",
+   "startup": 3.0377038000151515,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "1262735a94": {
+   "activations": 0,
+   "cost": 3.27375380002195,
+   "detail": "assert 413 == 200",
+   "failures": [
+    "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio]"
+   ],
+   "killer": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio]",
+   "startup": 2.976782000041567,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "14f2b6029a": {
+   "activations": 0,
+   "cost": 3.3033808000036515,
+   "detail": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "failures": [
+    "tests/test_applications.py::test_routes"
+   ],
+   "killer": "tests/test_applications.py::test_routes",
+   "startup": 2.9763811000157148,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "15fcecbf2c": {
+   "activations": 0,
+   "cost": 2.5838951999903657,
+   "detail": "KeyError: 'content-encoding'",
+   "failures": [
+    "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio]"
+   ],
+   "killer": "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio]",
+   "startup": 2.3012725999578834,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "16d8cdc522": {
+   "activations": 0,
+   "cost": 2.5320824999944307,
+   "detail": "AssertionError: Too many arguments.",
+   "failures": [
+    "tests/test_datastructures.py::test_url_query_params"
+   ],
+   "killer": "tests/test_datastructures.py::test_url_query_params",
+   "startup": 2.2397822000202723,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "1abea32b7a": {
+   "activations": 0,
+   "cost": 2.5759355000336654,
+   "detail": "ValueError: Config 'BOOL_AS_INT' has value ''. Not a valid bool.",
+   "failures": [
+    "tests/test_config.py::test_config"
+   ],
+   "killer": "tests/test_config.py::test_config",
+   "startup": 2.276304600003641,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "1b30fffa42": {
+   "activations": 0,
+   "cost": 2.722440599987749,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.2433932999847457,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "1c4b08e7c7": {
+   "activations": 0,
+   "cost": 2.694455300050322,
+   "detail": "10 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.363975099986419,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "survived"
+  },
+  "20ba572c58": {
+   "activations": 0,
+   "cost": 2.7031896999687888,
+   "detail": "ValueError: Port out of range 0-65535",
+   "failures": [
+    "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]"
+   ],
+   "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+   "startup": 2.334782100049779,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "231b8963ad": {
+   "activations": 0,
+   "cost": 2.7664322999771684,
+   "detail": "AssertionError: assert {'a': '2'} == {'a': '2', 'b': '4'}",
+   "failures": [
+    "tests/test_datastructures.py::test_mutable_headers"
+   ],
+   "killer": "tests/test_datastructures.py::test_mutable_headers",
+   "startup": 2.3338885999983177,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (assertion)"
+  },
+  "2f951f4a84": {
+   "activations": 0,
+   "cost": 2.6325276999850757,
+   "detail": "AssertionError: assert '1008: None' == '1008: '",
+   "failures": [
+    "tests/test_exceptions.py::test_websocket_str"
+   ],
+   "killer": "tests/test_exceptions.py::test_websocket_str",
+   "startup": 2.3374490000423975,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "30a502aac1": {
+   "cost": 70.85775670001749,
+   "detail": "no result within 68s [fresh]",
+   "startup": 2.288437699957285,
+   "verdict": "timeout"
+  },
+  "36041e8080": {
+   "activations": 0,
+   "cost": 2.6354343999992125,
+   "detail": "assert False",
+   "failures": [
+    "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0--None]"
+   ],
+   "killer": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0--None]",
+   "startup": 2.278894199989736,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (assertion)"
+  },
+  "3937321ba6": {
+   "activations": 0,
+   "cost": 2.8515010999981314,
+   "detail": "AssertionError: assert 'Not Modified' == ''",
+   "failures": [
+    "tests/test_exceptions.py::test_not_modified[asyncio]"
+   ],
+   "killer": "tests/test_exceptions.py::test_not_modified[asyncio]",
+   "startup": 2.2583173000020906,
+   "teardown_error": null,
+   "tests_run": 27,
+   "verdict": "killed (assertion)"
+  },
+  "3c37ce9d9e": {
+   "activations": 0,
+   "cost": 2.5830979999736883,
+   "detail": "AssertionError: assert {'test': {'fi...'text/plain'}} == {'test': {'fi...'text/plain'}}",
+   "failures": [
+    "tests/test_formparsers.py::test_multipart_request_files[asyncio]"
+   ],
+   "killer": "tests/test_formparsers.py::test_multipart_request_files[asyncio]",
+   "startup": 2.2760820999974385,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "40637eb933": {
+   "activations": 0,
+   "cost": 2.623119099996984,
+   "detail": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/middleware/test_cors.py::test_cors_disallowed_preflight[asyncio]"
+   ],
+   "killer": "tests/middleware/test_cors.py::test_cors_disallowed_preflight[asyncio]",
+   "startup": 2.2891586999758147,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "410b57085a": {
+   "activations": 0,
+   "cost": 2.6233581000124104,
+   "detail": "IndexError: list index out of range",
+   "failures": [
+    "tests/middleware/test_base.py::test_custom_middleware[asyncio]"
+   ],
+   "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+   "startup": 2.3093786999816075,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "4285a0a1cb": {
+   "cost": 70.87002169998595,
+   "detail": "no result within 68s [fresh]",
+   "startup": 2.326413600007072,
+   "verdict": "timeout"
+  },
+  "4af5196b04": {
+   "cost": 70.69500080001308,
+   "detail": "no result within 68s [fresh]",
+   "startup": 2.19059210002888,
+   "verdict": "timeout"
+  },
+  "4fb7e10e90": {
+   "activations": 0,
+   "cost": 2.6276089000166394,
+   "detail": "22 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.2418353999964893,
+   "teardown_error": null,
+   "tests_run": 22,
+   "verdict": "survived"
+  },
+  "5453b23ff8": {
+   "activations": 0,
+   "cost": 2.613481599953957,
+   "detail": "AssertionError: assert 'Not Found' == 'OK'",
+   "failures": [
+    "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]"
+   ],
+   "killer": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]",
+   "startup": 2.328302900015842,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "5fdf797f84": {
+   "cost": 35.28117380000185,
+   "detail": "no result within 33s [fresh]",
+   "startup": 2.3648735000169836,
+   "verdict": "timeout"
+  },
+  "63cff3c93a": {
+   "activations": 0,
+   "cost": 2.099833899992518,
+   "detail": "assert 406 == 405",
+   "failures": [
+    "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio]"
+   ],
+   "killer": "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio]",
+   "startup": 1.8635581999551505,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "6571eeefe1": {
+   "activations": 0,
+   "cost": 6.720885000017006,
+   "detail": "400 tests passed [plain source]",
+   "failures": [],
+   "startup": 1.8230636999942362,
+   "teardown_error": null,
+   "tests_run": 400,
+   "verdict": "survived"
+  },
+  "6c307904fa": {
+   "cost": 75.55974140000762,
+   "detail": "no result within 74s [fresh]",
+   "startup": 1.8637430000235327,
+   "verdict": "timeout"
+  },
+  "70841ab92e": {
+   "activations": 0,
+   "cost": 2.178001599968411,
+   "detail": "starlette.websockets.WebSocketDisconnected: Cannot call \"send\" once a close message has been sent.",
+   "failures": [
+    "tests/middleware/test_base.py::test_custom_middleware[asyncio]"
+   ],
+   "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+   "startup": 1.9141482000122778,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "71050479da": {
+   "activations": 0,
+   "cost": 2.157477100030519,
+   "detail": "AssertionError: assert <[ValueError('Invalid IPv6 URL') raised in repr()] URL object at 0x1c1e88d7150> == 'https://[fe::2]:123'",
+   "failures": [
+    "tests/test_datastructures.py::test_url"
+   ],
+   "killer": "tests/test_datastructures.py::test_url",
+   "startup": 1.9407753000268713,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "798a450ee3": {
+   "activations": 0,
+   "cost": 2.225541800027713,
+   "detail": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "failures": [
+    "tests/middleware/test_session.py::test_domain_cookie[asyncio]"
+   ],
+   "killer": "tests/middleware/test_session.py::test_domain_cookie[asyncio]",
+   "startup": 1.9427515999996103,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "7998b66eff": {
+   "activations": 0,
+   "cost": 2.2636955000343733,
+   "detail": "TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+   "failures": [
+    "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]"
+   ],
+   "killer": "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+   "startup": 1.9941522000008263,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "814a71694b": {
+   "activations": 0,
+   "cost": 2.4402998000150546,
+   "detail": "AssertionError: assert None is not None",
+   "failures": [
+    "tests/middleware/test_base.py::test_error_context_propagation[asyncio]"
+   ],
+   "killer": "tests/middleware/test_base.py::test_error_context_propagation[asyncio]",
+   "startup": 2.092468299961183,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "9554cc7d39": {
+   "activations": 0,
+   "cost": 2.3316818000166677,
+   "detail": "assert 417 == 416",
+   "failures": [
+    "tests/test_responses.py::test_file_response_range_416[asyncio]"
+   ],
+   "killer": "tests/test_responses.py::test_file_response_range_416[asyncio]",
+   "startup": 2.0365025000064634,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "9739c87e38": {
+   "activations": 0,
+   "cost": 2.3744774000369944,
+   "detail": "assert 10 == 11",
+   "failures": [
+    "tests/test_formparsers.py::test_urlencoded_limits_stop_parsing_within_a_single_chunk[asyncio]"
+   ],
+   "killer": "tests/test_formparsers.py::test_urlencoded_limits_stop_parsing_within_a_single_chunk[asyncio]",
+   "startup": 2.074429099971894,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (assertion)"
+  },
+  "9ba46cd957": {
+   "activations": 0,
+   "cost": 15.176433900021948,
+   "detail": "1413 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.038425000035204,
+   "teardown_error": null,
+   "tests_run": 1413,
+   "verdict": "survived"
+  },
+  "9bca907c3a": {
+   "activations": 0,
+   "cost": 2.8389502000063658,
+   "detail": "54 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.0984581999946386,
+   "teardown_error": null,
+   "tests_run": 54,
+   "verdict": "survived"
+  },
+  "a001e66c18": {
+   "activations": 0,
+   "cost": 2.294751199951861,
+   "detail": "TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+   "failures": [
+    "tests/middleware/test_middleware.py::test_middleware_repr"
+   ],
+   "killer": "tests/middleware/test_middleware.py::test_middleware_repr",
+   "startup": 2.073794900032226,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "ae5e1628b7": {
+   "activations": 0,
+   "cost": 2.4297609999775887,
+   "detail": "AssertionError: Received multiple \"http.response.start\" messages.",
+   "failures": [
+    "tests/middleware/test_gzip.py::test_gzip_ignored_for_responses_with_encoding_set[asyncio]"
+   ],
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_for_responses_with_encoding_set[asyncio]",
+   "startup": 2.0561443000333384,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "killed (assertion)"
+  },
+  "b067ed57b0": {
+   "activations": 0,
+   "cost": 2.464253699989058,
+   "detail": "46 tests passed [plain source]",
+   "failures": [],
+   "startup": 1.9920607000240125,
+   "teardown_error": null,
+   "tests_run": 46,
+   "verdict": "survived"
+  },
+  "b84c341c9c": {
+   "activations": 0,
+   "cost": 2.509520399966277,
+   "detail": "NotImplementedError",
+   "failures": [
+    "tests/test_responses.py::test_streaming_response_on_client_disconnects[asyncio]"
+   ],
+   "killer": "tests/test_responses.py::test_streaming_response_on_client_disconnects[asyncio]",
+   "startup": 2.095407399989199,
+   "teardown_error": null,
+   "tests_run": 19,
+   "verdict": "killed (exception)"
+  },
+  "c5bee3eca3": {
+   "activations": 0,
+   "cost": 2.358668500033673,
+   "detail": "28 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.0607872999971732,
+   "teardown_error": null,
+   "tests_run": 28,
+   "verdict": "survived"
+  },
+  "ceecb9a011": {
+   "activations": 0,
+   "cost": 2.355217900010757,
+   "detail": "KeyError: 'bytes'",
+   "failures": [
+    "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]"
+   ],
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+   "startup": 2.0913518999586813,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "d084ad60af": {
+   "activations": 0,
+   "cost": 3.9780181999667548,
+   "detail": "124 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.0874087999691255,
+   "teardown_error": null,
+   "tests_run": 124,
+   "verdict": "survived"
+  },
+  "d35ac45688": {
+   "activations": 0,
+   "cost": 2.3906384000438266,
+   "detail": "assert 200 == 400",
+   "failures": [
+    "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0]"
+   ],
+   "killer": "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0]",
+   "startup": 2.1167784000281245,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "d95c229528": {
+   "activations": 0,
+   "cost": 2.4266871999716386,
+   "detail": "AssertionError: assert 'Too many fie...elds is 1000.' == 'Too many fil...iles is 1000.'",
+   "failures": [
+    "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1]"
+   ],
+   "killer": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1]",
+   "startup": 2.066195300023537,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "killed (assertion)"
+  },
+  "e2b0d21466": {
+   "activations": 0,
+   "cost": 3.0425662000197917,
+   "detail": "133 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.1118128999951296,
+   "teardown_error": null,
+   "tests_run": 133,
+   "verdict": "survived"
+  },
+  "eb03f4f6d0": {
+   "activations": 0,
+   "cost": 2.623009499977343,
+   "detail": "36 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.128554399998393,
+   "teardown_error": null,
+   "tests_run": 36,
+   "verdict": "survived"
+  },
+  "eb8652b60e": {
+   "activations": 0,
+   "cost": 2.364324900030624,
+   "detail": "starlette.websockets.WebSocketDisconnected: Cannot call \"receive\" once a disconnect message has been received.",
+   "failures": [
+    "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]"
+   ],
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+   "startup": 2.0894876000238582,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "f1f5bb8310": {
+   "activations": 0,
+   "cost": 4.6850877000251785,
+   "detail": "166 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.105107300041709,
+   "teardown_error": null,
+   "tests_run": 166,
+   "verdict": "survived"
+  },
+  "f26d5b79d2": {
+   "activations": 0,
+   "cost": 2.3144654000061564,
+   "detail": "4 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.125354499963578,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "survived"
+  },
+  "f4a2c594ad": {
+   "activations": 0,
+   "cost": 3.851882499991916,
+   "detail": "130 tests passed [plain source]",
+   "failures": [],
+   "startup": 2.0367923000012524,
+   "teardown_error": null,
+   "tests_run": 130,
+   "verdict": "survived"
+  }
+ }
+}

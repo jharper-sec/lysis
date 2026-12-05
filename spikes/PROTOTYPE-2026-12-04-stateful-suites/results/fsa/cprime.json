@@ -1,0 +1,626 @@
+{
+ "copy_hash_after": [
+  "143f94f0e79f85bb",
+  "143f94f0e79f85bb",
+  "143f94f0e79f85bb",
+  "143f94f0e79f85bb"
+ ],
+ "copy_hash_before": "143f94f0e79f85bb",
+ "elapsed": 153.50071990001015,
+ "results": {
+  "02d303da44": {
+   "activations": 0,
+   "cost": 6.932134999951813,
+   "detail": "assert not True",
+   "failures": [
+    "tests/test_pagination.py::test_last_page"
+   ],
+   "killer": "tests/test_pagination.py::test_last_page",
+   "startup": 6.4793434999883175,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "0b723e885e": {
+   "activations": 0,
+   "cost": 8.391002300020773,
+   "detail": "assert 1 == 2",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 7.809739600052126,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "0dbb6c7dd6": {
+   "activations": 0,
+   "cost": 10.273967499961145,
+   "detail": "55 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.394583599991165,
+   "teardown_error": null,
+   "tests_run": 55,
+   "verdict": "survived"
+  },
+  "1429dbc6a8": {
+   "activations": 0,
+   "cost": 11.511475600011181,
+   "detail": "assert 1 == 10",
+   "failures": [
+    "tests/test_pagination.py::test_item_numbers_first_page"
+   ],
+   "killer": "tests/test_pagination.py::test_item_numbers_first_page",
+   "startup": 10.628740499960259,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "1ed0be439c": {
+   "activations": 0,
+   "cost": 6.902478899981361,
+   "detail": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 6.291311600012705,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "1f2f1a1d31": {
+   "activations": 0,
+   "cost": 12.231306399975438,
+   "detail": "77 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.084894500032533,
+   "teardown_error": null,
+   "tests_run": 77,
+   "verdict": "survived"
+  },
+  "21410ded4d": {
+   "activations": 0,
+   "cost": 16.321513500006404,
+   "detail": "147 tests passed [plain source]",
+   "failures": [],
+   "startup": 7.983802500006277,
+   "teardown_error": null,
+   "tests_run": 147,
+   "verdict": "survived"
+  },
+  "25654f5441": {
+   "activations": 0,
+   "cost": 9.207824399985839,
+   "detail": "20 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.920181699970271,
+   "teardown_error": null,
+   "tests_run": 20,
+   "verdict": "survived"
+  },
+  "285fababf2": {
+   "activations": 0,
+   "cost": 9.320833400008269,
+   "detail": "AssertionError: assert 746838.0607932 == (373419.0304388 - 373419.0303544)",
+   "failures": [
+    "tests/test_record_queries.py::test_query_info"
+   ],
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "startup": 8.164595400041435,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "2c8c78f5bf": {
+   "activations": 0,
+   "cost": 11.58593679999467,
+   "detail": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "failures": [
+    "tests/test_pagination.py::test_no_items_404[Model]"
+   ],
+   "killer": "tests/test_pagination.py::test_no_items_404[Model]",
+   "startup": 10.532629400026053,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3d728d940a": {
+   "activations": 0,
+   "cost": 9.246357999974862,
+   "detail": "5 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.5176277999999,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "4460e038fe": {
+   "activations": 0,
+   "cost": 11.106573699973524,
+   "detail": "assert [1, 2, None, 14, 15] == [1, 2, 3, 4, 5, None, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[1-expect0]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[1-expect0]",
+   "startup": 10.261741199996322,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "44d690a478": {
+   "activations": 0,
+   "cost": 9.499091800011229,
+   "detail": "ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'sqlalchemy.orm.decl_api.DeclarativeBase'>,)",
+   "failures": [
+    "tests/test_cli.py::test_shell_context[db1]"
+   ],
+   "killer": "tests/test_cli.py::test_shell_context[db1]",
+   "startup": 8.607222700025886,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception/setup)"
+  },
+  "54f8f6abe9": {
+   "activations": 0,
+   "cost": 9.978958699968643,
+   "detail": "sqlalchemy.exc.ArgumentError: 'SchemaItem' object, such as a 'Column' or a 'Constraint' expected, got <bound method SQLAlchemy._relation of <SQLAlchemy>>",
+   "failures": [
+    "tests/test_extension_object.py::test_get_or_404_kwargs[Model]"
+   ],
+   "killer": "tests/test_extension_object.py::test_get_or_404_kwargs[Model]",
+   "startup": 9.112699699995574,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "59af5bab72": {
+   "activations": 0,
+   "cost": 18.718810999998823,
+   "detail": "assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, None, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[1-expect0]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[1-expect0]",
+   "startup": 10.052041499991901,
+   "teardown_error": null,
+   "tests_run": 302,
+   "verdict": "killed (assertion)"
+  },
+  "59bd3df64d": {
+   "activations": 0,
+   "cost": 7.9992013000301085,
+   "detail": "sqlalchemy.exc.InvalidRequestError: Class <class 'conftest.Todo.<locals>.Todo'> does not have a __table__ or __tablename__ specified and does not inherit from a",
+   "failures": [
+    "tests/test_cli.py::test_shell_context[Model]"
+   ],
+   "killer": "tests/test_cli.py::test_shell_context[Model]",
+   "startup": 7.398107800050639,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception/setup)"
+  },
+  "5ccc0e5f8f": {
+   "activations": 0,
+   "cost": 10.675159500038717,
+   "detail": "AssertionError: assert MetaData() is MetaData()",
+   "failures": [
+    "tests/test_table_bind.py::test_explicit_metadata[Model]"
+   ],
+   "killer": "tests/test_table_bind.py::test_explicit_metadata[Model]",
+   "startup": 8.686035300022922,
+   "teardown_error": null,
+   "tests_run": 27,
+   "verdict": "killed (assertion)"
+  },
+  "664531b6bd": {
+   "activations": 0,
+   "cost": 12.124555099988356,
+   "detail": "Failed: DID NOT RAISE ValueError",
+   "failures": [
+    "tests/test_model.py::test_too_many_bases"
+   ],
+   "killer": "tests/test_model.py::test_too_many_bases",
+   "startup": 8.266482300008647,
+   "teardown_error": null,
+   "tests_run": 173,
+   "verdict": "killed (exception)"
+  },
+  "709fd55c7a": {
+   "activations": 0,
+   "cost": 11.373892299947329,
+   "detail": "assert 0 == 15",
+   "failures": [
+    "tests/test_pagination.py::test_first_page"
+   ],
+   "killer": "tests/test_pagination.py::test_first_page",
+   "startup": 10.378051600011531,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "711e180d0a": {
+   "activations": 0,
+   "cost": 11.411029600014444,
+   "detail": "assert [1, 2, None, 3, 4, 5, ...] == [1, 2, 3, 4, 5, None, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[1-expect0]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[1-expect0]",
+   "startup": 10.729298899997957,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "72fa84231b": {
+   "activations": 0,
+   "cost": 22.516654299979564,
+   "detail": "406 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.376041000010446,
+   "teardown_error": null,
+   "tests_run": 406,
+   "verdict": "survived"
+  },
+  "7434539732": {
+   "activations": 0,
+   "cost": 9.682952400005888,
+   "detail": "assert False",
+   "failures": [
+    "tests/test_pagination.py::test_first_page"
+   ],
+   "killer": "tests/test_pagination.py::test_first_page",
+   "startup": 9.09401020000223,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "784959a656": {
+   "activations": 0,
+   "cost": 10.786687000014354,
+   "detail": "sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+   "failures": [
+    "tests/test_cli.py::test_shell_context[db1]"
+   ],
+   "killer": "tests/test_cli.py::test_shell_context[db1]",
+   "startup": 9.681413099984638,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception/setup)"
+  },
+  "7c709b2eb7": {
+   "activations": 0,
+   "cost": 6.905621999991126,
+   "detail": "assert [-1, 0, 1, 2, 3, 4, ...] == [1, 2, 3, 4, 5, None, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[1-expect0]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[1-expect0]",
+   "startup": 6.470401900005527,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "7cb684542d": {
+   "activations": 0,
+   "cost": 7.841454999987036,
+   "detail": "sqlalchemy.exc.UnboundExecutionError: Bind key '__all__' is not in 'SQLALCHEMY_BINDS' config.",
+   "failures": [
+    "tests/test_cli.py::test_shell_context[Model]"
+   ],
+   "killer": "tests/test_cli.py::test_shell_context[Model]",
+   "startup": 7.203482899989467,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception/setup)"
+  },
+  "8002460eed": {
+   "activations": 0,
+   "cost": 8.93365459999768,
+   "detail": "67 tests passed [plain source]",
+   "failures": [],
+   "startup": 6.416220900020562,
+   "teardown_error": null,
+   "tests_run": 67,
+   "verdict": "survived"
+  },
+  "86a615df55": {
+   "activations": 0,
+   "cost": 10.282387999992352,
+   "detail": "assert 1 == 0",
+   "failures": [
+    "tests/test_pagination.py::test_item_numbers_0"
+   ],
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "startup": 9.429034599976148,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "8be0419302": {
+   "activations": 0,
+   "cost": 7.834145400032867,
+   "detail": "assert 12 == 10",
+   "failures": [
+    "tests/test_pagination.py::test_item_numbers_first_page"
+   ],
+   "killer": "tests/test_pagination.py::test_item_numbers_first_page",
+   "startup": 7.176806400006171,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "8c168888d4": {
+   "activations": 0,
+   "cost": 11.122254199988674,
+   "detail": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 10.181493900017813,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "8eaea71006": {
+   "activations": 0,
+   "cost": 24.642203799972776,
+   "detail": "396 tests passed [plain source]",
+   "failures": [],
+   "startup": 10.323930499958806,
+   "teardown_error": null,
+   "tests_run": 396,
+   "verdict": "survived"
+  },
+  "9212cd3a49": {
+   "activations": 0,
+   "cost": 9.772364099975675,
+   "detail": "assert 3 == 2",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 8.734846300038043,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "9a7fe14e83": {
+   "activations": 0,
+   "cost": 11.290454899950419,
+   "detail": "assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, None, 4, 5, 6, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[6-expect5]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[6-expect5]",
+   "startup": 10.521667000022717,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (assertion)"
+  },
+  "a5643bc455": {
+   "activations": 0,
+   "cost": 9.326186799968127,
+   "detail": "47 tests passed [plain source]",
+   "failures": [],
+   "startup": 7.762684300018009,
+   "teardown_error": null,
+   "tests_run": 47,
+   "verdict": "survived"
+  },
+  "a8101f7db1": {
+   "activations": 0,
+   "cost": 10.81687320000492,
+   "detail": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 10.036277499981225,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "acf986a79c": {
+   "activations": 0,
+   "cost": 9.881843100010883,
+   "detail": "31 tests passed [plain source]",
+   "failures": [],
+   "startup": 8.822684500017203,
+   "teardown_error": null,
+   "tests_run": 31,
+   "verdict": "survived"
+  },
+  "ae2a6ad12d": {
+   "activations": 0,
+   "cost": 10.656792900001165,
+   "detail": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "failures": [
+    "tests/test_pagination.py::test_item_numbers_0"
+   ],
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "startup": 9.782409500039648,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "b6dc8edc49": {
+   "activations": 0,
+   "cost": 12.091006300004665,
+   "detail": "sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'user' and inheriting table 'employee'; tables have no foreign ",
+   "failures": [
+    "tests/test_model.py::test_declaredattr[Model]"
+   ],
+   "killer": "tests/test_model.py::test_declaredattr[Model]",
+   "startup": 10.600583299994469,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "c030ff7b6e": {
+   "activations": 0,
+   "cost": 10.092855800001416,
+   "detail": "sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'user' and inheriting table 'employee'; tables have no foreign ",
+   "failures": [
+    "tests/test_model.py::test_declaredattr[model_class1]"
+   ],
+   "killer": "tests/test_model.py::test_declaredattr[model_class1]",
+   "startup": 9.255975000036415,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "c4dab7e8d1": {
+   "activations": 0,
+   "cost": 11.711297600006219,
+   "detail": "assert [1, 2, 3, 4, 5] == [1, 2, 3, 4, 5, None, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[1-expect0]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[1-expect0]",
+   "startup": 10.527969299990218,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "cb6af99ed4": {
+   "activations": 0,
+   "cost": 8.33175160002429,
+   "detail": "sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) near \")\": syntax error",
+   "failures": [
+    "tests/test_metadata.py::test_reflect"
+   ],
+   "killer": "tests/test_metadata.py::test_reflect",
+   "startup": 7.121852200012654,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "cd4de06fd7": {
+   "activations": 0,
+   "cost": 9.339598899998236,
+   "detail": "TypeError: Boolean value of this clause is not defined",
+   "failures": [
+    "tests/test_model_name.py::test_mixin_attr[db1]"
+   ],
+   "killer": "tests/test_model_name.py::test_mixin_attr[db1]",
+   "startup": 7.865607900021132,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (exception)"
+  },
+  "dca04899bd": {
+   "activations": 0,
+   "cost": 11.174375600006897,
+   "detail": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "failures": [
+    "tests/test_pagination.py::test_error_out[Model-None--1]"
+   ],
+   "killer": "tests/test_pagination.py::test_error_out[Model-None--1]",
+   "startup": 10.089797599997837,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "dd9952ac0d": {
+   "activations": 0,
+   "cost": 9.613934999972116,
+   "detail": "assert 3 == 2",
+   "failures": [
+    "tests/test_legacy_query.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_legacy_query.py::test_paginate[Model]",
+   "startup": 8.716275300015695,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "de3c4571d5": {
+   "activations": 0,
+   "cost": 10.213207599997986,
+   "detail": "assert 21 == 20",
+   "failures": [
+    "tests/test_pagination.py::test_paginate[Model]"
+   ],
+   "killer": "tests/test_pagination.py::test_paginate[Model]",
+   "startup": 9.390595500008203,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "e28a4b14aa": {
+   "activations": 0,
+   "cost": 12.239728100015782,
+   "detail": "AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\cprime\\\\fsa-1\\\\src\\\\fla",
+   "failures": [
+    "tests/test_record_queries.py::test_query_info"
+   ],
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "startup": 10.838097600033507,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (assertion)"
+  },
+  "f632ec1aee": {
+   "activations": 0,
+   "cost": 9.847752800036687,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 9.351348500000313,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "fa207cf162": {
+   "activations": 0,
+   "cost": 11.996582499996293,
+   "detail": "assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+   "failures": [
+    "tests/test_pagination.py::test_iter_pages[9-expect8]"
+   ],
+   "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+   "startup": 11.179833300004248,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (assertion)"
+  },
+  "fb27b6ec9d": {
+   "activations": 0,
+   "cost": 13.815457699995022,
+   "detail": "147 tests passed [plain source]",
+   "failures": [],
+   "startup": 7.982040600036271,
+   "teardown_error": null,
+   "tests_run": 147,
+   "verdict": "survived"
+  },
+  "fc015c99da": {
+   "activations": 0,
+   "cost": 16.94280289998278,
+   "detail": "AssertionError: assert MetaData() is MetaData()",
+   "failures": [
+    "tests/test_model_bind.py::test_explicit_metadata[db1]"
+   ],
+   "killer": "tests/test_model_bind.py::test_explicit_metadata[db1]",
+   "startup": 12.254251300008036,
+   "teardown_error": null,
+   "tests_run": 152,
+   "verdict": "killed (assertion)"
+  },
+  "fec5fa536b": {
+   "activations": 0,
+   "cost": 12.322525699972175,
+   "detail": "assert 2 == 1",
+   "failures": [
+    "tests/test_pagination.py::test_item_numbers_first_page"
+   ],
+   "killer": "tests/test_pagination.py::test_item_numbers_first_page",
+   "startup": 11.616212400025688,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  }
+ }
+}

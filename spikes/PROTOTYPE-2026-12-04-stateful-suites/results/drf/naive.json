@@ -1,0 +1,1875 @@
+{
+ "elapsed": 155.8968056999729,
+ "results": {
+  "007e160417": {
+   "activations": 3,
+   "cost": 1.0613917000009678,
+   "killer": "tests/test_fields.py::TestListFieldWithDjangoValidationErrors::test_invalid_inputs",
+   "msg": "AssertionError: input value: ['not-a-valid-uuid', 'd7364368-d1b3-4455-aaa3-56439b460ca2', 'some-other-invalid-uuid']",
+   "verdict": "killed"
+  },
+  "00a0b2fce0": {
+   "activations": 3,
+   "cost": 0.6144732999964617,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_boolean_default_field",
+   "msg": "KeyError: 'default'",
+   "verdict": "killed"
+  },
+  "026bc2ba86": {
+   "activations": 2,
+   "cost": 0.9230266000377014,
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_nulls_distinct_false_rejects_duplicate_non_null_values",
+   "msg": "AssertionError: assert not True",
+   "verdict": "killed"
+  },
+  "02c95dba16": {
+   "activations": 69,
+   "cost": 1.0978910999838263,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "031574e11f": {
+   "activations": 370,
+   "cost": 3.532534600002691,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "AssertionError: \"Test[58 chars]=True, style={'base_template': 'textarea.html'[180 chars]l())\" != \"Test[58 chars]=True)\\n    name = CharField(max_length=100)\\n[9",
+   "verdict": "killed"
+  },
+  "0350f3f28b": {
+   "activations": 2,
+   "cost": 0.1726312999962829,
+   "killer": "tests/test_fields.py::TestDateField::test_outputs",
+   "msg": "AttributeError: 'str' object has no attribute 'isoformat'. Did you mean: 'format'?",
+   "verdict": "killed"
+  },
+  "047aa705b7": {
+   "activations": 13,
+   "cost": 1.2282218000036664,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "047d662752": {
+   "activations": 1,
+   "cost": 0.10565909999422729,
+   "killer": "tests/test_fields.py::TestFloatField::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='String value too large.', code='max_string_length')]",
+   "verdict": "killed"
+  },
+  "04eed708c0": {
+   "activations": 4,
+   "cost": 0.050258099974598736,
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_second_page",
+   "msg": "AssertionError: assert {'count': 100... 7, 8, 9, 10]} == {'results': [... 'count': 100}",
+   "verdict": "killed"
+  },
+  "058ac927d0": {
+   "activations": 1,
+   "cost": 0.02313809999031946,
+   "killer": "tests/test_serializer_lists.py::TestSerializerPartialUsage::test_allow_empty_false",
+   "msg": "AssertionError: assert not True",
+   "verdict": "killed"
+  },
+  "05c8572b14": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "05e932ed93": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "05f59513d5": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "0625300e6a": {
+   "activations": 23,
+   "cost": 0.7104835000354797,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "066e4ed745": {
+   "activations": 2,
+   "cost": 0.4152512999717146,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "msg": "AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "verdict": "killed"
+  },
+  "08e7fe0775": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "0934462421": {
+   "activations": 34,
+   "cost": 0.8052918000030331,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "0bb710a506": {
+   "activations": 1,
+   "cost": 0.051984200021252036,
+   "killer": "tests/test_description.py::test_dedent_tabs",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "0cd821ffd4": {
+   "activations": 395,
+   "cost": 2.4874922000453807,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "0f240919b1": {
+   "activations": 1,
+   "cost": 0.8024659999646246,
+   "killer": "tests/test_testing.py::TestAPIRequestFactory::test_invalid_format",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "105c356ef8": {
+   "activations": 68,
+   "cost": 0.03484150004805997,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "10efd6f85b": {
+   "activations": 1,
+   "cost": 1.1472175000235438,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+   "verdict": "killed"
+  },
+  "1286a9dd87": {
+   "activations": 2,
+   "cost": 0.04915330000221729,
+   "killer": "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "14054479bb": {
+   "activations": 1,
+   "cost": 0.5195720000192523,
+   "killer": "tests/test_parsers.py::TestFileUploadParser::test_parse",
+   "msg": "assert 15 == 14",
+   "verdict": "killed"
+  },
+  "1671432481": {
+   "activations": 4,
+   "cost": 0.06342070002574474,
+   "killer": "tests/test_fields.py::TestURLField::test_invalid_inputs",
+   "msg": "AssertionError: input value: 'example.com'",
+   "verdict": "killed"
+  },
+  "16c38d4f32": {
+   "activations": 1,
+   "cost": 0.03783869999460876,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, 2, 3, None, 5] == [1, 2, 3, 4, 5]",
+   "verdict": "killed"
+  },
+  "18c2eb6352": {
+   "activations": 538,
+   "cost": 1.6644100999692455,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "1cabee39fe": {
+   "activations": 449,
+   "cost": 1.9534363999846391,
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_field_options",
+   "msg": "assert None is not None",
+   "verdict": "killed"
+  },
+  "1e48c64ddc": {
+   "activations": 20,
+   "cost": 0.7312800000072457,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "1ef90cad4e": {
+   "activations": 28,
+   "cost": 0.9124087999807671,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "1f4bca5e74": {
+   "activations": 7,
+   "cost": 0.8308388000004925,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "201a16eac0": {
+   "activations": 1,
+   "cost": 1.0035113000194542,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2314570c17": {
+   "activations": 1,
+   "cost": 0.5588448999915272,
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation",
+   "msg": "KeyError: 'tags'",
+   "verdict": "killed"
+  },
+  "2331fc4b0a": {
+   "activations": 124,
+   "cost": 1.2704287000233307,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2416364383": {
+   "activations": 4,
+   "cost": 0.05132700002286583,
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_last_page",
+   "msg": "AssertionError: assert {'previous_ur...break=False)]} == {'previous_ur...break=False)]}",
+   "verdict": "killed"
+  },
+  "250c21c395": {
+   "activations": 271,
+   "cost": 1.2420666000107303,
+   "killer": "tests/test_testing.py::TestAPIRequestFactory::test_force_authenticate",
+   "msg": "AssertionError: assert '' == 'example'",
+   "verdict": "killed"
+  },
+  "2571401a68": {
+   "activations": 1,
+   "cost": 0.043925700010731816,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "assert [8, 9, 9, 9, 9, 9, ...] == [7, 7, 7, 8, 9, 9, ...]",
+   "verdict": "killed"
+  },
+  "2585deecdd": {
+   "activations": 1,
+   "cost": 0.8194949000026099,
+   "killer": "tests/test_relations_pk.py::PKManyToManyTests::test_many_to_many_create",
+   "msg": "AssertionError: assert False",
+   "verdict": "killed"
+  },
+  "25afb13be1": {
+   "activations": 3,
+   "cost": 0.5631182999932207,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "26aa0f8d40": {
+   "activations": 1,
+   "cost": 0.05768530000932515,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_get_paginated_response_schema",
+   "msg": "AssertionError: assert {'type': 'obj...integer'}}}}}} == {'type': 'obj...integer'}}}}}}",
+   "verdict": "killed"
+  },
+  "2803024a37": {
+   "activations": 1,
+   "cost": 0.44410729996161535,
+   "killer": "tests/test_renderers.py::TestDateTimeFieldHTMLFormRender::test_datetime_field_rendering_utc",
+   "msg": "ValueError: time data '2024-12-24T00:55:30.345678Z' does not match format 'iso-8601'",
+   "verdict": "killed"
+  },
+  "28844e52b2": {
+   "activations": 654,
+   "cost": 2.018579299969133,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "28b17fcfed": {
+   "activations": 32,
+   "cost": 0.4473316000076011,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2a51a73c04": {
+   "activations": 1,
+   "cost": 0.8866107999929227,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_paginated_list_response_body_generation",
+   "msg": "Exception: \"ItemSerializer\" is an invalid class name for schema generation. Serializer's class name should be unique and explicit. e.g. \"ItemSerializer\"",
+   "verdict": "killed"
+  },
+  "2aefbc649d": {
+   "activations": 12,
+   "cost": 0.3744825000176206,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2b42f2ffa5": {
+   "activations": 2,
+   "cost": 0.0717325999867171,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_ending_offset",
+   "msg": "AssertionError: assert {'count': 100... 98, 99, 100]} == {'results': [... 'count': 100}",
+   "verdict": "killed"
+  },
+  "2b5b847d3d": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "2cecad0337": {
+   "activations": 1,
+   "cost": 0.6661871000542305,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "2d8f1b12d2": {
+   "activations": 67,
+   "cost": 0.8219367999699898,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2e1787c256": {
+   "activations": 6,
+   "cost": 0.65863109997008,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2f90437c95": {
+   "activations": 160,
+   "cost": 0.5203226000303403,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2fc15aabae": {
+   "activations": 6,
+   "cost": 0.6807073000236414,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "3266bfbb2a": {
+   "activations": 3,
+   "cost": 0.6171608000295237,
+   "killer": "tests/test_permissions.py::ModelPermissionsIntegrationTests::test_get_queryset_has_create_permissions",
+   "msg": "AssertionError: Cannot apply DjangoModelPermissions on a view that does not set `.queryset` or have a `.get_queryset()` method.",
+   "verdict": "killed"
+  },
+  "33bda677e6": {
+   "activations": 1,
+   "cost": 0.05041610001353547,
+   "killer": "tests/test_renderers.py::BrowsableAPIRendererTests::test_get_filter_form_returns_none_if_data_is_not_list_instance",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'get_results'",
+   "verdict": "killed"
+  },
+  "346fa68b35": {
+   "activations": 32,
+   "cost": 0.606617700017523,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "371cbbfb54": {
+   "activations": 1,
+   "cost": 0.04256680002436042,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_ending_offset",
+   "msg": "AssertionError: assert {'previous_ur...break=False)]} == {'previous_ur...break=False)]}",
+   "verdict": "killed"
+  },
+  "38e92fe546": {
+   "activations": 1,
+   "cost": 0.05299560003913939,
+   "killer": "tests/test_fields.py::TestChoiceField::test_allow_null",
+   "msg": "AssertionError: assert '' is None",
+   "verdict": "killed"
+  },
+  "39668b1efe": {
+   "activations": 10,
+   "cost": 0.48836519999895245,
+   "killer": "tests/test_filters.py::OrderingFilterTests::test_incorrectfield_ordering",
+   "msg": "RuntimeError: Do not evaluate the `.queryset` attribute directly, as the result will be cached and reused between requests. Use `.all()` or call `.get_queryset(",
+   "verdict": "killed"
+  },
+  "3998160ac1": {
+   "activations": 12,
+   "cost": 1.0401012999936938,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "3a2a36e49b": {
+   "activations": 1,
+   "cost": 0.10726979997707531,
+   "killer": "tests/test_fields.py::TestDateTimeField::test_outputs",
+   "msg": "AssertionError: output value: datetime.datetime(2001, 1, 1, 13, 0)",
+   "verdict": "killed"
+  },
+  "3ae263c384": {
+   "activations": 182,
+   "cost": 0.8181176999933086,
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_non_time_throttle",
+   "msg": "AssertionError: True is not false",
+   "verdict": "killed"
+  },
+  "3b4e54a7dd": {
+   "activations": 139,
+   "cost": 1.2600247000227682,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "3c366cdb20": {
+   "activations": 4,
+   "cost": 0.39211580000119284,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, None, 2, 3, 4, 5, ...] == [1, 2, 3, 4, 5, 6]",
+   "verdict": "killed"
+  },
+  "3cab96d23b": {
+   "activations": 209,
+   "cost": 0.11657419998664409,
+   "killer": "tests/test_fields.py::TestCharField::test_surrogate_characters",
+   "msg": "Failed: DID NOT RAISE ValidationError",
+   "verdict": "killed"
+  },
+  "3cf1bf1914": {
+   "activations": 10,
+   "cost": 0.875201900023967,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "msg": "AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "verdict": "killed"
+  },
+  "3e0d020191": {
+   "activations": 12,
+   "cost": 0.5212441999465227,
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_validation_for_provided_blank_fields",
+   "msg": "AssertionError: assert not True",
+   "verdict": "killed"
+  },
+  "3ea1622a71": {
+   "activations": 1,
+   "cost": 0.46093679999466985,
+   "killer": "tests/test_renderers.py::BrowsableAPIRendererTests::test_options_form_does_not_check_object_permissions_for_extra_action",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "3ec207a72c": {
+   "activations": 1,
+   "cost": 0.5167597000254318,
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path",
+   "msg": "django.urls.exceptions.Resolver404: {'tried': [[<URLPattern 'test'>], [<URLPattern 'test<drf_format_suffix_good_ugly:format>'>]], 'path': 'test.ugly'}",
+   "verdict": "killed"
+  },
+  "3f58327db5": {
+   "activations": 1,
+   "cost": 0.5212368000065908,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "3f7951e869": {
+   "activations": 62,
+   "cost": 0.6579406000091694,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "40225f49ea": {
+   "activations": 1,
+   "cost": 0.06909320002887398,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_invalid_offset",
+   "msg": "assert [] == [1, 2, 3, 4, 5]",
+   "verdict": "killed"
+  },
+  "40946f751e": {
+   "activations": 2,
+   "cost": 1.7997026999946684,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "42b8b736e1": {
+   "activations": 3,
+   "cost": 0.3493045999784954,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "AttributeError: 'function' object has no attribute 'cls'",
+   "verdict": "killed"
+  },
+  "43019b177c": {
+   "activations": 107,
+   "cost": 0.9103875999571756,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "4330b94f4b": {
+   "activations": 42,
+   "cost": 0.6482933000079356,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "45d380761f": {
+   "activations": 1,
+   "cost": 0.4191397000104189,
+   "killer": "tests/test_permissions.py::PermissionsCompositionTests::test_object_and_laziness",
+   "msg": "assert True is False",
+   "verdict": "killed"
+  },
+  "47709eb5cd": {
+   "activations": 1,
+   "cost": 0.0962695999769494,
+   "killer": "tests/test_fields.py::TestFloatField::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='String value too large.', code='max_string_length')]",
+   "verdict": "killed"
+  },
+  "48276aa63f": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "497da518d5": {
+   "activations": 25,
+   "cost": 0.5323901000083424,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "4b5ce276e7": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "4c919d01e9": {
+   "activations": 1,
+   "cost": 0.3792022000416182,
+   "killer": "tests/authentication/test_authentication.py::CustomKeywordTokenAuthTests::test_post_json_makes_one_db_query",
+   "msg": "AssertionError: 0 != 1 : 0 queries executed, 1 expected",
+   "verdict": "killed"
+  },
+  "4ecb57eebe": {
+   "activations": 1,
+   "cost": 0.08984420000342652,
+   "killer": "tests/test_serializer_lists.py::TestSerializerPartialUsage::test_partial_multiplechoice",
+   "msg": "KeyError: 0",
+   "verdict": "killed"
+  },
+  "4ed1bcbcbb": {
+   "activations": 1,
+   "cost": 0.08754819998284802,
+   "killer": "tests/test_fields.py::TestNoMaxDigitsDecimalField::test_valid_inputs",
+   "msg": "TypeError: '>' not supported between instances of 'int' and 'NoneType'",
+   "verdict": "killed"
+  },
+  "50c83d573a": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "5119069346": {
+   "activations": 1,
+   "cost": 0.0886550999712199,
+   "killer": "tests/test_fields.py::TestInitialWithCallable::test_initial_should_accept_callable",
+   "msg": "AssertionError: You must call `.is_valid()` before accessing `.validated_data`.",
+   "verdict": "killed"
+  },
+  "513f9aea01": {
+   "activations": 4,
+   "cost": 0.4311777999973856,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "518cbc2f36": {
+   "activations": 6,
+   "cost": 0.05270649999147281,
+   "killer": "tests/test_versioning.py::TestInvalidVersion::test_invalid_url_path_versioning",
+   "msg": "assert 406 == 404",
+   "verdict": "killed"
+  },
+  "51914914da": {
+   "activations": 210,
+   "cost": 1.1061422999482602,
+   "killer": "tests/test_exceptions.py::ErrorDetailTests::test_ne",
+   "msg": "AssertionError: assert ErrorDetail(string='msg1', code=None) != ErrorDetail(string='msg2', code=None)",
+   "verdict": "killed"
+  },
+  "5228f7fc28": {
+   "activations": 48,
+   "cost": 0.5977761999820359,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "52338e0e71": {
+   "activations": 1,
+   "cost": 0.11862159997690469,
+   "killer": "tests/test_fields.py::TestEmpty::test_default",
+   "msg": "TypeError: 'NoneType' object is not iterable",
+   "verdict": "killed"
+  },
+  "526f6079e5": {
+   "activations": 1,
+   "cost": 0.05548319994704798,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, 2, 3, 4, 5, None, ...] == [1, 2, 3, None, 6]",
+   "verdict": "killed"
+  },
+  "54a6568b3d": {
+   "activations": 34,
+   "cost": 0.6886153999948874,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "54b7232ef7": {
+   "activations": 7,
+   "cost": 0.049041999969631433,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "msg": "assert 1100 == 1001",
+   "verdict": "killed"
+  },
+  "57c2bbcc8c": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "588612a20b": {
+   "activations": 13,
+   "cost": 1.3460703999735415,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "58d7e5a7a7": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "5a0979014f": {
+   "activations": 2,
+   "cost": 0.06972619995940477,
+   "killer": "tests/test_filters.py::SearchSplitTests::test_strips_commas_around_quoted",
+   "msg": "assert ['hello, world'] == ['\"hello', 'world\"']",
+   "verdict": "killed"
+  },
+  "5a27104402": {
+   "activations": 570,
+   "cost": 0.32136960001662374,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "msg": "assert 1100 == 1001",
+   "verdict": "killed"
+  },
+  "5a7c2a453a": {
+   "activations": 499,
+   "cost": 3.0372104000416584,
+   "killer": "tests/test_negotiation.py::TestAcceptedMediaType::test_accept_header_length_limit",
+   "msg": "AssertionError: assert ['text/plain'] == ['text/plain'...ication/json']",
+   "verdict": "killed"
+  },
+  "5ab013d0a4": {
+   "activations": 50,
+   "cost": 0.8841803999966942,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "5c567298a6": {
+   "activations": 19,
+   "cost": 0.6511932000285015,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "5c7fbb6e4a": {
+   "activations": 8,
+   "cost": 0.42923020001035184,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "5e42adc332": {
+   "activations": 3,
+   "cost": 0.044893299986142665,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_ending_offset",
+   "msg": "AssertionError: assert {'previous_ur...break=False)]} == {'previous_ur...break=False)]}",
+   "verdict": "killed"
+  },
+  "5f16951fe2": {
+   "activations": 2,
+   "cost": 1.4154309000005014,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "5ff9eca2f7": {
+   "activations": 209,
+   "cost": 0.8908476000069641,
+   "killer": "tests/test_generics.py::TestRootView::test_post_root_view",
+   "msg": "AssertionError: 0 != 1 : 0 queries executed, 1 expected",
+   "verdict": "killed"
+  },
+  "601ffac5f9": {
+   "activations": 1,
+   "cost": 0.04201639996608719,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "assert [1, 1, 1, 1, 1, 1, ...] == [1, 1, 1, 1, 1, 1, ...]",
+   "verdict": "killed"
+  },
+  "61bd05162f": {
+   "activations": 921,
+   "cost": 3.0909748999984004,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "63cfefda7b": {
+   "activations": 1,
+   "cost": 0.06511219998355955,
+   "killer": "tests/test_serializer_lists.py::TestMaxMinLengthListSerializer::test_min_max_length_two_items",
+   "msg": "AssertionError: assert not True",
+   "verdict": "killed"
+  },
+  "644553f989": {
+   "activations": 4,
+   "cost": 0.05317090003518388,
+   "killer": "tests/test_versioning.py::TestAllowedAndDefaultVersion::test_missing_with_default",
+   "msg": "assert 406 == 200",
+   "verdict": "killed"
+  },
+  "64832f4f43": {
+   "activations": 1,
+   "cost": 0.5593033999903128,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_overridden_get_tags_method",
+   "msg": "TypeError: ExampleStringTagsViewSet() received both `name` and `suffix`, which are mutually exclusive arguments.",
+   "verdict": "killed"
+  },
+  "66865158c4": {
+   "activations": 1,
+   "cost": 0.12480510002933443,
+   "killer": "tests/test_fields.py::TestFileField::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure this filename has at most 10 characters (it has 7).', code='max_length')]",
+   "verdict": "killed"
+  },
+  "67689d67b5": {
+   "activations": 199,
+   "cost": 0.609284799953457,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "6ad8e91571": {
+   "activations": 417,
+   "cost": 2.1486571000423282,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "AssertionError: \"Test[32 chars]ield(read_only=True)\\n    name = CharField(lab[124 chars]l())\" != \"Test[32 chars]ield(label='ID', read_only=True)\\n    name = C[1",
+   "verdict": "killed"
+  },
+  "6ae706eed9": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "6c4706528c": {
+   "activations": 9,
+   "cost": 0.042416099982801825,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "msg": "assert False",
+   "verdict": "killed"
+  },
+  "6c47094194": {
+   "activations": 15,
+   "cost": 1.0089543999638408,
+   "killer": "tests/test_routers.py::TestActionKeywordArgs::test_action_kwargs",
+   "msg": "KeyError: 'get'",
+   "verdict": "killed"
+  },
+  "6c542e1cff": {
+   "activations": 1,
+   "cost": 0.5742944000521675,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "6cc799f77d": {
+   "activations": 2,
+   "cost": 0.028351399989333004,
+   "killer": "tests/test_serializer.py::TestDeclaredFieldInheritance::test_meta_field_disabling",
+   "msg": "AssertionError: assert 3 == 2",
+   "verdict": "killed"
+  },
+  "6da2610042": {
+   "activations": 1,
+   "cost": 0.05111419997410849,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "AssertionError",
+   "verdict": "killed"
+  },
+  "701505e082": {
+   "activations": 2,
+   "cost": 0.8747565999510698,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "msg": "AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "verdict": "killed"
+  },
+  "70df6e5cef": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "712a316862": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "727d000e6d": {
+   "activations": 32,
+   "cost": 1.4486896999878809,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "72b8539d7d": {
+   "activations": 237,
+   "cost": 0.8263377000112087,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "730ddab18c": {
+   "activations": 10,
+   "cost": 0.024716799962334335,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "7377e70dcd": {
+   "activations": 96,
+   "cost": 0.17919290001736954,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "msg": "assert 1100 == 1001",
+   "verdict": "killed"
+  },
+  "73b6a4b6f1": {
+   "activations": 1,
+   "cost": 0.5360135000082664,
+   "killer": "tests/test_renderers.py::AdminRendererTests::test_render_dict_with_items_key",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "75c1cb5b5f": {
+   "activations": 263,
+   "cost": 2.028892500034999,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "7675d42d88": {
+   "activations": 3,
+   "cost": 0.4486027000239119,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "msg": "AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "verdict": "killed"
+  },
+  "7695e01b50": {
+   "activations": 1,
+   "cost": 0.15276649995939806,
+   "killer": "tests/test_fields.py::TestNoMaxDigitsDecimalField::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure that there are no more than 2 decimal places.', code='max_decimal_places')]",
+   "verdict": "killed"
+  },
+  "76a72d6a2e": {
+   "activations": 40,
+   "cost": 0.4759718000423163,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "AssertionError: \"Test[38 chars]abel=ID', read_only=True)\\n    name = CharFiel[115 chars]l())\" != \"Test[38 chars]abel='ID', read_only=True)\\n    name = CharFie[1",
+   "verdict": "killed"
+  },
+  "7705cdd0e0": {
+   "activations": 40,
+   "cost": 1.1066189999692142,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "7807cbe425": {
+   "activations": 1,
+   "cost": 0.08429719996638596,
+   "killer": "tests/test_serializer_lists.py::TestSerializerPartialUsage::test_allow_empty_false",
+   "msg": "rest_framework.exceptions.ValidationError: {'non_field_errors': [ErrorDetail(string='This list may not be empty.', code='empty')]}",
+   "verdict": "killed"
+  },
+  "7a960f0e0d": {
+   "activations": 1,
+   "cost": 0.45143519999692217,
+   "killer": "tests/test_renderers.py::JSONRendererTests::test_with_content_type_args",
+   "msg": "AssertionError: '{\"foo\":[\"bar\",\"baz\"]}' != '{\\n  \"foo\": [\\n    \"bar\",\\n    \"baz\"\\n  ]\\n}'",
+   "verdict": "killed"
+  },
+  "7add4ae72e": {
+   "activations": 1,
+   "cost": 0.023600699962116778,
+   "killer": "tests/test_serializer.py::TestSetValueMethod::test_nested_key",
+   "msg": "AssertionError: assert {'a': 1, 'x': {'x': 2}} == {'a': 1, 'x': {'y': 2}}",
+   "verdict": "killed"
+  },
+  "7b05352193": {
+   "activations": 1,
+   "cost": 0.9158880999893881,
+   "killer": "tests/test_versioning.py::TestURLReversing::test_reverse_url_path_versioning",
+   "msg": "TypeError: 'NoneType' object is not a mapping",
+   "verdict": "killed"
+  },
+  "7bb87fef23": {
+   "activations": 2,
+   "cost": 0.34496680001029745,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_overridden_get_tags_method",
+   "msg": "KeyError: '/example/new/'",
+   "verdict": "killed"
+  },
+  "7cc9d77a06": {
+   "activations": 96,
+   "cost": 0.18842780002159998,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "msg": "assert 1100 == 1001",
+   "verdict": "killed"
+  },
+  "7cdb167a70": {
+   "activations": 1,
+   "cost": 0.07915790000697598,
+   "killer": "tests/test_fields.py::TestIsSimpleCallable::test_function",
+   "msg": "assert False",
+   "verdict": "killed"
+  },
+  "7f25cb1475": {
+   "activations": 7,
+   "cost": 0.0739686000160873,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination",
+   "msg": "assert [7, 7, 7, 7, 8] == [7, 7, 7, 8, 9]",
+   "verdict": "killed"
+  },
+  "7f8e63bf5b": {
+   "activations": 1,
+   "cost": 0.9428185000433587,
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_nulls_distinct_false_rejects_duplicate_non_null_values",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'format'",
+   "verdict": "killed"
+  },
+  "80c06a525a": {
+   "activations": 59,
+   "cost": 0.9037964000017382,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "831f16fbd7": {
+   "activations": 1,
+   "cost": 0.7918027999694459,
+   "killer": "tests/test_prefetch_related.py::TestPrefetchRelatedUpdates::test_prefetch_related_updates",
+   "msg": "RuntimeError: `UniqueValidator` cannot determine the current instance during a multiple update. Override `ListSerializer.run_child_validation()` to set `child.i",
+   "verdict": "killed"
+  },
+  "84b0f7ccd5": {
+   "activations": 1,
+   "cost": 0.04259189998265356,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "AssertionError",
+   "verdict": "killed"
+  },
+  "859a65b05b": {
+   "activations": 1,
+   "cost": 0.3802189000416547,
+   "killer": "tests/test_description.py::TestViewNamesAndDescriptions::test_markdown",
+   "msg": "assert '<h2 id=\"an-e...<p><br /></p>' == '<h2 id=\"an-e...<p><br /></p>'",
+   "verdict": "killed"
+  },
+  "8754826996": {
+   "activations": 6,
+   "cost": 0.8359934000181966,
+   "killer": "tests/authentication/test_authentication.py::NoAuthenticationClassesTests::test_permission_message_with_no_authentication_classes",
+   "msg": "AssertionError: assert {'detail': Er...thenticated')} == {'detail': 'D...sion message'}",
+   "verdict": "killed"
+  },
+  "892ca380df": {
+   "activations": 63,
+   "cost": 1.4575899000046775,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "8b455c520d": {
+   "activations": 2,
+   "cost": 0.5199031999800354,
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality",
+   "msg": "AssertionError: assert <UniqueTogetherValidator(queryset=<MagicMock id='2435396005104'>, fields=('a', 'b'), nulls_distinct=False)> != <UniqueTogetherValidator(q",
+   "verdict": "killed"
+  },
+  "8d1e37c94b": {
+   "activations": 2,
+   "cost": 0.5562546000001021,
+   "killer": "tests/test_renderers.py::StaticHTMLRendererTests::test_static_renderer",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'exception'",
+   "verdict": "killed"
+  },
+  "8eeba12c55": {
+   "activations": 62,
+   "cost": 0.7379266999778338,
+   "killer": "tests/test_relations_pk.py::PKForeignKeyTests::test_foreign_key_with_empty",
+   "msg": "KeyError: 'target'",
+   "verdict": "killed"
+  },
+  "91213fbf8a": {
+   "activations": 216,
+   "cost": 0.9349874000181444,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "934f8d04ec": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "9416489e1a": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "958deb9264": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "95ef1d0b42": {
+   "activations": 3,
+   "cost": 0.5283354999846779,
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "msg": "AssertionError: assert {'type': 'int...mat': 'int64'} == {'type': 'int...: -2147483648}",
+   "verdict": "killed"
+  },
+  "978e5f5f15": {
+   "activations": 41,
+   "cost": 0.9974000999936834,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "97da9eb3d8": {
+   "activations": 1,
+   "cost": 0.39724620000924915,
+   "killer": "tests/test_request.py::TestContentParsing::test_calling_data_fails_when_attribute_error_is_raised",
+   "msg": "IndexError: tuple index out of range",
+   "verdict": "killed"
+  },
+  "9839144dbb": {
+   "activations": 1,
+   "cost": 0.006964500003959984,
+   "killer": "tests/test_description.py::test_dedent_tabs",
+   "msg": "AssertionError: assert 'first string...second string' == 'first string...second string'",
+   "verdict": "killed"
+  },
+  "9a29ca16e7": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "9ad6510f28": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "9c22dc97af": {
+   "activations": 8,
+   "cost": 0.07364549994235858,
+   "killer": "tests/test_fields.py::TestSerializerMethodField::test_serializer_method_field",
+   "msg": "AssertionError: assert {} == {'example_fie...e_field(123)'}",
+   "verdict": "killed"
+  },
+  "9c46759c16": {
+   "activations": 1,
+   "cost": 0.19233240000903606,
+   "killer": "tests/test_fields.py::TestFileField::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure this filename has at most 10 characters (it has 7).', code='max_length')]",
+   "verdict": "killed"
+  },
+  "9ca672045a": {
+   "activations": 18,
+   "cost": 0.07736669998848811,
+   "killer": "tests/test_fields.py::TestDecimalField::test_outputs",
+   "msg": "AssertionError: output value: 0",
+   "verdict": "killed"
+  },
+  "9d50ae24c3": {
+   "activations": 1,
+   "cost": 0.1154507000464946,
+   "killer": "tests/test_fields.py::TestEmptyMultipleChoiceField::test_invalid_inputs",
+   "msg": "Failed: DID NOT RAISE ValidationError",
+   "verdict": "killed"
+  },
+  "9d68593d34": {
+   "activations": 1,
+   "cost": 0.6816194000421092,
+   "killer": "tests/test_testing.py::TestAPIRequestFactory::test_transform_factory_django_request_to_drf_request",
+   "msg": "KeyError: 'request'",
+   "verdict": "killed"
+  },
+  "9e2434230d": {
+   "activations": 216,
+   "cost": 1.8374935000319965,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a1bec01b11": {
+   "activations": 216,
+   "cost": 0.6254022999783047,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a2c620c373": {
+   "activations": 1,
+   "cost": 0.602074199996423,
+   "killer": "tests/authentication/test_authentication.py::CustomKeywordTokenAuthTests::test_post_json_makes_one_db_query",
+   "msg": "AssertionError: 0 != 1 : 0 queries executed, 1 expected",
+   "verdict": "killed"
+  },
+  "a6c006aecc": {
+   "activations": 3,
+   "cost": 0.9362729000276886,
+   "killer": "tests/test_relations_pk.py::OneToOnePrimaryKeyTests::test_one_to_one_when_primary_key_no_duplicates",
+   "msg": "AssertionError: True is not false",
+   "verdict": "killed"
+  },
+  "a7352b133a": {
+   "activations": 49,
+   "cost": 0.9158157000201754,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a793be37ff": {
+   "activations": 3,
+   "cost": 0.49681879999116063,
+   "killer": "tests/test_generics.py::TestRootView::test_post_root_view",
+   "msg": "KeyError: None",
+   "verdict": "killed"
+  },
+  "a7a1163cc8": {
+   "activations": 1,
+   "cost": 0.5504689000081271,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "a7ae4ed2aa": {
+   "activations": 1,
+   "cost": 0.5779356000130065,
+   "killer": "tests/authentication/test_authentication.py::CustomTokenAuthTests::test_post_json_failing_token_auth",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "a800f426d8": {
+   "activations": 1,
+   "cost": 0.22758340003201738,
+   "killer": "tests/test_renderers.py::BrowsableAPIRendererTests::test_extra_actions_dropdown",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "a90ab58205": {
+   "activations": 28,
+   "cost": 1.630572599999141,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a9cd72b054": {
+   "activations": 1,
+   "cost": 0.9587988000130281,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 200 == 429",
+   "verdict": "killed"
+  },
+  "a9e0590daf": {
+   "activations": 1,
+   "cost": 0.053461199975572526,
+   "killer": "tests/test_serializer_nested.py::TestNestedSerializer::test_nested_serialize_no_data",
+   "msg": "ValueError: dictionary update sequence element #0 has length 27; 2 is required",
+   "verdict": "killed"
+  },
+  "aa72d4983d": {
+   "activations": 1,
+   "cost": 1.2637441999977455,
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality",
+   "msg": "AssertionError: assert <UniqueTogetherValidator(queryset=<MagicMock id='2435385467168'>, fields=('a', 'b'), nulls_distinct=False)> == <UniqueTogetherValidator(q",
+   "verdict": "killed"
+  },
+  "aaa5f57325": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "ab0b481531": {
+   "activations": 61,
+   "cost": 1.5967135999817401,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "ab56fc7281": {
+   "activations": 13,
+   "cost": 0.42364870000164956,
+   "killer": "tests/test_decorators.py::ActionDecoratorTestCase::test_method_mapping_http_methods",
+   "msg": "AssertionError: Method 'get' has already been mapped to '.test_action'.",
+   "verdict": "killed"
+  },
+  "ab66c3bfd8": {
+   "activations": 1,
+   "cost": 0.5458857999765314,
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation",
+   "msg": "TypeError: argument of type 'NoneType' is not iterable",
+   "verdict": "killed"
+  },
+  "ab6a1483ae": {
+   "activations": 1,
+   "cost": 0.05124100000830367,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, 2, 3, 4, 6] == [1, 2, 3, 4, 5, 6]",
+   "verdict": "killed"
+  },
+  "adfdd035e0": {
+   "activations": 4,
+   "cost": 0.05064069997752085,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, 3, 4, 5, 6] == [1, 2, 3, 4, 5, 6]",
+   "verdict": "killed"
+  },
+  "ae470d32a6": {
+   "activations": 1,
+   "cost": 0.1155556000303477,
+   "killer": "tests/test_fields.py::TestSerializerMethodField::test_serializer_method_field",
+   "msg": "AssertionError: Field(read_only=True) should be ReadOnlyField",
+   "verdict": "killed"
+  },
+  "ae582a8558": {
+   "activations": 1,
+   "cost": 0.3803384000202641,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b03867342b": {
+   "activations": 1,
+   "cost": 0.15105280000716448,
+   "killer": "tests/test_serializer.py::TestDeclaredFieldInheritance::test_meta_field_disabling",
+   "msg": "TypeError: Field.__init__() got an unexpected keyword argument 'allow_empty'",
+   "verdict": "killed"
+  },
+  "b12965f024": {
+   "activations": 24,
+   "cost": 0.47716939996462315,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b17d31f978": {
+   "activations": 1,
+   "cost": 0.447916500037536,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b182bc1697": {
+   "activations": 701,
+   "cost": 1.8967341000097804,
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_ignore_validation_for_missing_nullable_fields",
+   "msg": "AssertionError: {'position': [ErrorDetail(string='This field is required.', code='required')]}",
+   "verdict": "killed"
+  },
+  "b1c6ba5183": {
+   "activations": 1,
+   "cost": 0.4079039000207558,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b352906548": {
+   "activations": 1,
+   "cost": 0.5645710999961011,
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "b3694e528c": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "b36d649875": {
+   "activations": 3,
+   "cost": 0.5135014999541454,
+   "killer": "tests/schemas/test_openapi.py::TestGenerator::test_duplicate_component_name",
+   "msg": "assert 0 == 1",
+   "verdict": "killed"
+  },
+  "b3a6e50233": {
+   "activations": 6,
+   "cost": 0.04234870005166158,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b3e01a41c3": {
+   "activations": 5,
+   "cost": 0.04249079996952787,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_current_page_empty_reverse",
+   "msg": "assert None == [7, 7, 7, 7, 8]",
+   "verdict": "killed"
+  },
+  "b3e0feed63": {
+   "activations": 1,
+   "cost": 0.740973399952054,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_path_without_parameters",
+   "msg": "AssertionError: assert {'operationId...n': ''}}, ...} == {'operationId...xample'], ...}",
+   "verdict": "killed"
+  },
+  "b59f18b6f9": {
+   "activations": 2,
+   "cost": 0.03475699998671189,
+   "killer": "tests/test_relations.py::TestHyperlinkedIdentityFieldWithFormat::test_representation",
+   "msg": "AssertionError: assert 'http://examp...ample/1.json/' == 'http://examp...rg/example/1/'",
+   "verdict": "killed"
+  },
+  "b6a2010e8e": {
+   "activations": 1,
+   "cost": 0.1050499000120908,
+   "killer": "tests/test_serializer_nested.py::TestNestedSerializer::test_nested_serialize_no_data",
+   "msg": "ValueError: dictionary update sequence element #0 has length 27; 2 is required",
+   "verdict": "killed"
+  },
+  "b90270cbb9": {
+   "activations": 1,
+   "cost": 0.15043300000252202,
+   "killer": "tests/test_versioning.py::TestAllowedAndDefaultVersion::test_missing_without_default",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "b9ed8cfd08": {
+   "activations": 334,
+   "cost": 1.940618499997072,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "bc1db17969": {
+   "activations": 654,
+   "cost": 2.3109388000448234,
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "bccaa3e522": {
+   "activations": 930,
+   "cost": 2.842670999991242,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "bd2bbcb4d5": {
+   "activations": 3,
+   "cost": 0.5855843999888748,
+   "killer": "tests/test_parsers.py::TestFormParser::test_parse",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'get'",
+   "verdict": "killed"
+  },
+  "bd6e12daf1": {
+   "activations": 50,
+   "cost": 1.0804668000200763,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_relations",
+   "msg": "AssertionError: \"Test[102 chars]ield(allow_empty=False, queryset=ForeignKeyTar[379 chars]rue)\" != \"Test[102 chars]ield(queryset=ForeignKeyTargetModel.objects.al",
+   "verdict": "killed"
+  },
+  "c0269c8238": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "c032fa73c0": {
+   "activations": 80,
+   "cost": 0.5345926000154577,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "c1c14f4ce6": {
+   "activations": 1,
+   "cost": 0.5922951999818906,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "c2aded0471": {
+   "activations": 39,
+   "cost": 0.9112422000034712,
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_multiple_throttles",
+   "msg": "AssertionError: assert 2 == 1",
+   "verdict": "killed"
+  },
+  "c427e77c8b": {
+   "activations": 4,
+   "cost": 0.761209600022994,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_overridden_get_tags_method",
+   "msg": "KeyError: '/example/new/'",
+   "verdict": "killed"
+  },
+  "c5e530b833": {
+   "activations": 8,
+   "cost": 0.017592100019101053,
+   "killer": "tests/test_versioning.py::TestAllowedAndDefaultVersion::test_missing_with_default",
+   "msg": "assert 406 == 200",
+   "verdict": "killed"
+  },
+  "c915000b6f": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "c95c6dd544": {
+   "activations": 2,
+   "cost": 0.7249607999692671,
+   "killer": "tests/test_validators.py::ValidatorsTests::test_equality_operator",
+   "msg": "AssertionError: assert <BaseUniqueForValidator(queryset=<MagicMock id='2435396005104'>, field='foo', date_field='bar')> != <BaseUniqueForValidator(queryset=<Mag",
+   "verdict": "killed"
+  },
+  "cb523d240e": {
+   "activations": 1,
+   "cost": 0.6237915999954566,
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_re_path",
+   "msg": "AssertionError: Failed to apply `format_suffix_patterns` on  the supplied urlpatterns",
+   "verdict": "killed"
+  },
+  "cbda3cd09d": {
+   "activations": 1,
+   "cost": 0.23783540003933012,
+   "killer": "tests/test_fields.py::TestAllowEmptyStrDecimalFieldWithValidators::test_valid_inputs",
+   "msg": "rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure that there are no more than 2 digits before the decimal point.', code='max_whole_digits')",
+   "verdict": "killed"
+  },
+  "cc042b66d9": {
+   "activations": 1,
+   "cost": 0.08350379997864366,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "cd28b86e0b": {
+   "activations": 14,
+   "cost": 0.6105743999942206,
+   "killer": "tests/schemas/test_openapi.py::TestGenerator::test_duplicate_component_name",
+   "msg": "assert 11 == 1",
+   "verdict": "killed"
+  },
+  "cda52ad43e": {
+   "activations": 5,
+   "cost": 0.6021111999871209,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "cdfd66e741": {
+   "activations": 13,
+   "cost": 0.428745599987451,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "ce5c6410d8": {
+   "activations": 1,
+   "cost": 0.08416950004175305,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_invalid_offset",
+   "msg": "assert [] == [1, 2, 3, 4, 5]",
+   "verdict": "killed"
+  },
+  "cee1a75519": {
+   "activations": 1,
+   "cost": 0.6895983999711461,
+   "killer": "tests/test_relations_pk.py::PKForeignKeyTests::test_foreign_key_with_empty",
+   "msg": "TypeError: django.db.models.query_utils.Q() argument after ** must be a mapping, not ForeignKey",
+   "verdict": "killed"
+  },
+  "cf1440c71b": {
+   "activations": 2,
+   "cost": 0.3140618000179529,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "cfddb3ae5a": {
+   "activations": 5,
+   "cost": 0.4124117000028491,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d00f334e09": {
+   "activations": 1,
+   "cost": 0.2706029999535531,
+   "killer": "tests/test_renderers.py::BrowsableAPIRendererTests::test_options_form_does_not_check_object_permissions_for_extra_action",
+   "msg": "AttributeError: 'dict' object has no attribute 'mapping'",
+   "verdict": "killed"
+  },
+  "d1229ad445": {
+   "activations": 16,
+   "cost": 0.011451600003056228,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d1bccf7be9": {
+   "activations": 18,
+   "cost": 0.41287289996398613,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "msg": "KeyError: 'format'",
+   "verdict": "killed"
+  },
+  "d236fb3c12": {
+   "activations": 1,
+   "cost": 0.057617300015408546,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "IndexError: tuple index out of range",
+   "verdict": "killed"
+  },
+  "d2b15c80f0": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "d3d1177241": {
+   "activations": 6,
+   "cost": 0.8382999999448657,
+   "killer": "tests/test_request.py::TestContentParsing::test_standard_behaviour_determines_no_content_HEAD",
+   "msg": "rest_framework.exceptions.UnsupportedMediaType: Unsupported media type \"application/octet-stream\" in request.",
+   "verdict": "killed"
+  },
+  "d3f5efb452": {
+   "activations": 1404,
+   "cost": 0.8191557999816723,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "msg": "assert 1100 == 1001",
+   "verdict": "killed"
+  },
+  "d46ab95ccb": {
+   "activations": 188,
+   "cost": 0.7825255999923684,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "msg": "AssertionError: assert {'type': 'str...00000000, ...} == {'type': 'str...-1000000, ...}",
+   "verdict": "killed"
+  },
+  "d592ac3255": {
+   "activations": 60,
+   "cost": 1.2209868999780156,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d69815cf8b": {
+   "activations": 1,
+   "cost": 0.7743866000091657,
+   "killer": "tests/test_relations_hyperlink.py::HyperlinkedForeignKeyTests::test_foreign_key_retrieve",
+   "msg": "django.core.exceptions.ImproperlyConfigured: Field name `url` is not valid for model `ForeignKeySource` in `tests.test_relations_hyperlink.ForeignKeySourceSeria",
+   "verdict": "killed"
+  },
+  "d8028a01f4": {
+   "activations": 100,
+   "cost": 0.6612401000456885,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d8c244be68": {
+   "activations": 10,
+   "cost": 0.0513241000007838,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d93b32d928": {
+   "activations": 4,
+   "cost": 0.37527069996576756,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d96df4d1ea": {
+   "activations": 1,
+   "cost": 0.6568158000009134,
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_uniq_together_validation_uses_model_fields_with_source_field",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "da950a5f25": {
+   "activations": 1,
+   "cost": 0.457455400028266,
+   "killer": "tests/test_renderers.py::AdminRendererTests::test_render_dict_with_items_key",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'get_results'",
+   "verdict": "killed"
+  },
+  "db5e4dae95": {
+   "activations": 268,
+   "cost": 2.18009689997416,
+   "killer": "tests/test_model_serializer.py::TestDurationFieldMapping::test_duration_field",
+   "msg": "AssertionError: \"Test[54 chars]only=True)\\n    duration_field = DurationField(max_value=None)\" != \"Test[54 chars]only=True)\\n    duration_field = DurationField(",
+   "verdict": "killed"
+  },
+  "dbcfb43839": {
+   "activations": 15,
+   "cost": 0.451074399985373,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "dcc6ec5998": {
+   "activations": 1,
+   "cost": 1.2818482000147924,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "dd095baea8": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "dd540af5ac": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "dd966e95bf": {
+   "activations": 32,
+   "cost": 0.4698321999749169,
+   "killer": "tests/test_validators.py::TestUniqueConstraintValidation::test_repr",
+   "msg": "assert None is not None",
+   "verdict": "killed"
+  },
+  "de54ab73d6": {
+   "activations": 1,
+   "cost": 0.6093548000208102,
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_re_path",
+   "msg": "AssertionError: Failed to apply `format_suffix_patterns` on  the supplied urlpatterns",
+   "verdict": "killed"
+  },
+  "df92c48b28": {
+   "activations": 1,
+   "cost": 0.1453544999822043,
+   "killer": "tests/test_bound_fields.py::TestNestedBoundField::test_rendering_nested_fields_with_none_value",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "e0077f4cd4": {
+   "activations": 12,
+   "cost": 0.6135689999791794,
+   "killer": "tests/test_request.py::TestContentParsing::test_content_type_length_limit",
+   "msg": "AssertionError: assert None is <rest_framework.parsers.JSONParser object at 0x000002370A68D1D0>",
+   "verdict": "killed"
+  },
+  "e0119d9cf0": {
+   "activations": 1,
+   "cost": 0.028503399982582778,
+   "killer": "tests/test_versioning.py::TestAllowedAndDefaultVersion::test_missing_without_default",
+   "msg": "TypeError: 'NoneType' object is not iterable",
+   "verdict": "killed"
+  },
+  "e02d05d5cf": {
+   "activations": 744,
+   "cost": 0.896404099999927,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "e1912d67bb": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "e1f270ece4": {
+   "activations": 1,
+   "cost": 0.05092569999396801,
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "msg": "assert [1, 2, 3] == [1, 2, 3, 4, 5]",
+   "verdict": "killed"
+  },
+  "e428b7b7c0": {
+   "activations": 1,
+   "cost": 0.07774940005037934,
+   "killer": "tests/test_fields.py::TestHTMLInput::test_querydict_list_input_no_values_no_default_and_not_required",
+   "msg": "AssertionError: assert {'scores': []} == {}",
+   "verdict": "killed"
+  },
+  "e55ed2b1d8": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "e5fcc433a9": {
+   "activations": 42,
+   "cost": 0.5246140999952331,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "e6f8911d06": {
+   "activations": 13,
+   "cost": 0.7108160000061616,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "e7177d666a": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "e85c975fb1": {
+   "activations": 16,
+   "cost": 0.9962013000040315,
+   "killer": "tests/test_fields.py::TestNormalizedOutputValueDecimalField::test_normalize_coeherce_to_string",
+   "msg": "AssertionError: assert '1' == Decimal('1')",
+   "verdict": "killed"
+  },
+  "e9265d8d15": {
+   "activations": 6,
+   "cost": 0.046514099987689406,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "assert [9, 9, 9, 9] == [7, 7, 7, 8, 9, 9, ...]",
+   "verdict": "killed"
+  },
+  "ec5a177d85": {
+   "activations": 32,
+   "cost": 0.5454416999709792,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "f01c34fb16": {
+   "activations": 2,
+   "cost": 0.06335099996067584,
+   "killer": "tests/test_fields.py::TestEmpty::test_not_required",
+   "msg": "Failed: DID NOT RAISE SkipField",
+   "verdict": "killed"
+  },
+  "f139315cc9": {
+   "activations": 1,
+   "cost": 0.04281850002007559,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination",
+   "msg": "assert [4, 4, 4, 4, 5] == [4, 4, 4, 5, 6]",
+   "verdict": "killed"
+  },
+  "f2e3cbed48": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "f2fafc0e2c": {
+   "activations": 34,
+   "cost": 0.5822318000136875,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "f4a3907ddb": {
+   "activations": 15,
+   "cost": 0.5639074000064284,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "f4d9dd38ea": {
+   "activations": 11,
+   "cost": 0.7960817999555729,
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_scope",
+   "msg": "assert 429 == 200",
+   "verdict": "killed"
+  },
+  "f556c31f9f": {
+   "activations": 1,
+   "cost": 0.45629099995130673,
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation",
+   "msg": "AssertionError: assert {'tags': [], ...project.com/'} == {'tags': ['dj...project.com/'}",
+   "verdict": "killed"
+  },
+  "f59f95388d": {
+   "activations": 1,
+   "cost": 0.04880710004363209,
+   "killer": "tests/test_pagination.py::TestCursorPagination::test_cursor_pagination_with_page_size",
+   "msg": "assert [1, 1, 1, 1, 1, 1, ...] == [1, 1, 1, 1, 1, 1, ...]",
+   "verdict": "killed"
+  },
+  "f7361e71fb": {
+   "activations": 6,
+   "cost": 1.514693500008434,
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "msg": "assert 0.001 == 0.0001",
+   "verdict": "killed"
+  },
+  "f808546767": {
+   "activations": 3,
+   "cost": 0.7339804000221193,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "f88717e623": {
+   "activations": 1,
+   "cost": 0.02079699997557327,
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_settings_cutoff",
+   "msg": "assert 2 == 3",
+   "verdict": "killed"
+  },
+  "f9360939cb": {
+   "activations": 11,
+   "cost": 0.08958079997682944,
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_first_offset",
+   "msg": "AssertionError: assert {'count': 100... 7, 8, 9, 10]} == {'results': [... 'count': 100}",
+   "verdict": "killed"
+  },
+  "f9add99018": {
+   "activations": 5,
+   "cost": 0.5487146000377834,
+   "killer": "tests/test_filters.py::SearchFilterFkTests::test_custom_lookup_to_related_model",
+   "msg": "AssertionError: assert 'attribute__label__iendswith' == 'attribute__l...th__icontains'",
+   "verdict": "killed"
+  },
+  "fa219f0224": {
+   "activations": 1,
+   "cost": 0.478325100033544,
+   "killer": "tests/test_versioning.py::TestAllowedAndDefaultVersion::test_missing_with_default",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "fb1985b58f": {
+   "activations": 1,
+   "cost": 0.44310330000007525,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_reverse_many_to_many",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "verdict": "killed"
+  },
+  "fbe608d9e1": {
+   "activations": 1,
+   "cost": 0.5498086999868974,
+   "killer": "tests/test_parsers.py::TestFileUploadParser::test_parse",
+   "msg": "TypeError: unsupported operand type(s) for /: 'list' and 'int'",
+   "verdict": "killed"
+  },
+  "fc7da76335": {
+   "activations": 8,
+   "cost": 0.10190209996653721,
+   "killer": "tests/test_fields.py::TestNoDecimalPlaces::test_invalid_inputs",
+   "msg": "Failed: DID NOT RAISE ValidationError",
+   "verdict": "killed"
+  },
+  "fcf6495db5": {
+   "activations": 52,
+   "cost": 1.529523800010793,
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_pk_relations",
+   "msg": "AssertionError: \"Test[102 chars]ield(label='Foreign key', queryset=ForeignKeyT[421 chars]rue)\" != \"Test[102 chars]ield(queryset=ForeignKeyTargetModel.objects.al",
+   "verdict": "killed"
+  },
+  "fd4ca15095": {
+   "activations": 1,
+   "cost": 0.9999105000169948,
+   "killer": "tests/test_routers.py::TestUrlPath::test_update",
+   "msg": "KeyError: 'text'",
+   "verdict": "killed"
+  },
+  "fed156faff": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "ffbecaec35": {
+   "activations": 1,
+   "cost": 0.074352000025101,
+   "killer": "tests/test_fields.py::TestDateTimeField::test_outputs",
+   "msg": "AssertionError: output value: datetime.datetime(2001, 1, 1, 13, 0)",
+   "verdict": "killed"
+  }
+ }
+}

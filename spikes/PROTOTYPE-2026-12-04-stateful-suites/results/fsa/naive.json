@@ -1,0 +1,1152 @@
+{
+ "elapsed": 165.25323490001028,
+ "results": {
+  "02d303da44": {
+   "activations": 1,
+   "cost": 0.007899299962446094,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "040f3dc5d4": {
+   "activations": 1,
+   "cost": 0.05031860002782196,
+   "killer": "tests/test_view_query.py::test_view_get_or_404[Model]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "05163a3fe5": {
+   "activations": 1,
+   "cost": 0.08276129997102544,
+   "killer": "tests/test_view_query.py::test_first_or_404[db1]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "0a1dfa0bf8": {
+   "activations": 40,
+   "cost": 2.5394860999658704,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "0a5bb74ef8": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "0b1f74d1e8": {
+   "activations": 1,
+   "cost": 0.030293399991933256,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "0b723e885e": {
+   "activations": 1,
+   "cost": 0.035127799957990646,
+   "killer": "tests/test_view_query.py::test_paginate[Model]",
+   "msg": "assert 1 == 2",
+   "verdict": "killed"
+  },
+  "0dbb6c7dd6": {
+   "activations": 78,
+   "cost": 1.8907160999951884,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "0e688cf774": {
+   "activations": 34,
+   "cost": 0.29305949999252334,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "11fee5fc55": {
+   "activations": 9,
+   "cost": 0.04735830001300201,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "1429dbc6a8": {
+   "activations": 1,
+   "cost": 0.006826400000136346,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 141 == 145",
+   "verdict": "killed"
+  },
+  "14d61bf6f3": {
+   "activations": 2,
+   "cost": 0.0698893999797292,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+   "verdict": "killed"
+  },
+  "18db3f4fcf": {
+   "activations": 9,
+   "cost": 0.016501600039191544,
+   "killer": "tests/test_pagination.py::test_iter_pages[8-expect7]",
+   "msg": "assert [1, 2, None, 6, 7, 8, ...] == [1, 2, None, 6, 7, 8, ...]",
+   "verdict": "killed"
+  },
+  "192d609144": {
+   "activations": 1,
+   "cost": 0.008841899980325252,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "196c1c4cbb": {
+   "activations": 2,
+   "cost": 0.00961710000410676,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[2]",
+   "msg": "assert [1, 2, None, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "1adc7b99be": {
+   "activations": 5,
+   "cost": 0.02683609997620806,
+   "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+   "msg": "assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "1ed0be439c": {
+   "activations": 2,
+   "cost": 0.018486499960999936,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "1f2f1a1d31": {
+   "activations": 97,
+   "cost": 2.9353046999895014,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2022e8faec": {
+   "activations": 1,
+   "cost": 0.20363840000936761,
+   "killer": "tests/test_session.py::test_session_multiple_dbs[Model]",
+   "msg": "TypeError: Boolean value of this clause is not defined",
+   "verdict": "killed"
+  },
+  "202756f777": {
+   "activations": 35,
+   "cost": 0.2573839999968186,
+   "killer": "tests/test_model_name.py::test_complex_inheritance[Model]",
+   "msg": "sqlalchemy.exc.ArgumentError: Column 'id' on class RubberDuck conflicts with existing column 'duck.id'.  If using Declarative, consider using the use_existing_c",
+   "verdict": "killed"
+  },
+  "21410ded4d": {
+   "activations": 547,
+   "cost": 5.450402499991469,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "21e0757e31": {
+   "activations": 1,
+   "cost": 0.014914100000169128,
+   "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+   "msg": "IndexError: tuple index out of range",
+   "verdict": "killed"
+  },
+  "22d0a7f8c4": {
+   "activations": 10,
+   "cost": 0.11007819999940693,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "22d40c5e9e": {
+   "activations": 407,
+   "cost": 11.390249599993695,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "25654f5441": {
+   "activations": 20,
+   "cost": 0.0421648999908939,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2751ce2756": {
+   "activations": 2,
+   "cost": 0.045419299975037575,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "285fababf2": {
+   "activations": 1,
+   "cost": 0.0170885999687016,
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "msg": "AssertionError: assert 747074.7614215 == (373537.3807621 - 373537.3806594)",
+   "verdict": "killed"
+  },
+  "287d7c2b7a": {
+   "activations": 1,
+   "cost": 0.008024599985219538,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 161 == 141",
+   "verdict": "killed"
+  },
+  "2b1f010543": {
+   "activations": 9,
+   "cost": 0.02781100000720471,
+   "killer": "tests/test_pagination.py::test_iter_pages[6-expect5]",
+   "msg": "assert [1, 2, 4, 5, 6, 7, ...] == [1, 2, None, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "2b3f0c8583": {
+   "activations": 1,
+   "cost": 0.13910089997807518,
+   "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+   "msg": "AttributeError: 'str' object has no attribute 'primary_key'",
+   "verdict": "killed"
+  },
+  "2bbb68cd56": {
+   "activations": 1,
+   "cost": 0.02151739998953417,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+   "verdict": "killed"
+  },
+  "2c2d837d3b": {
+   "activations": 406,
+   "cost": 13.41343750001397,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "2c8c78f5bf": {
+   "activations": 1,
+   "cost": 0.0734204999753274,
+   "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "30983d353e": {
+   "activations": 276,
+   "cost": 8.731551999982912,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "30d7575454": {
+   "activations": 4,
+   "cost": 0.016120199987199157,
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "msg": "AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+   "verdict": "killed"
+  },
+  "335070aeb2": {
+   "activations": 2,
+   "cost": 0.009484799986239523,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "AssertionError: assert MetaData() is MetaData()",
+   "verdict": "killed"
+  },
+  "36f8e13a37": {
+   "activations": 1,
+   "cost": 0.047382600023411214,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "37afd03759": {
+   "activations": 1,
+   "cost": 0.036454299988690764,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+   "verdict": "killed"
+  },
+  "394fca20bb": {
+   "activations": 1,
+   "cost": 0.21406629995908588,
+   "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+   "msg": "TypeError: Boolean value of this clause is not defined",
+   "verdict": "killed"
+  },
+  "39ae5df189": {
+   "activations": 3,
+   "cost": 0.009194999991450459,
+   "killer": "tests/test_pagination.py::test_0_pages[0]",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "3d0b2391f6": {
+   "activations": 2,
+   "cost": 0.03849469998385757,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "3d728d940a": {
+   "activations": 10,
+   "cost": 0.10968880000291392,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "3fb0c9f766": {
+   "activations": 1,
+   "cost": 0.06334950000746176,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "AttributeError: type object 'FlaskSQLAlchemyBase' has no attribute '__table__'. Did you mean: '__le__'?",
+   "verdict": "killed"
+  },
+  "3fce67daf7": {
+   "activations": 1,
+   "cost": 0.017812499951105565,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "4259008693": {
+   "activations": 2,
+   "cost": 0.02722309995442629,
+   "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+   "msg": "AssertionError: assert '__table__' not in mappingproxy({'__module__': 'test_model_name', '__firstlineno__': 262, '__static_attributes__': (), '__doc__': None, '",
+   "verdict": "killed"
+  },
+  "433502f024": {
+   "activations": 10,
+   "cost": 0.19891330000245944,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "443e0133c8": {
+   "activations": 71,
+   "cost": 1.2513013000134379,
+   "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+   "msg": "AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+   "verdict": "killed"
+  },
+  "4460e038fe": {
+   "activations": 1,
+   "cost": 0.005385300028137863,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "44d690a478": {
+   "activations": 2,
+   "cost": 0.024432600010186434,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'sqlalchemy.orm.decl_api.DeclarativeBase'>,)",
+   "verdict": "killed"
+  },
+  "46aabb18fd": {
+   "activations": 1,
+   "cost": 0.04254759999457747,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert 16 == 14",
+   "verdict": "killed"
+  },
+  "47eeddc6d9": {
+   "activations": 447,
+   "cost": 12.63554170000134,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "47fa3f4d9c": {
+   "activations": 1,
+   "cost": 0.014291899977251887,
+   "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+   "msg": "assert 7201 == 7200",
+   "verdict": "killed"
+  },
+  "493378bae0": {
+   "activations": 2,
+   "cost": 0.018463999964296818,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "493ac47ddd": {
+   "activations": 2,
+   "cost": 0.008681299979798496,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "4aa890071a": {
+   "activations": 15,
+   "cost": 0.5717923999764025,
+   "killer": "tests/test_model_name.py::test_metadata_has_table[Model]",
+   "msg": "sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+   "verdict": "killed"
+  },
+  "4bb012f6b0": {
+   "activations": 35,
+   "cost": 0.7046217000461183,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "50f216b336": {
+   "activations": 1,
+   "cost": 0.008072199998423457,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "5142ff8bb9": {
+   "activations": 1,
+   "cost": 0.10173040005611256,
+   "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+   "msg": "TypeError: Boolean value of this clause is not defined",
+   "verdict": "killed"
+  },
+  "5154a4737d": {
+   "activations": 1,
+   "cost": 0.19952159997774288,
+   "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+   "msg": "sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+   "verdict": "killed"
+  },
+  "52f37a49cc": {
+   "activations": 1,
+   "cost": 0.008285499992780387,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 2.4 == 141",
+   "verdict": "killed"
+  },
+  "535c4d0320": {
+   "activations": 1,
+   "cost": 0.10161899996455759,
+   "killer": "tests/test_pagination.py::test_error_out[Model-abc-None]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "537dd6d2ff": {
+   "activations": 10,
+   "cost": 0.0621163000469096,
+   "killer": "tests/test_pagination.py::test_0_pages[None]",
+   "msg": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'",
+   "verdict": "killed"
+  },
+  "53e137182b": {
+   "activations": 6,
+   "cost": 0.18265959998825565,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "54f8f6abe9": {
+   "activations": 1,
+   "cost": 0.3349912000121549,
+   "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+   "msg": "AttributeError: limit. Did you mean: 'init'?",
+   "verdict": "killed"
+  },
+  "571ee0ff56": {
+   "activations": 24,
+   "cost": 1.1986239000107162,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "59af5bab72": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "59bd3df64d": {
+   "activations": 33,
+   "cost": 0.4781094999634661,
+   "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+   "msg": "sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+   "verdict": "killed"
+  },
+  "5bea65c9cf": {
+   "activations": 5,
+   "cost": 0.06005929998354986,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "5ccc0e5f8f": {
+   "activations": 6,
+   "cost": 0.04920070001389831,
+   "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+   "msg": "AssertionError: assert MetaData() is MetaData()",
+   "verdict": "killed"
+  },
+  "5cf285d42b": {
+   "activations": 1,
+   "cost": 0.11269999999785796,
+   "killer": "tests/test_model_bind.py::test_metadata_per_bind[db3]",
+   "msg": "AttributeError: 'str' object has no attribute 'primary_key'",
+   "verdict": "killed"
+  },
+  "5d0e3bc1f6": {
+   "activations": 5,
+   "cost": 0.01337579998653382,
+   "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+   "msg": "assert [1, 2, 3, 4, None, 14, ...] == [1, 2, 3, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "5f62f14fa9": {
+   "activations": 1,
+   "cost": 0.009133699990343302,
+   "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+   "msg": "assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "606b30fc20": {
+   "activations": 2,
+   "cost": 0.030617800017353147,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "664531b6bd": {
+   "activations": 87,
+   "cost": 1.2007765999878757,
+   "killer": "tests/test_model.py::test_too_many_bases",
+   "msg": "Failed: DID NOT RAISE ValueError",
+   "verdict": "killed"
+  },
+  "668fa80e47": {
+   "activations": 1,
+   "cost": 0.1026047999621369,
+   "killer": "tests/test_pagination.py::test_error_out[Model-None-abc]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "6cd91f9279": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "6f75e8d1fd": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "709fd55c7a": {
+   "activations": 4,
+   "cost": 0.007927900005597621,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "711e180d0a": {
+   "activations": 1,
+   "cost": 0.008321799978148192,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "72fa84231b": {
+   "activations": 407,
+   "cost": 12.057143400015775,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "7434539732": {
+   "activations": 1,
+   "cost": 0.0045405999990180135,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert not True",
+   "verdict": "killed"
+  },
+  "760b80589f": {
+   "activations": 1,
+   "cost": 0.008228399965446442,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 0 == 141",
+   "verdict": "killed"
+  },
+  "784959a656": {
+   "activations": 4,
+   "cost": 0.11241869995137677,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+   "verdict": "killed"
+  },
+  "7bfc03900a": {
+   "activations": 62,
+   "cost": 0.9339020999614149,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "7c709b2eb7": {
+   "activations": 1,
+   "cost": 0.008208799990825355,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [-1, 0, 1, 2, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "7cb684542d": {
+   "activations": 1,
+   "cost": 0.07944070000667125,
+   "killer": "tests/test_engine.py::test_sqlite_relative_path[Model]",
+   "msg": "sqlalchemy.exc.UnboundExecutionError: Bind key '__all__' is not in 'SQLALCHEMY_BINDS' config.",
+   "verdict": "killed"
+  },
+  "7e3178a44f": {
+   "activations": 3,
+   "cost": 0.008834300038870424,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "assert 1 == 0",
+   "verdict": "killed"
+  },
+  "8002460eed": {
+   "activations": 87,
+   "cost": 1.8677105999668129,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "836e3fd3b8": {
+   "activations": 1,
+   "cost": 0.007963799987919629,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert False",
+   "verdict": "killed"
+  },
+  "86a615df55": {
+   "activations": 1,
+   "cost": 0.008061599975917488,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "assert 1 == 0",
+   "verdict": "killed"
+  },
+  "8a72307bb9": {
+   "activations": 202,
+   "cost": 0.022863499994855374,
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "msg": "AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+   "verdict": "killed"
+  },
+  "8be0419302": {
+   "activations": 1,
+   "cost": 0.007942399999592453,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 147 == 145",
+   "verdict": "killed"
+  },
+  "8c168888d4": {
+   "activations": 1,
+   "cost": 0.07186709996312857,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "8eaea71006": {
+   "activations": 397,
+   "cost": 11.282403699995484,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "903d8d9551": {
+   "activations": 1,
+   "cost": 0.00832049996824935,
+   "killer": "tests/test_pagination.py::test_first_page",
+   "msg": "assert 0 == 2",
+   "verdict": "killed"
+  },
+  "90f3dbad91": {
+   "activations": 1,
+   "cost": 0.2319569000392221,
+   "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+   "msg": "AttributeError: Neither 'Column' object nor 'Comparator' object has an attribute 'schema'",
+   "verdict": "killed"
+  },
+  "9212cd3a49": {
+   "activations": 1,
+   "cost": 0.17462839995278046,
+   "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "9295f23ba9": {
+   "activations": 1,
+   "cost": 0.016388499992899597,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "94e6c84ba2": {
+   "activations": 1,
+   "cost": 0.020684099989011884,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 139 == 141",
+   "verdict": "killed"
+  },
+  "9901e14559": {
+   "activations": 1,
+   "cost": 0.22296049998840317,
+   "killer": "tests/test_legacy_query.py::test_get_or_404[db1]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "9a7fe14e83": {
+   "activations": 6,
+   "cost": 0.00873409997439012,
+   "killer": "tests/test_pagination.py::test_iter_pages[15-expect14]",
+   "msg": "assert [1, 2, 3, None, 13, 14, ...] == [1, 2, None, 13, 14, 15]",
+   "verdict": "killed"
+  },
+  "9c97ac1c0a": {
+   "activations": 1,
+   "cost": 0.025104800006374717,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "IndexError: list index out of range",
+   "verdict": "killed"
+  },
+  "9cf39cf127": {
+   "activations": 78,
+   "cost": 1.4996465999865904,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "9f99c49d41": {
+   "activations": 6,
+   "cost": 0.01147349999519065,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a0ceadc20b": {
+   "activations": 10,
+   "cost": 0.15848350001033396,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a1e62cfb1c": {
+   "activations": 37,
+   "cost": 0.633429299981799,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a29e290ddc": {
+   "activations": 23,
+   "cost": 1.2165728000109084,
+   "killer": "tests/test_pagination.py::test_next_page_size[Model]",
+   "msg": "assert 2 == 1",
+   "verdict": "killed"
+  },
+  "a4a2db0796": {
+   "activations": 17,
+   "cost": 0.22181080002337694,
+   "killer": "tests/test_model_name.py::test_name[db1]",
+   "msg": "AssertionError: assert 'ham' == 'spam'",
+   "verdict": "killed"
+  },
+  "a5643bc455": {
+   "activations": 62,
+   "cost": 1.1229538999614306,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "a8101f7db1": {
+   "activations": 1,
+   "cost": 0.04378140001790598,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "a82ae2d78c": {
+   "activations": 6,
+   "cost": 0.07491339999251068,
+   "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+   "msg": "AssertionError: assert MetaData() is MetaData()",
+   "verdict": "killed"
+  },
+  "acf986a79c": {
+   "activations": 37,
+   "cost": 0.7078277000109665,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "ae2a6ad12d": {
+   "activations": 1,
+   "cost": 0.08342310000443831,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "af2d67d09a": {
+   "activations": 92,
+   "cost": 1.9806586999911815,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "b136447f9c": {
+   "activations": 1,
+   "cost": 0.008265000011306256,
+   "killer": "tests/test_pagination.py::test_first_page",
+   "msg": "assert 3 == 2",
+   "verdict": "killed"
+  },
+  "b23b27dbe6": {
+   "activations": 1,
+   "cost": 0.04525720002129674,
+   "killer": "tests/test_session.py::test_custom_scope[model_class3]",
+   "msg": "TypeError: expected str, bytes or os.PathLike object, not NoneType",
+   "verdict": "killed"
+  },
+  "b4f5653959": {
+   "activations": 1,
+   "cost": 0.013197600026614964,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'object'>,)",
+   "verdict": "killed"
+  },
+  "b6dc8edc49": {
+   "activations": 2,
+   "cost": 0.277077000006102,
+   "killer": "tests/test_model_name.py::test_single_has_parent_table[Model]",
+   "msg": "sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+   "verdict": "killed"
+  },
+  "bb6af09cee": {
+   "activations": 92,
+   "cost": 2.488340399984736,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "bccc7608e2": {
+   "activations": 1,
+   "cost": 0.16910229995846748,
+   "killer": "tests/test_legacy_query.py::test_one_or_404[db3]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "bd1f98859c": {
+   "activations": 1,
+   "cost": 0.00938750000204891,
+   "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+   "msg": "assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "bdae21127b": {
+   "activations": 557,
+   "cost": 5.884150300000329,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "be0de1087e": {
+   "activations": 1,
+   "cost": 0.009162999980617315,
+   "killer": "tests/test_pagination.py::test_last_page",
+   "msg": "assert 13 == 14",
+   "verdict": "killed"
+  },
+  "c0275f5d31": {
+   "activations": 11,
+   "cost": 0.16790100000798702,
+   "killer": "tests/test_view_query.py::test_paginate[Model]",
+   "msg": "assert 21 == 20",
+   "verdict": "killed"
+  },
+  "c030ff7b6e": {
+   "activations": 3,
+   "cost": 0.49231360002886504,
+   "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+   "msg": "sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+   "verdict": "killed"
+  },
+  "c1cd7d11ea": {
+   "activations": 45,
+   "cost": 2.6891298999544233,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "c3365bb31b": {
+   "activations": 3,
+   "cost": 0.43362229998456314,
+   "killer": "tests/test_model_name.py::test_mixin_attr[Model]",
+   "msg": "TypeError: Boolean value of this clause is not defined",
+   "verdict": "killed"
+  },
+  "c42e2975fb": {
+   "activations": 1,
+   "cost": 0.06465790001675487,
+   "killer": "tests/test_legacy_query.py::test_first_or_404[db3]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "c4dab7e8d1": {
+   "activations": 5,
+   "cost": 0.024463100009597838,
+   "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+   "msg": "assert [1, 2, 3, 4, 5, 6] == [1, 2, 3, 4, 5, 6, ...]",
+   "verdict": "killed"
+  },
+  "c5b75672ce": {
+   "activations": 1,
+   "cost": 0.018497099983505905,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 131 == 141",
+   "verdict": "killed"
+  },
+  "c6d8dc41b5": {
+   "activations": 1,
+   "cost": 0.009207899973262101,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "TypeError: slice indices must be integers or None or have an __index__ method",
+   "verdict": "killed"
+  },
+  "cb6af99ed4": {
+   "activations": 10,
+   "cost": 0.4177493999595754,
+   "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+   "msg": "sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+   "verdict": "killed"
+  },
+  "cbee64f4a5": {
+   "activations": 110,
+   "cost": 0.99299300002167,
+   "killer": "tests/test_model_bind.py::test_inherit_parent[db1]",
+   "msg": "sqlalchemy.exc.ArgumentError: Column 'id' on class Admin conflicts with existing column 'user.id'.  If using Declarative, consider using the use_existing_column",
+   "verdict": "killed"
+  },
+  "cc61d5ba44": {
+   "activations": 276,
+   "cost": 9.36704969999846,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "cd4de06fd7": {
+   "activations": 6,
+   "cost": 0.31370340002467856,
+   "killer": "tests/test_model_name.py::test_mixin_attr[db1]",
+   "msg": "TypeError: Boolean value of this clause is not defined",
+   "verdict": "killed"
+  },
+  "ce8afaa745": {
+   "activations": 557,
+   "cost": 7.383761700009927,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "ce8d44ff45": {
+   "activations": 406,
+   "cost": 11.537098600005265,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "cfeb973859": {
+   "activations": 1,
+   "cost": 0.06968710001092404,
+   "killer": "tests/test_view_query.py::test_view_one_or_404[db3]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "d1a896c7be": {
+   "activations": 185,
+   "cost": 4.6411851000157185,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "d20217a7ee": {
+   "activations": 1,
+   "cost": 0.028994499996770173,
+   "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+   "msg": "KeyError: 'pool_class'",
+   "verdict": "killed"
+  },
+  "d322c99a4c": {
+   "activations": 1,
+   "cost": 0.00880970002617687,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 144 == 145",
+   "verdict": "killed"
+  },
+  "d519fbf1a3": {
+   "activations": 1,
+   "cost": 0.06727619998855516,
+   "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+   "msg": "TypeError: 'module' object is not callable",
+   "verdict": "killed"
+  },
+  "d68664b9d5": {
+   "activations": 1,
+   "cost": 0.008251799969002604,
+   "killer": "tests/test_pagination.py::test_iter_0_pages",
+   "msg": "assert [1] == []",
+   "verdict": "killed"
+  },
+  "da8277b3b4": {
+   "activations": 2,
+   "cost": 0.1544179999618791,
+   "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+   "msg": "Failed: DID NOT WARN. No warnings of type (<class 'DeprecationWarning'>, <class 'PendingDeprecationWarning'>, <class 'FutureWarning'>) were emitted.",
+   "verdict": "killed"
+  },
+  "db63177f84": {
+   "detail": "no test reaches it after import",
+   "verdict": "no coverage"
+  },
+  "dc434b3a1a": {
+   "activations": 1,
+   "cost": 0.00970600004075095,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "dc63c813fd": {
+   "activations": 1,
+   "cost": 0.06786799995461479,
+   "killer": "tests/test_pagination.py::test_error_out[Model-0-None]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "dca04899bd": {
+   "activations": 1,
+   "cost": 0.09940319997258484,
+   "killer": "tests/test_pagination.py::test_error_out[db4-None--1]",
+   "msg": "werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+   "verdict": "killed"
+  },
+  "dd9952ac0d": {
+   "activations": 1,
+   "cost": 0.032139799965079874,
+   "killer": "tests/test_view_query.py::test_paginate[Model]",
+   "msg": "assert 3 == 2",
+   "verdict": "killed"
+  },
+  "de3c4571d5": {
+   "activations": 21,
+   "cost": 0.9609436999890022,
+   "killer": "tests/test_pagination.py::test_paginate[db3]",
+   "msg": "assert 21 == 20",
+   "verdict": "killed"
+  },
+  "dfc29a0f8b": {
+   "activations": 31,
+   "cost": 0.30747399997198954,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "e28a4b14aa": {
+   "activations": 4,
+   "cost": 0.017603299987968057,
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "msg": "AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+   "verdict": "killed"
+  },
+  "e2c27acbeb": {
+   "activations": 1,
+   "cost": 0.008308499993290752,
+   "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+   "msg": "assert [2, 3, 4] == [1, 2, 3, 4]",
+   "verdict": "killed"
+  },
+  "e55d4f479f": {
+   "activations": 10,
+   "cost": 0.126334999979008,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "e5e47f1716": {
+   "activations": 1,
+   "cost": 0.049317399971187115,
+   "killer": "tests/test_pagination.py::test_item_numbers_0",
+   "msg": "werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+   "verdict": "killed"
+  },
+  "e9b19eea6c": {
+   "activations": 4,
+   "cost": 0.019628899986855686,
+   "killer": "tests/test_record_queries.py::test_query_info",
+   "msg": "AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+   "verdict": "killed"
+  },
+  "ea4b81189a": {
+   "activations": 8,
+   "cost": 0.02773259999230504,
+   "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+   "msg": "assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+   "verdict": "killed"
+  },
+  "f02e82f75b": {
+   "activations": 1,
+   "cost": 0.11596399999689311,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "AttributeError: type object 'Model' has no attribute '__table__'. Did you mean: '__le__'?",
+   "verdict": "killed"
+  },
+  "f3ff560ae9": {
+   "activations": 1,
+   "cost": 0.06277020002016798,
+   "killer": "tests/test_legacy_query.py::test_default_query_class[Model]",
+   "msg": "IndexError: tuple index out of range",
+   "verdict": "killed"
+  },
+  "f632ec1aee": {
+   "activations": 1,
+   "cost": 0.0018404999864287674,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "f99631cbc4": {
+   "activations": 1,
+   "cost": 0.013374900037888438,
+   "killer": "tests/test_pagination.py::test_iter_0_pages",
+   "msg": "assert [1] == []",
+   "verdict": "killed"
+  },
+  "fa207cf162": {
+   "activations": 8,
+   "cost": 0.06158390000928193,
+   "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+   "msg": "assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+   "verdict": "killed"
+  },
+  "fb27b6ec9d": {
+   "activations": 557,
+   "cost": 6.140017999976408,
+   "killer": null,
+   "msg": null,
+   "verdict": "survived"
+  },
+  "fc015c99da": {
+   "activations": 71,
+   "cost": 0.8098989999853075,
+   "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+   "msg": "AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+   "verdict": "killed"
+  },
+  "fec5fa536b": {
+   "activations": 1,
+   "cost": 0.007983600022271276,
+   "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+   "msg": "assert 142 == 141",
+   "verdict": "killed"
+  },
+  "ffac1c9e42": {
+   "activations": 1,
+   "cost": 0.1296122000203468,
+   "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+   "msg": "AttributeError: type object 'Model' has no attribute '__fsa__'. Did you mean: '__hash__'?",
+   "verdict": "killed"
+  }
+ }
+}

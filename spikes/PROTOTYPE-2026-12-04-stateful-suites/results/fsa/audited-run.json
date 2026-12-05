@@ -1,0 +1,3715 @@
+{
+ "elapsed": 251.27081620000536,
+ "null_cache": {
+  "6c728c929c513b17": {
+   "cost": 18.14816520002205,
+   "failures": [],
+   "n": 452
+  }
+ },
+ "order_safe": true,
+ "results": {
+  "02d303da44": {
+   "cost": 0.05920509999850765,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0006254999898374081,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "elapsed": 0.0587284000357613,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "040f3dc5d4": {
+   "cost": 0.27614579995861277,
+   "final": {
+    "detail": "tests/test_view_query.py::test_view_get_or_404[Model] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_view_query.py::test_view_get_or_404[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.11819219996687025,
+    "detail": "tests/test_view_query.py::test_view_get_or_404[Model] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.2757364999852143,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_view_get_or_404[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "05163a3fe5": {
+   "cost": 0.04715630004648119,
+   "final": {
+    "detail": "tests/test_view_query.py::test_first_or_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_view_query.py::test_first_or_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.009353099972940981,
+    "detail": "tests/test_view_query.py::test_first_or_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.046486300008837134,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_first_or_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "0a1dfa0bf8": {
+   "cost": 2.3458787000272423,
+   "final": {
+    "detail": "40 tests passed, activations=40 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "40 tests passed, activations=40 [warm]",
+    "elapsed": 2.345508800004609,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 40,
+    "verdict": "survived"
+   }
+  },
+  "0a5bb74ef8": {
+   "cost": 24.710031900031026,
+   "final": {
+    "activations": 1,
+    "cost": 24.710031900031026,
+    "detail": "452 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 10.15057810000144,
+    "teardown_error": null,
+    "tests_run": 452,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time"
+  },
+  "0b1f74d1e8": {
+   "cost": 0.04286899999715388,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.000986900005955249,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.04244330001529306,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "0b723e885e": {
+   "cost": 0.16528590000234544,
+   "final": {
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 1 == 2",
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.09939319995464757,
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 1 == 2",
+    "elapsed": 0.16490450000856072,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0dbb6c7dd6": {
+   "cost": 1.7330349999829195,
+   "final": {
+    "detail": "55 tests passed, activations=78 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "55 tests passed, activations=78 [warm]",
+    "elapsed": 1.7326211999752559,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 55,
+    "verdict": "survived"
+   }
+  },
+  "0e688cf774": {
+   "cost": 0.37210509995929897,
+   "final": {
+    "detail": "29 tests passed, activations=34 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "29 tests passed, activations=34 [warm]",
+    "elapsed": 0.37173169996822253,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 29,
+    "verdict": "survived"
+   }
+  },
+  "11fee5fc55": {
+   "cost": 0.07860649999929592,
+   "final": {
+    "detail": "3 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=9 [warm]",
+    "elapsed": 0.0782558000064455,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 3,
+    "verdict": "survived"
+   }
+  },
+  "1429dbc6a8": {
+   "cost": 0.008942299988120794,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 141 == 145",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.001021499978378415,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 141 == 145",
+    "elapsed": 0.008587599964812398,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "14d61bf6f3": {
+   "cost": 0.10744220000924543,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0008300999761559069,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+    "elapsed": 0.10676689998945221,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "18db3f4fcf": {
+   "cost": 0.010966099973302335,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[8-expect7] [warm] assert [1, 2, None, 6, 7, 8, ...] == [1, 2, None, 6, 7, 8, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[8-expect7]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0006973000126890838,
+    "detail": "tests/test_pagination.py::test_iter_pages[8-expect7] [warm] assert [1, 2, None, 6, 7, 8, ...] == [1, 2, None, 6, 7, 8, ...]",
+    "elapsed": 0.010617699997965246,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[8-expect7]",
+    "teardown_error": null,
+    "tests_run": 9,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "192d609144": {
+   "cost": 0.015780300018377602,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0015873000374995172,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.015366600011475384,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "196c1c4cbb": {
+   "cost": 0.011417699977755547,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[2] [warm] assert [1, 2, None, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[2]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0013806999777443707,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[2] [warm] assert [1, 2, None, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.011033000017050654,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[2]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1adc7b99be": {
+   "cost": 0.038896000012755394,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0007787999929860234,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "elapsed": 0.038523800030816346,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1ed0be439c": {
+   "cost": 0.036860299995169044,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011326000094413757,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.036421700031496584,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "1f2f1a1d31": {
+   "cost": 2.4282600000151433,
+   "final": {
+    "detail": "77 tests passed, activations=97 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "77 tests passed, activations=97 [warm]",
+    "elapsed": 2.4233398999786004,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 77,
+    "verdict": "survived"
+   }
+  },
+  "2022e8faec": {
+   "cost": 0.31511650001630187,
+   "final": {
+    "detail": "tests/test_session.py::test_session_multiple_dbs[Model] [warm] TypeError: Boolean value of this clause is not defined",
+    "killer": "tests/test_session.py::test_session_multiple_dbs[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.01834250002866611,
+    "detail": "tests/test_session.py::test_session_multiple_dbs[Model] [warm] TypeError: Boolean value of this clause is not defined",
+    "elapsed": 0.314752500038594,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_session.py::test_session_multiple_dbs[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "202756f777": {
+   "cost": 0.3355443000327796,
+   "final": {
+    "detail": "tests/test_model_name.py::test_complex_inheritance[Model] [warm] sqlalchemy.exc.ArgumentError: Column 'id' on class RubberDuck conflicts with existing column 'duck.id'.  If using Declarative, consider using the use_existing_c",
+    "killer": "tests/test_model_name.py::test_complex_inheritance[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.00914149999152869,
+    "detail": "tests/test_model_name.py::test_complex_inheritance[Model] [warm] sqlalchemy.exc.ArgumentError: Column 'id' on class RubberDuck conflicts with existing column 'duck.id'.  If using Declarative, consider using the use_existing_c",
+    "elapsed": 0.3350954999914393,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_complex_inheritance[Model]",
+    "teardown_error": null,
+    "tests_run": 10,
+    "verdict": "killed (exception)"
+   }
+  },
+  "21410ded4d": {
+   "cost": 5.2976180000114255,
+   "final": {
+    "detail": "147 tests passed, activations=547 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "147 tests passed, activations=547 [warm]",
+    "elapsed": 5.2970917999628,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 147,
+    "verdict": "survived"
+   }
+  },
+  "21e0757e31": {
+   "cost": 0.033294100023340434,
+   "final": {
+    "detail": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model] [warm] IndexError: tuple index out of range",
+    "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007060499978251755,
+    "detail": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model] [warm] IndexError: tuple index out of range",
+    "elapsed": 0.03288590000011027,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "22d0a7f8c4": {
+   "cost": 0.16650670004310086,
+   "final": {
+    "detail": "5 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=10 [warm]",
+    "elapsed": 0.16617490001954138,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "22d40c5e9e": {
+   "cost": 12.49624180002138,
+   "final": {
+    "detail": "406 tests passed, activations=407 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "406 tests passed, activations=407 [warm]",
+    "elapsed": 12.49543020001147,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 406,
+    "verdict": "survived"
+   }
+  },
+  "25654f5441": {
+   "cost": 0.04360790003556758,
+   "final": {
+    "detail": "20 tests passed, activations=20 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "20 tests passed, activations=20 [warm]",
+    "elapsed": 0.04317550000268966,
+    "hi_scope_setups": [],
+    "teardown_error": null,
+    "tests_run": 20,
+    "verdict": "survived"
+   }
+  },
+  "2751ce2756": {
+   "cost": 0.03147550002904609,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.03112270002020523,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "285fababf2": {
+   "cost": 0.02272189996438101,
+   "final": {
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 747231.0448254 == (373615.5224388 - 373615.5223866)",
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.01034909998998046,
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 747231.0448254 == (373615.5224388 - 373615.5223866)",
+    "elapsed": 0.022343199991155416,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "287d7c2b7a": {
+   "cost": 0.008236500027123839,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 161 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009170999983325601,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 161 == 141",
+    "elapsed": 0.007894599984865636,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2b1f010543": {
+   "cost": 0.07397659996058792,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[6-expect5] [warm] assert [1, 2, 4, 5, 6, 7, ...] == [1, 2, None, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[6-expect5]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010085999965667725,
+    "detail": "tests/test_pagination.py::test_iter_pages[6-expect5] [warm] assert [1, 2, 4, 5, 6, 7, ...] == [1, 2, None, 4, 5, 6, ...]",
+    "elapsed": 0.0735696000047028,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[6-expect5]",
+    "teardown_error": null,
+    "tests_run": 9,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2b3f0c8583": {
+   "cost": 0.09242289996473119,
+   "final": {
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] AttributeError: 'str' object has no attribute 'primary_key'",
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.006557699991390109,
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] AttributeError: 'str' object has no attribute 'primary_key'",
+    "elapsed": 0.09195499995257705,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2bbb68cd56": {
+   "cost": 0.0239144999650307,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010896999738179147,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+    "elapsed": 0.023537900007795542,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2c2d837d3b": {
+   "cost": 13.448988799995277,
+   "final": {
+    "detail": "405 tests passed, activations=406 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "405 tests passed, activations=406 [warm]",
+    "elapsed": 13.448223099985626,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 405,
+    "verdict": "survived"
+   }
+  },
+  "2c8c78f5bf": {
+   "cost": 0.09252180001931265,
+   "final": {
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.014437999983783811,
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.06363990000681952,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "30983d353e": {
+   "cost": 8.275383200030774,
+   "final": {
+    "detail": "200 tests passed, activations=276 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "200 tests passed, activations=276 [warm]",
+    "elapsed": 8.27480439998908,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 200,
+    "verdict": "survived"
+   }
+  },
+  "30d7575454": {
+   "cost": 0.03570790000958368,
+   "final": {
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.010453299968503416,
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+    "elapsed": 0.03531509998720139,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "335070aeb2": {
+   "cost": 0.011446700023952872,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] AssertionError: assert MetaData() is MetaData()",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0014622000162489712,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] AssertionError: assert MetaData() is MetaData()",
+    "elapsed": 0.010721999977249652,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "36f8e13a37": {
+   "cost": 0.09867350000422448,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010015000007115304,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.09818570001516491,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "37afd03759": {
+   "cost": 0.01941479998640716,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009920999873429537,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] DeprecationWarning: When using SQLAlchemy 2.x style of declarative classes, the `metadata` should be an attribute of the base class.The metadata passed into SQL",
+    "elapsed": 0.019092300033662468,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "394fca20bb": {
+   "cost": 0.2793682000483386,
+   "final": {
+    "detail": "tests/test_session.py::test_session_uses_bind_key[model_class3] [warm] TypeError: Boolean value of this clause is not defined",
+    "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.055191899999044836,
+    "detail": "tests/test_session.py::test_session_uses_bind_key[model_class3] [warm] TypeError: Boolean value of this clause is not defined",
+    "elapsed": 0.27723449998302385,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "39ae5df189": {
+   "cost": 0.009805200039409101,
+   "final": {
+    "detail": "tests/test_pagination.py::test_0_pages[0] [warm] assert not True",
+    "killer": "tests/test_pagination.py::test_0_pages[0]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011829999857582152,
+    "detail": "tests/test_pagination.py::test_0_pages[0] [warm] assert not True",
+    "elapsed": 0.00945559999672696,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_0_pages[0]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3d0b2391f6": {
+   "cost": 0.010109699971508235,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011844999971799552,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [] == [1, 2, 3, 4]",
+    "elapsed": 0.009739400004036725,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3d728d940a": {
+   "cost": 0.1383088000002317,
+   "final": {
+    "detail": "5 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=10 [warm]",
+    "elapsed": 0.13796180003555492,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "3fb0c9f766": {
+   "cost": 0.18312579998746514,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] AttributeError: type object 'FlaskSQLAlchemyBase' has no attribute '__table__'. Did you mean: '__le__'?",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0014832000015303493,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] AttributeError: type object 'FlaskSQLAlchemyBase' has no attribute '__table__'. Did you mean: '__le__'?",
+    "elapsed": 0.1824616999947466,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "3fce67daf7": {
+   "cost": 0.059079600032418966,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011989999911747873,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2] == [1, 2, 3, 4]",
+    "elapsed": 0.05872670002281666,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "4259008693": {
+   "cost": 0.07097499998053536,
+   "final": {
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[db1] [warm] AssertionError: assert '__table__' not in mappingproxy({'__module__': 'test_model_name', '__firstlineno__': 262, '__static_attributes__': (), '__doc__': None, '",
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.01032230001874268,
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[db1] [warm] AssertionError: assert '__table__' not in mappingproxy({'__module__': 'test_model_name', '__firstlineno__': 262, '__static_attributes__': (), '__doc__': None, '",
+    "elapsed": 0.07053409999934956,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "433502f024": {
+   "cost": 0.24590689997421578,
+   "final": {
+    "detail": "5 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=10 [warm]",
+    "elapsed": 0.24557719996664673,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "443e0133c8": {
+   "cost": 0.9184474999783561,
+   "final": {
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.008677600009832531,
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+    "elapsed": 0.9177055000327528,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "teardown_error": null,
+    "tests_run": 64,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "4460e038fe": {
+   "cost": 0.010177400021348149,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.001352999999653548,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.00978750002104789,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "44d690a478": {
+   "cost": 0.01380570000037551,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'sqlalchemy.orm.decl_api.DeclarativeBase'>,)",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0008937999955378473,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'sqlalchemy.orm.decl_api.DeclarativeBase'>,)",
+    "elapsed": 0.013126300007570535,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "46aabb18fd": {
+   "cost": 0.011410699982661754,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert 16 == 14",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010449000401422381,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert 16 == 14",
+    "elapsed": 0.011069200001657009,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "47eeddc6d9": {
+   "cost": 12.323368299985304,
+   "final": {
+    "detail": "386 tests passed, activations=447 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "386 tests passed, activations=447 [warm]",
+    "elapsed": 12.32270099996822,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 386,
+    "verdict": "survived"
+   }
+  },
+  "47fa3f4d9c": {
+   "cost": 0.020706399984192103,
+   "final": {
+    "detail": "tests/test_engine.py::test_mysql_defaults[model_class3] [warm] assert 7201 == 7200",
+    "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.00722430000314489,
+    "detail": "tests/test_engine.py::test_mysql_defaults[model_class3] [warm] assert 7201 == 7200",
+    "elapsed": 0.02034679998178035,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "493378bae0": {
+   "cost": 0.08079899998847395,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.000813000020571053,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.08038639998994768,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "493ac47ddd": {
+   "cost": 0.011235799989663064,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012411000207066536,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2] == [1, 2, 3, 4]",
+    "elapsed": 0.010798700037412345,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "4aa890071a": {
+   "cost": 0.4157854000222869,
+   "final": {
+    "detail": "tests/test_model_name.py::test_metadata_has_table[Model] [warm] sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+    "killer": "tests/test_model_name.py::test_metadata_has_table[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007365000026766211,
+    "detail": "tests/test_model_name.py::test_metadata_has_table[Model] [warm] sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+    "elapsed": 0.4153904000413604,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_metadata_has_table[Model]",
+    "teardown_error": null,
+    "tests_run": 12,
+    "verdict": "killed (exception)"
+   }
+  },
+  "4bb012f6b0": {
+   "cost": 0.8398119999910705,
+   "final": {
+    "detail": "20 tests passed, activations=35 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "20 tests passed, activations=35 [warm]",
+    "elapsed": 0.8394288999843411,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 20,
+    "verdict": "survived"
+   }
+  },
+  "50f216b336": {
+   "cost": 0.008795799978543073,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011450000456534326,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "elapsed": 0.008408299996517599,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5142ff8bb9": {
+   "cost": 0.13349039998138323,
+   "final": {
+    "detail": "tests/test_session.py::test_session_uses_bind_key[model_class3] [warm] TypeError: Boolean value of this clause is not defined",
+    "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007450099976267666,
+    "detail": "tests/test_session.py::test_session_uses_bind_key[model_class3] [warm] TypeError: Boolean value of this clause is not defined",
+    "elapsed": 0.13297680002870038,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_session.py::test_session_uses_bind_key[model_class3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "5154a4737d": {
+   "cost": 0.23831459996290505,
+   "final": {
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007912400003988296,
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+    "elapsed": 0.23789079999551177,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "52f37a49cc": {
+   "cost": 0.00843640003586188,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 2.4 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009133999701589346,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 2.4 == 141",
+    "elapsed": 0.008093200041912496,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "535c4d0320": {
+   "cost": 0.18125749996397644,
+   "final": {
+    "detail": "tests/test_pagination.py::test_error_out[Model-abc-None] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_pagination.py::test_error_out[Model-abc-None]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.057559399981983006,
+    "detail": "tests/test_pagination.py::test_error_out[Model-abc-None] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.1808673000195995,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_error_out[Model-abc-None]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "537dd6d2ff": {
+   "cost": 0.03850890003377572,
+   "final": {
+    "detail": "tests/test_pagination.py::test_0_pages[None] [warm] TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'",
+    "killer": "tests/test_pagination.py::test_0_pages[None]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.01841479999711737,
+    "detail": "tests/test_pagination.py::test_0_pages[None] [warm] TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'",
+    "elapsed": 0.038114800001494586,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_0_pages[None]",
+    "teardown_error": null,
+    "tests_run": 8,
+    "verdict": "killed (exception)"
+   }
+  },
+  "53e137182b": {
+   "cost": 0.09763730003032833,
+   "final": {
+    "detail": "6 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "6 tests passed, activations=6 [warm]",
+    "elapsed": 0.09725560003425926,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 6,
+    "verdict": "survived"
+   }
+  },
+  "54f8f6abe9": {
+   "cost": 0.2973399999900721,
+   "final": {
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] AttributeError: limit. Did you mean: 'init'?",
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.014468199980910867,
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] AttributeError: limit. Did you mean: 'init'?",
+    "elapsed": 0.2968500999850221,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "571ee0ff56": {
+   "cost": 0.7877485999488272,
+   "final": {
+    "detail": "24 tests passed, activations=24 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "24 tests passed, activations=24 [warm]",
+    "elapsed": 0.7873414999921806,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 24,
+    "verdict": "survived"
+   }
+  },
+  "59af5bab72": {
+   "cost": 8.43714789999649,
+   "final": {
+    "activations": 1,
+    "cost": 8.43714789999649,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [fresh] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "failures": [
+     "tests/test_pagination.py::test_iter_pages[2-expect1]"
+    ],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "null_cost": 0.0,
+    "startup": 7.8406867000157945,
+    "teardown_error": null,
+    "tests_run": 12,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time"
+  },
+  "59bd3df64d": {
+   "cost": 0.6757411999860778,
+   "final": {
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.022387799981515855,
+    "detail": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model] [warm] sqlalchemy.exc.InvalidRequestError: Class <class 'test_model_name.test_correct_error_for_no_primary_key.<locals>.User'> does not have a __table__ or __tablename",
+    "elapsed": 0.6587201000074856,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_correct_error_for_no_primary_key[Model]",
+    "teardown_error": null,
+    "tests_run": 33,
+    "verdict": "killed (exception)"
+   }
+  },
+  "5bea65c9cf": {
+   "cost": 0.04799550003372133,
+   "final": {
+    "detail": "5 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=5 [warm]",
+    "elapsed": 0.047624099999666214,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "5ccc0e5f8f": {
+   "cost": 0.08588009997038171,
+   "final": {
+    "detail": "tests/test_table_bind.py::test_explicit_metadata[db3] [warm] AssertionError: assert MetaData() is MetaData()",
+    "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0066828999551944435,
+    "detail": "tests/test_table_bind.py::test_explicit_metadata[db3] [warm] AssertionError: assert MetaData() is MetaData()",
+    "elapsed": 0.08541820000391454,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+    "teardown_error": null,
+    "tests_run": 4,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5cf285d42b": {
+   "cost": 0.10198780003702268,
+   "final": {
+    "detail": "tests/test_model_bind.py::test_metadata_per_bind[db3] [warm] AttributeError: 'str' object has no attribute 'primary_key'",
+    "killer": "tests/test_model_bind.py::test_metadata_per_bind[db3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.011395799985621125,
+    "detail": "tests/test_model_bind.py::test_metadata_per_bind[db3] [warm] AttributeError: 'str' object has no attribute 'primary_key'",
+    "elapsed": 0.10136859997874126,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_bind.py::test_metadata_per_bind[db3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "5d0e3bc1f6": {
+   "cost": 0.0150469999643974,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, None, 14, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0013306000037118793,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, None, 14, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "elapsed": 0.014640199951827526,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5f62f14fa9": {
+   "cost": 0.011014499992597848,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012944000191055238,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "elapsed": 0.010667299968190491,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "606b30fc20": {
+   "cost": 0.05047939997166395,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.05013859999598935,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "664531b6bd": {
+   "cost": 1.0791496000019833,
+   "final": {
+    "detail": "tests/test_model.py::test_too_many_bases [warm] Failed: DID NOT RAISE ValueError",
+    "killer": "tests/test_model.py::test_too_many_bases",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.009390900027938187,
+    "detail": "tests/test_model.py::test_too_many_bases [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 1.0785374999977648,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model.py::test_too_many_bases",
+    "teardown_error": null,
+    "tests_run": 87,
+    "verdict": "killed (exception)"
+   }
+  },
+  "668fa80e47": {
+   "cost": 0.16901559999678284,
+   "final": {
+    "detail": "tests/test_pagination.py::test_error_out[Model-None-abc] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_pagination.py::test_error_out[Model-None-abc]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0495261000469327,
+    "detail": "tests/test_pagination.py::test_error_out[Model-None-abc] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.16864690004149452,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_error_out[Model-None-abc]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "6cd91f9279": {
+   "cost": 7.6639176000026055,
+   "final": {
+    "activations": 1,
+    "cost": 7.6639176000026055,
+    "detail": "tests/test_pagination.py::test_iter_pages[15-expect14] [fresh] assert [1, 2, None, 12, 13, 14, ...] == [1, 2, None, 13, 14, 15]",
+    "failures": [
+     "tests/test_pagination.py::test_iter_pages[15-expect14]"
+    ],
+    "killer": "tests/test_pagination.py::test_iter_pages[15-expect14]",
+    "null_cost": 0.0,
+    "startup": 7.165563400019892,
+    "teardown_error": null,
+    "tests_run": 14,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time"
+  },
+  "6f75e8d1fd": {
+   "cost": 7.823804100044072,
+   "final": {
+    "activations": 1,
+    "cost": 7.823804100044072,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [fresh] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "failures": [
+     "tests/test_pagination.py::test_iter_pages[2-expect1]"
+    ],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "null_cost": 0.0,
+    "startup": 7.267261100001633,
+    "teardown_error": null,
+    "tests_run": 12,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time"
+  },
+  "709fd55c7a": {
+   "cost": 0.012314199993852526,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012030000216327608,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [] == [1, 2, 3, 4]",
+    "elapsed": 0.011929100030101836,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 3,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "711e180d0a": {
+   "cost": 0.010102500033099204,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012323000119067729,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.00972069997806102,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "72fa84231b": {
+   "cost": 12.429487399989739,
+   "final": {
+    "detail": "406 tests passed, activations=407 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "406 tests passed, activations=407 [warm]",
+    "elapsed": 12.428730899991933,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 406,
+    "verdict": "survived"
+   }
+  },
+  "7434539732": {
+   "cost": 0.0071706000017002225,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0005417000502347946,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert not True",
+    "elapsed": 0.006839799985755235,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "760b80589f": {
+   "cost": 0.008594099956098944,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 0 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009493999532423913,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 0 == 141",
+    "elapsed": 0.008266400021966547,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "784959a656": {
+   "cost": 0.10218549997080117,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0015361999976448715,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] sqlalchemy.exc.InvalidRequestError: Cannot use 'DeclarativeBase' directly as a declarative base class. Create a Base by creating a subclass of it.",
+    "elapsed": 0.10145469999406487,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "7bfc03900a": {
+   "cost": 1.046031599980779,
+   "final": {
+    "detail": "47 tests passed, activations=62 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "47 tests passed, activations=62 [warm]",
+    "elapsed": 1.045462200010661,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 47,
+    "verdict": "survived"
+   }
+  },
+  "7c709b2eb7": {
+   "cost": 0.010290200007148087,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [-1, 0, 1, 2, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012246000114828348,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [-1, 0, 1, 2, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.009929099993314594,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7cb684542d": {
+   "cost": 0.046801800024695694,
+   "final": {
+    "detail": "tests/test_engine.py::test_sqlite_relative_path[Model] [warm] sqlalchemy.exc.UnboundExecutionError: Bind key '__all__' is not in 'SQLALCHEMY_BINDS' config.",
+    "killer": "tests/test_engine.py::test_sqlite_relative_path[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0069141999701969326,
+    "detail": "tests/test_engine.py::test_sqlite_relative_path[Model] [warm] sqlalchemy.exc.UnboundExecutionError: Bind key '__all__' is not in 'SQLALCHEMY_BINDS' config.",
+    "elapsed": 0.0462855999940075,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_engine.py::test_sqlite_relative_path[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "7e3178a44f": {
+   "cost": 0.009759499982465059,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] assert 1 == 0",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009532999829389155,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] assert 1 == 0",
+    "elapsed": 0.009402099996805191,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8002460eed": {
+   "cost": 2.6829506999929436,
+   "final": {
+    "detail": "67 tests passed, activations=87 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "67 tests passed, activations=87 [warm]",
+    "elapsed": 2.6825556000112556,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 67,
+    "verdict": "survived"
+   }
+  },
+  "836e3fd3b8": {
+   "cost": 0.06735549995210022,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert False",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0029489999869838357,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert False",
+    "elapsed": 0.013488599972333759,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "86a615df55": {
+   "cost": 0.011141600029077381,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] assert 1 == 0",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010207999730482697,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] assert 1 == 0",
+    "elapsed": 0.010804699966683984,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8a72307bb9": {
+   "cost": 0.09761969995452091,
+   "final": {
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.032926499960012734,
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+    "elapsed": 0.0971682999515906,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8be0419302": {
+   "cost": 0.05319539998890832,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 147 == 145",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009643000084906816,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 147 == 145",
+    "elapsed": 0.05283739999867976,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8c168888d4": {
+   "cost": 0.04790880001382902,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009677000343799591,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.04747960000531748,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "8eaea71006": {
+   "cost": 11.047800400003325,
+   "final": {
+    "detail": "396 tests passed, activations=397 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "396 tests passed, activations=397 [warm]",
+    "elapsed": 11.047003699990455,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 396,
+    "verdict": "survived"
+   }
+  },
+  "903d8d9551": {
+   "cost": 0.005718900007195771,
+   "final": {
+    "detail": "tests/test_pagination.py::test_first_page [warm] assert 0 == 2",
+    "killer": "tests/test_pagination.py::test_first_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0005608999636024237,
+    "detail": "tests/test_pagination.py::test_first_page [warm] assert 0 == 2",
+    "elapsed": 0.005405800009611994,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_first_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "90f3dbad91": {
+   "cost": 0.3220325000002049,
+   "final": {
+    "detail": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model] [warm] AttributeError: Neither 'Column' object nor 'Comparator' object has an attribute 'schema'",
+    "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.005448099982459098,
+    "detail": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model] [warm] AttributeError: Neither 'Column' object nor 'Comparator' object has an attribute 'schema'",
+    "elapsed": 0.32160340005066246,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_table_bind.py::test_multiple_binds_same_table_name[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9212cd3a49": {
+   "cost": 0.08464010001625866,
+   "final": {
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.022439300024416298,
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.08410460001323372,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9295f23ba9": {
+   "cost": 0.023795599990990013,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] IndexError: list index out of range",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0015533000114373863,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] IndexError: list index out of range",
+    "elapsed": 0.023132700007408857,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "94e6c84ba2": {
+   "cost": 0.10337890003575012,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 139 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0008391999872401357,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 139 == 141",
+    "elapsed": 0.10304019995965064,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9901e14559": {
+   "cost": 0.07630369998514652,
+   "final": {
+    "detail": "tests/test_legacy_query.py::test_get_or_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_legacy_query.py::test_get_or_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.016677400039043278,
+    "detail": "tests/test_legacy_query.py::test_get_or_404[db1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.0759416000219062,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_legacy_query.py::test_get_or_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9a7fe14e83": {
+   "cost": 0.07638639997458085,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[15-expect14] [warm] assert [1, 2, 3, None, 13, 14, ...] == [1, 2, None, 13, 14, 15]",
+    "killer": "tests/test_pagination.py::test_iter_pages[15-expect14]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.002716400020290166,
+    "detail": "tests/test_pagination.py::test_iter_pages[15-expect14] [warm] assert [1, 2, 3, None, 13, 14, ...] == [1, 2, None, 13, 14, 15]",
+    "elapsed": 0.07601160003105178,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[15-expect14]",
+    "teardown_error": null,
+    "tests_run": 6,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9c97ac1c0a": {
+   "cost": 0.026166099996771663,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] IndexError: list index out of range",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.004005800001323223,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] IndexError: list index out of range",
+    "elapsed": 0.025401799997780472,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9cf39cf127": {
+   "cost": 2.1678607999929227,
+   "final": {
+    "detail": "55 tests passed, activations=78 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "55 tests passed, activations=78 [warm]",
+    "elapsed": 2.1674568000016734,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 55,
+    "verdict": "survived"
+   }
+  },
+  "9f99c49d41": {
+   "cost": 0.0038247000193223357,
+   "final": {
+    "detail": "4 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=6 [warm]",
+    "elapsed": 0.0035209000343456864,
+    "hi_scope_setups": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "a0ceadc20b": {
+   "cost": 0.12719609995838255,
+   "final": {
+    "detail": "5 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=10 [warm]",
+    "elapsed": 0.12685330002568662,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "a1e62cfb1c": {
+   "cost": 0.38984160003019497,
+   "final": {
+    "detail": "31 tests passed, activations=37 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "31 tests passed, activations=37 [warm]",
+    "elapsed": 0.3893769000424072,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 31,
+    "verdict": "survived"
+   }
+  },
+  "a29e290ddc": {
+   "cost": 1.6065880000242032,
+   "final": {
+    "detail": "tests/test_pagination.py::test_next_page_size[Model] [warm] assert 2 == 1",
+    "killer": "tests/test_pagination.py::test_next_page_size[Model]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.03805630002170801,
+    "detail": "tests/test_pagination.py::test_next_page_size[Model] [warm] assert 2 == 1",
+    "elapsed": 1.6061802000040188,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_next_page_size[Model]",
+    "teardown_error": null,
+    "tests_run": 23,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a4a2db0796": {
+   "cost": 0.34710630000336096,
+   "final": {
+    "detail": "tests/test_model_name.py::test_name[db1] [warm] AssertionError: assert 'ham' == 'spam'",
+    "killer": "tests/test_model_name.py::test_name[db1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.019104900013189763,
+    "detail": "tests/test_model_name.py::test_name[db1] [warm] AssertionError: assert 'ham' == 'spam'",
+    "elapsed": 0.32128309999825433,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_name[db1]",
+    "teardown_error": null,
+    "tests_run": 14,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a5643bc455": {
+   "cost": 1.0863037999952212,
+   "final": {
+    "detail": "47 tests passed, activations=62 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "47 tests passed, activations=62 [warm]",
+    "elapsed": 1.0858901999890804,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 47,
+    "verdict": "survived"
+   }
+  },
+  "a8101f7db1": {
+   "cost": 0.15035419998457655,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0013525999966077507,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.1498831000062637,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "a82ae2d78c": {
+   "cost": 0.03723030001856387,
+   "final": {
+    "detail": "tests/test_table_bind.py::test_explicit_metadata[db3] [warm] AssertionError: assert MetaData() is MetaData()",
+    "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.006899400032125413,
+    "detail": "tests/test_table_bind.py::test_explicit_metadata[db3] [warm] AssertionError: assert MetaData() is MetaData()",
+    "elapsed": 0.03681489999871701,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_table_bind.py::test_explicit_metadata[db3]",
+    "teardown_error": null,
+    "tests_run": 4,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "acf986a79c": {
+   "cost": 0.7972082000342198,
+   "final": {
+    "detail": "31 tests passed, activations=37 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "31 tests passed, activations=37 [warm]",
+    "elapsed": 0.7967956000356935,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 31,
+    "verdict": "survived"
+   }
+  },
+  "ae2a6ad12d": {
+   "cost": 0.049388499988708645,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.001031499996315688,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.04901309998240322,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "af2d67d09a": {
+   "cost": 2.5077615000191145,
+   "final": {
+    "detail": "72 tests passed, activations=92 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "72 tests passed, activations=92 [warm]",
+    "elapsed": 2.5073272999725305,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 72,
+    "verdict": "survived"
+   }
+  },
+  "b136447f9c": {
+   "cost": 0.008367500035092235,
+   "final": {
+    "detail": "tests/test_pagination.py::test_first_page [warm] assert 3 == 2",
+    "killer": "tests/test_pagination.py::test_first_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0007947999984025955,
+    "detail": "tests/test_pagination.py::test_first_page [warm] assert 3 == 2",
+    "elapsed": 0.007934299996122718,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_first_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b23b27dbe6": {
+   "cost": 0.10452609998174012,
+   "final": {
+    "detail": "tests/test_session.py::test_custom_scope[model_class3] [warm] TypeError: expected str, bytes or os.PathLike object, not NoneType",
+    "killer": "tests/test_session.py::test_custom_scope[model_class3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007556699973065406,
+    "detail": "tests/test_session.py::test_custom_scope[model_class3] [warm] TypeError: expected str, bytes or os.PathLike object, not NoneType",
+    "elapsed": 0.10370909998891875,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_session.py::test_custom_scope[model_class3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "b4f5653959": {
+   "cost": 0.0678734999964945,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'object'>,)",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.051540000014938414,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] ValueError: Only one declarative base can be passed to SQLAlchemy. Got: (<class 'object'>,)",
+    "elapsed": 0.06723039998905733,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "b6dc8edc49": {
+   "cost": 0.5413870000047609,
+   "final": {
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[Model] [warm] sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.020075300009921193,
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[Model] [warm] sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+    "elapsed": 0.5410066999611445,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[Model]",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "bb6af09cee": {
+   "cost": 2.1430621999897994,
+   "final": {
+    "detail": "72 tests passed, activations=92 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "72 tests passed, activations=92 [warm]",
+    "elapsed": 2.1426382000208832,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 72,
+    "verdict": "survived"
+   }
+  },
+  "bccc7608e2": {
+   "cost": 0.18961850000778213,
+   "final": {
+    "detail": "tests/test_legacy_query.py::test_one_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_legacy_query.py::test_one_or_404[db3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.03404110000701621,
+    "detail": "tests/test_legacy_query.py::test_one_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.18928360001882538,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_legacy_query.py::test_one_or_404[db3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "bd1f98859c": {
+   "cost": 0.011549399991054088,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0013420999748632312,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6, ...] == [1, 2, 3, 4, 5, 6, ...]",
+    "elapsed": 0.011168600001838058,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "bdae21127b": {
+   "cost": 6.649015900038648,
+   "final": {
+    "detail": "147 tests passed, activations=557 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "147 tests passed, activations=557 [warm]",
+    "elapsed": 6.64849759999197,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 147,
+    "verdict": "survived"
+   }
+  },
+  "be0de1087e": {
+   "cost": 0.023372800031211227,
+   "final": {
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert 13 == 14",
+    "killer": "tests/test_pagination.py::test_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0011568000190891325,
+    "detail": "tests/test_pagination.py::test_last_page [warm] assert 13 == 14",
+    "elapsed": 0.022797000012360513,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c0275f5d31": {
+   "cost": 0.31090869999025017,
+   "final": {
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 21 == 20",
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.079558499972336,
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 21 == 20",
+    "elapsed": 0.31041970005026087,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "teardown_error": null,
+    "tests_run": 6,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c030ff7b6e": {
+   "cost": 0.5552503000362776,
+   "final": {
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[db1] [warm] sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.015104599995538592,
+    "detail": "tests/test_model_name.py::test_single_has_parent_table[db1] [warm] sqlalchemy.exc.NoForeignKeysError: Can't determine the inherit condition between inherited table 'duck' and inheriting table 'call'; tables have no foreign key ",
+    "elapsed": 0.554842900019139,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_single_has_parent_table[db1]",
+    "teardown_error": null,
+    "tests_run": 3,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c1cd7d11ea": {
+   "cost": 2.4410127999726683,
+   "final": {
+    "detail": "45 tests passed, activations=45 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "45 tests passed, activations=45 [warm]",
+    "elapsed": 2.4406043000053614,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 45,
+    "verdict": "survived"
+   }
+  },
+  "c3365bb31b": {
+   "cost": 0.2567733000032604,
+   "final": {
+    "detail": "tests/test_model_name.py::test_mixin_attr[Model] [warm] TypeError: Boolean value of this clause is not defined",
+    "killer": "tests/test_model_name.py::test_mixin_attr[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.012931300036143512,
+    "detail": "tests/test_model_name.py::test_mixin_attr[Model] [warm] TypeError: Boolean value of this clause is not defined",
+    "elapsed": 0.2555360000114888,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_mixin_attr[Model]",
+    "teardown_error": null,
+    "tests_run": 3,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c42e2975fb": {
+   "cost": 0.09092489996692166,
+   "final": {
+    "detail": "tests/test_legacy_query.py::test_first_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_legacy_query.py::test_first_or_404[db3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.01595530001213774,
+    "detail": "tests/test_legacy_query.py::test_first_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.0905804000212811,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_legacy_query.py::test_first_or_404[db3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c4dab7e8d1": {
+   "cost": 0.016346799966413528,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6] == [1, 2, 3, 4, 5, 6, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.001290299987886101,
+    "detail": "tests/test_pagination.py::test_iter_pages[2-expect1] [warm] assert [1, 2, 3, 4, 5, 6] == [1, 2, 3, 4, 5, 6, ...]",
+    "elapsed": 0.015953499998431653,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[2-expect1]",
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c5b75672ce": {
+   "cost": 0.10346020001452416,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 131 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009554999996908009,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 131 == 141",
+    "elapsed": 0.1031189999775961,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c6d8dc41b5": {
+   "cost": 0.08740000001853332,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] TypeError: slice indices must be integers or None or have an __index__ method",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.07384510000701994,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] TypeError: slice indices must be integers or None or have an __index__ method",
+    "elapsed": 0.08695530000841245,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "cb6af99ed4": {
+   "cost": 0.1743251000298187,
+   "final": {
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.005469300027471036,
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] sqlalchemy.exc.ArgumentError: Mapper Mapper[User(user)] could not assemble any primary key columns for mapped table 'user'",
+    "elapsed": 0.1739341000211425,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "teardown_error": null,
+    "tests_run": 8,
+    "verdict": "killed (exception)"
+   }
+  },
+  "cbee64f4a5": {
+   "cost": 0.7259187999879941,
+   "final": {
+    "detail": "tests/test_model_bind.py::test_inherit_parent[db1] [warm] sqlalchemy.exc.ArgumentError: Column 'id' on class Admin conflicts with existing column 'user.id'.  If using Declarative, consider using the use_existing_column",
+    "killer": "tests/test_model_bind.py::test_inherit_parent[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.04301719996146858,
+    "detail": "tests/test_model_bind.py::test_inherit_parent[db1] [warm] sqlalchemy.exc.ArgumentError: Column 'id' on class Admin conflicts with existing column 'user.id'.  If using Declarative, consider using the use_existing_column",
+    "elapsed": 0.7252630000002682,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_bind.py::test_inherit_parent[db1]",
+    "teardown_error": null,
+    "tests_run": 32,
+    "verdict": "killed (exception)"
+   }
+  },
+  "cc61d5ba44": {
+   "cost": 10.253500999999233,
+   "final": {
+    "detail": "200 tests passed, activations=276 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "200 tests passed, activations=276 [warm]",
+    "elapsed": 10.252906500012614,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 200,
+    "verdict": "survived"
+   }
+  },
+  "cd4de06fd7": {
+   "cost": 0.28916990000288934,
+   "final": {
+    "detail": "tests/test_model_name.py::test_mixin_attr[db1] [warm] TypeError: Boolean value of this clause is not defined",
+    "killer": "tests/test_model_name.py::test_mixin_attr[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.02756519999820739,
+    "detail": "tests/test_model_name.py::test_mixin_attr[db1] [warm] TypeError: Boolean value of this clause is not defined",
+    "elapsed": 0.28879479999886826,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_name.py::test_mixin_attr[db1]",
+    "teardown_error": null,
+    "tests_run": 6,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ce8afaa745": {
+   "cost": 6.002119500015397,
+   "final": {
+    "detail": "147 tests passed, activations=557 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "147 tests passed, activations=557 [warm]",
+    "elapsed": 6.000409200030845,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 147,
+    "verdict": "survived"
+   }
+  },
+  "ce8d44ff45": {
+   "cost": 11.722120999998879,
+   "final": {
+    "detail": "405 tests passed, activations=406 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "405 tests passed, activations=406 [warm]",
+    "elapsed": 11.721466000017244,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 405,
+    "verdict": "survived"
+   }
+  },
+  "cfeb973859": {
+   "cost": 0.16846780001651496,
+   "final": {
+    "detail": "tests/test_view_query.py::test_view_one_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_view_query.py::test_view_one_or_404[db3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.02190980000887066,
+    "detail": "tests/test_view_query.py::test_view_one_or_404[db3] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.11431080003967509,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_view_one_or_404[db3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "d1a896c7be": {
+   "cost": 4.680016500002239,
+   "final": {
+    "detail": "161 tests passed, activations=185 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "161 tests passed, activations=185 [warm]",
+    "elapsed": 4.679437200014945,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 161,
+    "verdict": "survived"
+   }
+  },
+  "d20217a7ee": {
+   "cost": 0.08865669998340309,
+   "final": {
+    "detail": "tests/test_engine.py::test_mysql_defaults[model_class3] [warm] KeyError: 'pool_class'",
+    "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.007456299965269864,
+    "detail": "tests/test_engine.py::test_mysql_defaults[model_class3] [warm] KeyError: 'pool_class'",
+    "elapsed": 0.08828759996686131,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_engine.py::test_mysql_defaults[model_class3]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "d322c99a4c": {
+   "cost": 0.009663800010457635,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 144 == 145",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010826000361703336,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 144 == 145",
+    "elapsed": 0.009272600000258535,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d519fbf1a3": {
+   "cost": 0.04195750004146248,
+   "final": {
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] TypeError: 'module' object is not callable",
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.010628300020471215,
+    "detail": "tests/test_pagination.py::test_no_items_404[db1] [warm] TypeError: 'module' object is not callable",
+    "elapsed": 0.04148750001331791,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_no_items_404[db1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "d68664b9d5": {
+   "cost": 0.009553599986247718,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_0_pages [warm] assert [1] == []",
+    "killer": "tests/test_pagination.py::test_iter_0_pages",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009803000139072537,
+    "detail": "tests/test_pagination.py::test_iter_0_pages [warm] assert [1] == []",
+    "elapsed": 0.009176800027489662,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_0_pages",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "da8277b3b4": {
+   "cost": 0.04957140004262328,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] Failed: DID NOT WARN. No warnings of type (<class 'DeprecationWarning'>, <class 'PendingDeprecationWarning'>, <class 'FutureWarning'>) were emitted.",
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.016087599971797317,
+    "detail": "tests/test_metadata.py::test_custom_metadata_2x_wrongway [warm] Failed: DID NOT WARN. No warnings of type (<class 'DeprecationWarning'>, <class 'PendingDeprecationWarning'>, <class 'FutureWarning'>) were emitted.",
+    "elapsed": 0.04918590001761913,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_2x_wrongway",
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "db63177f84": {
+   "cost": 27.900652199983597,
+   "final": {
+    "activations": 1,
+    "cost": 9.752486999961548,
+    "detail": "tests/test_pagination.py::test_iter_pages[15-expect14] [fresh] assert [1, 2, 3, None, 13, 14, ...] == [1, 2, None, 13, 14, 15]",
+    "failures": [
+     "tests/test_pagination.py::test_iter_pages[15-expect14]"
+    ],
+    "killer": "tests/test_pagination.py::test_iter_pages[15-expect14]",
+    "null_cost": 18.14816520002205,
+    "startup": 8.912126799987163,
+    "teardown_error": null,
+    "tests_run": 14,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time"
+  },
+  "dc434b3a1a": {
+   "cost": 0.010223300021607429,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0012152999988757074,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [1, 2, None, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.0098289999878034,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dc63c813fd": {
+   "cost": 0.09848119999514893,
+   "final": {
+    "detail": "tests/test_pagination.py::test_error_out[Model-0-None] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_pagination.py::test_error_out[Model-0-None]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.02924209996126592,
+    "detail": "tests/test_pagination.py::test_error_out[Model-0-None] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.09809430001769215,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_error_out[Model-0-None]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "dca04899bd": {
+   "cost": 0.2443051000009291,
+   "final": {
+    "detail": "tests/test_pagination.py::test_error_out[db4-None--1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "killer": "tests/test_pagination.py::test_error_out[db4-None--1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.028451499994844198,
+    "detail": "tests/test_pagination.py::test_error_out[db4-None--1] [warm] werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.",
+    "elapsed": 0.24392820004140958,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_error_out[db4-None--1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "dd9952ac0d": {
+   "cost": 0.0823254999704659,
+   "final": {
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 3 == 2",
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.04382849996909499,
+    "detail": "tests/test_view_query.py::test_paginate[Model] [warm] assert 3 == 2",
+    "elapsed": 0.08192279998911545,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_view_query.py::test_paginate[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "de3c4571d5": {
+   "cost": 1.214026700006798,
+   "final": {
+    "detail": "tests/test_pagination.py::test_paginate[db3] [warm] assert 21 == 20",
+    "killer": "tests/test_pagination.py::test_paginate[db3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.06216550001408905,
+    "detail": "tests/test_pagination.py::test_paginate[db3] [warm] assert 21 == 20",
+    "elapsed": 1.2135958999861032,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_pagination.py::test_paginate[db3]",
+    "teardown_error": null,
+    "tests_run": 21,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dfc29a0f8b": {
+   "cost": 0.4028776000486687,
+   "final": {
+    "detail": "27 tests passed, activations=31 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "27 tests passed, activations=31 [warm]",
+    "elapsed": 0.402487600047607,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 27,
+    "verdict": "survived"
+   }
+  },
+  "e28a4b14aa": {
+   "cost": 0.058248399989679456,
+   "final": {
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.012535300047602504,
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in 'C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\684692927917\\\\scratchpad\\\\clones\\\\flask-sqlalchem",
+    "elapsed": 0.05787999997846782,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e2c27acbeb": {
+   "cost": 0.009651700034737587,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [2, 3, 4] == [1, 2, 3, 4]",
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.001075299980584532,
+    "detail": "tests/test_pagination.py::test_iter_pages_short[1] [warm] assert [2, 3, 4] == [1, 2, 3, 4]",
+    "elapsed": 0.009287399996537715,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages_short[1]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e55d4f479f": {
+   "cost": 0.29919700004393235,
+   "final": {
+    "detail": "5 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=10 [warm]",
+    "elapsed": 0.29881519998889416,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "e5e47f1716": {
+   "cost": 0.0302067999728024,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010086999973282218,
+    "detail": "tests/test_pagination.py::test_item_numbers_0 [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.029797600000165403,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_0",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e9b19eea6c": {
+   "cost": 0.07734429999254644,
+   "final": {
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.024614499998278916,
+    "detail": "tests/test_record_queries.py::test_query_info [warm] AssertionError: assert 'tests\\\\test_record_queries.py:' in '<unknown>'",
+    "elapsed": 0.07696170004783198,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_record_queries.py::test_query_info",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ea4b81189a": {
+   "cost": 0.024420399975497276,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[9-expect8] [warm] assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0026864000246860087,
+    "detail": "tests/test_pagination.py::test_iter_pages[9-expect8] [warm] assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+    "elapsed": 0.02386150002712384,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+    "teardown_error": null,
+    "tests_run": 8,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f02e82f75b": {
+   "cost": 0.07886440004222095,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] AttributeError: type object 'Model' has no attribute '__table__'. Did you mean: '__le__'?",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0025027000228874385,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] AttributeError: type object 'Model' has no attribute '__table__'. Did you mean: '__le__'?",
+    "elapsed": 0.0782374000409618,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "f3ff560ae9": {
+   "cost": 0.043436900014057755,
+   "final": {
+    "detail": "tests/test_legacy_query.py::test_default_query_class[Model] [warm] IndexError: tuple index out of range",
+    "killer": "tests/test_legacy_query.py::test_default_query_class[Model]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.017209200013894588,
+    "detail": "tests/test_legacy_query.py::test_default_query_class[Model] [warm] IndexError: tuple index out of range",
+    "elapsed": 0.043065300036687404,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_legacy_query.py::test_default_query_class[Model]",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "f632ec1aee": {
+   "cost": 0.0014929999597370625,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.001171700016129762,
+    "hi_scope_setups": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "f99631cbc4": {
+   "cost": 0.010419300000648946,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_0_pages [warm] assert [1] == []",
+    "killer": "tests/test_pagination.py::test_iter_0_pages",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0010716000106185675,
+    "detail": "tests/test_pagination.py::test_iter_0_pages [warm] assert [1] == []",
+    "elapsed": 0.0099651999771595,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_0_pages",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fa207cf162": {
+   "cost": 0.03149600001052022,
+   "final": {
+    "detail": "tests/test_pagination.py::test_iter_pages[9-expect8] [warm] assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+    "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0033648000098764896,
+    "detail": "tests/test_pagination.py::test_iter_pages[9-expect8] [warm] assert [1, 2, None, 7, 8, 9, ...] == [1, 2, None, 7, 8, 9, ...]",
+    "elapsed": 0.03093150001950562,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_iter_pages[9-expect8]",
+    "teardown_error": null,
+    "tests_run": 8,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fb27b6ec9d": {
+   "cost": 6.4540913999662735,
+   "final": {
+    "detail": "147 tests passed, activations=557 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": null,
+    "detail": "147 tests passed, activations=557 [warm]",
+    "elapsed": 6.4535496000316925,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "teardown_error": null,
+    "tests_run": 147,
+    "verdict": "survived"
+   }
+  },
+  "fc015c99da": {
+   "cost": 0.9003758000326343,
+   "final": {
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.09980139997787774,
+    "detail": "tests/test_model_bind.py::test_explicit_table[db3] [warm] AssertionError: assert 'other' not in {None: MetaData(), 'auth': MetaData(), 'other': MetaData()}",
+    "elapsed": 0.8997076000086963,
+    "hi_scope_setups": [
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "tests/test_model_bind.py::test_explicit_table[db3]",
+    "teardown_error": null,
+    "tests_run": 64,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fec5fa536b": {
+   "cost": 0.008185199985746294,
+   "final": {
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 142 == 141",
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009527999791316688,
+    "detail": "tests/test_pagination.py::test_item_numbers_last_page [warm] assert 142 == 141",
+    "elapsed": 0.007840300037059933,
+    "hi_scope_setups": [],
+    "killer": "tests/test_pagination.py::test_item_numbers_last_page",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ffac1c9e42": {
+   "cost": 0.04590590001316741,
+   "final": {
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] AttributeError: type object 'Model' has no attribute '__fsa__'. Did you mean: '__hash__'?",
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "confirm_elapsed": 0.0009747000294737518,
+    "detail": "tests/test_metadata.py::test_custom_metadata_1x [warm] AttributeError: type object 'Model' has no attribute '__fsa__'. Did you mean: '__hash__'?",
+    "elapsed": 0.04544060002081096,
+    "hi_scope_setups": [],
+    "killer": "tests/test_metadata.py::test_custom_metadata_1x",
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  }
+ },
+ "stats": {
+  "fresh_kill_confirmed_by_null": 4,
+  "null_cost": 18.14816520002205,
+  "null_hits": 3,
+  "null_runs": 1,
+  "routed:import-time": 5,
+  "runs_with_hi_scope_setup_under_mutant": 92,
+  "workers_started": 7
+ },
+ "warm_workers_started": 1
+}

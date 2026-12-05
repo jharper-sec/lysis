@@ -1,0 +1,102 @@
+{
+ "b_flips_import": 0,
+ "b_flips_runtime": 10,
+ "b_vs_c_import": [
+  30,
+  30
+ ],
+ "b_vs_c_runtime": [
+  18,
+  250
+ ],
+ "c_vs_cp": 5,
+ "cp_n": 50,
+ "import_time": 30,
+ "labels_b": {
+  "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)": 8,
+  "naive: import-time mutant has no runtime coverage": 20,
+  "oracle flaky": 11,
+  "unexplained": 3,
+  "warm-path effect, single mutant (a clean warm worker reproduces it)": 6
+ },
+ "labels_cp": {
+  "flaky (c or c' changes on re-run)": 5
+ },
+ "labels_run": {
+  "fresh-path verdict differs (no warm state involved)": 3,
+  "oracle flaky": 6,
+  "test-order effect on the fresh path (fresh in the pipeline's order agrees with a)": 3
+ },
+ "labels_test": {
+  "fresh-path verdict differs (no warm state involved)": 5,
+  "oracle flaky": 5,
+  "test-order effect on the fresh path (fresh in the pipeline's order agrees with a)": 3
+ },
+ "labels_worker": {
+  "fresh-path verdict differs (no warm state involved)": 4,
+  "oracle flaky": 6,
+  "test-order effect on the fresh path (fresh in the pipeline's order agrees with a)": 4
+ },
+ "n": 280,
+ "run_flips_import": 10,
+ "run_flips_runtime": 1,
+ "run_vs_c_import": [
+  11,
+  30
+ ],
+ "run_vs_c_runtime": [
+  1,
+  250
+ ],
+ "runtime": 250,
+ "test_flips_import": 10,
+ "test_flips_runtime": 1,
+ "test_vs_c_import": [
+  11,
+  30
+ ],
+ "test_vs_c_runtime": [
+  2,
+  250
+ ],
+ "verdicts_b": {
+  "killed": 193,
+  "no coverage": 30,
+  "survived": 56,
+  "timeout": 1
+ },
+ "verdicts_c": {
+  "killed": 178,
+  "survived": 80,
+  "timeout": 16,
+  "unviable": 6
+ },
+ "verdicts_run": {
+  "killed": 179,
+  "survived": 89,
+  "timeout": 6,
+  "unviable": 6
+ },
+ "verdicts_test": {
+  "killed": 178,
+  "survived": 87,
+  "timeout": 9,
+  "unviable": 6
+ },
+ "verdicts_worker": {
+  "killed": 179,
+  "survived": 91,
+  "timeout": 4,
+  "unviable": 6
+ },
+ "worker_flips_import": 12,
+ "worker_flips_runtime": 1,
+ "worker_vs_c_import": [
+  13,
+  30
+ ],
+ "worker_vs_c_runtime": [
+  1,
+  250
+ ]
+}

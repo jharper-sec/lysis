@@ -1,0 +1,7766 @@
+{
+ "disagreements": [
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.568598999991082,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.151566600019578,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.810217800026294,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.184417899989057,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.572591800009832,
+     "detail": null,
+     "failures": [],
+     "startup": 3.904596100037452,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "57c2bbcc8c",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.593318899977021,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.1699411000008695,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.829032099980395,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.168648899998516,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.567040800000541,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9469150999793783,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e1912d67bb",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.551250699965749,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.108336300007068,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.816663299978245,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.1772031000000425,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.531486599997152,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9399662000359967,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "fed156faff",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "crashed",
+   "explain": {
+    "c2": {
+     "cost": 1.7201114000054076,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "d_run": {
+     "cost": 1.6001493000076152,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.551891900016926,
+     "detail": null,
+     "failures": [],
+     "startup": 4.009330000029877,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e55ed2b1d8",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "crashed",
+   "test": null,
+   "worker": "crashed"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "cp": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.276674499968067,
+     "detail": "collection error: tests/test_htmlrenderer.py: n _check_decorator_order\n    if hasattr(func, 'cls') and issubclass(func.cls, APIView):\n                                           ^",
+     "startup": 4.144343200023286,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.380370200029574,
+     "detail": "collection error: tests/test_htmlrenderer.py: n _check_decorator_order\n    if hasattr(func, 'cls') and issubclass(func.cls, APIView):\n                                           ^",
+     "startup": 4.262657999992371,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/test_decorators.py::DecoratorTestCase::test_authentication_classes [warm] AttributeError: 'function' object has no attribute 'cls'",
+     "killer": "tests/test_decorators.py::DecoratorTestCase::test_authentication_classes",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.688404000014998,
+     "detail": null,
+     "failures": [],
+     "startup": 4.138689599989448,
+     "teardown_error": null,
+     "tests_run": 19,
+     "verdict": "passed"
+    }
+   },
+   "id": "42b8b736e1",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.873385400045663,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.238102599978447,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.533467800007202,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.056083300034516,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.948754800017923,
+     "detail": null,
+     "failures": [],
+     "startup": 4.078742499987129,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "6ae706eed9",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 4075,
+     "cost": 6.78146279999055,
+     "detail": "703 tests passed, activations=4075 [fresh]",
+     "failures": [],
+     "startup": 4.282098399999086,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 4075,
+     "cost": 6.646952600043733,
+     "detail": "703 tests passed, activations=4075 [fresh]",
+     "failures": [],
+     "startup": 4.1959700000006706,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 3909,
+     "detail": "703 tests passed, activations=3909 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.304721299966332,
+     "detail": null,
+     "failures": [],
+     "startup": 3.886355100024957,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "passed"
+    }
+   },
+   "id": "d3f5efb452",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.707673700002488,
+     "detail": "collection error: tests/authentication/test_authentication.py: nit__\n    assert not (read_only and self.__class__ == Field), USE_READONLYFIELD\n           ^^^^^^^^^^^^^^^^^^^^^^^^",
+     "startup": 4.566222800000105,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.497700800013263,
+     "detail": "collection error: tests/authentication/test_authentication.py: nit__\n    assert not (read_only and self.__class__ == Field), USE_READONLYFIELD\n           ^^^^^^^^^^^^^^^^^^^^^^^^",
+     "startup": 4.369117099966388,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [warm] AssertionError: Field(read_only=True) should be ReadOnlyField",
+     "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+     "naive": "killed",
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.627951199945528,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9830975999939255,
+     "teardown_error": null,
+     "tests_run": 275,
+     "verdict": "passed"
+    }
+   },
+   "id": "ae470d32a6",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "crashed",
+   "cp": "crashed",
+   "explain": {
+    "c2": {
+     "cost": 2.0806701999972574,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "d_run": {
+     "cost": 1.9640758999739774,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [warm] TypeError: 'NoneType' object is not iterable",
+     "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.288273799989838,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9333346000057645,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "passed"
+    }
+   },
+   "id": "52338e0e71",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "crashed",
+   "test": null,
+   "worker": "crashed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 2307,
+     "cost": 6.020241699996404,
+     "detail": "549 tests passed, activations=2307 [fresh]",
+     "failures": [],
+     "startup": 3.8699675999814644,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 2307,
+     "cost": 6.200446299975738,
+     "detail": "549 tests passed, activations=2307 [fresh]",
+     "failures": [],
+     "startup": 4.126017700007651,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 2288,
+     "detail": "549 tests passed, activations=2288 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.302833500027191,
+     "detail": null,
+     "failures": [],
+     "startup": 4.11620580003364,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "passed"
+    }
+   },
+   "id": "5a27104402",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.589688799984287,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.909235700033605,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.741296699969098,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.134756299958099,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.87666770000942,
+     "detail": null,
+     "failures": [],
+     "startup": 4.16021980001824,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e7177d666a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.954202399996575,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.106562100001611,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.647325500031002,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.992962400021497,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.73906429996714,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9283410999923944,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9a29ca16e7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 972,
+     "cost": 6.0899256999837235,
+     "detail": "407 tests passed, activations=972 [fresh]",
+     "failures": [],
+     "startup": 4.122120400017593,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 972,
+     "cost": 5.96584050002275,
+     "detail": "407 tests passed, activations=972 [fresh]",
+     "failures": [],
+     "startup": 4.164882600016426,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 930,
+     "detail": "407 tests passed, activations=930 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.878398600034416,
+     "detail": null,
+     "failures": [],
+     "startup": 4.066216399951372,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "passed"
+    }
+   },
+   "id": "61bd05162f",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 677,
+     "cost": 5.749802800011821,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.045228200033307,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 677,
+     "cost": 5.688295200001448,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.0334673000033945,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 664,
+     "detail": "340 tests passed, activations=664 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.802416000049561,
+     "detail": null,
+     "failures": [],
+     "startup": 4.073525300016627,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "passed"
+    }
+   },
+   "id": "28844e52b2",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 677,
+     "cost": 5.826318499981426,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.135706800036132,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 677,
+     "cost": 5.8004999999538995,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.0356770000071265,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 664,
+     "detail": "340 tests passed, activations=664 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.826730799977668,
+     "detail": null,
+     "failures": [],
+     "startup": 4.18590939999558,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "passed"
+    }
+   },
+   "id": "bc1db17969",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.81827460002387,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.105418000021018,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.68334660003893,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.047252700023819,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.67673329997342,
+     "detail": null,
+     "failures": [],
+     "startup": 4.049307900015265,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "2b5b847d3d",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 342,
+     "cost": 5.288116999960039,
+     "detail": "174 tests passed, activations=342 [fresh]",
+     "failures": [],
+     "startup": 4.177794599963818,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 342,
+     "cost": 5.20917859999463,
+     "detail": "174 tests passed, activations=342 [fresh]",
+     "failures": [],
+     "startup": 4.127871299977414,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 333,
+     "detail": "174 tests passed, activations=333 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.1668475000187755,
+     "detail": null,
+     "failures": [],
+     "startup": 3.986464800022077,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "passed"
+    }
+   },
+   "id": "7cc9d77a06",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.530578000005335,
+     "detail": "collection error: tests/test_fields.py: \\db\\backends\\base\\base.py:296: in _cursor\n    self.ensure_connection()\nE   RuntimeError: Database access not allowed, use the \"django_db\" ",
+     "startup": 4.375365599989891,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.229467800003476,
+     "detail": "collection error: tests/test_fields.py: \\db\\backends\\base\\base.py:296: in _cursor\n    self.ensure_connection()\nE   RuntimeError: Database access not allowed, use the \"django_db\" ",
+     "startup": 4.1107411999837495,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 15,
+     "detail": "tests/test_metadata.py::TestSimpleMetadataFieldInfo::test_related_field_choices [warm] AssertionError: 1 != 0 : 1 queries executed, 0 expected",
+     "killer": "tests/test_metadata.py::TestSimpleMetadataFieldInfo::test_related_field_choices",
+     "naive": "killed",
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.00119140004972,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9522330000181682,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "passed"
+    }
+   },
+   "id": "7377e70dcd",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 11,
+     "cost": 4.71268409996992,
+     "detail": "7 tests passed, activations=11 [fresh]",
+     "failures": [],
+     "startup": 4.1192275999928825,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 11,
+     "cost": 4.309135400049854,
+     "detail": "7 tests passed, activations=11 [fresh]",
+     "failures": [],
+     "startup": 3.774456699960865,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 11,
+     "detail": "7 tests passed, activations=11 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.407528599957004,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8618767999578267,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "passed"
+    }
+   },
+   "id": "54b7232ef7",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 199,
+     "cost": 4.53163919999497,
+     "detail": "40 tests passed, activations=199 [fresh]",
+     "failures": [],
+     "startup": 3.887600999965798,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 199,
+     "cost": 4.436361500003841,
+     "detail": "40 tests passed, activations=199 [fresh]",
+     "failures": [],
+     "startup": 3.7885452000191435,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 199,
+     "detail": "40 tests passed, activations=199 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.370185800013132,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7601548000238836,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "passed"
+    }
+   },
+   "id": "67689d67b5",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 68,
+     "cost": 4.4729644000181,
+     "detail": "42 tests passed, activations=68 [fresh]",
+     "failures": [],
+     "startup": 3.826129699999001,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 68,
+     "cost": 4.435717499989551,
+     "detail": "42 tests passed, activations=68 [fresh]",
+     "failures": [],
+     "startup": 3.8094599999603815,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 67,
+     "detail": "42 tests passed, activations=67 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.352346999978181,
+     "detail": null,
+     "failures": [],
+     "startup": 3.670518299972173,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "passed"
+    }
+   },
+   "id": "3f7951e869",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 268,
+     "cost": 5.019228899967857,
+     "detail": "173 tests passed, activations=268 [fresh]",
+     "failures": [],
+     "startup": 3.6862407000153325,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 268,
+     "cost": 5.1152459000004455,
+     "detail": "173 tests passed, activations=268 [fresh]",
+     "failures": [],
+     "startup": 3.805296599981375,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 268,
+     "detail": "173 tests passed, activations=268 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.000232099962886,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7120020000147633,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "passed"
+    }
+   },
+   "id": "75c1cb5b5f",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "cp": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.5201909999595955,
+     "detail": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit [fresh] ValueError: not enough values to unpack (expected 2, got 0)",
+     "failures": [
+      "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit"
+     ],
+     "killer": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit",
+     "startup": 3.7501315999543294,
+     "teardown_error": null,
+     "tests_run": 687,
+     "verdict": "killed (exception)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.341714299982414,
+     "detail": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit [fresh] ValueError: not enough values to unpack (expected 2, got 0)",
+     "failures": [
+      "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit"
+     ],
+     "killer": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit",
+     "startup": 3.655169800040312,
+     "teardown_error": null,
+     "tests_run": 687,
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.151911500026472,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7443628000328317,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "d2b15c80f0",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 963,
+     "cost": 5.582309799967334,
+     "detail": "331 tests passed, activations=963 [fresh]",
+     "failures": [],
+     "startup": 3.78165939997416,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 963,
+     "cost": 5.417646599991713,
+     "detail": "331 tests passed, activations=963 [fresh]",
+     "failures": [],
+     "startup": 3.660329299978912,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 963,
+     "detail": "331 tests passed, activations=963 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.643017199996393,
+     "detail": null,
+     "failures": [],
+     "startup": 3.838577400019858,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "passed"
+    }
+   },
+   "id": "3ae263c384",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 237,
+     "cost": 4.5263112999964505,
+     "detail": "52 tests passed, activations=237 [fresh]",
+     "failures": [],
+     "startup": 3.8156511000124738,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 237,
+     "cost": 4.319495000003371,
+     "detail": "52 tests passed, activations=237 [fresh]",
+     "failures": [],
+     "startup": 3.6550363000133075,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 237,
+     "detail": "52 tests passed, activations=237 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.526417399989441,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8084386000409722,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "passed"
+    }
+   },
+   "id": "72b8539d7d",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.8234804999665357,
+     "detail": "collection error: tests/test_renderers.py: .py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: Issue6855ViewSet() received ",
+     "startup": 3.6953257999848574,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.764423299988266,
+     "detail": "collection error: tests/test_renderers.py: .py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: Issue6855ViewSet() received ",
+     "startup": 3.6398603999987245,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 4,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] KeyError: '/account/{id}/'",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.03537579998374,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5431092999642715,
+     "teardown_error": null,
+     "tests_run": 12,
+     "verdict": "passed"
+    }
+   },
+   "id": "c427e77c8b",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 409,
+     "cost": 5.0489522000425495,
+     "detail": "296 tests passed, activations=409 [fresh]",
+     "failures": [],
+     "startup": 3.5743145999731496,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 409,
+     "cost": 5.0380397999542765,
+     "detail": "296 tests passed, activations=409 [fresh]",
+     "failures": [],
+     "startup": 3.575308799976483,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 409,
+     "detail": "296 tests passed, activations=409 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.971922199998517,
+     "detail": null,
+     "failures": [],
+     "startup": 3.530295899952762,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "passed"
+    }
+   },
+   "id": "0cd821ffd4",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "cp": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.370749199995771,
+     "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1002 == 1001",
+     "failures": [
+      "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+     ],
+     "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+     "startup": 3.525923300010618,
+     "teardown_error": null,
+     "tests_run": 1467,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.650011799996719,
+     "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1002 == 1001",
+     "failures": [
+      "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+     ],
+     "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+     "startup": 3.5305707000079565,
+     "teardown_error": null,
+     "tests_run": 1467,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.539244599989615,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5707601999747567,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "08e7fe0775",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.497176400036551,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.541246399981901,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.82474390004063,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4998437000322156,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.567155500000808,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5641876000445336,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "4b5ce276e7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.5248578999890015,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.5230296999798156,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.108785299991723,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7550377000006847,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.895615999994334,
+     "detail": null,
+     "failures": [],
+     "startup": 3.6661441999603994,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "712a316862",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.375289099989459,
+     "detail": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created [fresh] AssertionError: assert '\\n\\n\\n\\n<!DO...  \\n</html>\\n' == ''",
+     "failures": [
+      "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created"
+     ],
+     "killer": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created",
+     "startup": 3.529891599959228,
+     "teardown_error": null,
+     "tests_run": 683,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.598278900026344,
+     "detail": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created [fresh] AssertionError: assert '\\n\\n\\n\\n<!DO...  \\n</html>\\n' == ''",
+     "failures": [
+      "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created"
+     ],
+     "killer": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created",
+     "startup": 3.8565865000127815,
+     "teardown_error": null,
+     "tests_run": 683,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.007768299954478,
+     "detail": null,
+     "failures": [],
+     "startup": 3.6910735000274144,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "c915000b6f",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.963908699981403,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.6721716000465676,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.075525699998252,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.9468161999830045,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.07115839998005,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8284042000304908,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05c8572b14",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.03458600002341,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7672892999835312,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.260774799971841,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.830753799993545,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.20591170003172,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8863715999759734,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "58d7e5a7a7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.217707099975087,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7906122999847867,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.689822799991816,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.9663956000003964,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.393200199992862,
+     "detail": null,
+     "failures": [],
+     "startup": 3.636133099964354,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "c0269c8238",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_test": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.061884699971415,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.8874004000099376,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.71674579998944,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.108727600018028,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.595712500042282,
+     "detail": null,
+     "failures": [],
+     "startup": 4.153810300049372,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "f2e3cbed48",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.647299200005364,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.092655799991917,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.941797800012864,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.750269100011792,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.80312540003797,
+     "detail": null,
+     "failures": [],
+     "startup": 4.080960799998138,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "aaa5f57325",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.63403690000996,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.007642599986866,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.76861019997159,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7716815000167117,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.61034119996475,
+     "detail": null,
+     "failures": [],
+     "startup": 4.03744490002282,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "dd540af5ac",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.42713140003616,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.144828399992548,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.454244800028391,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.500962799997069,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.704226300003938,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7210462000221014,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "958deb9264",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.089960600016639,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.885724699997809,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.435613699955866,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.533174299984239,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.449231099977624,
+     "detail": null,
+     "failures": [],
+     "startup": 3.52140500000678,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05e932ed93",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.356642800034024,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4637827000115067,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.376931999984663,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4897534999763593,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.399536999990232,
+     "detail": null,
+     "failures": [],
+     "startup": 3.47933209995972,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "50c83d573a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.436970500042662,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.5564167000120506,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.427610900020227,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4744647000334226,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.408985699992627,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4895247999811545,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9416489e1a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.429173500044271,
+     "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 430 == 429",
+     "failures": [
+      "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+     ],
+     "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+     "startup": 3.479510399978608,
+     "teardown_error": null,
+     "tests_run": 873,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.881013099977281,
+     "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 430 == 429",
+     "failures": [
+      "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+     ],
+     "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+     "startup": 3.7399936000001617,
+     "teardown_error": null,
+     "tests_run": 873,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.487867499992717,
+     "detail": null,
+     "failures": [],
+     "startup": 3.48314989998471,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "dd095baea8",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.409152699983679,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.479937400028575,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.816447400022298,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7208025999716483,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.822935000003781,
+     "detail": null,
+     "failures": [],
+     "startup": 3.627385800005868,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "b3694e528c",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.872373300022446,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7525536999455653,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.293528100010008,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.441888300003484,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.795166000025347,
+     "detail": null,
+     "failures": [],
+     "startup": 3.771340500039514,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "48276aa63f",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.012225899961777,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.850832000025548,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.3374259999836795,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4372906999778934,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.626872099994216,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7094093000050634,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9ad6510f28",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.692128600028809,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7885542000294663,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.366209500003606,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.460838300001342,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.350443099974655,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4699480999843217,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "934f8d04ec",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.361324600002263,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4933863999904133,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.3492542000021785,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4760913000209257,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.359386100026313,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4491366000147536,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05f59513d5",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.378789599984884,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.469125500007067,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.4405274000018835,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4673388000228442,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.3582684000139125,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4966760999523103,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "70df6e5cef",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.692918400047347,
+     "detail": "collection error: tests/test_relations_hyperlink.py: ^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\venv-drf\\Lib\\site-packages\\django\\utils\\http.py:56: in urlencode\n    for key, value in query:\n ",
+     "startup": 3.5765662999474443,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.7099427999928594,
+     "detail": "collection error: tests/test_relations_hyperlink.py: ^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\venv-drf\\Lib\\site-packages\\django\\utils\\http.py:56: in urlencode\n    for key, value in query:\n ",
+     "startup": 3.584303599956911,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::SessionAuthTests::test_login_view_renders_on_get [warm] TypeError: 'NoneType' object is not iterable",
+     "killer": "tests/authentication/test_authentication.py::SessionAuthTests::test_login_view_renders_on_get",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.732678600004874,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4639142000232823,
+     "teardown_error": null,
+     "tests_run": 270,
+     "verdict": "passed"
+    }
+   },
+   "id": "e0119d9cf0",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 178,
+     "cost": 4.3648601999739185,
+     "detail": "126 tests passed, activations=178 [fresh]",
+     "failures": [],
+     "startup": 3.4654843999887817,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 178,
+     "cost": 4.356072599999607,
+     "detail": "126 tests passed, activations=178 [fresh]",
+     "failures": [],
+     "startup": 3.4531185999512672,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 178,
+     "detail": "126 tests passed, activations=178 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.369413000007626,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4743234000052325,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "passed"
+    }
+   },
+   "id": "f4d9dd38ea",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.834320200025104,
+     "detail": "collection error: tests/test_middleware.py: rn hasattr(attr, 'mapping') and isinstance(attr.mapping, MethodMapper)\n                                                   ^^^^^^^^^^^^",
+     "startup": 3.7179538999916986,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.744601199985482,
+     "detail": "collection error: tests/test_middleware.py: rn hasattr(attr, 'mapping') and isinstance(attr.mapping, MethodMapper)\n                                                   ^^^^^^^^^^^^",
+     "startup": 3.6463159999693744,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] AttributeError: type object 'type' has no attribute 'mapping'",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 3.9834279000060633,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4349884999683127,
+     "teardown_error": null,
+     "tests_run": 21,
+     "verdict": "passed"
+    }
+   },
+   "id": "d00f334e09",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.792296700004954,
+     "detail": "collection error: tests/test_middleware.py: wsets.py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: ListViewSet() received",
+     "startup": 3.6628320000017993,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.530548100010492,
+     "detail": "collection error: tests/test_middleware.py: wsets.py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: ListViewSet() received",
+     "startup": 3.4283388000330888,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 2,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] TypeError: ExampleViewSet() received both `name` and `suffix`, which are mutually exclusive arguments.",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 3.824127400002908,
+     "detail": null,
+     "failures": [],
+     "startup": 3.35727219999535,
+     "teardown_error": null,
+     "tests_run": 17,
+     "verdict": "passed"
+    }
+   },
+   "id": "64832f4f43",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  }
+ ],
+ "rows": [
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "fa219f0224",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b352906548",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "7705cdd0e0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "4c919d01e9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "a2c620c373",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "2aefbc649d",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.568598999991082,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.151566600019578,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.810217800026294,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.184417899989057,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.572591800009832,
+     "detail": null,
+     "failures": [],
+     "startup": 3.904596100037452,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "57c2bbcc8c",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "859a65b05b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.593318899977021,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.1699411000008695,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.829032099980395,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.168648899998516,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.567040800000541,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9469150999793783,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e1912d67bb",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.551250699965749,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.108336300007068,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.816663299978245,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.1772031000000425,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.531486599997152,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9399662000359967,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "fed156faff",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "crashed",
+   "explain": {
+    "c2": {
+     "cost": 1.7201114000054076,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "d_run": {
+     "cost": 1.6001493000076152,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.551891900016926,
+     "detail": null,
+     "failures": [],
+     "startup": 4.009330000029877,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e55ed2b1d8",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "crashed",
+   "test": null,
+   "worker": "crashed"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "cp": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.276674499968067,
+     "detail": "collection error: tests/test_htmlrenderer.py: n _check_decorator_order\n    if hasattr(func, 'cls') and issubclass(func.cls, APIView):\n                                           ^",
+     "startup": 4.144343200023286,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.380370200029574,
+     "detail": "collection error: tests/test_htmlrenderer.py: n _check_decorator_order\n    if hasattr(func, 'cls') and issubclass(func.cls, APIView):\n                                           ^",
+     "startup": 4.262657999992371,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/test_decorators.py::DecoratorTestCase::test_authentication_classes [warm] AttributeError: 'function' object has no attribute 'cls'",
+     "killer": "tests/test_decorators.py::DecoratorTestCase::test_authentication_classes",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.688404000014998,
+     "detail": null,
+     "failures": [],
+     "startup": 4.138689599989448,
+     "teardown_error": null,
+     "tests_run": 19,
+     "verdict": "passed"
+    }
+   },
+   "id": "42b8b736e1",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "ab56fc7281",
+   "path_run": "fresh-routed",
+   "path_test": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "51914914da",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "1671432481",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "cdfd66e741",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "cf1440c71b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7cdb167a70",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f88717e623",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.873385400045663,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.238102599978447,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.533467800007202,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.056083300034516,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.948754800017923,
+     "detail": null,
+     "failures": [],
+     "startup": 4.078742499987129,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "6ae706eed9",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 4075,
+     "cost": 6.78146279999055,
+     "detail": "703 tests passed, activations=4075 [fresh]",
+     "failures": [],
+     "startup": 4.282098399999086,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 4075,
+     "cost": 6.646952600043733,
+     "detail": "703 tests passed, activations=4075 [fresh]",
+     "failures": [],
+     "startup": 4.1959700000006706,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 3909,
+     "detail": "703 tests passed, activations=3909 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.304721299966332,
+     "detail": null,
+     "failures": [],
+     "startup": 3.886355100024957,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "passed"
+    }
+   },
+   "id": "d3f5efb452",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.707673700002488,
+     "detail": "collection error: tests/authentication/test_authentication.py: nit__\n    assert not (read_only and self.__class__ == Field), USE_READONLYFIELD\n           ^^^^^^^^^^^^^^^^^^^^^^^^",
+     "startup": 4.566222800000105,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.497700800013263,
+     "detail": "collection error: tests/authentication/test_authentication.py: nit__\n    assert not (read_only and self.__class__ == Field), USE_READONLYFIELD\n           ^^^^^^^^^^^^^^^^^^^^^^^^",
+     "startup": 4.369117099966388,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [warm] AssertionError: Field(read_only=True) should be ReadOnlyField",
+     "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+     "naive": "killed",
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.627951199945528,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9830975999939255,
+     "teardown_error": null,
+     "tests_run": 275,
+     "verdict": "passed"
+    }
+   },
+   "id": "ae470d32a6",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "crashed",
+   "cp": "crashed",
+   "explain": {
+    "c2": {
+     "cost": 2.0806701999972574,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "d_run": {
+     "cost": 1.9640758999739774,
+     "detail": "during import/collection: exit code 0",
+     "verdict": "crashed"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [warm] TypeError: 'NoneType' object is not iterable",
+     "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.288273799989838,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9333346000057645,
+     "teardown_error": null,
+     "tests_run": 703,
+     "verdict": "passed"
+    }
+   },
+   "id": "52338e0e71",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "crashed",
+   "test": null,
+   "worker": "crashed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 2307,
+     "cost": 6.020241699996404,
+     "detail": "549 tests passed, activations=2307 [fresh]",
+     "failures": [],
+     "startup": 3.8699675999814644,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 2307,
+     "cost": 6.200446299975738,
+     "detail": "549 tests passed, activations=2307 [fresh]",
+     "failures": [],
+     "startup": 4.126017700007651,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 2288,
+     "detail": "549 tests passed, activations=2288 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 6.302833500027191,
+     "detail": null,
+     "failures": [],
+     "startup": 4.11620580003364,
+     "teardown_error": null,
+     "tests_run": 549,
+     "verdict": "passed"
+    }
+   },
+   "id": "5a27104402",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "9c22dc97af",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "38e92fe546",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "0934462421",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f01c34fb16",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.589688799984287,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.909235700033605,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.741296699969098,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.134756299958099,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.87666770000942,
+     "detail": null,
+     "failures": [],
+     "startup": 4.16021980001824,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "e7177d666a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.954202399996575,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.106562100001611,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.647325500031002,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.992962400021497,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.73906429996714,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9283410999923944,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9a29ca16e7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "bccaa3e522",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 972,
+     "cost": 6.0899256999837235,
+     "detail": "407 tests passed, activations=972 [fresh]",
+     "failures": [],
+     "startup": 4.122120400017593,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 972,
+     "cost": 5.96584050002275,
+     "detail": "407 tests passed, activations=972 [fresh]",
+     "failures": [],
+     "startup": 4.164882600016426,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 930,
+     "detail": "407 tests passed, activations=930 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.878398600034416,
+     "detail": null,
+     "failures": [],
+     "startup": 4.066216399951372,
+     "teardown_error": null,
+     "tests_run": 407,
+     "verdict": "passed"
+    }
+   },
+   "id": "61bd05162f",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 677,
+     "cost": 5.749802800011821,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.045228200033307,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 677,
+     "cost": 5.688295200001448,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.0334673000033945,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 664,
+     "detail": "340 tests passed, activations=664 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.802416000049561,
+     "detail": null,
+     "failures": [],
+     "startup": 4.073525300016627,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "passed"
+    }
+   },
+   "id": "28844e52b2",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 677,
+     "cost": 5.826318499981426,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.135706800036132,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 677,
+     "cost": 5.8004999999538995,
+     "detail": "340 tests passed, activations=677 [fresh]",
+     "failures": [],
+     "startup": 4.0356770000071265,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 664,
+     "detail": "340 tests passed, activations=664 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.826730799977668,
+     "detail": null,
+     "failures": [],
+     "startup": 4.18590939999558,
+     "teardown_error": null,
+     "tests_run": 340,
+     "verdict": "passed"
+    }
+   },
+   "id": "bc1db17969",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "047d662752",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "47709eb5cd",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "e85c975fb1",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "cd28b86e0b",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "5228f7fc28",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "f2fafc0e2c",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "fc7da76335",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "588612a20b",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7695e01b50",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "b12965f024",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "cbda3cd09d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "4ed1bcbcbb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "9ca672045a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "80c06a525a",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3a2a36e49b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "ffbecaec35",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "a7352b133a",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "047aa705b7",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "0350f3f28b",
+   "path_run": "warm",
+   "path_test": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "54a6568b3d",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "9d50ae24c3",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "66865158c4",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "9c46759c16",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "e428b7b7c0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "d1229ad445",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "5a0979014f",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f9add99018",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "e6f8911d06",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "727d000e6d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "ec5a177d85",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "39668b1efe",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "2d8f1b12d2",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "b3a6e50233",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "d592ac3255",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.81827460002387,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.105418000021018,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.68334660003893,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.047252700023819,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.67673329997342,
+     "detail": null,
+     "failures": [],
+     "startup": 4.049307900015265,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "2b5b847d3d",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "e0077f4cd4",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "5a7c2a453a",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "84b0f7ccd5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "6da2610042",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "16c38d4f32",
+   "path_run": "warm",
+   "path_test": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "e1f270ece4",
+   "path_run": "warm",
+   "path_test": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "adfdd035e0",
+   "path_run": "warm",
+   "path_test": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "526f6079e5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "ab6a1483ae",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3c366cdb20",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "105c356ef8",
+   "path_run": "warm",
+   "path_test": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2416364383",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "1286a9dd87",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "04eed708c0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "6c4706528c",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "730ddab18c",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "ce5c6410d8",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "40225f49ea",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "26aa0f8d40",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2b42f2ffa5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f9360939cb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "371cbbfb54",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "5e42adc332",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "91213fbf8a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "cc042b66d9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "2f90437c95",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "d8028a01f4",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "3998160ac1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "1ef90cad4e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b3e01a41c3",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "a1bec01b11",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "2571401a68",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "e9265d8d15",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7f25cb1475",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f59f95388d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "601ffac5f9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "f139315cc9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d236fb3c12",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "bd2bbcb4d5",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "9d68593d34",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "3f58327db5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "14054479bb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "fbe608d9e1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "b17d31f978",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "201a16eac0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "45d380761f",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "25afb13be1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3266bfbb2a",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 342,
+     "cost": 5.288116999960039,
+     "detail": "174 tests passed, activations=342 [fresh]",
+     "failures": [],
+     "startup": 4.177794599963818,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 342,
+     "cost": 5.20917859999463,
+     "detail": "174 tests passed, activations=342 [fresh]",
+     "failures": [],
+     "startup": 4.127871299977414,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 333,
+     "detail": "174 tests passed, activations=333 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.1668475000187755,
+     "detail": null,
+     "failures": [],
+     "startup": 3.986464800022077,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "passed"
+    }
+   },
+   "id": "7cc9d77a06",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 4.530578000005335,
+     "detail": "collection error: tests/test_fields.py: \\db\\backends\\base\\base.py:296: in _cursor\n    self.ensure_connection()\nE   RuntimeError: Database access not allowed, use the \"django_db\" ",
+     "startup": 4.375365599989891,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 4.229467800003476,
+     "detail": "collection error: tests/test_fields.py: \\db\\backends\\base\\base.py:296: in _cursor\n    self.ensure_connection()\nE   RuntimeError: Database access not allowed, use the \"django_db\" ",
+     "startup": 4.1107411999837495,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 15,
+     "detail": "tests/test_metadata.py::TestSimpleMetadataFieldInfo::test_related_field_choices [warm] AssertionError: 1 != 0 : 1 queries executed, 0 expected",
+     "killer": "tests/test_metadata.py::TestSimpleMetadataFieldInfo::test_related_field_choices",
+     "naive": "killed",
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.00119140004972,
+     "detail": null,
+     "failures": [],
+     "startup": 3.9522330000181682,
+     "teardown_error": null,
+     "tests_run": 174,
+     "verdict": "passed"
+    }
+   },
+   "id": "7377e70dcd",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "007e160417",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 11,
+     "cost": 4.71268409996992,
+     "detail": "7 tests passed, activations=11 [fresh]",
+     "failures": [],
+     "startup": 4.1192275999928825,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 11,
+     "cost": 4.309135400049854,
+     "detail": "7 tests passed, activations=11 [fresh]",
+     "failures": [],
+     "startup": 3.774456699960865,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 11,
+     "detail": "7 tests passed, activations=11 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.407528599957004,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8618767999578267,
+     "teardown_error": null,
+     "tests_run": 7,
+     "verdict": "passed"
+    }
+   },
+   "id": "54b7232ef7",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b59f18b6f9",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 199,
+     "cost": 4.53163919999497,
+     "detail": "40 tests passed, activations=199 [fresh]",
+     "failures": [],
+     "startup": 3.887600999965798,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 199,
+     "cost": 4.436361500003841,
+     "detail": "40 tests passed, activations=199 [fresh]",
+     "failures": [],
+     "startup": 3.7885452000191435,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 199,
+     "detail": "40 tests passed, activations=199 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.370185800013132,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7601548000238836,
+     "teardown_error": null,
+     "tests_run": 40,
+     "verdict": "passed"
+    }
+   },
+   "id": "67689d67b5",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 68,
+     "cost": 4.4729644000181,
+     "detail": "42 tests passed, activations=68 [fresh]",
+     "failures": [],
+     "startup": 3.826129699999001,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 68,
+     "cost": 4.435717499989551,
+     "detail": "42 tests passed, activations=68 [fresh]",
+     "failures": [],
+     "startup": 3.8094599999603815,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 67,
+     "detail": "42 tests passed, activations=67 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.352346999978181,
+     "detail": null,
+     "failures": [],
+     "startup": 3.670518299972173,
+     "teardown_error": null,
+     "tests_run": 42,
+     "verdict": "passed"
+    }
+   },
+   "id": "3f7951e869",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "5c567298a6",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2585deecdd",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f556c31f9f",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "b1c6ba5183",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7a960f0e0d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 268,
+     "cost": 5.019228899967857,
+     "detail": "173 tests passed, activations=268 [fresh]",
+     "failures": [],
+     "startup": 3.6862407000153325,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 268,
+     "cost": 5.1152459000004455,
+     "detail": "173 tests passed, activations=268 [fresh]",
+     "failures": [],
+     "startup": 3.805296599981375,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 268,
+     "detail": "173 tests passed, activations=268 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.000232099962886,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7120020000147633,
+     "teardown_error": null,
+     "tests_run": 173,
+     "verdict": "passed"
+    }
+   },
+   "id": "75c1cb5b5f",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "8d1e37c94b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "513f9aea01",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2803024a37",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "3ea1622a71",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "0625300e6a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "f4a3907ddb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "43019b177c",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "1f4bca5e74",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "33bda677e6",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "73b6a4b6f1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "da950a5f25",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "5c7fbb6e4a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "cp": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.5201909999595955,
+     "detail": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit [fresh] ValueError: not enough values to unpack (expected 2, got 0)",
+     "failures": [
+      "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit"
+     ],
+     "killer": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit",
+     "startup": 3.7501315999543294,
+     "teardown_error": null,
+     "tests_run": 687,
+     "verdict": "killed (exception)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.341714299982414,
+     "detail": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit [fresh] ValueError: not enough values to unpack (expected 2, got 0)",
+     "failures": [
+      "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit"
+     ],
+     "killer": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit",
+     "startup": 3.655169800040312,
+     "teardown_error": null,
+     "tests_run": 687,
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.151911500026472,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7443628000328317,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "d2b15c80f0",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "3b4e54a7dd",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "97da9eb3d8",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "5ff9eca2f7",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "250c21c395",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d3d1177241",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 963,
+     "cost": 5.582309799967334,
+     "detail": "331 tests passed, activations=963 [fresh]",
+     "failures": [],
+     "startup": 3.78165939997416,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 963,
+     "cost": 5.417646599991713,
+     "detail": "331 tests passed, activations=963 [fresh]",
+     "failures": [],
+     "startup": 3.660329299978912,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 963,
+     "detail": "331 tests passed, activations=963 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 5.643017199996393,
+     "detail": null,
+     "failures": [],
+     "startup": 3.838577400019858,
+     "teardown_error": null,
+     "tests_run": 331,
+     "verdict": "passed"
+    }
+   },
+   "id": "3ae263c384",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "9e2434230d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 237,
+     "cost": 4.5263112999964505,
+     "detail": "52 tests passed, activations=237 [fresh]",
+     "failures": [],
+     "startup": 3.8156511000124738,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 237,
+     "cost": 4.319495000003371,
+     "detail": "52 tests passed, activations=237 [fresh]",
+     "failures": [],
+     "startup": 3.6550363000133075,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 237,
+     "detail": "52 tests passed, activations=237 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.526417399989441,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8084386000409722,
+     "teardown_error": null,
+     "tests_run": 52,
+     "verdict": "passed"
+    }
+   },
+   "id": "72b8539d7d",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.8234804999665357,
+     "detail": "collection error: tests/test_renderers.py: .py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: Issue6855ViewSet() received ",
+     "startup": 3.6953257999848574,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.764423299988266,
+     "detail": "collection error: tests/test_renderers.py: .py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: Issue6855ViewSet() received ",
+     "startup": 3.6398603999987245,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 4,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] KeyError: '/account/{id}/'",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.03537579998374,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5431092999642715,
+     "teardown_error": null,
+     "tests_run": 12,
+     "verdict": "passed"
+    }
+   },
+   "id": "c427e77c8b",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "346fa68b35",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "28b17fcfed",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "e5fcc433a9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "e02d05d5cf",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "497da518d5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b36d649875",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7bb87fef23",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2a51a73c04",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "4330b94f4b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "ae582a8558",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d1bccf7be9",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "f808546767",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7675d42d88",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "cfddb3ae5a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "95ef1d0b42",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "066e4ed745",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "701505e082",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3cf1bf1914",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "00a0b2fce0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d46ab95ccb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "f7361e71fb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "2fc15aabae",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "b3e0feed63",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "892ca380df",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "a90ab58205",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "5119069346",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7add4ae72e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "18c2eb6352",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "a9e0590daf",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b6a2010e8e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "4ecb57eebe",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "058ac927d0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "c032fa73c0",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "63cfefda7b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7807cbe425",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "fd4ca15095",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "8eeba12c55",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2314570c17",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 409,
+     "cost": 5.0489522000425495,
+     "detail": "296 tests passed, activations=409 [fresh]",
+     "failures": [],
+     "startup": 3.5743145999731496,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 409,
+     "cost": 5.0380397999542765,
+     "detail": "296 tests passed, activations=409 [fresh]",
+     "failures": [],
+     "startup": 3.575308799976483,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 409,
+     "detail": "296 tests passed, activations=409 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.971922199998517,
+     "detail": null,
+     "failures": [],
+     "startup": 3.530295899952762,
+     "teardown_error": null,
+     "tests_run": 296,
+     "verdict": "passed"
+    }
+   },
+   "id": "0cd821ffd4",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "6cc799f77d",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d69815cf8b",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "1cabee39fe",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "d93b32d928",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "026bc2ba86",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "dd966e95bf",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "ab66c3bfd8",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b182bc1697",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "b9ed8cfd08",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "a793be37ff",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "cp": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.370749199995771,
+     "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1002 == 1001",
+     "failures": [
+      "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+     ],
+     "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+     "startup": 3.525923300010618,
+     "teardown_error": null,
+     "tests_run": 1467,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.650011799996719,
+     "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1002 == 1001",
+     "failures": [
+      "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+     ],
+     "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+     "startup": 3.5305707000079565,
+     "teardown_error": null,
+     "tests_run": 1467,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.539244599989615,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5707601999747567,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "08e7fe0775",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.497176400036551,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.541246399981901,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.82474390004063,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4998437000322156,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.567155500000808,
+     "detail": null,
+     "failures": [],
+     "startup": 3.5641876000445336,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "4b5ce276e7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.5248578999890015,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.5230296999798156,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.108785299991723,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7550377000006847,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.895615999994334,
+     "detail": null,
+     "failures": [],
+     "startup": 3.6661441999603994,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "712a316862",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.375289099989459,
+     "detail": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created [fresh] AssertionError: assert '\\n\\n\\n\\n<!DO...  \\n</html>\\n' == ''",
+     "failures": [
+      "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created"
+     ],
+     "killer": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created",
+     "startup": 3.529891599959228,
+     "teardown_error": null,
+     "tests_run": 683,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.598278900026344,
+     "detail": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created [fresh] AssertionError: assert '\\n\\n\\n\\n<!DO...  \\n</html>\\n' == ''",
+     "failures": [
+      "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created"
+     ],
+     "killer": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created",
+     "startup": 3.8565865000127815,
+     "teardown_error": null,
+     "tests_run": 683,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.007768299954478,
+     "detail": null,
+     "failures": [],
+     "startup": 3.6910735000274144,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "c915000b6f",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.963908699981403,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.6721716000465676,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.075525699998252,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.9468161999830045,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.07115839998005,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8284042000304908,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05c8572b14",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.03458600002341,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7672892999835312,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.260774799971841,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.830753799993545,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.20591170003172,
+     "detail": null,
+     "failures": [],
+     "startup": 3.8863715999759734,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "58d7e5a7a7",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.217707099975087,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7906122999847867,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.689822799991816,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.9663956000003964,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.393200199992862,
+     "detail": null,
+     "failures": [],
+     "startup": 3.636133099964354,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "c0269c8238",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_test": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.061884699971415,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.8874004000099376,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 8.71674579998944,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.108727600018028,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.595712500042282,
+     "detail": null,
+     "failures": [],
+     "startup": 4.153810300049372,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "f2e3cbed48",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.647299200005364,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.092655799991917,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.941797800012864,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.750269100011792,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.80312540003797,
+     "detail": null,
+     "failures": [],
+     "startup": 4.080960799998138,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "aaa5f57325",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.63403690000996,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.007642599986866,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.76861019997159,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7716815000167117,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 8.61034119996475,
+     "detail": null,
+     "failures": [],
+     "startup": 4.03744490002282,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "dd540af5ac",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.42713140003616,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 4.144828399992548,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.454244800028391,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.500962799997069,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.704226300003938,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7210462000221014,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "958deb9264",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.089960600016639,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.885724699997809,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.435613699955866,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.533174299984239,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.449231099977624,
+     "detail": null,
+     "failures": [],
+     "startup": 3.52140500000678,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05e932ed93",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.356642800034024,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4637827000115067,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.376931999984663,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4897534999763593,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.399536999990232,
+     "detail": null,
+     "failures": [],
+     "startup": 3.47933209995972,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "50c83d573a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.436970500042662,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.5564167000120506,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.427610900020227,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4744647000334226,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.408985699992627,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4895247999811545,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9416489e1a",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "killed",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 6.429173500044271,
+     "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 430 == 429",
+     "failures": [
+      "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+     ],
+     "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+     "startup": 3.479510399978608,
+     "teardown_error": null,
+     "tests_run": 873,
+     "verdict": "killed (assertion)"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 6.881013099977281,
+     "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 430 == 429",
+     "failures": [
+      "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+     ],
+     "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+     "startup": 3.7399936000001617,
+     "teardown_error": null,
+     "tests_run": 873,
+     "verdict": "killed (assertion)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.487867499992717,
+     "detail": null,
+     "failures": [],
+     "startup": 3.48314989998471,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "dd095baea8",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.409152699983679,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.479937400028575,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.816447400022298,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7208025999716483,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.822935000003781,
+     "detail": null,
+     "failures": [],
+     "startup": 3.627385800005868,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "b3694e528c",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.872373300022446,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7525536999455653,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.293528100010008,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.441888300003484,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.795166000025347,
+     "detail": null,
+     "failures": [],
+     "startup": 3.771340500039514,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "48276aa63f",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 8.012225899961777,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.850832000025548,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.3374259999836795,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4372906999778934,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.626872099994216,
+     "detail": null,
+     "failures": [],
+     "startup": 3.7094093000050634,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "9ad6510f28",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.692128600028809,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.7885542000294663,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.366209500003606,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.460838300001342,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.350443099974655,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4699480999843217,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "934f8d04ec",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "cp": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.361324600002263,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4933863999904133,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.3492542000021785,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4760913000209257,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.359386100026313,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4491366000147536,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "05f59513d5",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "no coverage",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 1,
+     "cost": 7.378789599984884,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.469125500007067,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 1,
+     "cost": 7.4405274000018835,
+     "detail": "1664 tests passed, activations=1 [fresh]",
+     "failures": [],
+     "startup": 3.4673388000228442,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 7.3582684000139125,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4966760999523103,
+     "teardown_error": null,
+     "tests_run": 1664,
+     "verdict": "passed"
+    }
+   },
+   "id": "70df6e5cef",
+   "label_b": "naive: import-time mutant has no runtime coverage",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "import-time",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "1e48c64ddc",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "dbcfb43839",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": "survived",
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "0f240919b1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.692918400047347,
+     "detail": "collection error: tests/test_relations_hyperlink.py: ^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\venv-drf\\Lib\\site-packages\\django\\utils\\http.py:56: in urlencode\n    for key, value in query:\n ",
+     "startup": 3.5765662999474443,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.7099427999928594,
+     "detail": "collection error: tests/test_relations_hyperlink.py: ^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\venv-drf\\Lib\\site-packages\\django\\utils\\http.py:56: in urlencode\n    for key, value in query:\n ",
+     "startup": 3.584303599956911,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/authentication/test_authentication.py::SessionAuthTests::test_login_view_renders_on_get [warm] TypeError: 'NoneType' object is not iterable",
+     "killer": "tests/authentication/test_authentication.py::SessionAuthTests::test_login_view_renders_on_get",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.732678600004874,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4639142000232823,
+     "teardown_error": null,
+     "tests_run": 270,
+     "verdict": "passed"
+    }
+   },
+   "id": "e0119d9cf0",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "2e1787c256",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "c2aded0471",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "a9cd72b054",
+   "path_run": "warm->fresh",
+   "path_worker": "warm->fresh",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "5f16951fe2",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "2cecad0337",
+   "path_run": "warm->fresh",
+   "path_worker": "warm->fresh",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "c1c14f4ce6",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "a7a1163cc8",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "dcc6ec5998",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3ec207a72c",
+   "path_run": "warm->fresh",
+   "path_worker": "warm->fresh",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "cb523d240e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "de54ab73d6",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "ab0b481531",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "6ad8e91571",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "5ab013d0a4",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "a6c006aecc",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "031574e11f",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b03867342b",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "db5e4dae95",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "cee1a75519",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "fcf6495db5",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "bd6e12daf1",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "9839144dbb",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "0bb710a506",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "b90270cbb9",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "c5e530b833",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "518cbc2f36",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "644553f989",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "02c95dba16",
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "76a72d6a2e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "10efd6f85b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "fb1985b58f",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "6c542e1cff",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "d96df4d1ea",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "978e5f5f15",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "df92c48b28",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "831f16fbd7",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "7f8e63bf5b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3e0d020191",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "cp": "killed",
+   "id": "aa72d4983d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "8b455c520d",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "3cab96d23b",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "c95c6dd544",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "d8c244be68",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "cp": "survived",
+   "id": "cda52ad43e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "7b05352193",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "2331fc4b0a",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "a800f426d8",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "8754826996",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "a7ae4ed2aa",
+   "path_run": "warm",
+   "path_test": "fresh-routed",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": "killed",
+   "worker": "killed"
+  },
+  {
+   "b": "survived",
+   "c": "survived",
+   "id": "40946f751e",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "survived",
+   "explain": {
+    "c2": {
+     "activations": 178,
+     "cost": 4.3648601999739185,
+     "detail": "126 tests passed, activations=178 [fresh]",
+     "failures": [],
+     "startup": 3.4654843999887817,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "survived"
+    },
+    "d_run": {
+     "activations": 178,
+     "cost": 4.356072599999607,
+     "detail": "126 tests passed, activations=178 [fresh]",
+     "failures": [],
+     "startup": 3.4531185999512672,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "survived"
+    },
+    "e_run": {
+     "activations": 178,
+     "detail": "126 tests passed, activations=178 [warm]",
+     "naive": "survived",
+     "verdict": "survived"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 4.369413000007626,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4743234000052325,
+     "teardown_error": null,
+     "tests_run": 126,
+     "verdict": "passed"
+    }
+   },
+   "id": "f4d9dd38ea",
+   "label_b": "CROSS-MUTANT STATE LEAK (clean warm worker agrees with oracle)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "survived",
+   "test": null,
+   "worker": "survived"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.834320200025104,
+     "detail": "collection error: tests/test_middleware.py: rn hasattr(attr, 'mapping') and isinstance(attr.mapping, MethodMapper)\n                                                   ^^^^^^^^^^^^",
+     "startup": 3.7179538999916986,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.744601199985482,
+     "detail": "collection error: tests/test_middleware.py: rn hasattr(attr, 'mapping') and isinstance(attr.mapping, MethodMapper)\n                                                   ^^^^^^^^^^^^",
+     "startup": 3.6463159999693744,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 1,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] AttributeError: type object 'type' has no attribute 'mapping'",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 3.9834279000060633,
+     "detail": null,
+     "failures": [],
+     "startup": 3.4349884999683127,
+     "teardown_error": null,
+     "tests_run": 21,
+     "verdict": "passed"
+    }
+   },
+   "id": "d00f334e09",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "unviable",
+   "explain": {
+    "c2": {
+     "cost": 3.792296700004954,
+     "detail": "collection error: tests/test_middleware.py: wsets.py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: ListViewSet() received",
+     "startup": 3.6628320000017993,
+     "verdict": "unviable"
+    },
+    "d_run": {
+     "cost": 3.530548100010492,
+     "detail": "collection error: tests/test_middleware.py: wsets.py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: ListViewSet() received",
+     "startup": 3.4283388000330888,
+     "verdict": "unviable"
+    },
+    "e_run": {
+     "activations": 2,
+     "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset [warm] TypeError: ExampleViewSet() received both `name` and `suffix`, which are mutually exclusive arguments.",
+     "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_operation_id_viewset",
+     "naive": "killed",
+     "verdict": "killed (exception)"
+    },
+    "null": {
+     "activations": 0,
+     "cost": 3.824127400002908,
+     "detail": null,
+     "failures": [],
+     "startup": 3.35727219999535,
+     "teardown_error": null,
+     "tests_run": 17,
+     "verdict": "passed"
+    }
+   },
+   "id": "64832f4f43",
+   "label_b": "warm-path effect, single mutant (a clean warm worker reproduces it)",
+   "label_cp": null,
+   "label_run": null,
+   "label_test": null,
+   "label_worker": null,
+   "path_run": "fresh-routed",
+   "path_worker": "fresh-routed",
+   "region": "runtime",
+   "run": "unviable",
+   "test": null,
+   "worker": "unviable"
+  },
+  {
+   "b": "killed",
+   "c": "killed",
+   "id": "6c47094194",
+   "path_run": "warm",
+   "path_worker": "warm",
+   "region": "runtime",
+   "run": "killed",
+   "test": null,
+   "worker": "killed"
+  }
+ ]
+}

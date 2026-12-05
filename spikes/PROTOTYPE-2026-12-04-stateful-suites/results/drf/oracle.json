@@ -1,0 +1,3256 @@
+{
+ "elapsed": 673.1017111000256,
+ "results": {
+  "007e160417": {
+   "activations": 3,
+   "cost": 5.815649500000291,
+   "detail": "tests/test_fields.py::TestListFieldWithDjangoValidationErrors::test_invalid_inputs [fresh] AssertionError: input value: ['not-a-valid-uuid', 'd7364368-d1b3-4455-aaa3-56439b460ca2', 'some-other-invalid-uuid']",
+   "failures": [
+    "tests/test_fields.py::TestListFieldWithDjangoValidationErrors::test_invalid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestListFieldWithDjangoValidationErrors::test_invalid_inputs",
+   "startup": 5.004975699994247,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "00a0b2fce0": {
+   "activations": 3,
+   "cost": 6.781638699991163,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_boolean_default_field [fresh] KeyError: 'default'",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_boolean_default_field"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_boolean_default_field",
+   "startup": 5.875184100004844,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "026bc2ba86": {
+   "activations": 2,
+   "cost": 5.647830699977931,
+   "detail": "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation [fresh] assert not True",
+   "failures": [
+    "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation"
+   ],
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation",
+   "startup": 4.858037600002717,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "02c95dba16": {
+   "activations": 334,
+   "cost": 7.585495800012723,
+   "detail": "tests/test_negotiation.py::TestAcceptedMediaType::test_parsed_media_type_precedence [fresh] assert [{<rest_frame...2B11395E7B0>}] == [{<rest_frame...2B11395E7B0>}]",
+   "failures": [
+    "tests/test_negotiation.py::TestAcceptedMediaType::test_parsed_media_type_precedence"
+   ],
+   "killer": "tests/test_negotiation.py::TestAcceptedMediaType::test_parsed_media_type_precedence",
+   "startup": 5.758922100008931,
+   "teardown_error": null,
+   "tests_run": 160,
+   "verdict": "killed (assertion)"
+  },
+  "031574e11f": {
+   "activations": 183,
+   "cost": 6.9395668000215665,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs [fresh] AssertionError: \"Test[54 chars]=True, style={'base_template': 'textarea.html'[101 chars]l'})\" != \"Test[54 chars]=True)\\n    char_field = CharField(default='ex[1",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs",
+   "startup": 5.626588499988429,
+   "teardown_error": null,
+   "tests_run": 54,
+   "verdict": "killed (assertion)"
+  },
+  "0350f3f28b": {
+   "activations": 2,
+   "cost": 11.739107799949124,
+   "detail": "tests/test_fields.py::TestDateField::test_outputs [fresh] AttributeError: 'str' object has no attribute 'isoformat'. Did you mean: 'format'?",
+   "failures": [
+    "tests/test_fields.py::TestDateField::test_outputs"
+   ],
+   "killer": "tests/test_fields.py::TestDateField::test_outputs",
+   "startup": 10.80038319999585,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "047aa705b7": {
+   "activations": 13,
+   "cost": 13.513244700036012,
+   "detail": "11 tests passed, activations=13 [fresh]",
+   "failures": [],
+   "startup": 12.272274099988863,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "survived"
+  },
+  "047d662752": {
+   "activations": 1,
+   "cost": 17.12839610001538,
+   "detail": "tests/test_fields.py::TestFloatField::test_valid_inputs [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='String value too large.', code='max_string_length')]",
+   "failures": [
+    "tests/test_fields.py::TestFloatField::test_valid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestFloatField::test_valid_inputs",
+   "startup": 16.010819699964486,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "04eed708c0": {
+   "activations": 1,
+   "cost": 8.063232299988158,
+   "detail": "tests/test_pagination.py::TestPaginationIntegration::test_filtered_items_are_paginated [fresh] AssertionError: assert {'count': 50,..., 16, 18, 20]} == {'results': [..., 'count': 50}",
+   "failures": [
+    "tests/test_pagination.py::TestPaginationIntegration::test_filtered_items_are_paginated"
+   ],
+   "killer": "tests/test_pagination.py::TestPaginationIntegration::test_filtered_items_are_paginated",
+   "startup": 7.37537969998084,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "058ac927d0": {
+   "activations": 1,
+   "cost": 5.522056600020733,
+   "detail": "tests/test_serializer_lists.py::TestNestedListSerializerAllowEmpty::test_allow_empty_false[False] [fresh] AssertionError: assert not True",
+   "failures": [
+    "tests/test_serializer_lists.py::TestNestedListSerializerAllowEmpty::test_allow_empty_false[False]"
+   ],
+   "killer": "tests/test_serializer_lists.py::TestNestedListSerializerAllowEmpty::test_allow_empty_false[False]",
+   "startup": 5.181720099993981,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "05c8572b14": {
+   "activations": 1,
+   "cost": 11.552190000016708,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.323135299957357,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "05e932ed93": {
+   "activations": 1,
+   "cost": 10.016193900024518,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.732610000006389,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "05f59513d5": {
+   "activations": 1,
+   "cost": 12.344986699987203,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.2521940000006,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "0625300e6a": {
+   "activations": 23,
+   "cost": 8.644357200013474,
+   "detail": "21 tests passed, activations=23 [fresh]",
+   "failures": [],
+   "startup": 7.328138699987903,
+   "teardown_error": null,
+   "tests_run": 21,
+   "verdict": "survived"
+  },
+  "066e4ed745": {
+   "activations": 2,
+   "cost": 7.076895000005607,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping [fresh] AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "startup": 6.167825799959246,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion/subtest)"
+  },
+  "08e7fe0775": {
+   "activations": 1,
+   "cost": 10.952480199979618,
+   "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1002 == 1001",
+   "failures": [
+    "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+   ],
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "startup": 5.07553629996255,
+   "teardown_error": null,
+   "tests_run": 1467,
+   "verdict": "killed (assertion)"
+  },
+  "0934462421": {
+   "activations": 34,
+   "cost": 15.489733900001738,
+   "detail": "20 tests passed, activations=34 [fresh]",
+   "failures": [],
+   "startup": 13.83092289994238,
+   "teardown_error": null,
+   "tests_run": 20,
+   "verdict": "survived"
+  },
+  "0bb710a506": {
+   "activations": 1,
+   "cost": 5.968371200026013,
+   "detail": "tests/test_description.py::test_dedent_tabs [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_description.py::test_dedent_tabs"
+   ],
+   "killer": "tests/test_description.py::test_dedent_tabs",
+   "startup": 5.588360900001135,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "0cd821ffd4": {
+   "activations": 409,
+   "cost": 6.988836000033189,
+   "detail": "296 tests passed, activations=409 [fresh]",
+   "failures": [],
+   "startup": 5.014945800008718,
+   "teardown_error": null,
+   "tests_run": 296,
+   "verdict": "survived"
+  },
+  "0f240919b1": {
+   "activations": 1,
+   "cost": 6.908110700023826,
+   "detail": "tests/test_testing.py::TestAPIRequestFactory::test_invalid_format [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_testing.py::TestAPIRequestFactory::test_invalid_format"
+   ],
+   "killer": "tests/test_testing.py::TestAPIRequestFactory::test_invalid_format",
+   "startup": 5.984119099972304,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "105c356ef8": {
+   "activations": 68,
+   "cost": 6.710641799960285,
+   "detail": "11 tests passed, activations=68 [fresh]",
+   "failures": [],
+   "startup": 6.403656900045462,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "survived"
+  },
+  "10efd6f85b": {
+   "activations": 1,
+   "cost": 6.66158189997077,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs [fresh] TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs",
+   "startup": 5.6779460000107065,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "1286a9dd87": {
+   "activations": 11,
+   "cost": 7.5669905000249855,
+   "detail": "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number [fresh] assert not True",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number",
+   "startup": 6.910199099977035,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "killed (assertion)"
+  },
+  "14054479bb": {
+   "activations": 1,
+   "cost": 5.959059400018305,
+   "detail": "tests/test_parsers.py::TestFileUploadParser::test_parse [fresh] assert 15 == 14",
+   "failures": [
+    "tests/test_parsers.py::TestFileUploadParser::test_parse"
+   ],
+   "killer": "tests/test_parsers.py::TestFileUploadParser::test_parse",
+   "startup": 5.124562399985734,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "1671432481": {
+   "activations": 2,
+   "cost": 12.08315700001549,
+   "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_json_bad_creds [fresh] ValueError: dictionary update sequence element #0 has length 1; 2 is required",
+   "failures": [
+    "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_json_bad_creds"
+   ],
+   "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_json_bad_creds",
+   "startup": 10.462583400018048,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "16c38d4f32": {
+   "activations": 16,
+   "cost": 9.975677900016308,
+   "detail": "tests/test_pagination.py::test_get_displayed_page_numbers [fresh] assert [1, 2, 3, None, 5] == [1, 2, 3, 4, 5]",
+   "failures": [
+    "tests/test_pagination.py::test_get_displayed_page_numbers"
+   ],
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "startup": 9.032921499980148,
+   "teardown_error": null,
+   "tests_run": 12,
+   "verdict": "killed (assertion)"
+  },
+  "18c2eb6352": {
+   "activations": 538,
+   "cost": 6.645779600017704,
+   "detail": "254 tests passed, activations=538 [fresh]",
+   "failures": [],
+   "startup": 5.038724799989723,
+   "teardown_error": null,
+   "tests_run": 254,
+   "verdict": "survived"
+  },
+  "1cabee39fe": {
+   "activations": 194,
+   "cost": 6.228764900006354,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_field_options [fresh] assert None is not None",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_field_options"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_field_options",
+   "startup": 5.063159099954646,
+   "teardown_error": null,
+   "tests_run": 56,
+   "verdict": "killed (assertion)"
+  },
+  "1e48c64ddc": {
+   "activations": 20,
+   "cost": 6.5591826000018045,
+   "detail": "5 tests passed, activations=20 [fresh]",
+   "failures": [],
+   "startup": 5.807395900017582,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "1ef90cad4e": {
+   "activations": 28,
+   "cost": 9.414287500025239,
+   "detail": "10 tests passed, activations=28 [fresh]",
+   "failures": [],
+   "startup": 8.343685299973004,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "survived"
+  },
+  "1f4bca5e74": {
+   "activations": 7,
+   "cost": 8.923635600018315,
+   "detail": "5 tests passed, activations=7 [fresh]",
+   "failures": [],
+   "startup": 7.928169000020716,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "201a16eac0": {
+   "activations": 1,
+   "cost": 5.600980999995954,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.0346263000392355,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "2314570c17": {
+   "activations": 1,
+   "cost": 5.777815699984785,
+   "detail": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk [fresh] KeyError: 'tagged_item'",
+   "failures": [
+    "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk"
+   ],
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk",
+   "startup": 4.986100300040562,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "2331fc4b0a": {
+   "activations": 124,
+   "cost": 6.868263800046407,
+   "detail": "63 tests passed, activations=124 [fresh]",
+   "failures": [],
+   "startup": 5.588682300003711,
+   "teardown_error": null,
+   "tests_run": 63,
+   "verdict": "survived"
+  },
+  "2416364383": {
+   "activations": 4,
+   "cost": 7.436571299971547,
+   "detail": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/] [fresh] AssertionError: assert {'previous_ur...break=False)]} == {'previous_ur...break=False)]}",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]",
+   "startup": 6.8004232999519445,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "250c21c395": {
+   "activations": 869,
+   "cost": 11.893437499995343,
+   "detail": "tests/test_testing.py::TestAPITestClient::test_force_authenticate_with_token [fresh] KeyError: 'token'",
+   "failures": [
+    "tests/test_testing.py::TestAPITestClient::test_force_authenticate_with_token"
+   ],
+   "killer": "tests/test_testing.py::TestAPITestClient::test_force_authenticate_with_token",
+   "startup": 7.792514199973084,
+   "teardown_error": null,
+   "tests_run": 376,
+   "verdict": "killed (exception)"
+  },
+  "2571401a68": {
+   "activations": 1,
+   "cost": 8.47911200003,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [2, 3, 4, 4, 4] == [1, 2, 3, 4, 4]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 7.54215390002355,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "2585deecdd": {
+   "activations": 1,
+   "cost": 9.036470599996392,
+   "detail": "tests/test_model_serializer.py::TestIntegration::test_pk_create [fresh] AssertionError: assert False",
+   "failures": [
+    "tests/test_model_serializer.py::TestIntegration::test_pk_create"
+   ],
+   "killer": "tests/test_model_serializer.py::TestIntegration::test_pk_create",
+   "startup": 7.696506499953102,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "25afb13be1": {
+   "activations": 3,
+   "cost": 5.557565199967939,
+   "detail": "3 tests passed, activations=3 [fresh]",
+   "failures": [],
+   "startup": 4.919872899947222,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "26aa0f8d40": {
+   "activations": 1,
+   "cost": 7.75858620001236,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_get_paginated_response_schema [fresh] AssertionError: assert {'type': 'obj...integer'}}}}}} == {'type': 'obj...integer'}}}}}}",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_get_paginated_response_schema"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_get_paginated_response_schema",
+   "startup": 7.1495642000227235,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "2803024a37": {
+   "activations": 1,
+   "cost": 8.713020299968775,
+   "detail": "tests/test_renderers.py::TestDateTimeFieldHTMLFormRender::test_datetime_field_rendering_milliseconds [fresh] ValueError: time data '2024-12-24T00:55:30.345678-06:00' does not match format 'iso-8601'",
+   "failures": [
+    "tests/test_renderers.py::TestDateTimeFieldHTMLFormRender::test_datetime_field_rendering_milliseconds"
+   ],
+   "killer": "tests/test_renderers.py::TestDateTimeFieldHTMLFormRender::test_datetime_field_rendering_milliseconds",
+   "startup": 7.399646000005305,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "28844e52b2": {
+   "activations": 677,
+   "cost": 18.398965599946678,
+   "detail": "340 tests passed, activations=677 [fresh]",
+   "failures": [],
+   "startup": 14.751494399970397,
+   "teardown_error": null,
+   "tests_run": 340,
+   "verdict": "survived"
+  },
+  "28b17fcfed": {
+   "activations": 32,
+   "cost": 8.644029100018088,
+   "detail": "23 tests passed, activations=32 [fresh]",
+   "failures": [],
+   "startup": 7.614576999971177,
+   "teardown_error": null,
+   "tests_run": 23,
+   "verdict": "survived"
+  },
+  "2a51a73c04": {
+   "activations": 1,
+   "cost": 8.73974539997289,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags [fresh] Exception: \"ExampleSerializer\" is an invalid class name for schema generation. Serializer's class name should be unique and explicit. e.g. \"ItemSerializer\"",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags",
+   "startup": 7.328711899986956,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "2aefbc649d": {
+   "activations": 12,
+   "cost": 9.836694900004659,
+   "detail": "11 tests passed, activations=12 [fresh]",
+   "failures": [],
+   "startup": 8.852322500024457,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "survived"
+  },
+  "2b42f2ffa5": {
+   "activations": 11,
+   "cost": 7.909257000021171,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_ending_offset [fresh] AssertionError: assert {'count': 100... 98, 99, 100]} == {'results': [... 'count': 100}",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_ending_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_ending_offset",
+   "startup": 7.32888250000542,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "2b5b847d3d": {
+   "activations": 1,
+   "cost": 22.514295700006187,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 12.19289879995631,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "2cecad0337": {
+   "activations": 6,
+   "cost": 6.209306899982039,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_multiple_throttles [fresh] AssertionError: assert 61 == 59",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_request_throttling_multiple_throttles"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_multiple_throttles",
+   "startup": 5.3653085000114515,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "2d8f1b12d2": {
+   "activations": 67,
+   "cost": 12.55128070001956,
+   "detail": "57 tests passed, activations=67 [fresh]",
+   "failures": [],
+   "startup": 10.44168869999703,
+   "teardown_error": null,
+   "tests_run": 57,
+   "verdict": "survived"
+  },
+  "2e1787c256": {
+   "activations": 6,
+   "cost": 6.6407336999545805,
+   "detail": "5 tests passed, activations=6 [fresh]",
+   "failures": [],
+   "startup": 5.943865399982315,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "2f90437c95": {
+   "activations": 160,
+   "cost": 8.657357800053433,
+   "detail": "14 tests passed, activations=160 [fresh]",
+   "failures": [],
+   "startup": 7.44363550003618,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "survived"
+  },
+  "2fc15aabae": {
+   "activations": 6,
+   "cost": 6.441712700005155,
+   "detail": "3 tests passed, activations=6 [fresh]",
+   "failures": [],
+   "startup": 5.676545800000895,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "3266bfbb2a": {
+   "activations": 7,
+   "cost": 5.950983299990185,
+   "detail": "tests/test_permissions.py::ModelPermissionsIntegrationTests::test_get_queryset_has_create_permissions [fresh] AssertionError: Cannot apply DjangoModelPermissions on a view that does not set `.queryset` or have a `.get_queryset()` method.",
+   "failures": [
+    "tests/test_permissions.py::ModelPermissionsIntegrationTests::test_get_queryset_has_create_permissions"
+   ],
+   "killer": "tests/test_permissions.py::ModelPermissionsIntegrationTests::test_get_queryset_has_create_permissions",
+   "startup": 5.045164400013164,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (assertion)"
+  },
+  "33bda677e6": {
+   "activations": 1,
+   "cost": 9.848031800007448,
+   "detail": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user [fresh] AttributeError: 'NoneType' object has no attribute 'get_results'",
+   "failures": [
+    "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user"
+   ],
+   "killer": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user",
+   "startup": 8.44074410002213,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "346fa68b35": {
+   "activations": 32,
+   "cost": 9.313715700001922,
+   "detail": "23 tests passed, activations=32 [fresh]",
+   "failures": [],
+   "startup": 8.274887400039006,
+   "teardown_error": null,
+   "tests_run": 23,
+   "verdict": "survived"
+  },
+  "371cbbfb54": {
+   "activations": 1,
+   "cost": 7.900147999986075,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_no_offset [fresh] AssertionError",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_no_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "startup": 7.237733099958859,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "38e92fe546": {
+   "activations": 19,
+   "cost": 17.76897130004363,
+   "detail": "tests/test_fields.py::TestBooleanHTMLInput::test_empty_html_checkbox_allow_null_with_default [fresh] AssertionError: assert {'archived': True} == {'archived': None}",
+   "failures": [
+    "tests/test_fields.py::TestBooleanHTMLInput::test_empty_html_checkbox_allow_null_with_default"
+   ],
+   "killer": "tests/test_fields.py::TestBooleanHTMLInput::test_empty_html_checkbox_allow_null_with_default",
+   "startup": 15.293835200020112,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (assertion)"
+  },
+  "39668b1efe": {
+   "activations": 1,
+   "cost": 11.932057099998929,
+   "detail": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_raises_typeerror_when_anonymous_user_in_queryset_filter [fresh] AssertionError: 'BasicModelWithUsersViewSet' should either include a `queryset` attribute, or override the `get_queryset()` method.",
+   "failures": [
+    "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_raises_typeerror_when_anonymous_user_in_queryset_filter"
+   ],
+   "killer": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_raises_typeerror_when_anonymous_user_in_queryset_filter",
+   "startup": 10.299566500005312,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "3998160ac1": {
+   "activations": 12,
+   "cost": 8.935843600018416,
+   "detail": "6 tests passed, activations=12 [fresh]",
+   "failures": [],
+   "startup": 7.887540400028229,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "3a2a36e49b": {
+   "activations": 1,
+   "cost": 12.768241700017825,
+   "detail": "tests/test_fields.py::TestNaiveDateTimeField::test_outputs [fresh] AssertionError: output value: datetime.datetime(2001, 1, 1, 13, 0)",
+   "failures": [
+    "tests/test_fields.py::TestNaiveDateTimeField::test_outputs"
+   ],
+   "killer": "tests/test_fields.py::TestNaiveDateTimeField::test_outputs",
+   "startup": 10.823641500028316,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "3ae263c384": {
+   "activations": 963,
+   "cost": 12.201963600004092,
+   "detail": "331 tests passed, activations=963 [fresh]",
+   "failures": [],
+   "startup": 8.325174099998549,
+   "teardown_error": null,
+   "tests_run": 331,
+   "verdict": "survived"
+  },
+  "3b4e54a7dd": {
+   "activations": 139,
+   "cost": 10.257591300003696,
+   "detail": "63 tests passed, activations=139 [fresh]",
+   "failures": [],
+   "startup": 8.306859800009988,
+   "teardown_error": null,
+   "tests_run": 63,
+   "verdict": "survived"
+  },
+  "3c366cdb20": {
+   "activations": 17,
+   "cost": 8.244050800043624,
+   "detail": "tests/test_pagination.py::test_get_displayed_page_numbers [fresh] assert [1, None, 2, 3, 4, 5, ...] == [1, 2, 3, 4, 5, 6]",
+   "failures": [
+    "tests/test_pagination.py::test_get_displayed_page_numbers"
+   ],
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "startup": 7.616423900006339,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "killed (assertion)"
+  },
+  "3cab96d23b": {
+   "activations": 3799,
+   "cost": 7.387162200000603,
+   "detail": "tests/test_fields.py::TestCharField::test_surrogate_characters [fresh] Failed: DID NOT RAISE ValidationError",
+   "failures": [
+    "tests/test_fields.py::TestCharField::test_surrogate_characters"
+   ],
+   "killer": "tests/test_fields.py::TestCharField::test_surrogate_characters",
+   "startup": 5.519510999962222,
+   "teardown_error": null,
+   "tests_run": 156,
+   "verdict": "killed (exception)"
+  },
+  "3cf1bf1914": {
+   "activations": 6,
+   "cost": 6.715311700012535,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping [fresh] AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "startup": 5.795702899980824,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion/subtest)"
+  },
+  "3e0d020191": {
+   "activations": 27,
+   "cost": 6.918814799981192,
+   "detail": "tests/test_validators.py::TestUniquenessTogetherValidation::test_validation_for_missing_blank_fields [fresh] AssertionError: assert not True",
+   "failures": [
+    "tests/test_validators.py::TestUniquenessTogetherValidation::test_validation_for_missing_blank_fields"
+   ],
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_validation_for_missing_blank_fields",
+   "startup": 5.983200600021519,
+   "teardown_error": null,
+   "tests_run": 17,
+   "verdict": "killed (assertion)"
+  },
+  "3ea1622a71": {
+   "activations": 1,
+   "cost": 9.487919500039425,
+   "detail": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user"
+   ],
+   "killer": "tests/browsable_api/test_browsable_api.py::AnonymousUserTests::test_get_returns_http_forbidden_when_anonymous_user",
+   "startup": 8.098049000022002,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3ec207a72c": {
+   "activations": 1,
+   "cost": 6.530706899997313,
+   "detail": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path [fresh] django.urls.exceptions.Resolver404: {'tried': [[<URLPattern 'test'>], [<URLPattern 'test<drf_format_suffix_good_ugly:format>'>]], 'path': 'test.ugly'}",
+   "failures": [
+    "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path"
+   ],
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path",
+   "startup": 5.64675359998364,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3f58327db5": {
+   "activations": 1,
+   "cost": 5.969410599966068,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.33767820004141,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "3f7951e869": {
+   "activations": 68,
+   "cost": 7.218347800022457,
+   "detail": "42 tests passed, activations=68 [fresh]",
+   "failures": [],
+   "startup": 6.0963178999954835,
+   "teardown_error": null,
+   "tests_run": 42,
+   "verdict": "survived"
+  },
+  "40225f49ea": {
+   "activations": 1,
+   "cost": 7.874023099953774,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_no_offset [fresh] assert [] == [1, 2, 3, 4, 5]",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_no_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "startup": 7.2693711000029,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "40946f751e": {
+   "activations": 2,
+   "cost": 6.734751900017727,
+   "detail": "2 tests passed, activations=2 [fresh]",
+   "failures": [],
+   "startup": 6.01942379999673,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "42b8b736e1": {
+   "cost": 12.291186399990693,
+   "detail": "collection error: tests/test_htmlrenderer.py: n _check_decorator_order\n    if hasattr(func, 'cls') and issubclass(func.cls, APIView):\n                                           ^",
+   "startup": 12.016400799970143,
+   "verdict": "unviable"
+  },
+  "43019b177c": {
+   "activations": 107,
+   "cost": 8.79359860002296,
+   "detail": "34 tests passed, activations=107 [fresh]",
+   "failures": [],
+   "startup": 7.533370500023011,
+   "teardown_error": null,
+   "tests_run": 34,
+   "verdict": "survived"
+  },
+  "4330b94f4b": {
+   "activations": 42,
+   "cost": 8.915995899995323,
+   "detail": "26 tests passed, activations=42 [fresh]",
+   "failures": [],
+   "startup": 7.909026900015306,
+   "teardown_error": null,
+   "tests_run": 26,
+   "verdict": "survived"
+  },
+  "45d380761f": {
+   "activations": 1,
+   "cost": 5.847639899991918,
+   "detail": "tests/test_permissions.py::PermissionsCompositionTests::test_object_and_laziness [fresh] assert True is False",
+   "failures": [
+    "tests/test_permissions.py::PermissionsCompositionTests::test_object_and_laziness"
+   ],
+   "killer": "tests/test_permissions.py::PermissionsCompositionTests::test_object_and_laziness",
+   "startup": 5.06103839998832,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "47709eb5cd": {
+   "activations": 1,
+   "cost": 18.708414900000207,
+   "detail": "tests/test_fields.py::TestFloatFieldOverFlowError::test_overflow_error_float_field [fresh] TypeError: object of type 'int' has no len()",
+   "failures": [
+    "tests/test_fields.py::TestFloatFieldOverFlowError::test_overflow_error_float_field"
+   ],
+   "killer": "tests/test_fields.py::TestFloatFieldOverFlowError::test_overflow_error_float_field",
+   "startup": 16.491663999971934,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "48276aa63f": {
+   "activations": 1,
+   "cost": 11.406177999975625,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.022869599983096,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "497da518d5": {
+   "activations": 25,
+   "cost": 8.529921800014563,
+   "detail": "24 tests passed, activations=25 [fresh]",
+   "failures": [],
+   "startup": 7.418653599976096,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "4b5ce276e7": {
+   "activations": 1,
+   "cost": 11.524115699983668,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.25691579998238,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "4c919d01e9": {
+   "activations": 1,
+   "cost": 15.591289300005883,
+   "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token [fresh] assert 401 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token"
+   ],
+   "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token",
+   "startup": 13.49329030001536,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "4ecb57eebe": {
+   "activations": 7,
+   "cost": 6.060251499991864,
+   "detail": "tests/test_generics.py::TestRootView::test_post_cannot_set_id [fresh] KeyError: 0",
+   "failures": [
+    "tests/test_generics.py::TestRootView::test_post_cannot_set_id"
+   ],
+   "killer": "tests/test_generics.py::TestRootView::test_post_cannot_set_id",
+   "startup": 5.038470899977256,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (exception)"
+  },
+  "4ed1bcbcbb": {
+   "activations": 1,
+   "cost": 14.931555800023489,
+   "detail": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='Upewnij si\u0119, \u017ce liczba ma nie wi\u0119cej ni\u017c 1 cyfr ca\u0142kowitych.', code='max_whole_digits')]",
+   "failures": [
+    "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value"
+   ],
+   "killer": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value",
+   "startup": 12.230444499989972,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "50c83d573a": {
+   "activations": 1,
+   "cost": 10.400317699997686,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.8168653000029735,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "5119069346": {
+   "activations": 1,
+   "cost": 6.044342300039716,
+   "detail": "tests/browsable_api/test_browsable_nested_api.py::DropdownWithAuthTests::test_login [fresh] AssertionError: You must call `.is_valid()` before accessing `.validated_data`.",
+   "failures": [
+    "tests/browsable_api/test_browsable_nested_api.py::DropdownWithAuthTests::test_login"
+   ],
+   "killer": "tests/browsable_api/test_browsable_nested_api.py::DropdownWithAuthTests::test_login",
+   "startup": 5.133304600021802,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "513f9aea01": {
+   "activations": 4,
+   "cost": 8.763753000006545,
+   "detail": "4 tests passed, activations=4 [fresh]",
+   "failures": [],
+   "startup": 7.935346100013703,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "survived"
+  },
+  "518cbc2f36": {
+   "activations": 4,
+   "cost": 6.624665800016373,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials [fresh] assert 406 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials",
+   "startup": 5.792623699991964,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "51914914da": {
+   "activations": 15,
+   "cost": 15.915506799996365,
+   "detail": "tests/test_exceptions.py::ErrorDetailTests::test_ne [fresh] AssertionError: assert ErrorDetail(string='msg1', code=None) != ErrorDetail(string='msg2', code=None)",
+   "failures": [
+    "tests/test_exceptions.py::ErrorDetailTests::test_ne"
+   ],
+   "killer": "tests/test_exceptions.py::ErrorDetailTests::test_ne",
+   "startup": 13.784730700019281,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (assertion)"
+  },
+  "5228f7fc28": {
+   "activations": 62,
+   "cost": 17.06554280000273,
+   "detail": "20 tests passed, activations=62 [fresh]",
+   "failures": [],
+   "startup": 15.832718799996655,
+   "teardown_error": null,
+   "tests_run": 20,
+   "verdict": "survived"
+  },
+  "52338e0e71": {
+   "cost": 8.171882499998901,
+   "detail": "during import/collection: exit code 0",
+   "verdict": "crashed"
+  },
+  "526f6079e5": {
+   "activations": 1,
+   "cost": 9.260219099989627,
+   "detail": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/] [fresh] AssertionError: assert {'previous_ur...k=True), ...]} == {'previous_ur...break=False)]}",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]",
+   "startup": 8.814991699997336,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "54a6568b3d": {
+   "activations": 41,
+   "cost": 11.85653850005474,
+   "detail": "16 tests passed, activations=41 [fresh]",
+   "failures": [],
+   "startup": 10.914531000016723,
+   "teardown_error": null,
+   "tests_run": 16,
+   "verdict": "survived"
+  },
+  "54b7232ef7": {
+   "activations": 11,
+   "cost": 5.810177800012752,
+   "detail": "7 tests passed, activations=11 [fresh]",
+   "failures": [],
+   "startup": 5.069922499998938,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "survived"
+  },
+  "57c2bbcc8c": {
+   "activations": 1,
+   "cost": 25.759380500006955,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 13.286315700039268,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "588612a20b": {
+   "activations": 13,
+   "cost": 13.299036699987482,
+   "detail": "7 tests passed, activations=13 [fresh]",
+   "failures": [],
+   "startup": 12.466637300036382,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "survived"
+  },
+  "58d7e5a7a7": {
+   "activations": 1,
+   "cost": 10.987429199973121,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.197582699998748,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "5a0979014f": {
+   "activations": 1,
+   "cost": 13.223243699991144,
+   "detail": "tests/test_filters.py::SearchFilterTests::test_search_field_with_escapes [fresh] assert [] == [{'id': 12, '... 'The \"text'}]",
+   "failures": [
+    "tests/test_filters.py::SearchFilterTests::test_search_field_with_escapes"
+   ],
+   "killer": "tests/test_filters.py::SearchFilterTests::test_search_field_with_escapes",
+   "startup": 11.57601939997403,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "5a27104402": {
+   "activations": 2307,
+   "cost": 21.795619699987583,
+   "detail": "549 tests passed, activations=2307 [fresh]",
+   "failures": [],
+   "startup": 15.704279500001576,
+   "teardown_error": null,
+   "tests_run": 549,
+   "verdict": "survived"
+  },
+  "5a7c2a453a": {
+   "activations": 171,
+   "cost": 14.182398400036618,
+   "detail": "tests/test_negotiation.py::TestAcceptedMediaType::test_accept_header_length_limit [fresh] AssertionError: assert ['text/plain'] == ['text/plain'...ication/json']",
+   "failures": [
+    "tests/test_negotiation.py::TestAcceptedMediaType::test_accept_header_length_limit"
+   ],
+   "killer": "tests/test_negotiation.py::TestAcceptedMediaType::test_accept_header_length_limit",
+   "startup": 11.385847300000023,
+   "teardown_error": null,
+   "tests_run": 153,
+   "verdict": "killed (assertion)"
+  },
+  "5ab013d0a4": {
+   "activations": 50,
+   "cost": 6.611637399997562,
+   "detail": "32 tests passed, activations=50 [fresh]",
+   "failures": [],
+   "startup": 5.780203900008928,
+   "teardown_error": null,
+   "tests_run": 32,
+   "verdict": "survived"
+  },
+  "5c567298a6": {
+   "activations": 19,
+   "cost": 7.242470199998934,
+   "detail": "19 tests passed, activations=19 [fresh]",
+   "failures": [],
+   "startup": 6.191400700015947,
+   "teardown_error": null,
+   "tests_run": 19,
+   "verdict": "survived"
+  },
+  "5c7fbb6e4a": {
+   "activations": 8,
+   "cost": 9.373676399991382,
+   "detail": "8 tests passed, activations=8 [fresh]",
+   "failures": [],
+   "startup": 8.079877000011038,
+   "teardown_error": null,
+   "tests_run": 8,
+   "verdict": "survived"
+  },
+  "5e42adc332": {
+   "activations": 3,
+   "cost": 8.066177300002892,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_no_offset [fresh] AssertionError: assert {'previous_ur...break=False)]} == {'previous_ur...break=False)]}",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_no_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "startup": 7.4372489000088535,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "5f16951fe2": {
+   "activations": 1,
+   "cost": 6.19382929999847,
+   "detail": "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes"
+   ],
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes",
+   "startup": 5.355012900021393,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "5ff9eca2f7": {
+   "activations": 13,
+   "cost": 9.51251470000716,
+   "detail": "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf [fresh] assert 415 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf"
+   ],
+   "killer": "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf",
+   "startup": 8.009004799998365,
+   "teardown_error": null,
+   "tests_run": 13,
+   "verdict": "killed (assertion)"
+  },
+  "601ffac5f9": {
+   "activations": 1,
+   "cost": 7.110037100035697,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [1, 1, 1, 2, 3] == [1, 1, 1, 1, 1]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 6.144503800023813,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "61bd05162f": {
+   "activations": 972,
+   "cost": 17.9727366999723,
+   "detail": "407 tests passed, activations=972 [fresh]",
+   "failures": [],
+   "startup": 13.54747170000337,
+   "teardown_error": null,
+   "tests_run": 407,
+   "verdict": "survived"
+  },
+  "63cfefda7b": {
+   "activations": 1,
+   "cost": 5.672085199970752,
+   "detail": "tests/test_serializer_lists.py::TestMaxMinLengthListSerializer::test_min_max_length_two_items [fresh] AssertionError: assert not True",
+   "failures": [
+    "tests/test_serializer_lists.py::TestMaxMinLengthListSerializer::test_min_max_length_two_items"
+   ],
+   "killer": "tests/test_serializer_lists.py::TestMaxMinLengthListSerializer::test_min_max_length_two_items",
+   "startup": 5.310662299976684,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "644553f989": {
+   "activations": 4,
+   "cost": 6.631967599969357,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials [fresh] assert 406 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials",
+   "startup": 5.761893999995664,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "64832f4f43": {
+   "cost": 5.979723100026604,
+   "detail": "collection error: tests/test_middleware.py: wsets.py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: ListViewSet() received",
+   "startup": 5.840254500042647,
+   "verdict": "unviable"
+  },
+  "66865158c4": {
+   "activations": 1,
+   "cost": 10.765224799979478,
+   "detail": "tests/test_fields.py::TestFileField::test_valid_inputs [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure this filename has at most 10 characters (it has 7).', code='max_length')]",
+   "failures": [
+    "tests/test_fields.py::TestFileField::test_valid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestFileField::test_valid_inputs",
+   "startup": 9.746945999970194,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "67689d67b5": {
+   "activations": 199,
+   "cost": 6.396217899979092,
+   "detail": "40 tests passed, activations=199 [fresh]",
+   "failures": [],
+   "startup": 5.213378999964334,
+   "teardown_error": null,
+   "tests_run": 40,
+   "verdict": "survived"
+  },
+  "6ad8e91571": {
+   "activations": 178,
+   "cost": 7.462057100026868,
+   "detail": "tests/test_metadata.py::TestModelSerializerMetadata::test_read_only_primary_key_related_field [fresh] AssertionError: assert {'name': 'Exa...m-data'], ...} == {'name': 'Exa...m-data'], ...}",
+   "failures": [
+    "tests/test_metadata.py::TestModelSerializerMetadata::test_read_only_primary_key_related_field"
+   ],
+   "killer": "tests/test_metadata.py::TestModelSerializerMetadata::test_read_only_primary_key_related_field",
+   "startup": 6.103298000001814,
+   "teardown_error": null,
+   "tests_run": 51,
+   "verdict": "killed (assertion)"
+  },
+  "6ae706eed9": {
+   "activations": 1,
+   "cost": 26.871729200007394,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 14.056206199980807,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "6c4706528c": {
+   "activations": 1,
+   "cost": 8.185065200028475,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_no_offset [fresh] assert False",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_no_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "startup": 7.576826199947391,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "6c47094194": {
+   "activations": 5,
+   "cost": 6.65243359998567,
+   "detail": "tests/test_routers.py::TestSimpleRouter::test_multiple_action_handlers [fresh] KeyError: 'get'",
+   "failures": [
+    "tests/test_routers.py::TestSimpleRouter::test_multiple_action_handlers"
+   ],
+   "killer": "tests/test_routers.py::TestSimpleRouter::test_multiple_action_handlers",
+   "startup": 5.667413000017405,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (exception)"
+  },
+  "6c542e1cff": {
+   "activations": 1,
+   "cost": 6.975376899994444,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs [fresh] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs",
+   "startup": 5.921008499979507,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "6cc799f77d": {
+   "activations": 1,
+   "cost": 5.8376830000197515,
+   "detail": "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api [fresh] django.core.exceptions.ImproperlyConfigured: Field name `_` is not valid for model `BasicModel` in `tests.browsable_api.test_form_rendering.BasicSerializer`.",
+   "failures": [
+    "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api"
+   ],
+   "killer": "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api",
+   "startup": 5.0552950000273995,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "6da2610042": {
+   "activations": 1,
+   "cost": 10.537024900026154,
+   "detail": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/] [fresh] AssertionError",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]",
+   "startup": 9.713550899992697,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "701505e082": {
+   "activations": 2,
+   "cost": 6.8158532999805175,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping [fresh] AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "startup": 5.86719079996692,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion/subtest)"
+  },
+  "70df6e5cef": {
+   "activations": 1,
+   "cost": 12.748747000005096,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.749309599981643,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "712a316862": {
+   "activations": 1,
+   "cost": 11.415089999965858,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.281766700034495,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "727d000e6d": {
+   "activations": 32,
+   "cost": 10.657875599979889,
+   "detail": "17 tests passed, activations=32 [fresh]",
+   "failures": [],
+   "startup": 9.582949100004043,
+   "teardown_error": null,
+   "tests_run": 17,
+   "verdict": "survived"
+  },
+  "72b8539d7d": {
+   "activations": 237,
+   "cost": 9.693264300003648,
+   "detail": "52 tests passed, activations=237 [fresh]",
+   "failures": [],
+   "startup": 8.295257099962328,
+   "teardown_error": null,
+   "tests_run": 52,
+   "verdict": "survived"
+  },
+  "730ddab18c": {
+   "activations": 10,
+   "cost": 7.974962199979927,
+   "detail": "10 tests passed, activations=10 [fresh]",
+   "failures": [],
+   "startup": 7.6882587999571115,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "survived"
+  },
+  "7377e70dcd": {
+   "cost": 5.618894600018393,
+   "detail": "collection error: tests/test_fields.py: \\db\\backends\\base\\base.py:296: in _cursor\n    self.ensure_connection()\nE   RuntimeError: Database access not allowed, use the \"django_db\" ",
+   "startup": 5.4783257999806665,
+   "verdict": "unviable"
+  },
+  "73b6a4b6f1": {
+   "activations": 1,
+   "cost": 9.705430899979547,
+   "detail": "tests/test_renderers.py::AdminRendererTests::test_invalid_post_request_missing_get_permissions [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/test_renderers.py::AdminRendererTests::test_invalid_post_request_missing_get_permissions"
+   ],
+   "killer": "tests/test_renderers.py::AdminRendererTests::test_invalid_post_request_missing_get_permissions",
+   "startup": 8.337684699974488,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "75c1cb5b5f": {
+   "activations": 268,
+   "cost": 10.244366500002798,
+   "detail": "173 tests passed, activations=268 [fresh]",
+   "failures": [],
+   "startup": 7.734971199999563,
+   "teardown_error": null,
+   "tests_run": 173,
+   "verdict": "survived"
+  },
+  "7675d42d88": {
+   "activations": 3,
+   "cost": 7.964756600034889,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping [fresh] AssertionError: assert {'type': 'int...: -2147483649} == {'type': 'int...mat': 'int64'}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "startup": 6.951910600007977,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion/subtest)"
+  },
+  "7695e01b50": {
+   "activations": 1,
+   "cost": 15.03237899998203,
+   "detail": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='Upewnij si\u0119, \u017ce liczba ma nie wi\u0119cej ni\u017c 1 cyfr dziesi\u0119tnych.', code='max_decimal_places')]",
+   "failures": [
+    "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value"
+   ],
+   "killer": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value",
+   "startup": 12.804924500000197,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "76a72d6a2e": {
+   "activations": 39,
+   "cost": 6.466966399981175,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs [fresh] AssertionError: \"Test[59 chars])\\n    char_field = CharField(default=extra', max_length=100)\" != \"Test[59 chars])\\n    char_field = CharField(default='extra', m",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs",
+   "startup": 5.621290099981707,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "7705cdd0e0": {
+   "activations": 40,
+   "cost": 10.892694499983918,
+   "detail": "35 tests passed, activations=40 [fresh]",
+   "failures": [],
+   "startup": 9.574294199992437,
+   "teardown_error": null,
+   "tests_run": 35,
+   "verdict": "survived"
+  },
+  "7807cbe425": {
+   "activations": 2,
+   "cost": 5.946099900000263,
+   "detail": "tests/test_serializer_bulk_update.py::BulkCreateSerializerTests::test_bulk_create_errors [fresh] rest_framework.exceptions.ValidationError: {2: {'id': [ErrorDetail(string='A valid integer is required.', code='invalid')]}}",
+   "failures": [
+    "tests/test_serializer_bulk_update.py::BulkCreateSerializerTests::test_bulk_create_errors"
+   ],
+   "killer": "tests/test_serializer_bulk_update.py::BulkCreateSerializerTests::test_bulk_create_errors",
+   "startup": 5.226750900037587,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception)"
+  },
+  "7a960f0e0d": {
+   "activations": 1,
+   "cost": 9.374147100024857,
+   "detail": "tests/test_renderers.py::JSONRendererTests::test_with_content_type_args [fresh] AssertionError: '{\"foo\":[\"bar\",\"baz\"]}' != '{\\n  \"foo\": [\\n    \"bar\",\\n    \"baz\"\\n  ]\\n}'",
+   "failures": [
+    "tests/test_renderers.py::JSONRendererTests::test_with_content_type_args"
+   ],
+   "killer": "tests/test_renderers.py::JSONRendererTests::test_with_content_type_args",
+   "startup": 8.110416000010446,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "7add4ae72e": {
+   "activations": 1,
+   "cost": 6.017836000013631,
+   "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form"
+   ],
+   "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+   "startup": 5.135595700005069,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "7b05352193": {
+   "activations": 1,
+   "cost": 6.521072399977129,
+   "detail": "tests/test_versioning.py::TestURLReversing::test_reverse_url_path_versioning [fresh] TypeError: 'NoneType' object is not a mapping",
+   "failures": [
+    "tests/test_versioning.py::TestURLReversing::test_reverse_url_path_versioning"
+   ],
+   "killer": "tests/test_versioning.py::TestURLReversing::test_reverse_url_path_versioning",
+   "startup": 5.607039799971972,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "7bb87fef23": {
+   "activations": 6,
+   "cost": 8.799142299976666,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags [fresh] KeyError: '/any-dash_underscore/'",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_auto_generated_apiview_tags",
+   "startup": 7.481272000004537,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (exception)"
+  },
+  "7cc9d77a06": {
+   "activations": 342,
+   "cost": 6.399065300007351,
+   "detail": "174 tests passed, activations=342 [fresh]",
+   "failures": [],
+   "startup": 5.049149900034536,
+   "teardown_error": null,
+   "tests_run": 174,
+   "verdict": "survived"
+  },
+  "7cdb167a70": {
+   "activations": 1,
+   "cost": 10.96368899999652,
+   "detail": "tests/test_fields.py::TestIsSimpleCallable::test_method [fresh] AssertionError: assert not True",
+   "failures": [
+    "tests/test_fields.py::TestIsSimpleCallable::test_method"
+   ],
+   "killer": "tests/test_fields.py::TestIsSimpleCallable::test_method",
+   "startup": 10.11247439996805,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "7f25cb1475": {
+   "activations": 5,
+   "cost": 7.881648699985817,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [7, 7, 7, 7, 8] == [7, 7, 7, 8, 9]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 6.895633400010411,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "7f8e63bf5b": {
+   "activations": 2,
+   "cost": 7.146814699983224,
+   "detail": "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation [fresh] AttributeError: 'NoneType' object has no attribute 'format'",
+   "failures": [
+    "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation"
+   ],
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_condition_field_change_triggers_revalidation",
+   "startup": 6.115797399950679,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception)"
+  },
+  "80c06a525a": {
+   "activations": 66,
+   "cost": 11.837062000005972,
+   "detail": "30 tests passed, activations=66 [fresh]",
+   "failures": [],
+   "startup": 10.655056599993259,
+   "teardown_error": null,
+   "tests_run": 30,
+   "verdict": "survived"
+  },
+  "831f16fbd7": {
+   "activations": 1,
+   "cost": 7.067931299970951,
+   "detail": "tests/test_model_serializer.py::TestIntegration::test_pk_create [fresh] RuntimeError: `UniqueValidator` cannot determine the current instance during a multiple update. Override `ListSerializer.run_child_validation()` to set `child.i",
+   "failures": [
+    "tests/test_model_serializer.py::TestIntegration::test_pk_create"
+   ],
+   "killer": "tests/test_model_serializer.py::TestIntegration::test_pk_create",
+   "startup": 6.149492900003679,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "84b0f7ccd5": {
+   "activations": 1,
+   "cost": 12.37722299998859,
+   "detail": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/] [fresh] AssertionError",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPagination::test_no_page_number[/]",
+   "startup": 11.584181000012904,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "859a65b05b": {
+   "activations": 1,
+   "cost": 15.24681550002424,
+   "detail": "tests/test_description.py::TestViewNamesAndDescriptions::test_markdown [fresh] assert '<h2 id=\"an-e...<p><br /></p>' == '<h2 id=\"an-e...<p><br /></p>'",
+   "failures": [
+    "tests/test_description.py::TestViewNamesAndDescriptions::test_markdown"
+   ],
+   "killer": "tests/test_description.py::TestViewNamesAndDescriptions::test_markdown",
+   "startup": 13.302431899996009,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "8754826996": {
+   "activations": 10,
+   "cost": 6.957286699966062,
+   "detail": "tests/authentication/test_authentication.py::NoAuthenticationClassesTests::test_permission_message_with_no_authentication_classes [fresh] AssertionError: assert {'detail': Er...thenticated')} == {'detail': 'D...sion message'}",
+   "failures": [
+    "tests/authentication/test_authentication.py::NoAuthenticationClassesTests::test_permission_message_with_no_authentication_classes"
+   ],
+   "killer": "tests/authentication/test_authentication.py::NoAuthenticationClassesTests::test_permission_message_with_no_authentication_classes",
+   "startup": 5.986482100037392,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "killed (assertion)"
+  },
+  "892ca380df": {
+   "activations": 63,
+   "cost": 6.7626247999724,
+   "detail": "62 tests passed, activations=63 [fresh]",
+   "failures": [],
+   "startup": 5.665944700012915,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "8b455c520d": {
+   "activations": 2,
+   "cost": 6.557832700025756,
+   "detail": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality [fresh] AssertionError: assert <UniqueTogetherValidator(queryset=<MagicMock id='2508951093664'>, fields=('a', 'b'), nulls_distinct=False)> != <UniqueTogetherValidator(q",
+   "failures": [
+    "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality"
+   ],
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality",
+   "startup": 5.643790399946738,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "8d1e37c94b": {
+   "activations": 1,
+   "cost": 8.826478999981191,
+   "detail": "tests/test_renderers.py::StaticHTMLRendererTests::test_static_renderer [fresh] AttributeError: 'NoneType' object has no attribute 'exception'",
+   "failures": [
+    "tests/test_renderers.py::StaticHTMLRendererTests::test_static_renderer"
+   ],
+   "killer": "tests/test_renderers.py::StaticHTMLRendererTests::test_static_renderer",
+   "startup": 7.397806900029536,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "8eeba12c55": {
+   "activations": 113,
+   "cost": 6.367160099965986,
+   "detail": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations [fresh] AssertionError: \"Test[100 chars]ey = NestedSerializer(read_only=True):\\n      [656 chars]100)\" != \"Test[100 chars]ey = HyperlinkedRelatedField(queryset=ForeignK",
+   "failures": [
+    "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations",
+   "startup": 5.14309869997669,
+   "teardown_error": null,
+   "tests_run": 71,
+   "verdict": "killed (assertion)"
+  },
+  "91213fbf8a": {
+   "activations": 216,
+   "cost": 8.42220680002356,
+   "detail": "14 tests passed, activations=216 [fresh]",
+   "failures": [],
+   "startup": 7.305610399984289,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "survived"
+  },
+  "934f8d04ec": {
+   "activations": 1,
+   "cost": 11.845111100003123,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.062112800020259,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "9416489e1a": {
+   "activations": 1,
+   "cost": 10.467853800044395,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.888398599985521,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "958deb9264": {
+   "activations": 1,
+   "cost": 9.995544100005645,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.659532800025772,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "95ef1d0b42": {
+   "activations": 3,
+   "cost": 6.966809200006537,
+   "detail": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping [fresh] AssertionError: assert {'type': 'int...mat': 'int64'} == {'type': 'int...: -2147483648}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestFieldMapping::test_integer_field_int64_boundary_mapping",
+   "startup": 6.037801099999342,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion/subtest)"
+  },
+  "978e5f5f15": {
+   "activations": 41,
+   "cost": 6.988822899991646,
+   "detail": "32 tests passed, activations=41 [fresh]",
+   "failures": [],
+   "startup": 6.009184400027152,
+   "teardown_error": null,
+   "tests_run": 32,
+   "verdict": "survived"
+  },
+  "97da9eb3d8": {
+   "activations": 1,
+   "cost": 10.098845800035633,
+   "detail": "tests/test_request.py::TestContentParsing::test_calling_data_fails_when_attribute_error_is_raised [fresh] IndexError: tuple index out of range",
+   "failures": [
+    "tests/test_request.py::TestContentParsing::test_calling_data_fails_when_attribute_error_is_raised"
+   ],
+   "killer": "tests/test_request.py::TestContentParsing::test_calling_data_fails_when_attribute_error_is_raised",
+   "startup": 8.77559159998782,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9839144dbb": {
+   "activations": 17,
+   "cost": 6.744293199968524,
+   "detail": "tests/test_description.py::TestViewNamesAndDescriptions::test_view_description_uses_docstring [fresh] assert 'an example d...ing\"\\n}]\\n```' == 'an example d...ing\"\\n}]\\n```'",
+   "failures": [
+    "tests/test_description.py::TestViewNamesAndDescriptions::test_view_description_uses_docstring"
+   ],
+   "killer": "tests/test_description.py::TestViewNamesAndDescriptions::test_view_description_uses_docstring",
+   "startup": 5.769417200004682,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "9a29ca16e7": {
+   "activations": 1,
+   "cost": 26.334262699994724,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 15.792768099985551,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "9ad6510f28": {
+   "activations": 1,
+   "cost": 11.839758699992672,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.163041400024667,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "9c22dc97af": {
+   "activations": 22,
+   "cost": 13.700921999989077,
+   "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form [fresh] ValueError: dictionary update sequence element #0 has length 1; 2 is required",
+   "failures": [
+    "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form"
+   ],
+   "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_token_login_form",
+   "startup": 11.552353999984916,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9c46759c16": {
+   "activations": 1,
+   "cost": 12.31248050002614,
+   "detail": "tests/test_fields.py::TestFileField::test_valid_inputs [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='Ensure this filename has at most 10 characters (it has 7).', code='max_length')]",
+   "failures": [
+    "tests/test_fields.py::TestFileField::test_valid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestFileField::test_valid_inputs",
+   "startup": 11.582535900000948,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9ca672045a": {
+   "activations": 13,
+   "cost": 12.414053399988916,
+   "detail": "tests/test_fields.py::TestDecimalField::test_outputs [fresh] AssertionError: output value: 0",
+   "failures": [
+    "tests/test_fields.py::TestDecimalField::test_outputs"
+   ],
+   "killer": "tests/test_fields.py::TestDecimalField::test_outputs",
+   "startup": 10.706478199979756,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (assertion)"
+  },
+  "9d50ae24c3": {
+   "activations": 1,
+   "cost": 11.642756599991117,
+   "detail": "tests/test_fields.py::TestEmptyMultipleChoiceField::test_invalid_inputs [fresh] Failed: DID NOT RAISE ValidationError",
+   "failures": [
+    "tests/test_fields.py::TestEmptyMultipleChoiceField::test_invalid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestEmptyMultipleChoiceField::test_invalid_inputs",
+   "startup": 10.757820300001185,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9d68593d34": {
+   "activations": 1,
+   "cost": 6.48729610000737,
+   "detail": "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf [fresh] KeyError: 'request'",
+   "failures": [
+    "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf"
+   ],
+   "killer": "tests/authentication/test_authentication.py::SessionAuthTests::test_post_form_session_auth_passing_csrf",
+   "startup": 5.565531500033103,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9e2434230d": {
+   "activations": 216,
+   "cost": 10.981727800040971,
+   "detail": "183 tests passed, activations=216 [fresh]",
+   "failures": [],
+   "startup": 8.495661300024949,
+   "teardown_error": null,
+   "tests_run": 183,
+   "verdict": "survived"
+  },
+  "a1bec01b11": {
+   "activations": 216,
+   "cost": 8.53144729998894,
+   "detail": "14 tests passed, activations=216 [fresh]",
+   "failures": [],
+   "startup": 7.529683900007512,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "survived"
+  },
+  "a2c620c373": {
+   "activations": 1,
+   "cost": 14.574898999999277,
+   "detail": "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token [fresh] assert 401 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token"
+   ],
+   "killer": "tests/authentication/test_authentication.py::TokenAuthTests::test_deleting_the_proxy_revokes_the_token",
+   "startup": 12.7895651999861,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "a6c006aecc": {
+   "activations": 3,
+   "cost": 6.541151700017508,
+   "detail": "tests/test_model_serializer.py::Issue3674Test::test_nonPK_foreignkey_model_serializer [fresh] AssertionError: 'Test[55 chars]th=64)\\n    parent = PrimaryKeyRelatedField(qu[33 chars]l())' != 'Test[55 chars]th=64, validators=[<UniqueValidator(queryset=T[10",
+   "failures": [
+    "tests/test_model_serializer.py::Issue3674Test::test_nonPK_foreignkey_model_serializer"
+   ],
+   "killer": "tests/test_model_serializer.py::Issue3674Test::test_nonPK_foreignkey_model_serializer",
+   "startup": 5.658148600021377,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "a7352b133a": {
+   "activations": 55,
+   "cost": 14.451644699962344,
+   "detail": "27 tests passed, activations=55 [fresh]",
+   "failures": [],
+   "startup": 13.264520199969411,
+   "teardown_error": null,
+   "tests_run": 27,
+   "verdict": "survived"
+  },
+  "a793be37ff": {
+   "activations": 3,
+   "cost": 5.896230999962427,
+   "detail": "tests/test_generics.py::TestRootView::test_post_cannot_set_id [fresh] KeyError: None",
+   "failures": [
+    "tests/test_generics.py::TestRootView::test_post_cannot_set_id"
+   ],
+   "killer": "tests/test_generics.py::TestRootView::test_post_cannot_set_id",
+   "startup": 5.100797299994156,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a7a1163cc8": {
+   "activations": 3,
+   "cost": 6.406889100035187,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields [fresh] KeyError: 'retry-after'",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_minutes_fields"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields",
+   "startup": 5.460320400015917,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (exception)"
+  },
+  "a7ae4ed2aa": {
+   "activations": 1,
+   "cost": 7.078573000035249,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing",
+   "startup": 6.093059999984689,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a800f426d8": {
+   "activations": 1,
+   "cost": 6.5281166000058874,
+   "detail": "tests/test_description.py::TestViewNamesAndDescriptions::test_view_name_uses_suffix_attribute [fresh] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "failures": [
+    "tests/test_description.py::TestViewNamesAndDescriptions::test_view_name_uses_suffix_attribute"
+   ],
+   "killer": "tests/test_description.py::TestViewNamesAndDescriptions::test_view_name_uses_suffix_attribute",
+   "startup": 5.537148199975491,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a90ab58205": {
+   "activations": 28,
+   "cost": 6.133391999988817,
+   "detail": "28 tests passed, activations=28 [fresh]",
+   "failures": [],
+   "startup": 5.2849890000070445,
+   "teardown_error": null,
+   "tests_run": 28,
+   "verdict": "survived"
+  },
+  "a9cd72b054": {
+   "activations": 1,
+   "cost": 6.4975271000294015,
+   "detail": "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes [fresh] assert 200 == 429",
+   "failures": [
+    "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes"
+   ],
+   "killer": "tests/test_decorators.py::DecoratorTestCase::test_throttle_classes",
+   "startup": 5.610997799958568,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "a9e0590daf": {
+   "activations": 1,
+   "cost": 5.33366969996132,
+   "detail": "tests/test_serializer.py::TestSerializer::test_validate_none_data [fresh] ValueError: dictionary update sequence element #0 has length 27; 2 is required",
+   "failures": [
+    "tests/test_serializer.py::TestSerializer::test_validate_none_data"
+   ],
+   "killer": "tests/test_serializer.py::TestSerializer::test_validate_none_data",
+   "startup": 5.036546100047417,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "aa72d4983d": {
+   "activations": 1,
+   "cost": 6.9277111000264995,
+   "detail": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality [fresh] AssertionError: assert <UniqueTogetherValidator(queryset=<MagicMock id='2822513263008'>, fields=('a', 'b'), nulls_distinct=False)> == <UniqueTogetherValidator(q",
+   "failures": [
+    "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality"
+   ],
+   "killer": "tests/test_validators.py::TestUniqueConstraintNullsDistinct::test_unique_together_validator_nulls_distinct_equality",
+   "startup": 6.07000780000817,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "aaa5f57325": {
+   "activations": 1,
+   "cost": 10.07502819999354,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.583272299962118,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "ab0b481531": {
+   "activations": 61,
+   "cost": 7.239962599996943,
+   "detail": "29 tests passed, activations=61 [fresh]",
+   "failures": [],
+   "startup": 6.239654700038955,
+   "teardown_error": null,
+   "tests_run": 29,
+   "verdict": "survived"
+  },
+  "ab56fc7281": {
+   "activations": 39,
+   "cost": 17.212170300015714,
+   "detail": "tests/test_decorators.py::ActionDecoratorTestCase::test_method_mapping_http_methods [fresh] AssertionError: Method 'get' has already been mapped to '.test_action'.",
+   "failures": [
+    "tests/test_decorators.py::ActionDecoratorTestCase::test_method_mapping_http_methods"
+   ],
+   "killer": "tests/test_decorators.py::ActionDecoratorTestCase::test_method_mapping_http_methods",
+   "startup": 15.325975100044161,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (assertion)"
+  },
+  "ab66c3bfd8": {
+   "activations": 1,
+   "cost": 5.607743900036439,
+   "detail": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk [fresh] TypeError: argument of type 'NoneType' is not iterable",
+   "failures": [
+    "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk"
+   ],
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_fk",
+   "startup": 4.759449500008486,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "ab6a1483ae": {
+   "activations": 4,
+   "cost": 9.00820909999311,
+   "detail": "tests/test_pagination.py::test_get_displayed_page_numbers [fresh] assert [1, 2, 3, 4, 6] == [1, 2, 3, 4, 5, 6]",
+   "failures": [
+    "tests/test_pagination.py::test_get_displayed_page_numbers"
+   ],
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "startup": 8.584034400002565,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (assertion)"
+  },
+  "adfdd035e0": {
+   "activations": 14,
+   "cost": 9.937963599979412,
+   "detail": "tests/test_pagination.py::test_get_displayed_page_numbers [fresh] assert [1, 3, 4, 5, 6] == [1, 2, 3, 4, 5, 6]",
+   "failures": [
+    "tests/test_pagination.py::test_get_displayed_page_numbers"
+   ],
+   "killer": "tests/test_pagination.py::test_get_displayed_page_numbers",
+   "startup": 9.302681200031657,
+   "teardown_error": null,
+   "tests_run": 8,
+   "verdict": "killed (assertion)"
+  },
+  "ae470d32a6": {
+   "cost": 15.756449200038332,
+   "detail": "collection error: tests/authentication/test_authentication.py: nit__\n    assert not (read_only and self.__class__ == Field), USE_READONLYFIELD\n           ^^^^^^^^^^^^^^^^^^^^^^^^",
+   "startup": 15.500720799958799,
+   "verdict": "unviable"
+  },
+  "ae582a8558": {
+   "activations": 1,
+   "cost": 8.632416999957059,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 7.787925600016024,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "b03867342b": {
+   "activations": 1,
+   "cost": 6.500298800005112,
+   "detail": "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api [fresh] TypeError: Field.__init__() got an unexpected keyword argument 'allow_empty'",
+   "failures": [
+    "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api"
+   ],
+   "killer": "tests/browsable_api/test_form_rendering.py::TestPostingListData::test_browsable_api",
+   "startup": 5.528298199991696,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "b12965f024": {
+   "activations": 24,
+   "cost": 15.311754999973346,
+   "detail": "12 tests passed, activations=24 [fresh]",
+   "failures": [],
+   "startup": 14.058729599986691,
+   "teardown_error": null,
+   "tests_run": 12,
+   "verdict": "survived"
+  },
+  "b17d31f978": {
+   "activations": 1,
+   "cost": 5.545857099990826,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.973009200009983,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "b182bc1697": {
+   "activations": 880,
+   "cost": 7.254480300005525,
+   "detail": "tests/test_validators.py::TestUniquenessTogetherValidation::test_blank_fields_are_not_required [fresh] AssertionError: assert <class 'rest_framework.fields.empty'> == ''",
+   "failures": [
+    "tests/test_validators.py::TestUniquenessTogetherValidation::test_blank_fields_are_not_required"
+   ],
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_blank_fields_are_not_required",
+   "startup": 5.187469500000589,
+   "teardown_error": null,
+   "tests_run": 227,
+   "verdict": "killed (assertion)"
+  },
+  "b1c6ba5183": {
+   "activations": 1,
+   "cost": 8.290030999982264,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 7.4333831000258215,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "b352906548": {
+   "activations": 1,
+   "cost": 10.10747160000028,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials [fresh] assert 401 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials",
+   "startup": 8.79697170003783,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "b3694e528c": {
+   "activations": 1,
+   "cost": 10.57084440003382,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.8447818999993615,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "b36d649875": {
+   "activations": 2,
+   "cost": 8.846901800017804,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_duplicate_operation_id [fresh] assert 2 == 1",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_duplicate_operation_id"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_duplicate_operation_id",
+   "startup": 7.616151300026104,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "b3a6e50233": {
+   "activations": 6,
+   "cost": 11.843472300039139,
+   "detail": "6 tests passed, activations=6 [fresh]",
+   "failures": [],
+   "startup": 11.581637600029353,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "b3e01a41c3": {
+   "activations": 4,
+   "cost": 9.584222999983467,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert None == [1, 1, 1, 1, 1]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 8.302024899981916,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "b3e0feed63": {
+   "activations": 7,
+   "cost": 6.342321800009813,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_different_request_response_objects [fresh] AssertionError: assert {'operationId...est'}}}}, ...} == {'operationId...est'}}}}, ...}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_different_request_response_objects"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_different_request_response_objects",
+   "startup": 5.519890499999747,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "b59f18b6f9": {
+   "activations": 198,
+   "cost": 6.517509000026621,
+   "detail": "tests/test_relations.py::TestHyperlinkedIdentityField::test_representation_with_format [fresh] AssertionError: assert 'http://examp...rg/example/1/' == 'http://examp...xample/1.xml/'",
+   "failures": [
+    "tests/test_relations.py::TestHyperlinkedIdentityField::test_representation_with_format"
+   ],
+   "killer": "tests/test_relations.py::TestHyperlinkedIdentityField::test_representation_with_format",
+   "startup": 5.243006600008812,
+   "teardown_error": null,
+   "tests_run": 39,
+   "verdict": "killed (assertion)"
+  },
+  "b6a2010e8e": {
+   "activations": 1,
+   "cost": 5.399922699958552,
+   "detail": "tests/test_serializer.py::TestSerializer::test_validate_none_data [fresh] ValueError: dictionary update sequence element #0 has length 27; 2 is required",
+   "failures": [
+    "tests/test_serializer.py::TestSerializer::test_validate_none_data"
+   ],
+   "killer": "tests/test_serializer.py::TestSerializer::test_validate_none_data",
+   "startup": 5.019504699972458,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "b90270cbb9": {
+   "activations": 109,
+   "cost": 7.338694300036877,
+   "detail": "tests/test_filters.py::OrderingFilterTests::test_get_template_context [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/test_filters.py::OrderingFilterTests::test_get_template_context"
+   ],
+   "killer": "tests/test_filters.py::OrderingFilterTests::test_get_template_context",
+   "startup": 5.755393999977969,
+   "teardown_error": null,
+   "tests_run": 99,
+   "verdict": "killed (exception)"
+  },
+  "b9ed8cfd08": {
+   "activations": 334,
+   "cost": 6.4289864000165835,
+   "detail": "150 tests passed, activations=334 [fresh]",
+   "failures": [],
+   "startup": 5.05608069995651,
+   "teardown_error": null,
+   "tests_run": 150,
+   "verdict": "survived"
+  },
+  "bc1db17969": {
+   "activations": 677,
+   "cost": 18.68523629999254,
+   "detail": "340 tests passed, activations=677 [fresh]",
+   "failures": [],
+   "startup": 14.391008599952329,
+   "teardown_error": null,
+   "tests_run": 340,
+   "verdict": "survived"
+  },
+  "bccaa3e522": {
+   "activations": 972,
+   "cost": 16.316132199950516,
+   "detail": "407 tests passed, activations=972 [fresh]",
+   "failures": [],
+   "startup": 11.025630299991462,
+   "teardown_error": null,
+   "tests_run": 407,
+   "verdict": "survived"
+  },
+  "bd2bbcb4d5": {
+   "activations": 1,
+   "cost": 6.525082799955271,
+   "detail": "tests/test_parsers.py::TestFormParser::test_parse [fresh] AttributeError: 'NoneType' object has no attribute 'get'",
+   "failures": [
+    "tests/test_parsers.py::TestFormParser::test_parse"
+   ],
+   "killer": "tests/test_parsers.py::TestFormParser::test_parse",
+   "startup": 5.750416400027461,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "bd6e12daf1": {
+   "activations": 4,
+   "cost": 6.661852599994745,
+   "detail": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations [fresh] AssertionError: \"Test[124 chars]ield(allow_empty=False, queryset=ForeignKeyTar[545 chars]il')\" != \"Test[124 chars]ield(queryset=ForeignKeyTargetModel.objects.al",
+   "failures": [
+    "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations",
+   "startup": 5.729271200019866,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "c0269c8238": {
+   "activations": 1,
+   "cost": 10.696599999966566,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.281743600033224,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "c032fa73c0": {
+   "activations": 80,
+   "cost": 6.047108500031754,
+   "detail": "49 tests passed, activations=80 [fresh]",
+   "failures": [],
+   "startup": 5.29988730000332,
+   "teardown_error": null,
+   "tests_run": 49,
+   "verdict": "survived"
+  },
+  "c1c14f4ce6": {
+   "activations": 3,
+   "cost": 6.311172500019893,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields [fresh] AssertionError: assert '30' == '60'",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_minutes_fields"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields",
+   "startup": 5.402434500050731,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "c2aded0471": {
+   "activations": 18,
+   "cost": 6.542680900020059,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 429 == 200",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+   "startup": 5.739718000055291,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "c427e77c8b": {
+   "cost": 8.314422000024933,
+   "detail": "collection error: tests/test_renderers.py: .py:99: in as_view\n    raise TypeError(\"%s() received both `name` and `suffix`, which are \"\nE   TypeError: Issue6855ViewSet() received ",
+   "startup": 8.11805569997523,
+   "verdict": "unviable"
+  },
+  "c5e530b833": {
+   "activations": 4,
+   "cost": 6.663102300022729,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials [fresh] assert 406 == 200",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials",
+   "startup": 5.79333429998951,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "c915000b6f": {
+   "activations": 1,
+   "cost": 9.089423800003715,
+   "detail": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created [fresh] AssertionError: assert '\\n\\n\\n\\n<!DO...  \\n</html>\\n' == ''",
+   "failures": [
+    "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created"
+   ],
+   "killer": "tests/test_renderers.py::AdminRendererTests::test_render_when_resource_created",
+   "startup": 5.107125100039411,
+   "teardown_error": null,
+   "tests_run": 683,
+   "verdict": "killed (assertion)"
+  },
+  "c95c6dd544": {
+   "activations": 2,
+   "cost": 6.390653699985705,
+   "detail": "tests/test_validators.py::ValidatorsTests::test_equality_operator [fresh] AssertionError: assert <BaseUniqueForValidator(queryset=<MagicMock id='2977907179936'>, field='foo', date_field='bar')> != <BaseUniqueForValidator(queryset=<Mag",
+   "failures": [
+    "tests/test_validators.py::ValidatorsTests::test_equality_operator"
+   ],
+   "killer": "tests/test_validators.py::ValidatorsTests::test_equality_operator",
+   "startup": 5.484193200012669,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "cb523d240e": {
+   "activations": 1,
+   "cost": 7.153152799990494,
+   "detail": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path [fresh] AssertionError: Failed to apply `format_suffix_patterns` on  the supplied urlpatterns",
+   "failures": [
+    "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path"
+   ],
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path",
+   "startup": 6.040699300006963,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "cbda3cd09d": {
+   "activations": 1,
+   "cost": 13.229675400012638,
+   "detail": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value [fresh] rest_framework.exceptions.ValidationError: [ErrorDetail(string='Upewnij si\u0119, \u017ce liczba ma nie wi\u0119cej ni\u017c 1 cyfr ca\u0142kowitych.', code='max_whole_digits')]",
+   "failures": [
+    "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value"
+   ],
+   "killer": "tests/test_fields.py::TestLocalizedDecimalField::test_to_internal_value",
+   "startup": 11.233761299983598,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "cc042b66d9": {
+   "activations": 1,
+   "cost": 9.173236000002362,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 7.821688600000925,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "cd28b86e0b": {
+   "activations": 34,
+   "cost": 16.369773100013845,
+   "detail": "tests/schemas/test_openapi.py::TestGenerator::test_duplicate_component_name [fresh] assert 11 == 1",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestGenerator::test_duplicate_component_name"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestGenerator::test_duplicate_component_name",
+   "startup": 14.070302599982824,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "cda52ad43e": {
+   "activations": 5,
+   "cost": 6.073677000007592,
+   "detail": "3 tests passed, activations=5 [fresh]",
+   "failures": [],
+   "startup": 5.458744500007015,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "cdfd66e741": {
+   "activations": 13,
+   "cost": 14.7338295999798,
+   "detail": "12 tests passed, activations=13 [fresh]",
+   "failures": [],
+   "startup": 13.318246399983764,
+   "teardown_error": null,
+   "tests_run": 12,
+   "verdict": "survived"
+  },
+  "ce5c6410d8": {
+   "activations": 1,
+   "cost": 8.210681600030512,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_no_offset [fresh] assert [] == [1, 2, 3, 4, 5]",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_no_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_no_offset",
+   "startup": 7.71264159999555,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "cee1a75519": {
+   "activations": 1,
+   "cost": 6.541781399981119,
+   "detail": "tests/test_filters.py::SearchFilterM2MTests::test_m2m_search [fresh] TypeError: django.db.models.query_utils.Q() argument after ** must be a mapping, not ManyToManyField",
+   "failures": [
+    "tests/test_filters.py::SearchFilterM2MTests::test_m2m_search"
+   ],
+   "killer": "tests/test_filters.py::SearchFilterM2MTests::test_m2m_search",
+   "startup": 5.559300200024154,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "cf1440c71b": {
+   "activations": 2,
+   "cost": 9.39639500004705,
+   "detail": "2 tests passed, activations=2 [fresh]",
+   "failures": [],
+   "startup": 8.552060599962715,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "cfddb3ae5a": {
+   "activations": 5,
+   "cost": 7.539289500040468,
+   "detail": "2 tests passed, activations=5 [fresh]",
+   "failures": [],
+   "startup": 6.819032300030813,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "d00f334e09": {
+   "cost": 6.448765899986029,
+   "detail": "collection error: tests/test_middleware.py: rn hasattr(attr, 'mapping') and isinstance(attr.mapping, MethodMapper)\n                                                   ^^^^^^^^^^^^",
+   "startup": 6.299703099997714,
+   "verdict": "unviable"
+  },
+  "d1229ad445": {
+   "activations": 16,
+   "cost": 10.012098899984267,
+   "detail": "5 tests passed, activations=16 [fresh]",
+   "failures": [],
+   "startup": 9.615954200038686,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "d1bccf7be9": {
+   "activations": 6,
+   "cost": 8.49264559999574,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators [fresh] KeyError: 'format'",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "startup": 7.375448299979325,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "d236fb3c12": {
+   "activations": 1,
+   "cost": 6.965426600014325,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] IndexError: tuple index out of range",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 6.077101899951231,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "d2b15c80f0": {
+   "activations": 1,
+   "cost": 13.165214399981778,
+   "detail": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit [fresh] ValueError: not enough values to unpack (expected 2, got 0)",
+   "failures": [
+    "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit"
+   ],
+   "killer": "tests/test_request.py::TestContentParsing::test_form_content_type_length_limit",
+   "startup": 8.08212639996782,
+   "teardown_error": null,
+   "tests_run": 687,
+   "verdict": "killed (exception)"
+  },
+  "d3d1177241": {
+   "activations": 40,
+   "cost": 11.110718699987046,
+   "detail": "tests/test_request.py::TestContentParsing::test_standard_behaviour_determines_no_content_GET [fresh] rest_framework.exceptions.UnsupportedMediaType: Unsupported media type \"application/octet-stream\" in request.",
+   "failures": [
+    "tests/test_request.py::TestContentParsing::test_standard_behaviour_determines_no_content_GET"
+   ],
+   "killer": "tests/test_request.py::TestContentParsing::test_standard_behaviour_determines_no_content_GET",
+   "startup": 9.236175400030334,
+   "teardown_error": null,
+   "tests_run": 38,
+   "verdict": "killed (exception)"
+  },
+  "d3f5efb452": {
+   "activations": 4075,
+   "cost": 20.597353699966334,
+   "detail": "703 tests passed, activations=4075 [fresh]",
+   "failures": [],
+   "startup": 14.589196699962486,
+   "teardown_error": null,
+   "tests_run": 703,
+   "verdict": "survived"
+  },
+  "d46ab95ccb": {
+   "activations": 102,
+   "cost": 6.850590599991847,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators [fresh] AssertionError: assert {'type': 'str...00000000, ...} == {'type': 'str...-1000000, ...}",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "startup": 5.858391099958681,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "killed (assertion)"
+  },
+  "d592ac3255": {
+   "activations": 60,
+   "cost": 10.72081959998468,
+   "detail": "50 tests passed, activations=60 [fresh]",
+   "failures": [],
+   "startup": 9.224766100000124,
+   "teardown_error": null,
+   "tests_run": 50,
+   "verdict": "survived"
+  },
+  "d69815cf8b": {
+   "activations": 1,
+   "cost": 5.730218300013803,
+   "detail": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names [fresh] django.core.exceptions.ImproperlyConfigured: Field name `url` is not valid for model `Example` in `tests.test_lazy_hyperlinks.ExampleSerializer`.",
+   "failures": [
+    "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names"
+   ],
+   "killer": "tests/test_lazy_hyperlinks.py::TestLazyHyperlinkNames::test_lazy_hyperlink_names",
+   "startup": 4.981573400029447,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "d8028a01f4": {
+   "activations": 100,
+   "cost": 8.989085399953183,
+   "detail": "14 tests passed, activations=100 [fresh]",
+   "failures": [],
+   "startup": 7.943769800011069,
+   "teardown_error": null,
+   "tests_run": 14,
+   "verdict": "survived"
+  },
+  "d8c244be68": {
+   "activations": 10,
+   "cost": 5.67218039999716,
+   "detail": "10 tests passed, activations=10 [fresh]",
+   "failures": [],
+   "startup": 5.489026199968066,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "survived"
+  },
+  "d93b32d928": {
+   "activations": 4,
+   "cost": 5.406889999983832,
+   "detail": "1 tests passed, activations=4 [fresh]",
+   "failures": [],
+   "startup": 4.82147350005107,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "d96df4d1ea": {
+   "activations": 1,
+   "cost": 7.044749399996363,
+   "detail": "tests/test_validators.py::TestUniquenessTogetherValidation::test_default_validator_with_fields_with_source [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_validators.py::TestUniquenessTogetherValidation::test_default_validator_with_fields_with_source"
+   ],
+   "killer": "tests/test_validators.py::TestUniquenessTogetherValidation::test_default_validator_with_fields_with_source",
+   "startup": 5.910547699953895,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "da950a5f25": {
+   "activations": 1,
+   "cost": 9.149852600006852,
+   "detail": "tests/test_renderers.py::AdminRendererTests::test_get_context_result_urls [fresh] AttributeError: 'NoneType' object has no attribute 'get_results'",
+   "failures": [
+    "tests/test_renderers.py::AdminRendererTests::test_get_context_result_urls"
+   ],
+   "killer": "tests/test_renderers.py::AdminRendererTests::test_get_context_result_urls",
+   "startup": 7.9531087999930605,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "db5e4dae95": {
+   "activations": 115,
+   "cost": 7.0217536999844015,
+   "detail": "tests/test_model_serializer.py::TestDurationFieldMapping::test_duration_field [fresh] AssertionError: \"Test[54 chars]only=True)\\n    duration_field = DurationField(max_value=None)\" != \"Test[54 chars]only=True)\\n    duration_field = DurationField(",
+   "failures": [
+    "tests/test_model_serializer.py::TestDurationFieldMapping::test_duration_field"
+   ],
+   "killer": "tests/test_model_serializer.py::TestDurationFieldMapping::test_duration_field",
+   "startup": 5.55916259996593,
+   "teardown_error": null,
+   "tests_run": 54,
+   "verdict": "killed (assertion)"
+  },
+  "dbcfb43839": {
+   "activations": 15,
+   "cost": 6.604462199960835,
+   "detail": "10 tests passed, activations=15 [fresh]",
+   "failures": [],
+   "startup": 5.772693199978676,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "survived"
+  },
+  "dcc6ec5998": {
+   "activations": 3,
+   "cost": 6.637054299993906,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields [fresh] KeyError: 'retry-after'",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_minutes_fields"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_minutes_fields",
+   "startup": 5.675324800016824,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (exception)"
+  },
+  "dd095baea8": {
+   "activations": 1,
+   "cost": 8.911563500005286,
+   "detail": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires [fresh] assert 430 == 429",
+   "failures": [
+    "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires"
+   ],
+   "killer": "tests/test_throttling.py::ThrottlingTests::test_request_throttling_expires",
+   "startup": 4.724379299965221,
+   "teardown_error": null,
+   "tests_run": 873,
+   "verdict": "killed (assertion)"
+  },
+  "dd540af5ac": {
+   "activations": 1,
+   "cost": 10.0699389000074,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 4.739960799983237,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "dd966e95bf": {
+   "activations": 34,
+   "cost": 5.625463099975605,
+   "detail": "tests/test_validators.py::TestUniqueConstraintValidation::test_repr [fresh] assert None is not None",
+   "failures": [
+    "tests/test_validators.py::TestUniqueConstraintValidation::test_repr"
+   ],
+   "killer": "tests/test_validators.py::TestUniqueConstraintValidation::test_repr",
+   "startup": 4.815665600006469,
+   "teardown_error": null,
+   "tests_run": 10,
+   "verdict": "killed (assertion)"
+  },
+  "de54ab73d6": {
+   "activations": 1,
+   "cost": 7.031626100011636,
+   "detail": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path [fresh] AssertionError: Failed to apply `format_suffix_patterns` on  the supplied urlpatterns",
+   "failures": [
+    "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path"
+   ],
+   "killer": "tests/test_urlpatterns.py::FormatSuffixTests::test_allowed_formats_path",
+   "startup": 5.966516899992712,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "df92c48b28": {
+   "activations": 1,
+   "cost": 6.689343400008511,
+   "detail": "tests/test_bound_fields.py::TestNestedBoundField::test_rendering_nested_fields_with_none_value [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_bound_fields.py::TestNestedBoundField::test_rendering_nested_fields_with_none_value"
+   ],
+   "killer": "tests/test_bound_fields.py::TestNestedBoundField::test_rendering_nested_fields_with_none_value",
+   "startup": 6.122211999958381,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "e0077f4cd4": {
+   "activations": 31,
+   "cost": 11.445472499995958,
+   "detail": "tests/test_request.py::TestContentParsing::test_content_type_length_limit [fresh] AssertionError: assert None is <rest_framework.parsers.JSONParser object at 0x0000019EEDDA0280>",
+   "failures": [
+    "tests/test_request.py::TestContentParsing::test_content_type_length_limit"
+   ],
+   "killer": "tests/test_request.py::TestContentParsing::test_content_type_length_limit",
+   "startup": 9.471671899955254,
+   "teardown_error": null,
+   "tests_run": 30,
+   "verdict": "killed (assertion)"
+  },
+  "e0119d9cf0": {
+   "cost": 6.360265500028618,
+   "detail": "collection error: tests/test_relations_hyperlink.py: ^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\venv-drf\\Lib\\site-packages\\django\\utils\\http.py:56: in urlencode\n    for key, value in query:\n ",
+   "startup": 6.215900999959558,
+   "verdict": "unviable"
+  },
+  "e02d05d5cf": {
+   "activations": 744,
+   "cost": 8.262137899990194,
+   "detail": "48 tests passed, activations=744 [fresh]",
+   "failures": [],
+   "startup": 7.123334800009616,
+   "teardown_error": null,
+   "tests_run": 48,
+   "verdict": "survived"
+  },
+  "e1912d67bb": {
+   "activations": 1,
+   "cost": 17.977712800027803,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 8.92473039997276,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "e1f270ece4": {
+   "activations": 1,
+   "cost": 10.980093499994837,
+   "detail": "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number [fresh] AssertionError: assert {'previous_ur...ge_links': []} == {'previous_ur...break=False)]}",
+   "failures": [
+    "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number"
+   ],
+   "killer": "tests/test_pagination.py::TestPageNumberPaginationOverride::test_no_page_number",
+   "startup": 10.051992999971844,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "e428b7b7c0": {
+   "activations": 1,
+   "cost": 12.898631199961528,
+   "detail": "tests/test_fields.py::TestHTMLInput::test_querydict_list_input [fresh] AssertionError: assert False",
+   "failures": [
+    "tests/test_fields.py::TestHTMLInput::test_querydict_list_input"
+   ],
+   "killer": "tests/test_fields.py::TestHTMLInput::test_querydict_list_input",
+   "startup": 12.049573500000406,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "e55ed2b1d8": {
+   "cost": 8.595901400025468,
+   "detail": "during import/collection: exit code 0",
+   "verdict": "crashed"
+  },
+  "e5fcc433a9": {
+   "activations": 42,
+   "cost": 8.255664900003467,
+   "detail": "23 tests passed, activations=42 [fresh]",
+   "failures": [],
+   "startup": 7.229160399991088,
+   "teardown_error": null,
+   "tests_run": 23,
+   "verdict": "survived"
+  },
+  "e6f8911d06": {
+   "activations": 13,
+   "cost": 13.70600430003833,
+   "detail": "6 tests passed, activations=13 [fresh]",
+   "failures": [],
+   "startup": 12.348609699984081,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "e7177d666a": {
+   "activations": 1,
+   "cost": 21.063318100001197,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 11.032351500005461,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "e85c975fb1": {
+   "activations": 24,
+   "cost": 17.54272620001575,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators [fresh] AssertionError: assert 'string' == 'number'",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "startup": 15.381328299990855,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "e9265d8d15": {
+   "activations": 7,
+   "cost": 8.16292659996543,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [5, 6, 7, 7, 7] == [4, 4, 5, 6, 7]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 7.197020200022962,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "ec5a177d85": {
+   "activations": 32,
+   "cost": 10.957742699945811,
+   "detail": "17 tests passed, activations=32 [fresh]",
+   "failures": [],
+   "startup": 9.555530099954922,
+   "teardown_error": null,
+   "tests_run": 17,
+   "verdict": "survived"
+  },
+  "f01c34fb16": {
+   "activations": 3,
+   "cost": 12.676810499979183,
+   "detail": "tests/test_prefetch_related.py::TestPrefetchRelatedUpdates::test_prefetch_related_excluding_instance_from_original_queryset [fresh] AssertionError: assert {'id': 2, 'us...'groups': [1]} == {'id': 2, 'us...@example.com'}",
+   "failures": [
+    "tests/test_prefetch_related.py::TestPrefetchRelatedUpdates::test_prefetch_related_excluding_instance_from_original_queryset"
+   ],
+   "killer": "tests/test_prefetch_related.py::TestPrefetchRelatedUpdates::test_prefetch_related_excluding_instance_from_original_queryset",
+   "startup": 10.900279299996328,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "f139315cc9": {
+   "activations": 1,
+   "cost": 7.084252699976787,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [4, 4, 4, 4, 5] == [4, 4, 4, 5, 6]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 6.178695599955972,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f2e3cbed48": {
+   "activations": 1,
+   "cost": 10.726223900041077,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 5.292327800008934,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "f2fafc0e2c": {
+   "activations": 34,
+   "cost": 15.82086859998526,
+   "detail": "13 tests passed, activations=34 [fresh]",
+   "failures": [],
+   "startup": 14.812929700012319,
+   "teardown_error": null,
+   "tests_run": 13,
+   "verdict": "survived"
+  },
+  "f4a3907ddb": {
+   "activations": 15,
+   "cost": 8.781401799991727,
+   "detail": "11 tests passed, activations=15 [fresh]",
+   "failures": [],
+   "startup": 7.764945000002626,
+   "teardown_error": null,
+   "tests_run": 11,
+   "verdict": "survived"
+  },
+  "f4d9dd38ea": {
+   "activations": 178,
+   "cost": 7.45138980000047,
+   "detail": "126 tests passed, activations=178 [fresh]",
+   "failures": [],
+   "startup": 5.942933399986941,
+   "teardown_error": null,
+   "tests_run": 126,
+   "verdict": "survived"
+  },
+  "f556c31f9f": {
+   "activations": 1,
+   "cost": 8.79294180002762,
+   "detail": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation [fresh] AssertionError: assert {'tags': [], ...project.com/'} == {'tags': ['dj...project.com/'}",
+   "failures": [
+    "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation"
+   ],
+   "killer": "tests/generic_relations/test_generic_relations.py::TestGenericRelations::test_generic_relation",
+   "startup": 7.536028000002261,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f59f95388d": {
+   "activations": 1,
+   "cost": 7.345904399990104,
+   "detail": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination [fresh] assert [1, 1, 1, 1] == [1, 1, 1, 1, 1]",
+   "failures": [
+    "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination"
+   ],
+   "killer": "tests/test_pagination.py::TestCursorPaginationWithValueQueryset::test_cursor_pagination",
+   "startup": 6.456511900003534,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f7361e71fb": {
+   "activations": 2,
+   "cost": 6.692736299999524,
+   "detail": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators [fresh] assert 0.001 == 0.0001",
+   "failures": [
+    "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators"
+   ],
+   "killer": "tests/schemas/test_openapi.py::TestOperationIntrospection::test_serializer_validators",
+   "startup": 5.74800189997768,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f808546767": {
+   "activations": 3,
+   "cost": 8.211598100024275,
+   "detail": "2 tests passed, activations=3 [fresh]",
+   "failures": [],
+   "startup": 7.403454999963287,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "f88717e623": {
+   "activations": 2,
+   "cost": 14.552166200010106,
+   "detail": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings [fresh] assert 1000 == 1001",
+   "failures": [
+    "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings"
+   ],
+   "killer": "tests/test_relations.py::TestRelatedFieldHTMLCutoff::test_no_settings",
+   "startup": 12.693793300015386,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "f9360939cb": {
+   "activations": 4,
+   "cost": 7.884477999992669,
+   "detail": "tests/test_pagination.py::TestLimitOffset::test_first_offset [fresh] AssertionError: assert {'count': 100... 7, 8, 9, 10]} == {'results': [... 'count': 100}",
+   "failures": [
+    "tests/test_pagination.py::TestLimitOffset::test_first_offset"
+   ],
+   "killer": "tests/test_pagination.py::TestLimitOffset::test_first_offset",
+   "startup": 7.326279899978545,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "f9add99018": {
+   "activations": 9,
+   "cost": 15.08445429999847,
+   "detail": "tests/test_filters.py::SearchFilterTests::test_search_field_with_custom_lookup [fresh] django.core.exceptions.FieldError: Unsupported lookup 'iendswith__icontains' for CharField or join on the field not permitted, perhaps you meant iendswith or en",
+   "failures": [
+    "tests/test_filters.py::SearchFilterTests::test_search_field_with_custom_lookup"
+   ],
+   "killer": "tests/test_filters.py::SearchFilterTests::test_search_field_with_custom_lookup",
+   "startup": 13.19393880001735,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (exception)"
+  },
+  "fa219f0224": {
+   "activations": 4,
+   "cost": 16.242245199973695,
+   "detail": "tests/authentication/test_authentication.py::BasicAuthTests::test_post_form_failing_basic_auth [fresh] IndexError: list index out of range",
+   "failures": [
+    "tests/authentication/test_authentication.py::BasicAuthTests::test_post_form_failing_basic_auth"
+   ],
+   "killer": "tests/authentication/test_authentication.py::BasicAuthTests::test_post_form_failing_basic_auth",
+   "startup": 13.440125299966894,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (exception)"
+  },
+  "fb1985b58f": {
+   "activations": 1,
+   "cost": 6.895955900021363,
+   "detail": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs [fresh] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "failures": [
+    "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRegularFieldMappings::test_extra_field_kwargs",
+   "startup": 5.835927200037986,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "fbe608d9e1": {
+   "activations": 1,
+   "cost": 5.8374631999759,
+   "detail": "tests/test_parsers.py::TestFileUploadParser::test_parse [fresh] TypeError: unsupported operand type(s) for /: 'list' and 'int'",
+   "failures": [
+    "tests/test_parsers.py::TestFileUploadParser::test_parse"
+   ],
+   "killer": "tests/test_parsers.py::TestFileUploadParser::test_parse",
+   "startup": 5.086232199973892,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "fc7da76335": {
+   "activations": 12,
+   "cost": 15.610375399992336,
+   "detail": "tests/test_fields.py::TestDecimalField::test_invalid_inputs [fresh] Failed: DID NOT RAISE ValidationError",
+   "failures": [
+    "tests/test_fields.py::TestDecimalField::test_invalid_inputs"
+   ],
+   "killer": "tests/test_fields.py::TestDecimalField::test_invalid_inputs",
+   "startup": 13.346720800036564,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (exception)"
+  },
+  "fcf6495db5": {
+   "activations": 5,
+   "cost": 6.602418499998748,
+   "detail": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations [fresh] AssertionError: \"Test[124 chars]ield(label='Foreign key', queryset=ForeignKeyT[587 chars]il')\" != \"Test[124 chars]ield(queryset=ForeignKeyTargetModel.objects.al",
+   "failures": [
+    "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations"
+   ],
+   "killer": "tests/test_model_serializer.py::TestRelationalFieldMappings::test_hyperlinked_relations",
+   "startup": 5.686651500000153,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "fd4ca15095": {
+   "activations": 1,
+   "cost": 5.977486499992665,
+   "detail": "tests/test_generics.py::TestInstanceView::test_patch_instance_view [fresh] KeyError: 'text'",
+   "failures": [
+    "tests/test_generics.py::TestInstanceView::test_patch_instance_view"
+   ],
+   "killer": "tests/test_generics.py::TestInstanceView::test_patch_instance_view",
+   "startup": 5.160407600051258,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "fed156faff": {
+   "activations": 1,
+   "cost": 18.526479799998924,
+   "detail": "1664 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 9.4652294999687,
+   "teardown_error": null,
+   "tests_run": 1664,
+   "verdict": "survived"
+  },
+  "ffbecaec35": {
+   "activations": 2,
+   "cost": 14.133085999987088,
+   "detail": "tests/test_fields.py::TestDateTimeField::test_outputs [fresh] AssertionError: output value: datetime.datetime(2001, 1, 1, 13, 0)",
+   "failures": [
+    "tests/test_fields.py::TestDateTimeField::test_outputs"
+   ],
+   "killer": "tests/test_fields.py::TestDateTimeField::test_outputs",
+   "startup": 11.737047699978575,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  }
+ }
+}

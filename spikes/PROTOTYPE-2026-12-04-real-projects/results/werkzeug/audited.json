@@ -1,0 +1,4257 @@
+{
+ "elapsed": 283.8068100999808,
+ "results": {
+  "016c24c62a": {
+   "cost": 0.0009671999723650515,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.0006848999764770269,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "02a568f0e3": {
+   "cost": 0.04753139999229461,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] ValueError: invalid mimetype 'text/html;level=1'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] ValueError: invalid mimetype 'text/html;level=1'",
+    "elapsed": 0.047239000035915524,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "053f07edbc": {
+   "cost": 0.07331150001846254,
+   "final": {
+    "detail": "55 tests passed, activations=58 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "55 tests passed, activations=58 [warm]",
+    "elapsed": 0.07304309995379299,
+    "tests_run": 55,
+    "verdict": "survived"
+   }
+  },
+  "056a087a14": {
+   "cost": 1.1595867999712937,
+   "final": {
+    "detail": "371 tests passed, activations=1852 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "371 tests passed, activations=1852 [warm]",
+    "elapsed": 1.1590948999510147,
+    "tests_run": 371,
+    "verdict": "survived"
+   }
+  },
+  "06fc5fb9a4": {
+   "cost": 0.380128999997396,
+   "final": {
+    "detail": "132 tests passed, activations=412 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "132 tests passed, activations=412 [warm]",
+    "elapsed": 0.37973929999861866,
+    "tests_run": 132,
+    "verdict": "survived"
+   }
+  },
+  "0756d62151": {
+   "cost": 0.26567890000296757,
+   "final": {
+    "detail": "45 tests passed, activations=108 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "45 tests passed, activations=108 [warm]",
+    "elapsed": 0.26535119995241985,
+    "tests_run": 45,
+    "verdict": "survived"
+   }
+  },
+  "0776180fca": {
+   "cost": 0.0024806999717839062,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.002019600011408329,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "080e6918e7": {
+   "cost": 4.968474799999967,
+   "final": {
+    "activations": 1,
+    "cost": 4.968474799999967,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.48571290000109,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "0888d29085": {
+   "cost": 5.454141399997752,
+   "final": {
+    "activations": 1,
+    "cost": 5.454141399997752,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.944830299995374,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "09697db262": {
+   "cost": 0.021646899986080825,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "elapsed": 0.021251500002108514,
+    "tests_run": 3,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0a1ea3a783": {
+   "cost": 0.042527200013864785,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] assert [(52, 98)] == [(52, 100)]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] assert [(52, 98)] == [(52, 100)]",
+    "elapsed": 0.04206250002607703,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0aa123b554": {
+   "cost": 0.11050269997213036,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "elapsed": 0.11024489998817444,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "0b3ee7d486": {
+   "cost": 0.04423970001516864,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert 'http://localhost/?v=1&v=&v=2' == '/?v=1&v=&v=2'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert 'http://localhost/?v=1&v=&v=2' == '/?v=1&v=&v=2'",
+    "elapsed": 0.04383300000336021,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0b5e13c2fc": {
+   "cost": 0.5171310000005178,
+   "final": {
+    "detail": "132 tests passed, activations=314 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "132 tests passed, activations=314 [warm]",
+    "elapsed": 0.5167323999921791,
+    "tests_run": 132,
+    "verdict": "survived"
+   }
+  },
+  "0bea07f643": {
+   "cost": 10.084045500028878,
+   "final": {
+    "activations": 1,
+    "cost": 10.084045500028878,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 5.905271499999799,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "0dbd63a50a": {
+   "cost": 0.02907930000219494,
+   "final": {
+    "detail": "4 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "4 tests passed, activations=8 [warm]",
+    "elapsed": 0.028846500033978373,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "11453fb4bc": {
+   "cost": 0.019904399989172816,
+   "final": {
+    "detail": "tests/test_http.py::test_authorization_to_header[Basic V2Vya3pldWc6V2VrcnpldWc=] [warm] AssertionError: assert 'Basic Tm9uZTpOb25l' == 'Basic V2Vya3...6V2VrcnpldWc='",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::test_authorization_to_header[Basic V2Vya3pldWc6V2VrcnpldWc=] [warm] AssertionError: assert 'Basic Tm9uZTpOb25l' == 'Basic V2Vya3...6V2VrcnpldWc='",
+    "elapsed": 0.019617500016465783,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "12dd7a5c71": {
+   "cost": 0.026277199969626963,
+   "final": {
+    "detail": "6 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "6 tests passed, activations=9 [warm]",
+    "elapsed": 0.026004199986346066,
+    "tests_run": 6,
+    "verdict": "survived"
+   }
+  },
+  "1302437b4e": {
+   "cost": 3.0656866999925114,
+   "final": {
+    "detail": "72 tests passed, activations=190 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "72 tests passed, activations=190 [warm]",
+    "elapsed": 3.06528670003172,
+    "tests_run": 72,
+    "verdict": "survived"
+   }
+  },
+  "136c06586a": {
+   "cost": 0.13193920004414394,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert '/?v=1&v=2' == '/?v=1&v=&v=2'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert '/?v=1&v=2' == '/?v=1&v=&v=2'",
+    "elapsed": 0.13045100000454113,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "141b56f221": {
+   "cost": 0.010200300021097064,
+   "final": {
+    "detail": "3 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "3 tests passed, activations=5 [warm]",
+    "elapsed": 0.009920299984514713,
+    "tests_run": 3,
+    "verdict": "survived"
+   }
+  },
+  "14c5ed966a": {
+   "cost": 0.02447460003895685,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'Hello World' == b'Hello'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'Hello World' == b'Hello'",
+    "elapsed": 0.02423179999459535,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "15cdf69198": {
+   "cost": 0.12478100002044812,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestFileStorage::test_mimetype_always_lowercase [warm] AttributeError: 'NoneType' object has no attribute 'startswith'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestFileStorage::test_mimetype_always_lowercase [warm] AttributeError: 'NoneType' object has no attribute 'startswith'",
+    "elapsed": 0.12447039998369291,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "16699a95ff": {
+   "cost": 0.06919579999521375,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] TypeError: '>=' not supported between instances of 'int' and 'NoneType'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] TypeError: '>=' not supported between instances of 'int' and 'NoneType'",
+    "elapsed": 0.06892749998951331,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "1d8bb3d50a": {
+   "cost": 11.950854499998968,
+   "final": {
+    "activations": 1,
+    "cost": 11.950854499998968,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 8.987319400010165,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "1eec4826f7": {
+   "cost": 0.014638699998613447,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 97 == 99",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 97 == 99",
+    "elapsed": 0.014206400024704635,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1f2f2cf47d": {
+   "cost": 8.035947199969087,
+   "final": {
+    "activations": 1,
+    "cost": 8.035947199969087,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 5.831435200001579,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "1f63ead12b": {
+   "cost": 0.7493032000493258,
+   "final": {
+    "detail": "194 tests passed, activations=319 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "194 tests passed, activations=319 [warm]",
+    "elapsed": 0.7478175000287592,
+    "tests_run": 194,
+    "verdict": "survived"
+   }
+  },
+  "1ff87c60a6": {
+   "cost": 0.03349280002294108,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestFileStorage::test_mimetype_always_lowercase [warm] AttributeError: '_io.BytesIO' object has no attribute 'mimetype'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestFileStorage::test_mimetype_always_lowercase [warm] AttributeError: '_io.BytesIO' object has no attribute 'mimetype'",
+    "elapsed": 0.03325619996758178,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "20ff6a9be0": {
+   "cost": 0.020058599999174476,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "elapsed": 0.019787599972914904,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "214f0257f0": {
+   "cost": 0.006602799985557795,
+   "final": {
+    "detail": "3 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "3 tests passed, activations=3 [warm]",
+    "elapsed": 0.006362300016917288,
+    "tests_run": 3,
+    "verdict": "survived"
+   }
+  },
+  "242e0217f3": {
+   "cost": 0.0043527999660000205,
+   "final": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers4-0] [warm] AssertionError: assert 1 == 0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers4-0] [warm] AssertionError: assert 1 == 0",
+    "elapsed": 0.004199700022581965,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "245d9b30d0": {
+   "cost": 0.04208819998893887,
+   "final": {
+    "detail": "10 tests passed, activations=14 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "10 tests passed, activations=14 [warm]",
+    "elapsed": 0.04183009994449094,
+    "tests_run": 10,
+    "verdict": "survived"
+   }
+  },
+  "24bcc91de6": {
+   "cost": 0.0383731999900192,
+   "final": {
+    "detail": "32 tests passed, activations=50 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "32 tests passed, activations=50 [warm]",
+    "elapsed": 0.03804750001290813,
+    "tests_run": 32,
+    "verdict": "survived"
+   }
+  },
+  "24d0a4b09b": {
+   "cost": 0.009016399970278144,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_invalid_location [warm] werkzeug.middleware.lint.WSGIWarning: Invalid value for status '200 OK'. Valid status strings are three digits, a space and a status explanation.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_invalid_location [warm] werkzeug.middleware.lint.WSGIWarning: Invalid value for status '200 OK'. Valid status strings are three digits, a space and a status explanation.",
+    "elapsed": 0.00810149998869747,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2663bb48b4": {
+   "cost": 0.005486999987624586,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.0008951000054366887,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "26bbe04326": {
+   "cost": 4.511343299993314,
+   "final": {
+    "activations": 1,
+    "cost": 4.511343299993314,
+    "detail": "unknown test ids ['tests/test_exceptions.py::test_response_body[PreconditionFailed]', 'tests/test_exceptions.py::test_passing_response[PreconditionFailed]']",
+    "failures": [
+     "tests/test_exceptions.py::test_aborter_general[test9]"
+    ],
+    "startup": 4.03975779999746,
+    "tests_run": 287,
+    "verdict": "tool error"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "27bc1060e5": {
+   "cost": 2.9229940000222996,
+   "final": {
+    "detail": "125 tests passed, activations=150 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "125 tests passed, activations=150 [warm]",
+    "elapsed": 2.9226665000314824,
+    "tests_run": 125,
+    "verdict": "survived"
+   }
+  },
+  "28e39e4b0d": {
+   "cost": 0.09522879996802658,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys [warm] IndexError: no such group",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys [warm] IndexError: no such group",
+    "elapsed": 0.09490159997949377,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "297522da48": {
+   "cost": 0.04286119999596849,
+   "final": {
+    "detail": "tests/test_routing.py::test_redirect_path_quoting [warm] Failed: DID NOT RAISE RequestRedirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_redirect_path_quoting [warm] Failed: DID NOT RAISE RequestRedirect",
+    "elapsed": 0.04254150000633672,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2a1874ab23": {
+   "cost": 3.4868458000128157,
+   "final": {
+    "detail": "125 tests passed, activations=150 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "125 tests passed, activations=150 [warm]",
+    "elapsed": 3.486453799996525,
+    "tests_run": 125,
+    "verdict": "survived"
+   }
+  },
+  "2a7ce95918": {
+   "cost": 0.04475220001768321,
+   "final": {
+    "detail": "tests/test_routing.py::test_empty_path_info [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_empty_path_info [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.04434720001881942,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2ac55a1ecd": {
+   "cost": 0.014564000011887401,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified [warm] AssertionError: assert not True",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified [warm] AssertionError: assert not True",
+    "elapsed": 0.0142665000166744,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2af7422337": {
+   "cost": 0.020246799977030605,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.019889899995177984,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "2b96463e3a": {
+   "cost": 0.03825640003196895,
+   "final": {
+    "detail": "tests/test_routing.py::test_invalid_rule [warm] Failed: DID NOT RAISE ValueError",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_invalid_rule [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 0.03771469998173416,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "2c8aad6bb7": {
+   "cost": 1.3682135000126436,
+   "final": {
+    "detail": "22 tests passed, activations=25 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "22 tests passed, activations=25 [warm]",
+    "elapsed": 1.3678635999676771,
+    "tests_run": 22,
+    "verdict": "survived"
+   }
+  },
+  "2ca5fd8427": {
+   "cost": 0.009645600046496838,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.00946600001771003,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "2ccfaa3a57": {
+   "cost": 0.037371199985500425,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] AssertionError: assert b'Hello' == b'World'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] AssertionError: assert b'Hello' == b'World'",
+    "elapsed": 0.03712570003699511,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2e24c0b1de": {
+   "cost": 0.03364749997854233,
+   "final": {
+    "detail": "4 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "4 tests passed, activations=6 [warm]",
+    "elapsed": 0.02997010003309697,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "2fd5abd852": {
+   "cost": 0.03040270000929013,
+   "final": {
+    "detail": "27 tests passed, activations=57 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "27 tests passed, activations=57 [warm]",
+    "elapsed": 0.030091000022366643,
+    "tests_run": 27,
+    "verdict": "survived"
+   }
+  },
+  "31655eb1bd": {
+   "cost": 0.04840010002953932,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] AssertionError: assert 1 == 0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] AssertionError: assert 1 == 0",
+    "elapsed": 0.048141100036446005,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "349fcb4294": {
+   "cost": 13.081189699994866,
+   "escalation": "timeout",
+   "final": {
+    "cost": 7.718210199964233,
+    "detail": "no result within 4s [fresh]",
+    "startup": 3.5632394999847747,
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 3.286512400023639,
+   "recycled": true,
+   "region": "runtime",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 2.076467100006994
+  },
+  "3625a8aa21": {
+   "cost": 0.05550580000272021,
+   "final": {
+    "detail": "tests/test_local.py::test_proxy_fallback [warm] IndexError: list index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_local.py::test_proxy_fallback [warm] IndexError: list index out of range",
+    "elapsed": 0.053984500002115965,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "370e303338": {
+   "cost": 4.570193400024436,
+   "final": {
+    "activations": 1,
+    "cost": 4.570193400024436,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.2977296999888495,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "37302eca05": {
+   "cost": 0.04761140001937747,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_missing_multipart_boundary [warm] AttributeError: 'dict' object has no attribute 'lower'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_missing_multipart_boundary [warm] AttributeError: 'dict' object has no attribute 'lower'",
+    "elapsed": 0.04730630002450198,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "3734f90c9a": {
+   "cost": 0.014954399957787246,
+   "final": {
+    "detail": "1 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=8 [warm]",
+    "elapsed": 0.01466779998736456,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "37a1dc9eaf": {
+   "cost": 0.05690269998740405,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_parsing [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_parsing [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.05657969997264445,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "37c193d8a9": {
+   "cost": 0.06585349998204038,
+   "final": {
+    "detail": "20 tests passed, activations=23 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "20 tests passed, activations=23 [warm]",
+    "elapsed": 0.06440420000581071,
+    "tests_run": 20,
+    "verdict": "survived"
+   }
+  },
+  "38d61f9795": {
+   "cost": 5.025257600005716,
+   "final": {
+    "activations": 1,
+    "cost": 5.025257600005716,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.6910632999497466,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "392579475a": {
+   "cost": 0.06602690002182499,
+   "final": {
+    "detail": "tests/test_test.py::test_follow_redirect_body[301-False] [warm] assert 301 == 200",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_test.py::test_follow_redirect_body[301-False] [warm] assert 301 == 200",
+    "elapsed": 0.06571439997060224,
+    "tests_run": 7,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3b38d0a494": {
+   "cost": 0.07077320001553744,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestCallbackDict::test_callback_dict_reads [warm] assert 1 == 0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestCallbackDict::test_callback_dict_reads [warm] assert 1 == 0",
+    "elapsed": 0.0705302000278607,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3b83e49dbe": {
+   "cost": 0.03592979995300993,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests [warm] AssertionError: assert not True",
+    "elapsed": 0.035541300021577626,
+    "tests_run": 17,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3bcfeac06d": {
+   "cost": 0.02195590001065284,
+   "final": {
+    "detail": "tests/test_http.py::test_accept_invalid_float[\\U0001fbf0.\\U0001fbf5] [warm] AssertionError: assert [','] == ['en']",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::test_accept_invalid_float[\\U0001fbf0.\\U0001fbf5] [warm] AssertionError: assert [','] == ['en']",
+    "elapsed": 0.021453100023791194,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3bf26acb35": {
+   "cost": 0.07485929998802021,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_new_response_iterator_behavior [warm] assert None == 13",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_new_response_iterator_behavior [warm] assert None == 13",
+    "elapsed": 0.07452199998078868,
+    "tests_run": 11,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3c01b33ca9": {
+   "cost": 0.05653930001426488,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slash_encoding[/merge//st/path-/merge/st/path] [warm] AttributeError: 'list' object has no attribute 'merge_slashes'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_merge_slash_encoding[/merge//st/path-/merge/st/path] [warm] AttributeError: 'list' object has no attribute 'merge_slashes'",
+    "elapsed": 0.05622430000221357,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "3c71a19239": {
+   "cost": 0.05420700000831857,
+   "final": {
+    "detail": "tests/test_routing.py::test_converter_parser [warm] IndexError: string index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_converter_parser [warm] IndexError: string index out of range",
+    "elapsed": 0.05378350004320964,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "3c7e18150e": {
+   "cost": 4.826743800018448,
+   "final": {
+    "activations": 1,
+    "cost": 4.826743800018448,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.3650545000564307,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "3c9fe032ad": {
+   "cost": 0.5837080999626778,
+   "final": {
+    "detail": "179 tests passed, activations=248 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "179 tests passed, activations=248 [warm]",
+    "elapsed": 0.5831955000176094,
+    "tests_run": 179,
+    "verdict": "survived"
+   }
+  },
+  "3ce2ecbb93": {
+   "cost": 0.005907000042498112,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.005643200012855232,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "402fefa1b9": {
+   "cost": 0.008218700008001179,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] AssertionError: assert b'\\r\\n--foo\\r...foo--\\r\\n    ' == b'\\r\\n--foo\\r...foo--\\r\\n    '",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] AssertionError: assert b'\\r\\n--foo\\r...foo--\\r\\n    ' == b'\\r\\n--foo\\r...foo--\\r\\n    '",
+    "elapsed": 0.007716999971307814,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "41018e8327": {
+   "cost": 5.544727000000421,
+   "final": {
+    "activations": 1,
+    "cost": 5.544727000000421,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.061659700004384,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "410ba023c8": {
+   "cost": 0.10520099999848753,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] TypeError: 'NoneType' object is not callable",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] TypeError: 'NoneType' object is not callable",
+    "elapsed": 0.10248970001703128,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "41a9d13560": {
+   "cost": 0.0485678999684751,
+   "final": {
+    "detail": "10 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "10 tests passed, activations=12 [warm]",
+    "elapsed": 0.048284800024703145,
+    "tests_run": 10,
+    "verdict": "survived"
+   }
+  },
+  "42f0377449": {
+   "cost": 0.0483776000328362,
+   "final": {
+    "detail": "tests/test_routing.py::test_rule_unhashable [warm] ValueError: WebSocket rules can only use 'GET', 'HEAD', and 'OPTIONS' methods.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_rule_unhashable [warm] ValueError: WebSocket rules can only use 'GET', 'HEAD', and 'OPTIONS' methods.",
+    "elapsed": 0.04811209999024868,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "436d385674": {
+   "cost": 0.01691679999930784,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.016583200020249933,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "4503bc1eba": {
+   "cost": 0.0013365999911911786,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.001165499968919903,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "450628d8a4": {
+   "cost": 0.1343197000096552,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "elapsed": 0.1339416000409983,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "4521f19090": {
+   "cost": 9.631179999967571,
+   "final": {
+    "activations": 1,
+    "cost": 9.631179999967571,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 5.964610200026073,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "453e73f281": {
+   "cost": 0.01148679998004809,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_check_environ[SCRIPT_NAME-test-'SCRIPT_NAME' does not start with a slash:] [warm] Failed: DID NOT WARN. No warnings of type (<class 'werkzeug.middleware.lint.WSGIWarning'>,) were emitted.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_check_environ[SCRIPT_NAME-test-'SCRIPT_NAME' does not start with a slash:] [warm] Failed: DID NOT WARN. No warnings of type (<class 'werkzeug.middleware.lint.WSGIWarning'>,) were emitted.",
+    "elapsed": 0.011183700000401586,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "459908f7b6": {
+   "cost": 0.07678740000119433,
+   "final": {
+    "detail": "29 tests passed, activations=35 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "29 tests passed, activations=35 [warm]",
+    "elapsed": 0.07654370000818744,
+    "tests_run": 29,
+    "verdict": "survived"
+   }
+  },
+  "464fb6197d": {
+   "cost": 0.020742799970321357,
+   "final": {
+    "detail": "tests/test_http.py::test_authorization_to_header[Basic V2Vya3pldWc6V2VrcnpldWc=] [warm] AssertionError: assert 'Basic userna...word=Wekrzeug' == 'Basic V2Vya3...6V2VrcnpldWc='",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::test_authorization_to_header[Basic V2Vya3pldWc6V2VrcnpldWc=] [warm] AssertionError: assert 'Basic userna...word=Wekrzeug' == 'Basic V2Vya3...6V2VrcnpldWc='",
+    "elapsed": 0.020315300032962114,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "46eaf57dae": {
+   "cost": 2.6769292000099085,
+   "final": {
+    "detail": "127 tests passed, activations=197196 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "127 tests passed, activations=197196 [warm]",
+    "elapsed": 2.6765066999942064,
+    "tests_run": 127,
+    "verdict": "survived"
+   }
+  },
+  "47217dd83d": {
+   "cost": 0.015145300014410168,
+   "final": {
+    "detail": "tests/test_wsgi.py::test_get_host_validate_trusted_hosts [warm] Failed: DID NOT RAISE BadRequest",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wsgi.py::test_get_host_validate_trusted_hosts [warm] Failed: DID NOT RAISE BadRequest",
+    "elapsed": 0.0124039999791421,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "47f0bd585f": {
+   "cost": 0.013496999978087842,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.01323219999903813,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "4960e18fda": {
+   "cost": 0.011359800002537668,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.011165300034917891,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "49b5992017": {
+   "cost": 0.2089397000381723,
+   "final": {
+    "detail": "122 tests passed, activations=521 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "122 tests passed, activations=521 [warm]",
+    "elapsed": 0.2082887000287883,
+    "tests_run": 122,
+    "verdict": "survived"
+   }
+  },
+  "4a0a3b4fd1": {
+   "cost": 0.013928800006397069,
+   "final": {
+    "detail": "4 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "4 tests passed, activations=5 [warm]",
+    "elapsed": 0.009937399998307228,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "4a5e6fbeaf": {
+   "cost": 0.06544359994586557,
+   "final": {
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.06514709995826706,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "4acc5baf50": {
+   "cost": 7.817887300043367,
+   "final": {
+    "activations": 1,
+    "cost": 7.817887300043367,
+    "detail": "tests/test_utils.py::test_append_slash_redirect[False-/foo/-http://example.org/app-http://example.org/app/foo/] [fresh] assert 309 == 308",
+    "failures": [
+     "tests/test_utils.py::test_append_slash_redirect[False-/foo/-http://example.org/app-http://example.org/app/foo/]"
+    ],
+    "startup": 5.212247299961746,
+    "tests_run": 760,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "4e55356830": {
+   "cost": 0.07367430004524067,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100] [warm] ValueError: Cannot generate Data(data=b'', more_data=False) in state: State.DATA",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100] [warm] ValueError: Cannot generate Data(data=b'', more_data=False) in state: State.DATA",
+    "elapsed": 0.07341810001526028,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "4fb70765fd": {
+   "cost": 0.014171199989505112,
+   "final": {
+    "detail": "tests/sansio/test_utils.py::test_get_host_invalid[a.test:65536] [warm] AssertionError: assert 'a.test:65536' == ''",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_utils.py::test_get_host_invalid[a.test:65536] [warm] AssertionError: assert 'a.test:65536' == ''",
+    "elapsed": 0.013918799988459796,
+    "tests_run": 9,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "51a168e274": {
+   "cost": 0.028840499988291413,
+   "final": {
+    "detail": "tests/test_send_file.py::test_max_age[0-False] [warm] assert None == 0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_send_file.py::test_max_age[0-False] [warm] assert None == 0",
+    "elapsed": 0.027735300012864172,
+    "tests_run": 8,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "52ad0d11a4": {
+   "cost": 0.01719529996626079,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+    "elapsed": 0.016945799987297505,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "542ef9ffe9": {
+   "cost": 0.028646100021433085,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_language_accept [warm] assert 2 == 1",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_language_accept [warm] assert 2 == 1",
+    "elapsed": 0.028019699966534972,
+    "tests_run": 6,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "552f288002": {
+   "cost": 0.043645699974149466,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_setlistdefault [warm] AssertionError: assert ['1', '2'] == ['0']",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_setlistdefault [warm] AssertionError: assert ['1', '2'] == ['0']",
+    "elapsed": 0.04326249996665865,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5573dddff9": {
+   "cost": 5.056851200002711,
+   "final": {
+    "activations": 1,
+    "cost": 5.056851200002711,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 2.7622050999780186,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "55c74731c6": {
+   "cost": 0.01754359999904409,
+   "final": {
+    "detail": "1 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=44 [warm]",
+    "elapsed": 0.017254400008823723,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "563ebd1be5": {
+   "cost": 0.12638040003366768,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys [warm] TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys [warm] TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'",
+    "elapsed": 0.12479659996461123,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "57f222c181": {
+   "cost": 0.01762550004059449,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.01706380001269281,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "580bb4277a": {
+   "cost": 0.06261199997970834,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[-?v=] [warm] AssertionError: assert '/' == '/?v='",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[-?v=] [warm] AssertionError: assert '/' == '/?v='",
+    "elapsed": 0.062315499992109835,
+    "tests_run": 7,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "58b9356320": {
+   "cost": 0.00942740001482889,
+   "final": {
+    "detail": "6 tests passed, activations=36 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "6 tests passed, activations=36 [warm]",
+    "elapsed": 0.009221400017850101,
+    "tests_run": 6,
+    "verdict": "survived"
+   }
+  },
+  "592c460bc6": {
+   "cost": 10.144826999981888,
+   "final": {
+    "activations": 1,
+    "cost": 10.144826999981888,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 8.210581499966793,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "59f78cb5fe": {
+   "cost": 0.004854200000409037,
+   "final": {
+    "detail": "4 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "4 tests passed, activations=5 [warm]",
+    "elapsed": 0.004658499965444207,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "5a8ec8533d": {
+   "cost": 0.048910100013017654,
+   "final": {
+    "detail": "tests/test_routing.py::test_rule_websocket_methods [warm] TypeError: unsupported operand type(s) for +: 'set' and 'set'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_rule_websocket_methods [warm] TypeError: unsupported operand type(s) for +: 'set' and 'set'",
+    "elapsed": 0.048592799983453006,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "5aeb8a991b": {
+   "cost": 3.7813960000057705,
+   "final": {
+    "activations": 1,
+    "cost": 3.7813960000057705,
+    "detail": "tests/test_exceptions.py::test_aborter_general[test15] [fresh] LookupError: no exception for 423",
+    "failures": [
+     "tests/test_exceptions.py::test_aborter_general[test15]"
+    ],
+    "startup": 3.381873900012579,
+    "tests_run": 186,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "5cac527737": {
+   "cost": 0.0276568999979645,
+   "final": {
+    "detail": "9 tests passed, activations=16 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=16 [warm]",
+    "elapsed": 0.02734910004073754,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "5cf34562c8": {
+   "cost": 5.586771299946122,
+   "final": {
+    "activations": 1,
+    "cost": 5.586771299946122,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.169488599989563,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "5d33039c24": {
+   "cost": 0.022054200002457947,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "elapsed": 0.021810000005643815,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5e0b1d2b27": {
+   "cost": 0.021838000044226646,
+   "final": {
+    "detail": "tests/test_utils.py::test_secure_filename [warm] AssertionError: assert '_My_cool_movie.mov' == 'My_cool_movie.mov'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_utils.py::test_secure_filename [warm] AssertionError: assert '_My_cool_movie.mov' == 'My_cool_movie.mov'",
+    "elapsed": 0.02119870000751689,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5e4ab2bf87": {
+   "cost": 0.08623239997541532,
+   "final": {
+    "detail": "26 tests passed, activations=29 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "26 tests passed, activations=29 [warm]",
+    "elapsed": 0.08589709998341277,
+    "tests_run": 26,
+    "verdict": "survived"
+   }
+  },
+  "615f23f11f": {
+   "cost": 0.008436600037384778,
+   "final": {
+    "detail": "9 tests passed, activations=27 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=27 [warm]",
+    "elapsed": 0.00797390000661835,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "61d9c17205": {
+   "cost": 0.13367390003986657,
+   "final": {
+    "detail": "55 tests passed, activations=134 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "55 tests passed, activations=134 [warm]",
+    "elapsed": 0.1334136999794282,
+    "tests_run": 55,
+    "verdict": "survived"
+   }
+  },
+  "62a852ed71": {
+   "cost": 0.05494549998547882,
+   "final": {
+    "detail": "37 tests passed, activations=71 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "37 tests passed, activations=71 [warm]",
+    "elapsed": 0.05432859994471073,
+    "tests_run": 37,
+    "verdict": "survived"
+   }
+  },
+  "62d6f71b95": {
+   "cost": 0.0051939000259153545,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.005020799988415092,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "66b24e5655": {
+   "cost": 4.808245899970643,
+   "final": {
+    "activations": 1,
+    "cost": 4.808245899970643,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.3754947000415996,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "68d046ccce": {
+   "cost": 0.07847880001645535,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_urlencoded_silent_decode [warm] werkzeug.exceptions.ClientDisconnected: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_urlencoded_silent_decode [warm] werkzeug.exceptions.ClientDisconnected: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.07814479997614399,
+    "tests_run": 2,
+    "verdict": "killed (exception)"
+   }
+  },
+  "693d5229ed": {
+   "cost": 0.026509099989198148,
+   "final": {
+    "detail": "tests/test_local.py::test_proxy_binop_int[divmod] [warm] RecursionError: maximum recursion depth exceeded",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_local.py::test_proxy_binop_int[divmod] [warm] RecursionError: maximum recursion depth exceeded",
+    "elapsed": 0.026259500009473413,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "6a3337763e": {
+   "cost": 0.011970500054303557,
+   "final": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers3-0] [warm] AssertionError: assert 1 == 0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers3-0] [warm] AssertionError: assert 1 == 0",
+    "elapsed": 0.010716899996623397,
+    "tests_run": 4,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "6ae296312e": {
+   "cost": 0.053874899982474744,
+   "final": {
+    "detail": "17 tests passed, activations=48 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "17 tests passed, activations=48 [warm]",
+    "elapsed": 0.053605299966875464,
+    "tests_run": 17,
+    "verdict": "survived"
+   }
+  },
+  "6b082b90c2": {
+   "cost": 0.0047417000168934464,
+   "final": {
+    "detail": "2 tests passed, activations=88 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=88 [warm]",
+    "elapsed": 0.0045152000384405255,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "6b22c2de23": {
+   "cost": 19.80192989995703,
+   "escalation": "timeout",
+   "final": {
+    "cost": 11.876396499981638,
+    "detail": "no result within 5s [fresh]",
+    "startup": 7.326678399986122,
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 5.65512700000545,
+   "recycled": true,
+   "region": "runtime",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 2.270406399969943
+  },
+  "6bc1d34eec": {
+   "cost": 4.729627900000196,
+   "final": {
+    "activations": 1,
+    "cost": 4.729627900000196,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.28611289995024,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "6c692ad944": {
+   "cost": 0.005826300010085106,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.005532699986360967,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "6ce60cb6b5": {
+   "cost": 0.0472660000086762,
+   "final": {
+    "detail": "17 tests passed, activations=48 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "17 tests passed, activations=48 [warm]",
+    "elapsed": 0.04692950000753626,
+    "tests_run": 17,
+    "verdict": "survived"
+   }
+  },
+  "6f136d5989": {
+   "cost": 0.3702715000254102,
+   "final": {
+    "detail": "tests/test_http.py::test_http_date[value1-Sun, 06 Nov 1994 16:49:37 GMT] [warm] ValueError: usegmt option requires a UTC datetime",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::test_http_date[value1-Sun, 06 Nov 1994 16:49:37 GMT] [warm] ValueError: usegmt option requires a UTC datetime",
+    "elapsed": 0.3692444000043906,
+    "tests_run": 18,
+    "verdict": "killed (exception)"
+   }
+  },
+  "726e491d24": {
+   "cost": 0.051541300024837255,
+   "final": {
+    "detail": "13 tests passed, activations=34 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "13 tests passed, activations=34 [warm]",
+    "elapsed": 0.051241900015156716,
+    "tests_run": 13,
+    "verdict": "survived"
+   }
+  },
+  "7300abe2f6": {
+   "cost": 0.032271299976855516,
+   "final": {
+    "detail": "tests/test_utils.py::test_environ_property [warm] AttributeError: read only property",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_utils.py::test_environ_property [warm] AttributeError: read only property",
+    "elapsed": 0.024790700001176447,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "732267269d": {
+   "cost": 0.05808199994498864,
+   "final": {
+    "detail": "tests/test_routing.py::test_both_bind_and_match_path_info_are_none [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_both_bind_and_match_path_info_are_none [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "elapsed": 0.057735999987926334,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "74e5c84994": {
+   "cost": 0.36678759998176247,
+   "final": {
+    "detail": "74 tests passed, activations=130 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "74 tests passed, activations=130 [warm]",
+    "elapsed": 0.3664429999771528,
+    "tests_run": 74,
+    "verdict": "survived"
+   }
+  },
+  "754692e0e0": {
+   "cost": 0.046386900008656085,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values10-matches10-None-aus] [warm] AssertionError: assert None == 'aus'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values10-matches10-None-aus] [warm] AssertionError: assert None == 'aus'",
+    "elapsed": 0.04395660001318902,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7570f90196": {
+   "cost": 0.05191280000144616,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] AssertionError: assert b'' == b'Hello World!'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] AssertionError: assert b'' == b'Hello World!'",
+    "elapsed": 0.0495552999782376,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "76d5b1ba72": {
+   "cost": 0.0013811999815516174,
+   "final": {
+    "detail": "1 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=6 [warm]",
+    "elapsed": 0.0011750999838113785,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "7726235970": {
+   "cost": 0.009716800006572157,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.00948659999994561,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "7a304ffc91": {
+   "cost": 0.04448219999903813,
+   "final": {
+    "detail": "23 tests passed, activations=36 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "23 tests passed, activations=36 [warm]",
+    "elapsed": 0.044125800020992756,
+    "tests_run": 23,
+    "verdict": "survived"
+   }
+  },
+  "7a42acfb87": {
+   "cost": 0.07943559996783733,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestOrderedMultiDict::test_get_description [warm] DeprecationWarning: 'ImmutableOrderedMultiDict' is deprecated and will be removed in Werkzeug 3.2. Use 'ImmutableMultiDict' instead.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestOrderedMultiDict::test_get_description [warm] DeprecationWarning: 'ImmutableOrderedMultiDict' is deprecated and will be removed in Werkzeug 3.2. Use 'ImmutableMultiDict' instead.",
+    "elapsed": 0.07915689999936149,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "7bbb490156": {
+   "cost": 11.104410200030543,
+   "final": {
+    "activations": 1,
+    "cost": 11.104410200030543,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 8.339358899975196,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "7c34fc7598": {
+   "cost": 2.491344400041271,
+   "final": {
+    "detail": "68 tests passed, activations=180 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "68 tests passed, activations=180 [warm]",
+    "elapsed": 2.490956499997992,
+    "tests_run": 68,
+    "verdict": "survived"
+   }
+  },
+  "7c74250a67": {
+   "cost": 0.09133620001375675,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] IndexError: list index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] IndexError: list index out of range",
+    "elapsed": 0.0910942999762483,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "7d032058a6": {
+   "cost": 0.03432849998353049,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_ignore_invalid_parameters [warm] assert 'Digest foo, bar' == 'Digest foo, bar=\"\"'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_ignore_invalid_parameters [warm] assert 'Digest foo, bar' == 'Digest foo, bar=\"\"'",
+    "elapsed": 0.03369730000849813,
+    "tests_run": 5,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7e26551766": {
+   "cost": 0.01881670003058389,
+   "final": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "elapsed": 0.018297299975529313,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "7fc3acb1d7": {
+   "cost": 0.07114039995940402,
+   "final": {
+    "detail": "tests/test_routing.py::test_host_matching_building [warm] AssertionError: assert '/' == 'http://my.domain.com/'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_host_matching_building [warm] AssertionError: assert '/' == 'http://my.domain.com/'",
+    "elapsed": 0.07063949998700991,
+    "tests_run": 25,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "82bbe93241": {
+   "cost": 5.676485400006641,
+   "final": {
+    "activations": 1,
+    "cost": 5.676485400006641,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.3174582999781705,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "8361015405": {
+   "cost": 0.051329499983694404,
+   "final": {
+    "detail": "tests/test_test.py::test_basic_auth [warm] AssertionError: assert 'password' == 'username'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_test.py::test_basic_auth [warm] AssertionError: assert 'password' == 'username'",
+    "elapsed": 0.05103360000066459,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8400d3ce1c": {
+   "cost": 0.05197649996262044,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert 'tailor' == 'sailor'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert 'tailor' == 'sailor'",
+    "elapsed": 0.05114620004314929,
+    "tests_run": 13,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "840149273e": {
+   "cost": 0.05484580004122108,
+   "final": {
+    "detail": "tests/test_routing.py::test_both_bind_and_match_path_info_are_none [warm] werkzeug.routing.exceptions.WebsocketMismatch: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_both_bind_and_match_path_info_are_none [warm] werkzeug.routing.exceptions.WebsocketMismatch: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.054412600002251565,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "87600e8a6c": {
+   "cost": 0.003508599998895079,
+   "final": {
+    "detail": "3 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "3 tests passed, activations=8 [warm]",
+    "elapsed": 0.0032969999592751265,
+    "tests_run": 3,
+    "verdict": "survived"
+   }
+  },
+  "87c20ee292": {
+   "cost": 12.695724899997003,
+   "final": {
+    "activations": 1,
+    "cost": 12.695724899997003,
+    "detail": "tests/test_utils.py::test_redirect[http://example.com-None-http://example.com] [fresh] assert 303 == 302",
+    "failures": [
+     "tests/test_utils.py::test_redirect[http://example.com-None-http://example.com]"
+    ],
+    "startup": 10.027158499986399,
+    "tests_run": 523,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "884c8832bd": {
+   "cost": 0.021920899976976216,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'to_header'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'to_header'",
+    "elapsed": 0.021645299973897636,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "89963131cf": {
+   "cost": 0.01876760000595823,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.018504799983929843,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "89e26c7877": {
+   "cost": 0.06561900000087917,
+   "final": {
+    "detail": "tests/test_routing.py::test_empty_path_info [warm] IndexError: list index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_empty_path_info [warm] IndexError: list index out of range",
+    "elapsed": 0.06520050001563504,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "8ae444c2ce": {
+   "cost": 0.03727580001577735,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_charset_accept [warm] assert 1 == 0.7",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_charset_accept [warm] assert 1 == 0.7",
+    "elapsed": 0.037002600030973554,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8cf448204f": {
+   "cost": 0.11791680002352223,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] TypeError: expected string or bytes-like object, got 'int'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] TypeError: expected string or bytes-like object, got 'int'",
+    "elapsed": 0.11677459999918938,
+    "tests_run": 10,
+    "verdict": "killed (exception)"
+   }
+  },
+  "8d3804251c": {
+   "cost": 0.007266300031915307,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.007062099990434945,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "8e6eca3f0f": {
+   "cost": 0.05944690003525466,
+   "final": {
+    "detail": "14 tests passed, activations=37 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "14 tests passed, activations=37 [warm]",
+    "elapsed": 0.05912180000450462,
+    "tests_run": 14,
+    "verdict": "survived"
+   }
+  },
+  "8fc9785beb": {
+   "cost": 4.73005260003265,
+   "final": {
+    "activations": 1,
+    "cost": 4.73005260003265,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.3234865000122227,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "91902a1384": {
+   "cost": 0.04806499998085201,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AssertionError: assert 'bytes=52-98' == 'bytes=52-99'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AssertionError: assert 'bytes=52-98' == 'bytes=52-99'",
+    "elapsed": 0.044188900035806,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9395c8f15c": {
+   "cost": 0.04880450002383441,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_setlist [warm] AssertionError: assert 'b' not in Headers([('b', '3'), ('b', '4')])",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_setlist [warm] AssertionError: assert 'b' not in Headers([('b', '3'), ('b', '4')])",
+    "elapsed": 0.0484374999650754,
+    "tests_run": 3,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "93b25a02b3": {
+   "cost": 0.011587899993173778,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.009884600003715605,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "93e185ea7c": {
+   "cost": 0.2140417000046,
+   "final": {
+    "detail": "tests/test_routing.py::test_host_matching [warm] AssertionError: assert 'http://www./foo/' == 'http://www.example.com/foo/'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_host_matching [warm] AssertionError: assert 'http://www./foo/' == 'http://www.example.com/foo/'",
+    "elapsed": 0.2135938999708742,
+    "tests_run": 114,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "945d211121": {
+   "cost": 0.07958760001929477,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestOrderedMultiDict::test_iterables [warm] IndexError: tuple index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestOrderedMultiDict::test_iterables [warm] IndexError: tuple index out of range",
+    "elapsed": 0.07931399997323751,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "961f71d4a0": {
+   "cost": 0.01394500001333654,
+   "final": {
+    "detail": "tests/test_urls.py::test_uri_empty_auth[http://u:@d.test] [warm] AssertionError: assert 'http://u@d.test' == 'http://u:@d.test'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_urls.py::test_uri_empty_auth[http://u:@d.test] [warm] AssertionError: assert 'http://u@d.test' == 'http://u:@d.test'",
+    "elapsed": 0.01353739999467507,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "96c16ac239": {
+   "cost": 0.01634530001319945,
+   "final": {
+    "detail": "tests/test_wsgi.py::test_limited_stream_read_with_raw_io [warm] AssertionError: assert b'1' == b''",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wsgi.py::test_limited_stream_read_with_raw_io [warm] AssertionError: assert b'1' == b''",
+    "elapsed": 0.016049499972723424,
+    "tests_run": 3,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "970f9828bc": {
+   "cost": 0.10979289998067543,
+   "final": {
+    "detail": "85 tests passed, activations=304 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "85 tests passed, activations=304 [warm]",
+    "elapsed": 0.10927260003518313,
+    "tests_run": 85,
+    "verdict": "survived"
+   }
+  },
+  "9728f28df2": {
+   "cost": 0.5256806999677792,
+   "final": {
+    "detail": "161 tests passed, activations=656 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "161 tests passed, activations=656 [warm]",
+    "elapsed": 0.5237457999610342,
+    "tests_run": 161,
+    "verdict": "survived"
+   }
+  },
+  "977c10d209": {
+   "cost": 0.20813450001878664,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_false [warm] AssertionError: assert ('leaf_path_c...h': 'path1/'}) == ('leaf_path', {})",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_strict_slashes_false [warm] AssertionError: assert ('leaf_path_c...h': 'path1/'}) == ('leaf_path', {})",
+    "elapsed": 0.20773369999369606,
+    "tests_run": 103,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "989c9588c6": {
+   "cost": 0.059108000015839934,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_equality [warm] AssertionError: assert Headers([('X-...', 'humbug')]) == Headers([('x-...', 'humbug')])",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestHeaders::test_equality [warm] AssertionError: assert Headers([('X-...', 'humbug')]) == Headers([('x-...', 'humbug')])",
+    "elapsed": 0.058758200029842556,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "99db1610bb": {
+   "cost": 0.012825299985706806,
+   "final": {
+    "detail": "3 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "3 tests passed, activations=12 [warm]",
+    "elapsed": 0.012597199995070696,
+    "tests_run": 3,
+    "verdict": "survived"
+   }
+  },
+  "9a54cf6f9e": {
+   "cost": 0.013233500008936971,
+   "final": {
+    "detail": "tests/test_security.py::test_safe_join_windows_special[CON] [warm] AssertionError: assert 'a/CON' is None",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_security.py::test_safe_join_windows_special[CON] [warm] AssertionError: assert 'a/CON' is None",
+    "elapsed": 0.012949399999342859,
+    "tests_run": 4,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9b0f0d2b2c": {
+   "cost": 6.051313899981324,
+   "final": {
+    "activations": 1,
+    "cost": 6.051313899981324,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.599197399977129,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "9b5acbe34a": {
+   "cost": 0.017726800055243075,
+   "final": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "elapsed": 0.017421299999114126,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "9bdc0614c4": {
+   "cost": 0.056584900012239814,
+   "final": {
+    "detail": "tests/test_wrappers.py::TestJSON::test_cache_disabled [warm] werkzeug.exceptions.UnsupportedMediaType: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/js",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::TestJSON::test_cache_disabled [warm] werkzeug.exceptions.UnsupportedMediaType: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/js",
+    "elapsed": 0.05633410002337769,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9d746e725b": {
+   "cost": 0.01169419998768717,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.011460000008810312,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "9d8ef8748e": {
+   "cost": 0.1307150999782607,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_getitem_raise_badrequestkeyerror_for_empty_list_value [warm] IndexError: list index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_getitem_raise_badrequestkeyerror_for_empty_list_value [warm] IndexError: list index out of range",
+    "elapsed": 0.12804270000196993,
+    "tests_run": 10,
+    "verdict": "killed (exception)"
+   }
+  },
+  "9ded1cf8c9": {
+   "cost": 0.0013725000317208469,
+   "final": {
+    "detail": "1 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=5 [warm]",
+    "elapsed": 0.0011497000232338905,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "9e9da35576": {
+   "cost": 6.13978909997968,
+   "final": {
+    "activations": 1,
+    "cost": 6.13978909997968,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.256673800002318,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "a06f977b03": {
+   "cost": 0.072068199981004,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "elapsed": 0.07180879998486489,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "a115150295": {
+   "cost": 0.020996499981265515,
+   "final": {
+    "detail": "9 tests passed, activations=17 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=17 [warm]",
+    "elapsed": 0.02070970000931993,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "a17d3f644e": {
+   "cost": 0.02548349997960031,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.02502120001008734,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "a2045c8bcb": {
+   "cost": 0.01992450002580881,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.019704299978911877,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "a24a382607": {
+   "cost": 0.0032691999804228544,
+   "final": {
+    "detail": "1 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=9 [warm]",
+    "elapsed": 0.0014392000157386065,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "a2926277a8": {
+   "cost": 0.02353990002302453,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.023181999975349754,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "a6a8422dbb": {
+   "cost": 7.040746100014076,
+   "final": {
+    "activations": 1,
+    "cost": 7.040746100014076,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.778308899956755,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "a6c49e0c20": {
+   "cost": 0.007743599999230355,
+   "final": {
+    "detail": "5 tests passed, activations=14 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "5 tests passed, activations=14 [warm]",
+    "elapsed": 0.007540899969171733,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "a84ad89e66": {
+   "cost": 1.2875732999527827,
+   "final": {
+    "detail": "tests/test_security.py::test_scrypt [warm] AssertionError: assert False",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_security.py::test_scrypt [warm] AssertionError: assert False",
+    "elapsed": 1.2873433000058867,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a97a42444e": {
+   "cost": 0.2114234000327997,
+   "final": {
+    "detail": "50 tests passed, activations=80 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "50 tests passed, activations=80 [warm]",
+    "elapsed": 0.2110971999936737,
+    "tests_run": 50,
+    "verdict": "survived"
+   }
+  },
+  "a9a0b805df": {
+   "cost": 0.03414410003460944,
+   "final": {
+    "detail": "29 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "29 tests passed, activations=44 [warm]",
+    "elapsed": 0.033812099951319396,
+    "tests_run": 29,
+    "verdict": "survived"
+   }
+  },
+  "aa0f6d32c2": {
+   "cost": 0.0021462999866344035,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.0006899000145494938,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "abe4f208f9": {
+   "cost": 0.025419200013857335,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "elapsed": 0.025130300025921315,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ace16429c1": {
+   "cost": 0.020214700023643672,
+   "final": {
+    "detail": "tests/test_send_file.py::test_from_directory_not_found[../res/test.txt] [warm] Failed: DID NOT RAISE NotFound",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_send_file.py::test_from_directory_not_found[../res/test.txt] [warm] Failed: DID NOT RAISE NotFound",
+    "elapsed": 0.019454299996141344,
+    "tests_run": 4,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ad610fe997": {
+   "cost": 0.01405129994964227,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header_case_insensitive [warm] assert '\"' == 'File.ext'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header_case_insensitive [warm] assert '\"' == 'File.ext'",
+    "elapsed": 0.013523399946279824,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ae9d45057e": {
+   "cost": 0.024371899955440313,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_accept_mime_specificity [warm] AssertionError: assert 'text/html; version=1' == 'text/html'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_accept_mime_specificity [warm] AssertionError: assert 'text/html; version=1' == 'text/html'",
+    "elapsed": 0.0241072999779135,
+    "tests_run": 6,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "af362c5c20": {
+   "cost": 0.07761810004012659,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_debug_help [warm] AssertionError: assert 'Help on list object' in '<div class=box>\\n  <h3>class list(object)\\n |  list(iterable=(), /)\\n |\\n |  Built-in mutable sequence.\\n |\\n |",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_debug_help [warm] AssertionError: assert 'Help on list object' in '<div class=box>\\n  <h3>class list(object)\\n |  list(iterable=(), /)\\n |\\n |  Built-in mutable sequence.\\n |\\n |",
+    "elapsed": 0.07737990003079176,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b13377238e": {
+   "cost": 0.09135380003135651,
+   "final": {
+    "detail": "26 tests passed, activations=74 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "26 tests passed, activations=74 [warm]",
+    "elapsed": 0.0910194999887608,
+    "tests_run": 26,
+    "verdict": "survived"
+   }
+  },
+  "b2a79ff76a": {
+   "cost": 5.237577799998689,
+   "final": {
+    "activations": 1,
+    "cost": 5.237577799998689,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.4507901000324637,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "b2eb2980e9": {
+   "cost": 6.298220399999991,
+   "final": {
+    "activations": 1,
+    "cost": 6.298220399999991,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 4.466844699985813,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "b32156b87c": {
+   "cost": 0.01271370000904426,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.009386199992150068,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "b3938270a3": {
+   "cost": 0.026712999970186502,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_range_parsing [warm] AttributeError: 'NoneType' object has no attribute 'units'",
+    "elapsed": 0.026369099970906973,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "b423c523fb": {
+   "cost": 0.009930100000929087,
+   "final": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "elapsed": 0.009649199957493693,
+    "tests_run": 4,
+    "verdict": "survived"
+   }
+  },
+  "b5245bdd01": {
+   "cost": 0.06715509999776259,
+   "final": {
+    "detail": "tests/test_test.py::test_environ_builder_basics [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_test.py::test_environ_builder_basics [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.06691490003140643,
+    "tests_run": 5,
+    "verdict": "killed (exception)"
+   }
+  },
+  "b579a03491": {
+   "cost": 0.013016499986406416,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[\\r\\n--foo-A\\r] [warm] AssertionError: assert [Preamble(dat...re_data=True)] == [Preamble(dat...re_data=True)]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[\\r\\n--foo-A\\r] [warm] AssertionError: assert [Preamble(dat...re_data=True)] == [Preamble(dat...re_data=True)]",
+    "elapsed": 0.012695599987637252,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b5cebe24f6": {
+   "cost": 0.0011668999795801938,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0009633000008761883,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "b6b7d3df4e": {
+   "cost": 0.08929259999422356,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] IndexError: tuple index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] IndexError: tuple index out of range",
+    "elapsed": 0.08901489997515455,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "b918d5afd6": {
+   "cost": 0.021886800008360296,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq [warm] assert <WWWAuthentic...sic realm=abc> == <WWWAuthentic...sic realm=abc>",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq [warm] assert <WWWAuthentic...sic realm=abc> == <WWWAuthentic...sic realm=abc>",
+    "elapsed": 0.021636099962051958,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b92bc77f2b": {
+   "cost": 0.003330600040499121,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0031084000365808606,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "b9c49b0c32": {
+   "cost": 0.07677430001785979,
+   "final": {
+    "detail": "52 tests passed, activations=3233 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "52 tests passed, activations=3233 [warm]",
+    "elapsed": 0.0763378000119701,
+    "tests_run": 52,
+    "verdict": "survived"
+   }
+  },
+  "ba04f6f821": {
+   "cost": 0.017907599976751953,
+   "final": {
+    "detail": "10 tests passed, activations=22 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "10 tests passed, activations=22 [warm]",
+    "elapsed": 0.01706199999898672,
+    "tests_run": 10,
+    "verdict": "survived"
+   }
+  },
+  "ba55263528": {
+   "cost": 0.05454679997637868,
+   "final": {
+    "detail": "tests/test_routing.py::test_converter_parser [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_converter_parser [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.054160800005774945,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ba75c14f18": {
+   "cost": 0.05522870004642755,
+   "final": {
+    "detail": "tests/middleware/test_shared_data.py::test_shared_data_middleware [warm] TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/middleware/test_shared_data.py::test_shared_data_middleware [warm] TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+    "elapsed": 0.05494500003987923,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "bae0702bf6": {
+   "cost": 0.020812699978705496,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_if_range_parsing [warm] AssertionError: assert 'est' == 'Test'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRange::test_if_range_parsing [warm] AssertionError: assert 'est' == 'Test'",
+    "elapsed": 0.020296100003179163,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "bc30241866": {
+   "cost": 0.09385300002759323,
+   "final": {
+    "detail": "36 tests passed, activations=61 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "36 tests passed, activations=61 [warm]",
+    "elapsed": 0.09355380001943558,
+    "tests_run": 36,
+    "verdict": "survived"
+   }
+  },
+  "bc99622c41": {
+   "cost": 0.6370613999897614,
+   "final": {
+    "detail": "194 tests passed, activations=319 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "194 tests passed, activations=319 [warm]",
+    "elapsed": 0.6365820000064559,
+    "tests_run": 194,
+    "verdict": "survived"
+   }
+  },
+  "beebff72c9": {
+   "cost": 0.0018746000132523477,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0016802000463940203,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "befeccc114": {
+   "cost": 0.00432629999704659,
+   "final": {
+    "detail": "tests/test_security.py::test_invalid_method [warm] AssertionError: Regex pattern did not match.",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_security.py::test_invalid_method [warm] AssertionError: Regex pattern did not match.",
+    "elapsed": 0.004171500040683895,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "bf21de894a": {
+   "cost": 0.04767199995694682,
+   "final": {
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] assert 'Did you mea... use methods' not in \"Could not b...lues ['id']?\"",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] assert 'Did you mea... use methods' not in \"Could not b...lues ['id']?\"",
+    "elapsed": 0.04740369995124638,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "bf6a2bde8e": {
+   "cost": 0.009132399980444461,
+   "final": {
+    "detail": "7 tests passed, activations=19 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "7 tests passed, activations=19 [warm]",
+    "elapsed": 0.008914300007745624,
+    "tests_run": 7,
+    "verdict": "survived"
+   }
+  },
+  "bf6e02d6fd": {
+   "cost": 0.05103680002503097,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_multidict[value8-?v=1&v=2] [warm] AssertionError: assert '/?v=1' == '/?v=1&v=2'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_multidict[value8-?v=1&v=2] [warm] AssertionError: assert '/?v=1' == '/?v=1&v=2'",
+    "elapsed": 0.05076369998278096,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c07dbf946a": {
+   "cost": 0.5087255000253208,
+   "final": {
+    "detail": "27 tests passed, activations=87 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "27 tests passed, activations=87 [warm]",
+    "elapsed": 0.5084482000092976,
+    "tests_run": 27,
+    "verdict": "survived"
+   }
+  },
+  "c11f0e5ad7": {
+   "cost": 0.019455800007563084,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.019152299966663122,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "c1d5e987af": {
+   "cost": 0.02560799999628216,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "elapsed": 0.02533219999168068,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c46481bd51": {
+   "cost": 0.01399830001173541,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.013749699981417507,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "c5d154fa2c": {
+   "cost": 0.010939200001303107,
+   "final": {
+    "detail": "5 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "5 tests passed, activations=9 [warm]",
+    "elapsed": 0.010687100002542138,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "c5e4413d48": {
+   "cost": 0.04947089997585863,
+   "final": {
+    "detail": "32 tests passed, activations=43 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "32 tests passed, activations=43 [warm]",
+    "elapsed": 0.04903489997377619,
+    "tests_run": 32,
+    "verdict": "survived"
+   }
+  },
+  "c6b46e0853": {
+   "cost": 0.2325467000482604,
+   "final": {
+    "detail": "tests/test_security.py::test_default_password_method [warm] TypeError: 'float' object cannot be interpreted as an integer",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_security.py::test_default_password_method [warm] TypeError: 'float' object cannot be interpreted as an integer",
+    "elapsed": 0.23148789996048436,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c701752915": {
+   "cost": 0.12481260002823547,
+   "final": {
+    "detail": "85 tests passed, activations=304 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "85 tests passed, activations=304 [warm]",
+    "elapsed": 0.12439010001253337,
+    "tests_run": 85,
+    "verdict": "survived"
+   }
+  },
+  "c7f6df9db5": {
+   "cost": 0.04875379998702556,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png] [warm] AssertionError: assert 'text/plain' == 'image/png'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png] [warm] AssertionError: assert 'text/plain' == 'image/png'",
+    "elapsed": 0.04844300000695512,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c8f2902fca": {
+   "cost": 0.11913920001825318,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "elapsed": 0.11889270000392571,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "c962752937": {
+   "cost": 0.048280399991199374,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert -2 == -1",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert -2 == -1",
+    "elapsed": 0.04798879998270422,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c96e18d91f": {
+   "cost": 0.0789004999678582,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None] [warm] AssertionError: assert 'en-US' == None",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None] [warm] AssertionError: assert 'en-US' == None",
+    "elapsed": 0.07856440002797171,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c9cfaa26d8": {
+   "cost": 0.07699459994910285,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_multidict_pop [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_multidict_pop [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.07670159998815507,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ca75af9109": {
+   "cost": 0.014153300027828664,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.013882800005376339,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "caad4ae1c9": {
+   "cost": 0.04840710002463311,
+   "final": {
+    "detail": "11 tests passed, activations=14 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "11 tests passed, activations=14 [warm]",
+    "elapsed": 0.048065400042105466,
+    "tests_run": 11,
+    "verdict": "survived"
+   }
+  },
+  "cb4e399a5a": {
+   "cost": 0.09173220000229776,
+   "final": {
+    "detail": "26 tests passed, activations=29 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "26 tests passed, activations=29 [warm]",
+    "elapsed": 0.09143880003830418,
+    "tests_run": 26,
+    "verdict": "survived"
+   }
+  },
+  "cb64af7a34": {
+   "cost": 0.012548000027891248,
+   "final": {
+    "detail": "5 tests passed, activations=16 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "5 tests passed, activations=16 [warm]",
+    "elapsed": 0.010256099980324507,
+    "tests_run": 5,
+    "verdict": "survived"
+   }
+  },
+  "ce17ae8823": {
+   "cost": 0.09431399998720735,
+   "final": {
+    "detail": "tests/test_test.py::test_cookie_forging [warm] TypeError: Cookies are disabled. Create a client with 'use_cookies=True'.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_test.py::test_cookie_forging [warm] TypeError: Cookies are disabled. Create a client with 'use_cookies=True'.",
+    "elapsed": 0.09402090002549812,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "cf92934a2a": {
+   "cost": 0.029585600015707314,
+   "final": {
+    "detail": "2 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=5 [warm]",
+    "elapsed": 0.029339400003664196,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "cfada3373c": {
+   "cost": 0.26633050001692027,
+   "final": {
+    "detail": "21 tests passed, activations=81 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "21 tests passed, activations=81 [warm]",
+    "elapsed": 0.26608769997255877,
+    "tests_run": 21,
+    "verdict": "survived"
+   }
+  },
+  "d1dbcb709d": {
+   "cost": 0.008029399963561445,
+   "final": {
+    "detail": "6 tests passed, activations=7 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "6 tests passed, activations=7 [warm]",
+    "elapsed": 0.007825399981811643,
+    "tests_run": 6,
+    "verdict": "survived"
+   }
+  },
+  "d293e9984b": {
+   "cost": 0.0771938000107184,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "elapsed": 0.0769641000078991,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "d2fadc5c95": {
+   "cost": 0.021944700041785836,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified [warm] assert not True",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_is_resource_modified [warm] assert not True",
+    "elapsed": 0.02148170000873506,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d3da75db7e": {
+   "cost": 0.08939680003095418,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header_empty[;a=b-] [warm] AssertionError: assert ('', {'a': 'b'}) == ('', {})",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header_empty[;a=b-] [warm] AssertionError: assert ('', {'a': 'b'}) == ('', {})",
+    "elapsed": 0.08888390002539381,
+    "tests_run": 82,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d494372da5": {
+   "cost": 0.02308489999268204,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/sansio/test_multipart.py::test_empty_field [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "elapsed": 0.022667600016575307,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "d586204411": {
+   "cost": 0.013710700033698231,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.013204699964262545,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "d69b7ef2a4": {
+   "cost": 0.0008644000045023859,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0007193000055849552,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "db58d5487a": {
+   "cost": 0.18604669999331236,
+   "final": {
+    "detail": "119 tests passed, activations=301 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "119 tests passed, activations=301 [warm]",
+    "elapsed": 0.1854400000302121,
+    "tests_run": 119,
+    "verdict": "survived"
+   }
+  },
+  "dbfee1cf18": {
+   "cost": 0.07138179999310523,
+   "final": {
+    "detail": "25 tests passed, activations=28 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "25 tests passed, activations=28 [warm]",
+    "elapsed": 0.06926790002034977,
+    "tests_run": 25,
+    "verdict": "survived"
+   }
+  },
+  "ddb1ed5936": {
+   "cost": 0.0018297000206075609,
+   "final": {
+    "detail": "2 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=10 [warm]",
+    "elapsed": 0.001494700030889362,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "dded0b4071": {
+   "cost": 0.005649600003380328,
+   "final": {
+    "detail": "2 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=6 [warm]",
+    "elapsed": 0.003996100043877959,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "df8a5538e6": {
+   "cost": 0.0668178999912925,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_response_iter_wrapping [warm] AssertionError: assert b'' == b'FOOBAR'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_response_iter_wrapping [warm] AssertionError: assert b'' == b'FOOBAR'",
+    "elapsed": 0.06648619996849447,
+    "tests_run": 5,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dfd593a583": {
+   "cost": 0.040802799980156124,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_drop_none [warm] werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'endp' with values ['flub'].",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_drop_none [warm] werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'endp' with values ['flub'].",
+    "elapsed": 0.04043270001420751,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e01690e996": {
+   "cost": 0.05349069996736944,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_validates_ranges[ranges2] [warm] Failed: DID NOT RAISE ValueError",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::test_range_validates_ranges[ranges2] [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 0.05322699999669567,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e027034fb2": {
+   "cost": 0.07164219999685884,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_range_request_out_of_bound [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "elapsed": 0.07140850002178922,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e18353d702": {
+   "cost": 0.02419780002674088,
+   "final": {
+    "detail": "13 tests passed, activations=293 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "13 tests passed, activations=293 [warm]",
+    "elapsed": 0.02393389999633655,
+    "tests_run": 13,
+    "verdict": "survived"
+   }
+  },
+  "e4f656e308": {
+   "cost": 0.014745099993888289,
+   "final": {
+    "detail": "13 tests passed, activations=18 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "13 tests passed, activations=18 [warm]",
+    "elapsed": 0.014394700003322214,
+    "tests_run": 13,
+    "verdict": "survived"
+   }
+  },
+  "e55acc4def": {
+   "cost": 0.057666199980303645,
+   "final": {
+    "detail": "tests/test_routing.py::test_static_regex_escape [warm] IndexError: tuple index out of range",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_static_regex_escape [warm] IndexError: tuple index out of range",
+    "elapsed": 0.057318099949043244,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e5c015cbe8": {
+   "cost": 0.6377323999768123,
+   "final": {
+    "detail": "192 tests passed, activations=626 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "192 tests passed, activations=626 [warm]",
+    "elapsed": 0.6350154000101611,
+    "tests_run": 192,
+    "verdict": "survived"
+   }
+  },
+  "e6502df4bb": {
+   "cost": 0.061277100001461804,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty] [warm] TypeError: 'NoneType' object is not iterable",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty] [warm] TypeError: 'NoneType' object is not iterable",
+    "elapsed": 0.06098180002300069,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e75db8121c": {
+   "cost": 0.04184100002748892,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_ranges [warm] TypeError: __bool__ should return bool, returned str",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_ranges [warm] TypeError: __bool__ should return bool, returned str",
+    "elapsed": 0.04017920000478625,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e97826da53": {
+   "cost": 0.04261580004822463,
+   "final": {
+    "detail": "tests/test_routing.py::test_redirect_path_quoting [warm] Failed: DID NOT RAISE RequestRedirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_redirect_path_quoting [warm] Failed: DID NOT RAISE RequestRedirect",
+    "elapsed": 0.04227149998769164,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "e97f750dfe": {
+   "cost": 0.016939499997533858,
+   "final": {
+    "detail": "1 tests passed, activations=20 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=20 [warm]",
+    "elapsed": 0.01665339997271076,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "e9894c5bea": {
+   "cost": 0.24580330000026152,
+   "final": {
+    "detail": "56 tests passed, activations=127 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "56 tests passed, activations=127 [warm]",
+    "elapsed": 0.24546100001316518,
+    "tests_run": 56,
+    "verdict": "survived"
+   }
+  },
+  "ebab2255e5": {
+   "cost": 4.844834000046831,
+   "final": {
+    "activations": 1,
+    "cost": 4.844834000046831,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.5749784000217915,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "ed47c88b82": {
+   "cost": 0.0031777999829500914,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.002962099970318377,
+    "tests_run": 1,
+    "verdict": "survived"
+   }
+  },
+  "ed86762dc9": {
+   "cost": 0.05854470003396273,
+   "final": {
+    "detail": "tests/test_routing.py::test_static_regex_escape [warm] TypeError: 'NoneType' object is not subscriptable",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_static_regex_escape [warm] TypeError: 'NoneType' object is not subscriptable",
+    "elapsed": 0.058240999991539866,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ee2200926c": {
+   "cost": 0.1470614999998361,
+   "final": {
+    "detail": "58 tests passed, activations=140 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "58 tests passed, activations=140 [warm]",
+    "elapsed": 0.14679959998466074,
+    "tests_run": 58,
+    "verdict": "survived"
+   }
+  },
+  "eea9c0720a": {
+   "cost": 0.04331729997647926,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] ValueError: invalid mimetype 'text/html;level=1'",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values7-matches7-None-text/html;level=1] [warm] ValueError: invalid mimetype 'text/html;level=1'",
+    "elapsed": 0.04304079996654764,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "ef35f8596e": {
+   "cost": 0.34176789998309687,
+   "final": {
+    "detail": "97 tests passed, activations=160 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "97 tests passed, activations=160 [warm]",
+    "elapsed": 0.3414265000028536,
+    "tests_run": 97,
+    "verdict": "survived"
+   }
+  },
+  "effcef369c": {
+   "cost": 0.02628799999365583,
+   "final": {
+    "detail": "tests/test_http.py::TestRegression::test_best_match_works [warm] AssertionError: assert None == 'foo/bar'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_http.py::TestRegression::test_best_match_works [warm] AssertionError: assert None == 'foo/bar'",
+    "elapsed": 0.025199900032021105,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f0648c2b2c": {
+   "cost": 12.715978500025813,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 16,
+    "cost": 6.008620800042991,
+    "detail": "10 tests passed, activations=16 [fresh]",
+    "failures": [],
+    "startup": 5.820470400038175,
+    "tests_run": 10,
+    "verdict": "survived"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 6.625725899997633,
+   "recycled": true,
+   "region": "runtime",
+   "warm": {
+    "detail": "killer failed again with mutant OFF: assert -1 == 1",
+    "elapsed": 0.08135050005512312,
+    "reason": "confirm-failed",
+    "tests_run": 4,
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.08163179998518899
+  },
+  "f1ede1669c": {
+   "cost": 0.006376100005581975,
+   "final": {
+    "detail": "9 tests passed, activations=27 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "9 tests passed, activations=27 [warm]",
+    "elapsed": 0.00595320004504174,
+    "tests_run": 9,
+    "verdict": "survived"
+   }
+  },
+  "f2ee7672a8": {
+   "cost": 0.012293599953409284,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugRepr::test_set_repr [warm] assert 'frozenset([<...pan></span>])' == 'frozenset([<...#39;</span>])'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_debug.py::TestDebugRepr::test_set_repr [warm] assert 'frozenset([<...pan></span>])' == 'frozenset([<...#39;</span>])'",
+    "elapsed": 0.011982300027739257,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f5994bdf8a": {
+   "cost": 0.06398740003351122,
+   "final": {
+    "detail": "tests/test_test.py::test_follow_redirect_body[307-True] [warm] assert 307 == 200",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_test.py::test_follow_redirect_body[307-True] [warm] assert 307 == 200",
+    "elapsed": 0.06366749998414889,
+    "tests_run": 9,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f6a1ef6ab1": {
+   "cost": 0.11247250001179054,
+   "final": {
+    "detail": "45 tests passed, activations=74 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "45 tests passed, activations=74 [warm]",
+    "elapsed": 0.10986690002027899,
+    "tests_run": 45,
+    "verdict": "survived"
+   }
+  },
+  "f6f8a8a85f": {
+   "cost": 0.03394509997451678,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert 'http://%7C.l...t/?v=1&v=&v=2' == '/?v=1&v=&v=2'",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_append_unknown_dict[value9-?v=1&v=&v=2] [warm] AssertionError: assert 'http://%7C.l...t/?v=1&v=&v=2' == '/?v=1&v=&v=2'",
+    "elapsed": 0.0335588000016287,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f81f52e165": {
+   "cost": 5.040627400041558,
+   "final": {
+    "activations": 1,
+    "cost": 5.040627400041558,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.595446199993603,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "f955d198c9": {
+   "cost": 0.10488359996816143,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_response_init_status_empty_string [warm] Failed: DID NOT RAISE ValueError",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wrappers.py::test_response_init_status_empty_string [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 0.10441960004391149,
+    "tests_run": 45,
+    "verdict": "killed (exception)"
+   }
+  },
+  "fa3919fc27": {
+   "cost": 0.04768220003461465,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_drop_none [warm] LookupError: the converter None does not exist",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_routing.py::test_build_drop_none [warm] LookupError: the converter None does not exist",
+    "elapsed": 0.04727810004260391,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   }
+  },
+  "fd5368f0e3": {
+   "cost": 0.004051900003105402,
+   "final": {
+    "detail": "2 tests passed, activations=38 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=38 [warm]",
+    "elapsed": 0.0038502999814227223,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "fe95e28f2a": {
+   "cost": 4.903177300002426,
+   "final": {
+    "activations": 1,
+    "cost": 4.903177300002426,
+    "detail": "tests/test_security.py::test_safe_join[b\\\\c-None] [fresh] AssertionError: assert 'a/b\\\\c' == None",
+    "failures": [
+     "tests/test_security.py::test_safe_join[b\\\\c-None]"
+    ],
+    "startup": 3.4534784000134096,
+    "tests_run": 863,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-only",
+   "region": "import-time"
+  },
+  "fe9d8909f9": {
+   "cost": 0.0019351000082679093,
+   "final": {
+    "detail": "2 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "2 tests passed, activations=4 [warm]",
+    "elapsed": 0.0017908000154420733,
+    "tests_run": 2,
+    "verdict": "survived"
+   }
+  },
+  "ff58a6fd21": {
+   "cost": 0.019454599998425692,
+   "final": {
+    "detail": "tests/test_wsgi.py::test_range_wrapper [warm] Failed: DID NOT RAISE StopIteration",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "region": "runtime",
+   "warm": {
+    "detail": "tests/test_wsgi.py::test_range_wrapper [warm] Failed: DID NOT RAISE StopIteration",
+    "elapsed": 0.019165800011251122,
+    "tests_run": 3,
+    "verdict": "killed (exception)"
+   }
+  }
+ },
+ "stats": {
+  "warm_recycled": 3,
+  "workers_started": 37
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "a_ver4_vs_c_runtime": [
+  23,
+  250
+ ],
+ "a_vs_c_import": [
+  2,
+  30
+ ],
+ "a_vs_c_runtime": [
+  23,
+  250
+ ],
+ "b_vs_c_import": [
+  30,
+  30
+ ],
+ "b_vs_c_runtime": [
+  26,
+  250
+ ],
+ "escalated": 13,
+ "escalations": {
+  "confirm-failed": 8,
+  "not-activated": 1,
+  "timeout": 4
+ },
+ "import_time": 30,
+ "labels_a": {
+  "oracle artefact: runs every covering test, a later one hangs after the kill": 10,
+  "oracle flaky": 9,
+  "switch-after-import (a clean warm worker reproduces it)": 6
+ },
+ "labels_b": {
+  "cross-mutant state leak (clean warm worker agrees with oracle)": 2,
+  "oracle artefact: runs every covering test, a later one hangs after the kill": 9,
+  "oracle flaky": 8,
+  "switch-after-import (a clean warm worker reproduces it)": 6,
+  "timeout budget artefact (a run with more slack gives the oracle's verdict)": 2,
+  "unexplained": 29
+ },
+ "n": 280,
+ "null_fastest_first_failures": [],
+ "runtime": 250,
+ "ver4_checked": 70,
+ "ver4_converted": {},
+ "ver4_converted_order_artefact": [],
+ "verdicts_a": {
+  "killed": 191,
+  "survived": 70,
+  "timeout": 9,
+  "unviable": 10
+ },
+ "verdicts_c": {
+  "killed": 168,
+  "survived": 68,
+  "timeout": 28,
+  "unviable": 16
+ }
+}

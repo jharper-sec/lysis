@@ -1,0 +1,59 @@
+{
+ "a_ver4_vs_c_runtime": [
+  26,
+  250
+ ],
+ "a_vs_c_import": [
+  0,
+  30
+ ],
+ "a_vs_c_runtime": [
+  25,
+  250
+ ],
+ "b_vs_c_import": [
+  30,
+  30
+ ],
+ "b_vs_c_runtime": [
+  28,
+  250
+ ],
+ "escalated": 27,
+ "escalations": {
+  "timeout": 27
+ },
+ "import_time": 30,
+ "labels_a": {
+  "oracle artefact: runs every covering test, a later one hangs after the kill": 9,
+  "oracle flaky": 4,
+  "test-order effect (fresh in warm order agrees with warm)": 4,
+  "timeout budget artefact (a run with more slack gives the oracle's verdict)": 8
+ },
+ "labels_b": {
+  "naive: import-time mutant has no runtime coverage": 27,
+  "oracle artefact: runs every covering test, a later one hangs after the kill": 9,
+  "oracle flaky": 7,
+  "test-order effect (fresh in warm order agrees with warm)": 4,
+  "timeout budget artefact (a run with more slack gives the oracle's verdict)": 10,
+  "unexplained": 1
+ },
+ "n": 280,
+ "null_fastest_first_failures": [],
+ "runtime": 250,
+ "ver4_checked": 63,
+ "ver4_converted": {
+  "1c6bd017ab": "killed (assertion/subtest)"
+ },
+ "ver4_converted_order_artefact": [],
+ "verdicts_a": {
+  "killed": 194,
+  "survived": 63,
+  "timeout": 23
+ },
+ "verdicts_c": {
+  "killed": 185,
+  "survived": 63,
+  "timeout": 32
+ }
+}

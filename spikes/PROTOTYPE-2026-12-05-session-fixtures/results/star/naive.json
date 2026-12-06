@@ -1,0 +1,2245 @@
+{
+ "elapsed": 302.4128454999882,
+ "results": {
+  "00fbc3483f": {
+   "activations": 2,
+   "cost": 0.13883429998531938,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_head_max[asyncio]",
+   "msg": "assert 200 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "017f379c21": {
+   "activations": 1,
+   "cost": 0.31004870001925156,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_closes_tempfile_on_stream_error[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "02d81d6094": {
+   "activations": 111,
+   "cost": 2.9673911000136286,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "02e76fa29b": {
+   "activations": 4,
+   "cost": 0.14948909997474402,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "AssertionError: assert [b'--40555e66... exquis', ...] == [b'--40555e66... exquis', ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "03462646eb": {
+   "activations": 1,
+   "cost": 0.08609779999824241,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_url_for_with_double_mount",
+   "msg": "starlette.routing.NoMatchFound: No route exists for name \"mount:static\" and params \"path\".",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "03c2970e64": {
+   "activations": 1,
+   "cost": 0.12916049995692447,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_with_range_header[asyncio]",
+   "msg": "assert 200 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "052a001b5a": {
+   "activations": 2,
+   "cost": 0.060767500021029264,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_multidict",
+   "msg": "AssertionError: assert ['123', '456', '789'] == ['789']",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "055488edc0": {
+   "activations": 3,
+   "cost": 0.06880139996064827,
+   "gc_elapsed": null,
+   "killer": "tests/test_requests.py::test_request_stream_called_twice[trio]",
+   "msg": "IndexError: pop from empty list",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "071f17cf7e": {
+   "activations": 2,
+   "cost": 0.07725540001410991,
+   "gc_elapsed": null,
+   "killer": "tests/test_schemas.py::test_schema_generation",
+   "msg": "AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "095e4b6c3b": {
+   "activations": 25,
+   "cost": 0.3664957999717444,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "09706bcdd4": {
+   "activations": 1,
+   "cost": 0.26549650001106784,
+   "gc_elapsed": null,
+   "killer": "tests/test_authentication.py::test_custom_on_error[asyncio]",
+   "msg": "AssertionError: TestClient did not receive any response.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "0a1db007cb": {
+   "activations": 25,
+   "cost": 0.442780900048092,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "0c269c9f16": {
+   "activations": 28,
+   "cost": 1.2778697999892756,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_sends_response_start_before_first_body_when_not_compressed[asyncio]",
+   "msg": "TimeoutError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "0c9e23e429": {
+   "activations": 1,
+   "cost": 0.1412008999614045,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_multidict",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "0e6f1a4c38": {
+   "activations": 1,
+   "cost": 0.210807700001169,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_blank_params",
+   "msg": "IndexError: tuple index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "1166ab6117": {
+   "activations": 1,
+   "cost": 0.1608542000176385,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_mount_named_repr",
+   "msg": "AssertionError: Routed paths must start with '/'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "11dff733ed": {
+   "activations": 8,
+   "cost": 0.2871070000110194,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_standalone_ws_route_matches[asyncio]",
+   "msg": "TypeError: ws_helloworld() takes 1 positional argument but 3 were given",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "1262735a94": {
+   "activations": 13,
+   "cost": 0.2602008000249043,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio]",
+   "msg": "assert 413 == 200",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "12b6b699fc": {
+   "activations": 1,
+   "cost": 0.30601359996944666,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_html_without_404[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "12b827fb03": {
+   "activations": 2,
+   "cost": 0.09415389999048784,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_headers",
+   "msg": "assert \"Headers({'a'... 'b': '789'})\" == \"Headers(raw=...b', b'789')])\"",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "13f497b50f": {
+   "activations": 2,
+   "cost": 0.30761010001879185,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_closes_tempfile_on_stream_error[asyncio]",
+   "msg": "starlette.formparsers.MultiPartException: The Content-Disposition header field \"name\" must be provided.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "14f2b6029a": {
+   "activations": 2,
+   "cost": 0.0552019999595359,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_routes",
+   "msg": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "15bd440dd7": {
+   "activations": 6,
+   "cost": 0.005962700000964105,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "15f3c29d19": {
+   "activations": 1,
+   "cost": 0.19714200001908466,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_duplicate_close[asyncio]",
+   "msg": "RuntimeError: Expected ASGI message \"websocket.http.response.body\", but got 'websocket.close'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "15fcecbf2c": {
+   "activations": 2,
+   "cost": 0.14473800000268966,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-gzip]",
+   "msg": "zlib.error: Error -3 while decompressing data: incorrect header check",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "16d8cdc522": {
+   "activations": 1,
+   "cost": 0.10364519996801391,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_query_params",
+   "msg": "AssertionError: Too many arguments.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "177eae9ec6": {
+   "activations": 1,
+   "cost": 0.08541249996051192,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_uploadfile_rolling[asyncio-unrolled]",
+   "msg": "AssertionError: assert 0 == 4",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "17ede22b64": {
+   "activations": 1,
+   "cost": 1.08565229998203,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_streaming_response_on_client_disconnects[asyncio]",
+   "msg": "AssertionError: Content streaming should stop itself.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "1abea32b7a": {
+   "activations": 1,
+   "cost": 0.057833699975162745,
+   "gc_elapsed": null,
+   "killer": "tests/test_config.py::test_config_with_encoding",
+   "msg": "AssertionError: assert 'ello \u4e16' == 'Hello \u4e16\u754c'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "1b30fffa42": {
+   "activations": 30,
+   "cost": 1.0776723999879323,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "1bfaa81aa0": {
+   "activations": 4,
+   "cost": 0.8923060999950394,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_base.py::test_error_context_propagation[asyncio]",
+   "msg": "AssertionError: assert None is not None",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "1c4b08e7c7": {
+   "activations": 46,
+   "cost": 0.7450364000396803,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "1e47c2df7b": {
+   "activations": 1,
+   "cost": 0.04523480002535507,
+   "gc_elapsed": null,
+   "killer": "tests/test_config.py::test_config_types",
+   "msg": "AttributeError: 'NoneType' object has no attribute '__name__'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "20ba572c58": {
+   "activations": 1,
+   "cost": 0.06534069997724146,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_from_scope_with_invalid_host[port-out-of-range]",
+   "msg": "AssertionError: assert 'foo:65536' == 'example.com'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2119711c07": {
+   "activations": 1,
+   "cost": 0.029490299988538027,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+   "msg": "TypeError: 'NoneType' object is not subscriptable",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "21643ea158": {
+   "activations": 1,
+   "cost": 0.05386800004635006,
+   "gc_elapsed": null,
+   "killer": "tests/test_testclient.py::test_trailer_error_respects_raise_server_exceptions[asyncio-False]",
+   "msg": "AssertionError: assert [] == [(b'x-item', b'partial')]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "219a822c25": {
+   "activations": 1,
+   "cost": 0.10008140001446009,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_host_reverse_urls",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "231b8963ad": {
+   "activations": 2,
+   "cost": 0.0372996999649331,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_mutable_headers",
+   "msg": "AssertionError: assert {'a': '2'} == {'a': '2', 'b': '4'}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "247e92af3a": {
+   "activations": 1,
+   "cost": 0.11686650000046939,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_subdomain_reverse_urls",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "24ccbde4c2": {
+   "activations": 1,
+   "cost": 0.11643140000524,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "AssertionError: assert 'Only support bytes range' == 'Range header...less than end'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "27bb45a95b": {
+   "activations": 406,
+   "cost": 14.315451300004497,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "281931e013": {
+   "activations": 1,
+   "cost": 0.32527730002766475,
+   "gc_elapsed": null,
+   "killer": "tests/test_requests.py::test_request_url_starlette_context[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2ad5ac8c60": {
+   "activations": 2,
+   "cost": 0.09810589998960495,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "AssertionError: assert [b'--1573d8f7...6a01b6e7f5--'] == [b'--1573d8f7... exquis', ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2c48ffdf47": {
+   "activations": 172,
+   "cost": 3.3607525000115857,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2cd932dddc": {
+   "activations": 2,
+   "cost": 0.25068719999399036,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_urlencoded_field_name_exceeds_max_part_size_raise[asyncio-app1-expectation1]",
+   "msg": "AssertionError: assert 'Field exceed...ze of 1023KB.' == 'Field exceed...ze of 1024KB.'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2dc86d67b9": {
+   "activations": 1,
+   "cost": 0.8461090999771841,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_client_disconnect_on_send[trio]",
+   "msg": "AssertionError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "2f951f4a84": {
+   "activations": 1,
+   "cost": 0.01726540003437549,
+   "gc_elapsed": null,
+   "killer": "tests/test_exceptions.py::test_websocket_str",
+   "msg": "AssertionError: assert '1008: None' == '1008: '",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "303012f98b": {
+   "activations": 99,
+   "cost": 3.020693200000096,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "304b88d488": {
+   "activations": 2,
+   "cost": 0.05186219996539876,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_duplicated_param_names",
+   "msg": "AssertionError: Regex pattern did not match.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3191bcf3f7": {
+   "activations": 1,
+   "cost": 0.06744069996057078,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_standalone_ws_route_does_not_match[asyncio]",
+   "msg": "Failed: DID NOT RAISE WebSocketDisconnect",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "36041e8080": {
+   "activations": 7,
+   "cost": 0.1938672999967821,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_416[asyncio]",
+   "msg": "assert 400 == 416",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "36f0d7f8f9": {
+   "activations": 1,
+   "cost": 0.10958639997988939,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "assert 200 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3767ec0ea9": {
+   "activations": 1,
+   "cost": 0.2375723000150174,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware_ipv6[asyncio-[2001:db8::1]-400]",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "37da6e2491": {
+   "activations": 52,
+   "cost": 0.6508621000102721,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "392b13702c": {
+   "activations": 2,
+   "cost": 0.09453429997665808,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_standalone_ws_route_matches[asyncio]",
+   "msg": "starlette.websockets.WebSocketDisconnect",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3937321ba6": {
+   "activations": 28,
+   "cost": 0.6299694000044838,
+   "gc_elapsed": null,
+   "killer": "tests/test_exceptions.py::test_not_modified[asyncio]",
+   "msg": "AssertionError: assert 'Not Modified' == ''",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "39f31c8310": {
+   "activations": 5,
+   "cost": 0.18502079998143017,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_request_without_charset_for_filename[asyncio]",
+   "msg": "ExceptionGroup: multiple unraisable exception warnings (2 sub-exceptions)",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3a03bd0391": {
+   "activations": 1,
+   "cost": 0.7002701000310481,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_from_scope_with_invalid_host[port-out-of-range]",
+   "msg": "AssertionError: assert 'foo:65536' == 'example.com'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3a6aa7e595": {
+   "activations": 1,
+   "cost": 0.12128790002316236,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "AssertionError: assert 'Range header... be requested' == 'Range header...less than end'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3bf923f811": {
+   "activations": 101,
+   "cost": 1.707178800017573,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3c37ce9d9e": {
+   "activations": 1,
+   "cost": 0.1310047999722883,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_request_without_charset_for_filename[asyncio]",
+   "msg": "AssertionError: assert {'file': {'fi...'image/jpeg'}} == {'file': {'fi...'image/jpeg'}}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3c9657a321": {
+   "activations": 249,
+   "cost": 5.297702600015327,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "3f71c0b842": {
+   "activations": 1,
+   "cost": 0.05293070001062006,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_for_pathsend_responses[trio]",
+   "msg": "AssertionError: assert 'http.response.body' == 'http.response.pathsend'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "40587a3d0c": {
+   "activations": 35,
+   "cost": 0.07710209995275363,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "40637eb933": {
+   "activations": 1,
+   "cost": 0.39353520004078746,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_cors.py::test_cors_preflight_rejects_custom_method_with_wildcard[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "4070d7820a": {
+   "activations": 379,
+   "cost": 18.732558999967296,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "407180ce41": {
+   "activations": 1,
+   "cost": 0.03418309998232871,
+   "gc_elapsed": null,
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_decode_text_rejects_message_without_text[asyncio]",
+   "msg": "AssertionError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "410b57085a": {
+   "activations": 1,
+   "cost": 0.1371373999863863,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_standalone_ws_route_does_not_match[asyncio]",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "4c2dfdcae6": {
+   "activations": 60,
+   "cost": 0.970257600012701,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "4d534984bf": {
+   "activations": 1,
+   "cost": 0.04166889999760315,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_session.py::test_session_zero_max_age[asyncio]",
+   "msg": "AssertionError: assert '; Max-Age=0; ' in 'session=eyJzb21lIjogImRhdGEifQ==.axSAqA.VhiRRzvtgF35TWuoJmGiSmfW97M; path=/; httponly; samesite=lax'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "4fb7e10e90": {
+   "activations": 44,
+   "cost": 0.8566145999939181,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "4feb006cbd": {
+   "activations": 1,
+   "cost": 0.08528929995372891,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_head_max[asyncio]",
+   "msg": "assert 207 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "52cfca0e2c": {
+   "activations": 1,
+   "cost": 0.022473599994555116,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_trusted_host.py::test_default_allowed_hosts",
+   "msg": "AssertionError: Domain wildcard patterns must be like '*.example.com'.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "541769608a": {
+   "activations": 1,
+   "cost": 0.05599030002485961,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_for_pathsend_responses[trio]",
+   "msg": "assert 0 == 2",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5453b23ff8": {
+   "activations": 6,
+   "cost": 0.10199830000055954,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_url_path_for_with_double_slash_path",
+   "msg": "AssertionError: assert '/example.org/a' == '/%2Fexample.org/a'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5630b31106": {
+   "activations": 3,
+   "cost": 0.2824597000144422,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_standalone_route_matches[asyncio]",
+   "msg": "TypeError: argument of type 'NoneType' is not iterable",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "57baea34bf": {
+   "activations": 12,
+   "cost": 0.37180600001011044,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "58b02b5fec": {
+   "activations": 55,
+   "cost": 7.015648300002795,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0--None]",
+   "msg": "TimeoutError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5a95e6f24f": {
+   "activations": 27,
+   "cost": 0.6743939999723807,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "5bb25312b7": {
+   "activations": 3,
+   "cost": 0.19614100002218038,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_websocket_send_and_receive_json[asyncio]",
+   "msg": "KeyError: 'text'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5d0d458cd5": {
+   "activations": 6,
+   "cost": 0.1697087999782525,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_opentelemetry.py::test_http_span_records_server_error[trio]",
+   "msg": "assert 501 == 500",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5dfee0d7ed": {
+   "activations": 73,
+   "cost": 2.562719899986405,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_count_limit[asyncio]",
+   "msg": "assert 200 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5e9df53409": {
+   "activations": 1,
+   "cost": 0.05137149995425716,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_body_limit.py::test_non_request_message_passes_through[asyncio]",
+   "msg": "TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5f3e15e86f": {
+   "activations": 1,
+   "cost": 0.10491389996604994,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_send_response_multi[asyncio]",
+   "msg": "AssertionError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5f9a594cce": {
+   "activations": 1,
+   "cost": 0.1662779999896884,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[trio-True]",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "5fc4816ea6": {
+   "activations": 12,
+   "cost": 0.2544560999958776,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "5fdf797f84": {
+   "activations": 4,
+   "cost": 0.1439399000373669,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware_ipv6[asyncio-[2001:db8::1]-400]",
+   "msg": "httpx2.RemoteProtocolError: Invalid URL in location header: Invalid port: 'db8::1]'.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "60480b6234": {
+   "activations": 1,
+   "cost": 0.0946072000078857,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-gzip]",
+   "msg": "ValueError: Invalid initialization option",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "613cfa4cd8": {
+   "activations": 7,
+   "cost": 0.22964959999080747,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "assert 200 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "614dc83078": {
+   "activations": 2,
+   "cost": 0.14585109998006374,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "61a55e2205": {
+   "activations": 197,
+   "cost": 3.7735698000178672,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "63cff3c93a": {
+   "activations": 1,
+   "cost": 0.04053190001286566,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_405[asyncio]",
+   "msg": "assert 406 == 405",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6571eeefe1": {
+   "activations": 120,
+   "cost": 1.8856436999631114,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6609a717f2": {
+   "activations": 6,
+   "cost": 0.27154290000908077,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+   "msg": "AssertionError: assert '449' == '448'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "66905a33a9": {
+   "activations": 1,
+   "cost": 0.06402799999341369,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_exclude_content_types_matching[asyncio-header-is-normalized]",
+   "msg": "AssertionError: assert b'' == b'xxxxxxxxxxx...xxxxxxxxxxxxx'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "683ae173a1": {
+   "activations": 1,
+   "cost": 0.09434790001250803,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_with_range_header[asyncio]",
+   "msg": "assert 200 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "68491f2c85": {
+   "activations": 6,
+   "cost": 0.27367369999410585,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+   "msg": "AssertionError: assert '450' == '448'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "684b5ad342": {
+   "activations": 249,
+   "cost": 5.3636236999882385,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "68d2f4cfb2": {
+   "activations": 6,
+   "cost": 0.10504739999305457,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "690849131d": {
+   "activations": 1,
+   "cost": 0.12964300002204254,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "assert 206 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6b35ebd0c1": {
+   "activations": 3,
+   "cost": 0.016111800039652735,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "6b58b97f94": {
+   "activations": 16,
+   "cost": 0.27141579997260123,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "6c307904fa": {
+   "cost": 52.88269890000811,
+   "verdict": "timeout"
+  },
+  "6d2fb8af68": {
+   "activations": 1,
+   "cost": 0.1048527000239119,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "AssertionError: assert 'Range header... be requested' == 'Range header...less than end'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6da9af70d3": {
+   "activations": 2,
+   "cost": 0.15366730000823736,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "assert 416 == 206",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6ef97f1a39": {
+   "activations": 1,
+   "cost": 0.07673630001954734,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_exception_on_mounted_apps[asyncio]",
+   "msg": "assert \"unsupported ...tr' and 'str'\" == 'Exc'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "6effd42494": {
+   "activations": 38,
+   "cost": 1.8180858000414446,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "70841ab92e": {
+   "activations": 1,
+   "cost": 0.0594909000210464,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_client_disconnect_on_send[trio]",
+   "msg": "starlette.websockets.WebSocketDisconnected: Cannot call \"send\" once a close message has been sent.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "71050479da": {
+   "activations": 5,
+   "cost": 0.06387640000320971,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url",
+   "msg": "AssertionError: assert <[ValueError('Invalid IPv6 URL') raised in repr()] URL object at 0x16d8a48b7d0> == 'https://[fe::2]:123'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "718cb2cbac": {
+   "activations": 28,
+   "cost": 0.04790320002939552,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "71e59316a6": {
+   "activations": 12,
+   "cost": 0.28514139994513243,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+   "msg": "AssertionError: assert '36' == '448'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "73bc92b8d2": {
+   "activations": 5,
+   "cost": 0.3596252999850549,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_request_without_charset_for_filename[asyncio]",
+   "msg": "AssertionError: assert {'file': {'fi...'image/jpeg'}} == {'file': {'fi...'image/jpeg'}}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "744508ecb8": {
+   "activations": 32,
+   "cost": 0.034015399985946715,
+   "gc_elapsed": null,
+   "killer": "tests/test_schemas.py::test_schema_generation",
+   "msg": "AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "75b399dfb9": {
+   "activations": 5,
+   "cost": 0.12026569998124614,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_cors.py::test_cors_disallowed_preflight[asyncio]",
+   "msg": "AssertionError: assert 'Disallowed C...rigin, method' == 'Disallowed C...thod, headers'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "76bfa7365e": {
+   "activations": 1,
+   "cost": 0.07221109996316954,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_unhandled_os_error_returns_500[asyncio]",
+   "msg": "assert 404 == 500",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "76c0f3d2bb": {
+   "activations": 32,
+   "cost": 0.6850416000233963,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "77a35fbf22": {
+   "activations": 1,
+   "cost": 0.12232850003056228,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "assert 206 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "78decca1e5": {
+   "activations": 2,
+   "cost": 0.023486599966417998,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_routes",
+   "msg": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "798a450ee3": {
+   "activations": 1,
+   "cost": 0.2151814000098966,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_session.py::test_domain_cookie[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "7998b66eff": {
+   "activations": 1,
+   "cost": 0.1909676999785006,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "7a4467215b": {
+   "activations": 52,
+   "cost": 1.8387694000266492,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "7caf2a5782": {
+   "activations": 1,
+   "cost": 0.03700269997352734,
+   "gc_elapsed": null,
+   "killer": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2",
+   "msg": "AssertionError: assert 'query' not in {'get': {'responses': {200: {'description': 'A list of users.', 'examples': [{'username': 'tom'}, {'username': 'lucy'}...t",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "7cc5fb9c86": {
+   "activations": 36,
+   "cost": 1.4402747999993153,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "7ce0fb50d8": {
+   "activations": 4,
+   "cost": 0.1221767999813892,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "7ce549ecad": {
+   "activations": 1,
+   "cost": 0.09005070000421256,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-identity]",
+   "msg": "KeyError: 'headers'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "7cf175d2df": {
+   "activations": 46,
+   "cost": 0.9963537000003271,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "7dc152c989": {
+   "activations": 2,
+   "cost": 0.03308959997957572,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_routes",
+   "msg": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "80975b2cf9": {
+   "activations": 3,
+   "cost": 0.07226950000040233,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+   "msg": "AssertionError: assert 'https://testserver:443/' == 'https://testserver/'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "80b9964273": {
+   "activations": 16,
+   "cost": 0.03179420001106337,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "80e4240986": {
+   "activations": 4,
+   "cost": 0.11646620003739372,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_session.py::test_set_cookie_only_on_modification[asyncio]",
+   "msg": "AssertionError: assert 'set-cookie' not in Headers({'content-length': '27', 'content-type': 'application/json', 'vary': 'Cookie', 'set-cookie': 'session=null; p",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "814a71694b": {
+   "activations": 15,
+   "cost": 0.516094200022053,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_base.py::test_error_context_propagation[asyncio]",
+   "msg": "AssertionError: assert None is not None",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "820481b9f6": {
+   "activations": 1,
+   "cost": 0.1111862999969162,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_from_scope_with_ipv6_server[server0-[::1]]",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'is_valid_port'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "82c992334a": {
+   "activations": 1,
+   "cost": 0.18738369998754933,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_receive_bytes_before_accept[asyncio]",
+   "msg": "KeyError: 'bytes'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "848a75f3b1": {
+   "activations": 7,
+   "cost": 0.2169432999799028,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "85e1ff651d": {
+   "activations": 223,
+   "cost": 3.6255342999938875,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "870d803375": {
+   "activations": 2,
+   "cost": 0.07922730001155287,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_delete_cookie_partitioned[False]",
+   "msg": "AssertionError: assert '' == '0'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "87a6a7ab6f": {
+   "activations": 1,
+   "cost": 0.12876629998208955,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_base.py::test_read_request_disconnected_after_consuming_steam[asyncio]",
+   "msg": "AssertionError: Unexpected message: {'type': 'http.response.body', 'body': b''}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "87b5297848": {
+   "activations": 1,
+   "cost": 0.11142410000320524,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "8a557842f3": {
+   "activations": 1,
+   "cost": 0.07020939997164533,
+   "gc_elapsed": null,
+   "killer": "tests/test_endpoints.py::test_http_endpoint_supports_early_hints[asyncio]",
+   "msg": "AssertionError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "8aacf7339c": {
+   "activations": 20,
+   "cost": 0.40800990001298487,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_response_do_not_add_redundant_charset[asyncio]",
+   "msg": "AssertionError: assert 'text/plain; ...charset=utf-8' == 'text/plain; charset=utf-8'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "8d643995b6": {
+   "activations": 4,
+   "cost": 0.23164890002226457,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_on_head_method[trio]",
+   "msg": "TypeError: 'NoneType' object is not subscriptable",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "8e13d96466": {
+   "activations": 12,
+   "cost": 0.021873500023502856,
+   "gc_elapsed": null,
+   "killer": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2",
+   "msg": "KeyError: '/users'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "8efa8e0e48": {
+   "activations": 28,
+   "cost": 0.04988230002345517,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "8fc787dc2f": {
+   "activations": 1,
+   "cost": 0.10522560001118109,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_websocket_route_repr",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9135b11f79": {
+   "activations": 4,
+   "cost": 0.1897408000077121,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "927c69c726": {
+   "activations": 34,
+   "cost": 1.2303497000248171,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "928d1440d0": {
+   "activations": 2,
+   "cost": 0.03894830000353977,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_routes",
+   "msg": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "92dd8e16c9": {
+   "cost": 38.25571330002276,
+   "verdict": "timeout"
+  },
+  "92e790ca9c": {
+   "activations": 2,
+   "cost": 0.07966380001744255,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_multi_small_chunk_size[asyncio]",
+   "msg": "AssertionError: assert [b'--feafea3f... b'\\r\\n', ...] == [b'--feafea3f... exquis', ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "935c7294a4": {
+   "activations": 12,
+   "cost": 0.26687910000327975,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+   "msg": "AssertionError: assert '436' == '448'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9554cc7d39": {
+   "activations": 1,
+   "cost": 0.11140120000345632,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_416[asyncio]",
+   "msg": "assert 417 == 416",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "966ff361b4": {
+   "activations": 142,
+   "cost": 4.7458463999792,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "9739c87e38": {
+   "activations": 4032,
+   "cost": 1.0067131000105292,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_urlencoded_limits_stop_parsing_within_a_single_chunk[trio]",
+   "msg": "assert 10 == 11",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "98013dc5c9": {
+   "activations": 3,
+   "cost": 0.11241540004266426,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_from_scope_with_delimiters_in_path",
+   "msg": "AssertionError: assert URL('/a%3Fb%23c?d=e') == 'http://example.org/a%3Fb%23c?d=e'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "980947eeaa": {
+   "activations": 5,
+   "cost": 0.44511040003271773,
+   "gc_elapsed": null,
+   "killer": "tests/test_authentication.py::test_authentication_required[asyncio]",
+   "msg": "assert 401 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9bb3b56e1c": {
+   "activations": 3,
+   "cost": 0.08492379996459931,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_upload_file_repr[asyncio]",
+   "msg": "AssertionError: assert 'UploadFile(f...headers=None)' == 'UploadFile(f...=Headers({}))'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9bca907c3a": {
+   "activations": 16045,
+   "cost": 3.4381842000293545,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "9caa13e35a": {
+   "activations": 4,
+   "cost": 0.15985779999755323,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "9cb5576cf9": {
+   "activations": 11,
+   "cost": 0.1811335000093095,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_base.py::test_read_request_stream_in_dispatch_wrapping_app_calls_body[asyncio]",
+   "msg": "AssertionError: assert [{'type': 'ht...body': False}] == [{'type': 'ht...body': False}]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9cef56b17a": {
+   "activations": 1,
+   "cost": 0.027285999967716634,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_build_environ",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9d19074bd2": {
+   "activations": 9,
+   "cost": 0.018722300010267645,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "9d729c6399": {
+   "activations": 1,
+   "cost": 0.04689300002064556,
+   "gc_elapsed": null,
+   "killer": "tests/test__utils.py::test_get_route_path[scope2-]",
+   "msg": "IndexError: string index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "9e5f0ecc88": {
+   "activations": 4,
+   "cost": 0.06978170003276318,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_host_routing_rejects_invalid_hosts[asyncio-[:::]]",
+   "msg": "assert 200 == 404",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a001e66c18": {
+   "activations": 2,
+   "cost": 0.03009429998928681,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_middleware.py::test_middleware_repr",
+   "msg": "TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a07498830c": {
+   "activations": 18,
+   "cost": 0.7938428000197746,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "a19930327d": {
+   "activations": 40,
+   "cost": 1.0275273000006564,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "a407671777": {
+   "activations": 1,
+   "cost": 0.12324179999995977,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_url_for_with_double_mount",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a4440fae08": {
+   "activations": 1,
+   "cost": 0.27547940000658855,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_configured_with_missing_directory[asyncio]",
+   "msg": "AssertionError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a568675ffe": {
+   "activations": 12,
+   "cost": 0.2950338000082411,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+   "msg": "AssertionError: assert '44' == '448'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a58f8a776d": {
+   "activations": 5,
+   "cost": 0.08941680000862107,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+   "msg": "AssertionError: assert 'https://testserver:000080/' == 'https://testserver/'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "a8af978f4a": {
+   "activations": 1,
+   "cost": 0.03571399999782443,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_build_environ",
+   "msg": "AssertionError: assert {'REQUEST_MET...3&b=456', ...} == {'CONTENT_LEN...ple.org', ...}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "aa4d3bf0df": {
+   "activations": 1,
+   "cost": 0.19102999998722225,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_formdata_equality_with_multiple_uploads",
+   "msg": "TypeError: '<' not supported between instances of 'UploadFile' and 'UploadFile'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "aab4751f06": {
+   "activations": 1,
+   "cost": 0.03685059997951612,
+   "gc_elapsed": null,
+   "killer": "tests/test_exceptions.py::test_force_500_response[asyncio]",
+   "msg": "assert 501 == 500",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "aafdd80d3a": {
+   "activations": 1,
+   "cost": 0.07658769999397919,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_cors.py::test_preflight_allows_request_origin_if_origins_wildcard_and_credentials_allowed[asyncio]",
+   "msg": "assert 201 == 200",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ab2d8ebb15": {
+   "activations": 1,
+   "cost": 0.06838999997125939,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_client_disconnect_on_send[trio]",
+   "msg": "RuntimeError: Expected ASGI message \"websocket.http.response.body\", but got 'websocket.send'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ae5e1628b7": {
+   "activations": 1,
+   "cost": 0.04321660002460703,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_sends_response_start_before_first_body_when_not_compressed[asyncio]",
+   "msg": "AssertionError: assert ['http.respon...esponse.body'] == ['http.respon...esponse.body']",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "aeae96b385": {
+   "activations": 1,
+   "cost": 0.06879940000362694,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_304_with_if_none_match_wildcard[asyncio-*-HEAD]",
+   "msg": "assert 200 == 304",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "aec0e05073": {
+   "activations": 11,
+   "cost": 0.00843929999973625,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "b067ed57b0": {
+   "activations": 48,
+   "cost": 1.1878217000048608,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "b2001bec8f": {
+   "activations": 3,
+   "cost": 0.16735020000487566,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_max_part_size_exceeds_custom_limit[asyncio-app1-expectation1]",
+   "msg": "AssertionError: assert 'Part exceede...f 10485760KB.' == 'Part exceede...size of 10KB.'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b256534477": {
+   "activations": 101,
+   "cost": 1.7453362999949604,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b28213aab7": {
+   "activations": 1,
+   "cost": 0.050877500034403056,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_mount_asgi_app_with_middleware_url_path_for",
+   "msg": "Failed: DID NOT RAISE NoMatchFound",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b42afc4f85": {
+   "activations": 3,
+   "cost": 0.06571430002804846,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-gzip]",
+   "msg": "zlib.error: Error -3 while decompressing data: incorrect header check",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b705a40185": {
+   "activations": 38,
+   "cost": 2.255665400007274,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "b76ba86fd0": {
+   "activations": 109,
+   "cost": 1.8862025999696925,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b8434dc631": {
+   "activations": 5,
+   "cost": 0.07909989997278899,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_host_reverse_urls",
+   "msg": "KeyError: 'path'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b84c341c9c": {
+   "activations": 1,
+   "cost": 0.09776110004168004,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_streaming_response_on_client_disconnects[asyncio]",
+   "msg": "NotImplementedError",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "b8c2313bb0": {
+   "activations": 4,
+   "cost": 0.11022709996905178,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_session.py::test_session_zero_max_age[asyncio]",
+   "msg": "KeyError: 'set-cookie'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ba109138c7": {
+   "activations": 12,
+   "cost": 0.9696297000045888,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_multipart_request_large_file_rollover_in_background_thread[asyncio]",
+   "msg": "blockbuster.blockbuster.BlockingError: Blocking call to os.path.abspath",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ba2bce8acf": {
+   "activations": 1,
+   "cost": 0.06407930003479123,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_url_from_scope_with_ipv6_server[server0-[::1]]",
+   "msg": "AssertionError: assert '[::1]:80' == '[::1]'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ba3f1f9873": {
+   "activations": 1,
+   "cost": 0.18631970003480092,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_exclude_content_types_matching[asyncio-header-is-normalized]",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "bc3558d215": {
+   "activations": 1,
+   "cost": 0.19231920002494007,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_route_converters[trio]",
+   "msg": "AssertionError: Negative floats are not supported",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "bc894e61ba": {
+   "activations": 815,
+   "cost": 20.129633000004105,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "be8a49cbda": {
+   "activations": 1,
+   "cost": 0.18563020002329722,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "becde3a60b": {
+   "activations": 1,
+   "cost": 0.07694340002490208,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-identity]",
+   "msg": "KeyError: 'headers'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "c2ac950933": {
+   "activations": 42,
+   "cost": 1.1598250000388362,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "c2c61b4677": {
+   "activations": 1,
+   "cost": 0.06509669998195022,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_duplicated_param_names",
+   "msg": "AssertionError: Regex pattern did not match.",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "c585de2c23": {
+   "activations": 6,
+   "cost": 0.18166160001419485,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "c5875699d4": {
+   "activations": 1,
+   "cost": 0.12596560001838952,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+   "msg": "KeyError: 'content-type'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "c5bee3eca3": {
+   "activations": 56,
+   "cost": 0.6797270000097342,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "c7e708c4ea": {
+   "activations": 1,
+   "cost": 0.0529493999783881,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_rejects_absolute_windows_paths",
+   "msg": "TypeError: 'NoneType' object is not iterable",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "c9c9ebdbc0": {
+   "activations": 1,
+   "cost": 0.05423900001915172,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+   "msg": "IndexError: tuple index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "c9f23e5373": {
+   "activations": 6,
+   "cost": 0.4490515999495983,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "cab2f6279c": {
+   "activations": 82,
+   "cost": 2.9829911999986507,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "cbce6b2240": {
+   "activations": 1,
+   "cost": 0.04941179999150336,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_body_limit.py::test_content_length_rejects_before_receiving_body[trio]",
+   "msg": "AssertionError: receive should not be called",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ccac4e725d": {
+   "activations": 5,
+   "cost": 0.08524929999839514,
+   "gc_elapsed": null,
+   "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+   "msg": "assert '\\'say \"hi\"\\'' == 'say \"hi\"'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "cce746fb45": {
+   "activations": 4,
+   "cost": 0.17663900001207367,
+   "gc_elapsed": null,
+   "killer": "tests/test_testclient.py::test_trailer_error_respects_raise_server_exceptions[asyncio-False]",
+   "msg": "AssertionError: assert [] == [(b'x-item', b'partial')]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ceecb9a011": {
+   "activations": 1,
+   "cost": 0.21516510000219569,
+   "gc_elapsed": null,
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio]",
+   "msg": "assert 1011 == 1001",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "cfe2cbad88": {
+   "activations": 1,
+   "cost": 0.18773510004393756,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_for_pathsend_responses[trio]",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d0200b9acc": {
+   "activations": 4,
+   "cost": 0.04502160003175959,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_wsgi.py::test_build_environ",
+   "msg": "AssertionError: assert {'REQUEST_MET...3&b=456', ...} == {'CONTENT_LEN...ple.org', ...}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d084ad60af": {
+   "activations": 150,
+   "cost": 5.434471299988218,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "d1d86daf38": {
+   "activations": 198,
+   "cost": 6.488465300004464,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "d29050dcf7": {
+   "activations": 1,
+   "cost": 0.12864509999053553,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_mount_named_repr",
+   "msg": "TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d35ac45688": {
+   "activations": 6,
+   "cost": 0.139184900035616,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_urlencoded_max_fields_is_customizable[asyncio-app-expectation0]",
+   "msg": "assert 200 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d3864129da": {
+   "activations": 1,
+   "cost": 0.22302410000702366,
+   "gc_elapsed": null,
+   "killer": "tests/test_websockets.py::test_websocket_send_and_receive_json[asyncio]",
+   "msg": "KeyError: 'text'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d448644bb7": {
+   "activations": 1,
+   "cost": 0.23593490000348538,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_mount_named_repr",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d62a0f1278": {
+   "activations": 30,
+   "cost": 1.31271420000121,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_upload_file_repr[trio]",
+   "msg": "pytest.PytestUnraisableExceptionWarning: Exception ignored in: <function SpooledTemporaryFile.__del__ at 0x0000016D8711A0C0>",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "d95c229528": {
+   "activations": 2551,
+   "cost": 1.8024771999916993,
+   "gc_elapsed": null,
+   "killer": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1]",
+   "msg": "AssertionError: assert 'Too many fie...elds is 1000.' == 'Too many fil...iles is 1000.'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "daf88926cb": {
+   "activations": 1,
+   "cost": 0.03131629998097196,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware_ipv6[asyncio-[2001:db8::1]-400]",
+   "msg": "assert 401 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "db3e747037": {
+   "activations": 2,
+   "cost": 0.06610840000212193,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_body_limit.py::test_route_override_applies_when_middleware_defers_response_start[asyncio]",
+   "msg": "assert 413 == 200",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "dbc0f811e7": {
+   "activations": 1,
+   "cost": 0.23067239997908473,
+   "gc_elapsed": null,
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio]",
+   "msg": "assert 1000 == 1001",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "dcfaecda9c": {
+   "activations": 3,
+   "cost": 0.17226089996984228,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_with_pathsend[asyncio]",
+   "msg": "AssertionError: assert 'application/octet-stream' == 'image/png'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ddf81d6133": {
+   "activations": 1,
+   "cost": 0.2364423000253737,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_exclude_content_types_matching[asyncio-header-is-normalized]",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "de18bb8a41": {
+   "activations": 2,
+   "cost": 0.03802269999869168,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_mutable_headers",
+   "msg": "AssertionError: assert {'a': '2'} == {'b': '4'}",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "df27ce1cf2": {
+   "activations": 2,
+   "cost": 0.08467579999705777,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_cors.py::test_cors_vary_header_defaults_to_origin[asyncio]",
+   "msg": "KeyError: 'vary'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e043f64eb2": {
+   "activations": 194,
+   "cost": 4.18129040003987,
+   "gc_elapsed": null,
+   "killer": "tests/test_convertors.py::test_datetime_convertor[trio]",
+   "msg": "AssertionError: Unknown path convertor 'datetime'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e096cd89f0": {
+   "activations": 1,
+   "cost": 0.07749439997132868,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_websocket_route_repr",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e164c7b9c6": {
+   "activations": 1,
+   "cost": 0.10896390001289546,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "assert 200 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e2b0d21466": {
+   "activations": 155,
+   "cost": 3.1095754000125453,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "e58a3ef8dd": {
+   "activations": 179,
+   "cost": 6.522416000021622,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "e63627536e": {
+   "activations": 1,
+   "cost": 0.057609900017268956,
+   "gc_elapsed": null,
+   "killer": "tests/test_staticfiles.py::test_staticfiles_null_byte_in_path[asyncio]",
+   "msg": "assert 405 == 404",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e8d0e0915c": {
+   "activations": 1,
+   "cost": 0.1196067999699153,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_inverted_single_byte_range[asyncio]",
+   "msg": "assert 206 == 400",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e902ffc07b": {
+   "activations": 1,
+   "cost": 0.050496700045187026,
+   "gc_elapsed": null,
+   "killer": "tests/test_datastructures.py::test_formdata_equality_with_multiple_uploads",
+   "msg": "AssertionError: assert FormData([('f...'name', 'x')]) == FormData([('f...'name', 'x')])",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "e9471b2853": {
+   "activations": 1,
+   "cost": 0.14957720000529662,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[trio-True]",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "eb03f4f6d0": {
+   "activations": 4066,
+   "cost": 2.0218422999605536,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "eb8652b60e": {
+   "activations": 1,
+   "cost": 0.33290520001901314,
+   "gc_elapsed": null,
+   "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio]",
+   "msg": "assert 1011 == 1001",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ec0e59168c": {
+   "activations": 1,
+   "cost": 0.12324300000909716,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+   "msg": "KeyError: 'content-type'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "f1f5bb8310": {
+   "activations": 192,
+   "cost": 6.6618340000277385,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "f20249725a": {
+   "activations": 30,
+   "cost": 1.2014502999954857,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "f26d5b79d2": {
+   "activations": 4,
+   "cost": 0.0744202999630943,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "f2f1094dde": {
+   "activations": 1,
+   "cost": 0.13135640003019944,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_mount_named_repr",
+   "msg": "TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "f3a1b67aa6": {
+   "activations": 3,
+   "cost": 0.026137700013350695,
+   "gc_elapsed": null,
+   "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+   "msg": "assert 'ay \"hi\"' == 'say \"hi\"'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "f4a2c594ad": {
+   "activations": 198,
+   "cost": 6.998734600027092,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "f605a154a3": {
+   "activations": 2,
+   "cost": 0.04963809996843338,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_passes_through_early_hints[asyncio-gzip]",
+   "msg": "zlib.error: Error -3 while decompressing data: incorrect header check",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "f65556b229": {
+   "activations": 2,
+   "cost": 0.029093799996189773,
+   "gc_elapsed": null,
+   "killer": "tests/test_applications.py::test_routes",
+   "msg": "AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "fc42654515": {
+   "activations": 1,
+   "cost": 0.20812819997081533,
+   "gc_elapsed": null,
+   "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_for_pathsend_responses[trio]",
+   "msg": "AttributeError: 'NoneType' object has no attribute 'split'",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "fcd0cdcd3f": {
+   "activations": 1,
+   "cost": 0.3370732000330463,
+   "gc_elapsed": null,
+   "killer": "tests/test_responses.py::test_file_response_range_head_max[asyncio]",
+   "msg": "IndexError: list index out of range",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "fdb24a82c9": {
+   "activations": 124,
+   "cost": 3.2528527000104077,
+   "gc_elapsed": null,
+   "killer": null,
+   "msg": null,
+   "unraisable": null,
+   "verdict": "survived"
+  },
+  "ff2a5939ee": {
+   "activations": 1,
+   "cost": 0.09370890003629029,
+   "gc_elapsed": null,
+   "killer": "tests/test_routing.py::test_host_reverse_urls",
+   "msg": "starlette.routing.NoMatchFound: No route exists for name \"homepage\" and params \"\".",
+   "unraisable": null,
+   "verdict": "killed"
+  },
+  "ffe6cf2c5d": {
+   "activations": 3,
+   "cost": 0.03660410002339631,
+   "gc_elapsed": null,
+   "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+   "msg": "assert 'say \"hi' == 'say \"hi\"'",
+   "unraisable": null,
+   "verdict": "killed"
+  }
+ }
+}

@@ -1,0 +1,2172 @@
+{
+ "elapsed": 472.4363516000449,
+ "events": [
+  {
+   "fixtures": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "d4569a144c",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "39dec1b347",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "09a066d735",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:::tmp_path_factory"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "351f9f41f1",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "4aa49531b2",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "51e5cf6aa1",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "b90c532226",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "1158683211",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "2eeda336ab",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "dd66a2d933",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "8d754ce44d",
+   "variant": "a3nowarm"
+  },
+  {
+   "fixtures": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "kind": "session-setup-under-mutant",
+   "mutant": "0011582092",
+   "variant": "a3nowarm"
+  }
+ ],
+ "force_order": null,
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 1325,
+  "per_test": 0.03717472118959108,
+  "range": 16384,
+  "threshold": 8192.0,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {
+  "d4751f9c840c225e": {
+   "cost": 124.81362799997441,
+   "failures": [],
+   "n": 1784
+  }
+ },
+ "order_safe": false,
+ "pool": 3,
+ "results": {
+  "0011582092": {
+   "cost": 11.701711100002285,
+   "final": {
+    "detail": "pint/testsuite/test_infer_base_unit.py::test_infer_base_unit [warm] IndexError: tuple index out of range",
+    "killer": "pint/testsuite/test_infer_base_unit.py::test_infer_base_unit",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 11.157449600053951,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0036040000268258154,
+    "detail": "pint/testsuite/test_infer_base_unit.py::test_infer_base_unit [warm] IndexError: tuple index out of range",
+    "elapsed": 0.5434755999594927,
+    "gc_elapsed": 0.04198290000203997,
+    "hi_scope_setups": [
+     [
+      "sess_registry",
+      "session"
+     ]
+    ],
+    "killer": "pint/testsuite/test_infer_base_unit.py::test_infer_base_unit",
+    "session_setups": [
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "016da45c85": {
+   "cost": 5.865906000020914,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: Exactly two terms expected, not 2 (`group = international`)",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 2.2281328000244685,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: Exactly two terms expected, not 2 (`group = international`)",
+    "elapsed": 5.8585699000395834,
+    "gc_elapsed": 0.2341034000273794,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "09a066d735": {
+   "cost": 264.2108600999927,
+   "escalation": "nonrerun-coverage",
+   "final": {
+    "activations": 262,
+    "cost": 129.9193365999963,
+    "detail": "1737 tests passed, activations=262 [fresh]",
+    "failures": [],
+    "startup": 8.631501600029878,
+    "teardown_error": null,
+    "tests_run": 1737,
+    "verdict": "survived"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 7.775702999962959,
+   "recycled": false,
+   "recycled_session": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 258,
+    "confirm_elapsed": null,
+    "detail": "1733 tests passed, activations=258 [warm]",
+    "elapsed": 126.50616789999185,
+    "gc_elapsed": 0.16239010001299903,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ],
+     [
+      "tmp_path_factory",
+      "session"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "decimal_registry",
+      "module"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestLogarithmicQuantity",
+      "class"
+     ],
+     [
+      "module_registry_auto_offset",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNotMeasurement",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestPiTheorem",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantity",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityToCompact",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityBasicMath",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityNeutralAdd",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestDimensions",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestOffsetUnitMath",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestTimedelta",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCompareNeutral",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestSystem",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestUnit",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCaseInsensitiveRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCompatibleUnits",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestConvertWithOffset",
+      "class"
+     ]
+    ],
+    "session_setups": [
+     "session:::tmp_path_factory",
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1733,
+    "unraisable": [],
+    "verdict": "survived"
+   },
+   "warm_cost": 126.51582050003344
+  },
+  "1158683211": {
+   "cost": 11.5732426000759,
+   "final": {
+    "detail": "55 tests passed, activations=207 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 8.383581400034018,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 207,
+    "confirm_elapsed": null,
+    "detail": "55 tests passed, activations=207 [warm]",
+    "elapsed": 3.1886768999975175,
+    "gc_elapsed": 0.067979599989485,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "tmpdir_factory",
+      "session"
+     ],
+     [
+      "tmppath_factory",
+      "session"
+     ],
+     [
+      "tiny_definition_file",
+      "session"
+     ]
+    ],
+    "session_setups": [
+     "session:pint/testsuite::sess_registry",
+     "session:::tmpdir_factory",
+     "session:pint/testsuite::tmppath_factory",
+     "session:pint/testsuite::tiny_definition_file"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 55,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1757e28245": {
+   "cost": 0.8629327999660745,
+   "final": {
+    "detail": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple [warm] AssertionError: assert [] == [{'V': 1, 'T': 1, 'L': -1}]",
+    "killer": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": 0.39909629995236173,
+    "detail": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple [warm] AssertionError: assert [] == [{'V': 1, 'T': 1, 'L': -1}]",
+    "elapsed": 0.8623600999708287,
+    "gc_elapsed": 0.06345990003319457,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestPiTheorem",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1e018a4f8a": {
+   "cost": 0.05035800003679469,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.049813699966762215,
+    "gc_elapsed": 0.045210600015707314,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2afc5480ff": {
+   "cost": 28.811635599995498,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy [warm] pint.errors.DimensionalityError: Cannot convert from 'electron_volt' ([mass] * [length] ** 2 / [time] ** 2) to 'kilogram * meter ** 2 / second ** 0.5' ([mass] *",
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 287560,
+    "confirm_elapsed": 0.45886529999552295,
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy [warm] pint.errors.DimensionalityError: Cannot convert from 'electron_volt' ([mass] * [length] ** 2 / [time] ** 2) to 'kilogram * meter ** 2 / second ** 0.5' ([mass] *",
+    "elapsed": 28.808569799992256,
+    "gc_elapsed": 0.0677119999891147,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 67,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2eba04611d": {
+   "cost": 0.9736075999680907,
+   "final": {
+    "detail": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple [warm] ZeroDivisionError: Fraction(1, 0)",
+    "killer": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.43868460005614907,
+    "detail": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple [warm] ZeroDivisionError: Fraction(1, 0)",
+    "elapsed": 0.9728617999935523,
+    "gc_elapsed": 0.04020909999962896,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestPiTheorem",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_pitheorem.py::TestPiTheorem::test_simple",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2eeda336ab": {
+   "cost": 11.531935299979523,
+   "final": {
+    "detail": "52 tests passed, activations=93 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 8.340549400018062,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 93,
+    "confirm_elapsed": null,
+    "detail": "52 tests passed, activations=93 [warm]",
+    "elapsed": 3.1905827000155114,
+    "gc_elapsed": 0.06833789998199791,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "tmpdir_factory",
+      "session"
+     ],
+     [
+      "tmppath_factory",
+      "session"
+     ],
+     [
+      "tiny_definition_file",
+      "session"
+     ]
+    ],
+    "session_setups": [
+     "session:pint/testsuite::sess_registry",
+     "session:::tmpdir_factory",
+     "session:pint/testsuite::tmppath_factory",
+     "session:pint/testsuite::tiny_definition_file"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 52,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "33ef08a8f3": {
+   "cost": 2.5015499999863096,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: The old unit meter must be a root unit in order to be replaced by new unit bohr",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 1.1066339000244625,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: The old unit meter must be a root unit in order to be replaced by new unit bohr",
+    "elapsed": 2.498419700015802,
+    "gc_elapsed": 0.06389160000253469,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "351f9f41f1": {
+   "cost": 43.78239239996765,
+   "final": {
+    "detail": "pint/testsuite/test_errors.py::TestErrors::test_logarithmic_unit_calculus_error [warm] ValueError: Boolean value of PlainQuantity with offset unit is ambiguous.",
+    "killer": "pint/testsuite/test_errors.py::TestErrors::test_logarithmic_unit_calculus_error",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.656966499984264,
+   "recycled_session": [
+    "session:::tmp_path_factory"
+   ],
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 5141,
+    "confirm_elapsed": 0.4123128000064753,
+    "detail": "pint/testsuite/test_errors.py::TestErrors::test_logarithmic_unit_calculus_error [warm] ValueError: Boolean value of PlainQuantity with offset unit is ambiguous.",
+    "elapsed": 35.12203959998442,
+    "gc_elapsed": 0.10509129997808486,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ],
+     [
+      "tmp_path_factory",
+      "session"
+     ]
+    ],
+    "killer": "pint/testsuite/test_errors.py::TestErrors::test_logarithmic_unit_calculus_error",
+    "session_setups": [
+     "session:::tmp_path_factory"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 129,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "37b2a468d5": {
+   "cost": 1.0314949000021443,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile [warm] AssertionError: Comparing Quantity(1, \"RKM\") and Quantity(0.4903325, \"centinewton / tex\").  (Converted to 1 and 0.5)",
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.44855109998025,
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile [warm] AssertionError: Comparing Quantity(1, \"RKM\") and Quantity(0.4903325, \"centinewton / tex\").  (Converted to 1 and 0.5)",
+    "elapsed": 1.0307009000098333,
+    "gc_elapsed": 0.07152190001215786,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "38a587bce3": {
+   "cost": 1.1902530000079423,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.48027870000805706,
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 1.1886897000367753,
+    "gc_elapsed": 0.04351360001601279,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_spectroscopy",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "39bf6aeb3c": {
+   "cost": 1.9359344000113197,
+   "final": {
+    "detail": "pint/testsuite/test_issues.py::TestIssues::test_issue86 [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (degree_Celsius). See https://pint.readthedocs.io/en/stable/user/nonmult.html for guid",
+    "killer": "pint/testsuite/test_issues.py::TestIssues::test_issue86",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.8204978000139818,
+    "detail": "pint/testsuite/test_issues.py::TestIssues::test_issue86 [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (degree_Celsius). See https://pint.readthedocs.io/en/stable/user/nonmult.html for guid",
+    "elapsed": 1.9352422999800183,
+    "gc_elapsed": 0.07029810000676662,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_issues.py::TestIssues::test_issue86",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "39dec1b347": {
+   "cost": 83.6317185999942,
+   "final": {
+    "detail": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_log_quantity_creation [warm] assert 164 == 1",
+    "killer": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_log_quantity_creation",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.601355199993122,
+   "recycled_session": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 25250,
+    "confirm_elapsed": 0.7969601999502629,
+    "detail": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_log_quantity_creation [warm] assert 164 == 1",
+    "elapsed": 75.02719340001931,
+    "gc_elapsed": 0.1678123000310734,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ],
+     [
+      "tmp_path_factory",
+      "session"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "decimal_registry",
+      "module"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestLogarithmicQuantity",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_log_quantity_creation",
+    "session_setups": [
+     "session:::tmp_path_factory",
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 255,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "493b388789": {
+   "cost": 2.033656299987342,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: unsupported operand type(s) for -: 'tuple' and 'tuple'",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.945003499975428,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: unsupported operand type(s) for -: 'tuple' and 'tuple'",
+    "elapsed": 2.029954200028442,
+    "gc_elapsed": 0.09381039999425411,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "4aa49531b2": {
+   "cost": 9.067219500022475,
+   "final": {
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] IndexError: list index out of range",
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.332725399988703,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004563000053167343,
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] IndexError: list index out of range",
+    "elapsed": 0.7337821999681182,
+    "gc_elapsed": 0.049302699975669384,
+    "hi_scope_setups": [
+     [
+      "sess_registry",
+      "session"
+     ]
+    ],
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "session_setups": [
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "4cbb138815": {
+   "cost": 199.97507959994255,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1549,
+    "cost": 38.130308499967214,
+    "detail": "pint/testsuite/test_contexts.py::test_non_multiplicative [fresh] AssertionError: Comparing 179.99999999999997 and -279.0.  (Converted to 179.99999999999997 and -279.0)",
+    "failures": [
+     "pint/testsuite/test_contexts.py::test_non_multiplicative"
+    ],
+    "killer": "pint/testsuite/test_contexts.py::test_non_multiplicative",
+    "null_cost": 124.81362799997441,
+    "startup": 8.764961700013373,
+    "teardown_error": null,
+    "tests_run": 79,
+    "verdict": "killed (assertion/subtest)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 8.901671300001908,
+   "recycled": true,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1521,
+    "confirm_elapsed": 0.021914899989496917,
+    "detail": "killer failed again with mutant OFF: contains 4 failed subtests",
+    "elapsed": 28.126774800010026,
+    "gc_elapsed": 0.06308699998771772,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ]
+    ],
+    "reason": "confirm-failed",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 79,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 28.12947179999901
+  },
+  "4d3b956ae5": {
+   "cost": 1.201107700006105,
+   "final": {
+    "detail": "pint/testsuite/test_unit.py::TestRegistry::test_wraps [warm] TypeError: kwargs_func takes 3 parameters, but 4 units were passed",
+    "killer": "pint/testsuite/test_unit.py::TestRegistry::test_wraps",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.4132479999680072,
+    "detail": "pint/testsuite/test_unit.py::TestRegistry::test_wraps [warm] TypeError: kwargs_func takes 3 parameters, but 4 units were passed",
+    "elapsed": 1.2002564999856986,
+    "gc_elapsed": 0.0625982999918051,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_unit.py::TestRegistry::test_wraps",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "4f138ceaad": {
+   "cost": 0.3467559000127949,
+   "final": {
+    "detail": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)] [warm] AssertionError: assert '(((8.0 +/- 4.0) e6) m)' == '((8.0e6 +/- 4.0e6) m)'",
+    "killer": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 33,
+    "confirm_elapsed": 0.004695700015872717,
+    "detail": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)] [warm] AssertionError: assert '(((8.0 +/- 4.0) e6) m)' == '((8.0e6 +/- 4.0e6) m)'",
+    "elapsed": 0.3457926000119187,
+    "gc_elapsed": 0.04241789999650791,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 25,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "50cb5616fe": {
+   "cost": 65.30578410002636,
+   "final": {
+    "activations": 3,
+    "cost": 65.30578410002636,
+    "detail": "2 tests passed, activations=3 [fresh]",
+    "failures": [],
+    "startup": 59.958870900038164,
+    "teardown_error": null,
+    "tests_run": 2,
+    "ver8": {
+     "cost": 65.3064313000068,
+     "first": {
+      "cost": 60.161587000009604,
+      "detail": "startup",
+      "verdict": "timeout"
+     },
+     "waited": 3.500026650726795e-06
+    },
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "non-rerunnable",
+   "shared_from": "a3raw",
+   "stratum": "other"
+  },
+  "515fb37290": {
+   "cost": 6.747960200009402,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestContexts::test_anonymous_context [warm] AssertionError: Comparing Quantity(4.0, \"second\") and Quantity(2, \"second\").  (Converted to 4.0 and 2): Magnitudes are not equal",
+    "killer": "pint/testsuite/test_contexts.py::TestContexts::test_anonymous_context",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 29,
+    "confirm_elapsed": 0.4156634000246413,
+    "detail": "pint/testsuite/test_contexts.py::TestContexts::test_anonymous_context [warm] AssertionError: Comparing Quantity(4.0, \"second\") and Quantity(2, \"second\").  (Converted to 4.0 and 2): Magnitudes are not equal",
+    "elapsed": 6.746801099972799,
+    "gc_elapsed": 0.06757479999214411,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_contexts.py::TestContexts::test_anonymous_context",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 20,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "51e5cf6aa1": {
+   "cost": 268.6359373999876,
+   "escalation": "nonrerun-coverage",
+   "final": {
+    "activations": 8452,
+    "cost": 138.78113190003205,
+    "detail": "1792 tests passed, activations=8452 [fresh]",
+    "failures": [],
+    "startup": 8.408736199955456,
+    "teardown_error": null,
+    "tests_run": 1792,
+    "verdict": "survived"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 10.834054399980232,
+   "recycled": false,
+   "recycled_session": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 8324,
+    "confirm_elapsed": null,
+    "detail": "1788 tests passed, activations=8324 [warm]",
+    "elapsed": 119.01771340001142,
+    "gc_elapsed": 0.11311370000476018,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ],
+     [
+      "tmp_path_factory",
+      "session"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "decimal_registry",
+      "module"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestLogarithmicQuantity",
+      "class"
+     ],
+     [
+      "module_registry_auto_offset",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNotMeasurement",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFloat",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathDecimal",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeQuantityBasicMathFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFraction",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestPiTheorem",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantity",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityToCompact",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityBasicMath",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityNeutralAdd",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestDimensions",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestOffsetUnitMath",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestTimedelta",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCompareNeutral",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestSystem",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestUnit",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCaseInsensitiveRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestCompatibleUnits",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestConvertWithOffset",
+      "class"
+     ]
+    ],
+    "session_setups": [
+     "session:::tmp_path_factory",
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1788,
+    "unraisable": [],
+    "verdict": "survived"
+   },
+   "warm_cost": 119.02075109997531
+  },
+  "5338d5e5cf": {
+   "cost": 127.72952090000035,
+   "final": {
+    "activations": 1,
+    "cost": 127.72952090000035,
+    "detail": "2690 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 8.468114499992225,
+    "teardown_error": null,
+    "tests_run": 2690,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "55d3b69057": {
+   "cost": 0.06687839998630807,
+   "final": {
+    "detail": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)] [warm] AssertionError: assert '(((8.0 +/- 4.0) e6) m)' == '((8.0e6 +/- 4.0e6) m)'",
+    "killer": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0032396999886259437,
+    "detail": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)] [warm] AssertionError: assert '(((8.0 +/- 4.0) e6) m)' == '((8.0e6 +/- 4.0e6) m)'",
+    "elapsed": 0.0663726000348106,
+    "gc_elapsed": 0.050444900000002235,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_pint_eval.py::test_uncertainty[( 8.0 + / - 4.0 ) e6 m-((8.0e6 +/- 4.0e6) m)]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "6437d401e1": {
+   "cost": 2.7532813000143506,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.UndefinedUnitError: 'kg' is not defined in the unit registry",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 34,
+    "confirm_elapsed": 1.6653514000354335,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.UndefinedUnitError: 'kg' is not defined in the unit registry",
+    "elapsed": 2.7475946999620646,
+    "gc_elapsed": 0.14917970000533387,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "81c738c828": {
+   "cost": 117.02312560001155,
+   "final": {
+    "activations": 1,
+    "cost": 117.02312560001155,
+    "detail": "pint/testsuite/test_unit.py::test_quantity_expression_addition_subtraction[--1] [fresh] pint.errors.DimensionalityError: Cannot convert from 'meter' to 'dimensionless'",
+    "failures": [
+     "pint/testsuite/test_unit.py::test_quantity_expression_addition_subtraction[--1]"
+    ],
+    "killer": "pint/testsuite/test_unit.py::test_quantity_expression_addition_subtraction[--1]",
+    "null_cost": 0.0,
+    "startup": 8.493644499976654,
+    "teardown_error": null,
+    "tests_run": 2426,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "83c7667c3c": {
+   "cost": 3.8298791000270285,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.UndefinedUnitError: '\u210e' is not defined in the unit registry",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 334,
+    "confirm_elapsed": 1.627077899989672,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.UndefinedUnitError: '\u210e' is not defined in the unit registry",
+    "elapsed": 3.8152254999731667,
+    "gc_elapsed": 0.21323329996084794,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "869b5f1904": {
+   "cost": 0.5058917000424117,
+   "final": {
+    "detail": "2 tests passed, activations=66 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 66,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=66 [warm]",
+    "elapsed": 0.5051612999523059,
+    "gc_elapsed": 0.06307989999186248,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestPiTheorem",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "89761df1a0": {
+   "cost": 5.5176281000021845,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] TypeError: No loader function defined for UnhandledParsingError",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 334,
+    "confirm_elapsed": 2.1836774999974295,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] TypeError: No loader function defined for UnhandledParsingError",
+    "elapsed": 5.508357500017155,
+    "gc_elapsed": 0.20909809996373951,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "8b6094ebbb": {
+   "cost": 0.09644569997908548,
+   "final": {
+    "detail": "pint/testsuite/test_application_registry.py::TestDefaultApplicationRegistry::test_quantity_1arg[0] [warm] AssertionError: assert 'kilogram ** 2' == 'kilogram'",
+    "killer": "pint/testsuite/test_application_registry.py::TestDefaultApplicationRegistry::test_quantity_1arg[0]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.007219200022518635,
+    "detail": "pint/testsuite/test_application_registry.py::TestDefaultApplicationRegistry::test_quantity_1arg[0] [warm] AssertionError: assert 'kilogram ** 2' == 'kilogram'",
+    "elapsed": 0.09528240002691746,
+    "gc_elapsed": 0.06971459998749197,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_application_registry.py::TestDefaultApplicationRegistry::test_quantity_1arg[0]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8d487e80d3": {
+   "cost": 2.4724531999672763,
+   "final": {
+    "detail": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_subtraction[input_tuple1-expected_output1] [warm] UnboundLocalError: cannot access local variable 'self_non_mul_unit' where it is not associated with a value",
+    "killer": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_subtraction[input_tuple1-expected_output1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 1.075687000004109,
+    "detail": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_subtraction[input_tuple1-expected_output1] [warm] UnboundLocalError: cannot access local variable 'self_non_mul_unit' where it is not associated with a value",
+    "elapsed": 2.4700612999731675,
+    "gc_elapsed": 0.08792319998610765,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFloat",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_subtraction[input_tuple1-expected_output1]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "8d754ce44d": {
+   "cost": 11.688503599958494,
+   "final": {
+    "detail": "43 tests passed, activations=116 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 8.533013899985235,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry",
+    "session:::tmpdir_factory",
+    "session:pint/testsuite::tmppath_factory",
+    "session:pint/testsuite::tiny_definition_file"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 116,
+    "confirm_elapsed": null,
+    "detail": "43 tests passed, activations=116 [warm]",
+    "elapsed": 3.1547151999548078,
+    "gc_elapsed": 0.06890210002893582,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "tmpdir_factory",
+      "session"
+     ],
+     [
+      "tmppath_factory",
+      "session"
+     ],
+     [
+      "tiny_definition_file",
+      "session"
+     ]
+    ],
+    "session_setups": [
+     "session:pint/testsuite::sess_registry",
+     "session:::tmpdir_factory",
+     "session:pint/testsuite::tmppath_factory",
+     "session:pint/testsuite::tiny_definition_file"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 43,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a1e1a8aba8": {
+   "cost": 0.06075949996011332,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.06010579998837784,
+    "gc_elapsed": 0.05616740003461018,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a3a7f93db7": {
+   "cost": 1.1142516999971122,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestContexts::test_one_context [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "killer": "pint/testsuite/test_contexts.py::TestContexts::test_one_context",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.4318411000422202,
+    "detail": "pint/testsuite/test_contexts.py::TestContexts::test_one_context [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "elapsed": 1.1133670000126585,
+    "gc_elapsed": 0.0461663999594748,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_contexts.py::TestContexts::test_one_context",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "a46efbea05": {
+   "cost": 0.21653979999246076,
+   "final": {
+    "detail": "pint/testsuite/test_converters.py::TestConverter::test_multiplicative_converter [warm] assert 0.25 == 100",
+    "killer": "pint/testsuite/test_converters.py::TestConverter::test_multiplicative_converter",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.011058299976866692,
+    "detail": "pint/testsuite/test_converters.py::TestConverter::test_multiplicative_converter [warm] assert 0.25 == 100",
+    "elapsed": 0.21586589998332784,
+    "gc_elapsed": 0.1720867999829352,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_converters.py::TestConverter::test_multiplicative_converter",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a53f5e3670": {
+   "cost": 1.3112328000133857,
+   "final": {
+    "detail": "pint/testsuite/test_issues.py::test_issue681_auto_reduce_dimensions [warm] pint.errors.DimensionalityError: Cannot convert from 'kilogram * gallon ** 1.33333 / minute ** 2 / inch ** 5' ([mass] / [length] / [time] ** 2) to 'kilogram / m",
+    "killer": "pint/testsuite/test_issues.py::test_issue681_auto_reduce_dimensions",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.4066304999869317,
+    "detail": "pint/testsuite/test_issues.py::test_issue681_auto_reduce_dimensions [warm] pint.errors.DimensionalityError: Cannot convert from 'kilogram * gallon ** 1.33333 / minute ** 2 / inch ** 5' ([mass] / [length] / [time] ** 2) to 'kilogram / m",
+    "elapsed": 1.3103986000060104,
+    "gc_elapsed": 0.055652700015343726,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_issues.py::test_issue681_auto_reduce_dimensions",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b156f89bb8": {
+   "cost": 0.827085500000976,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: Could not add Context Gaussian relation ForwardRelation(src=UnitsContainer({'[gaussian_charge]': 1}), dst=UnitsContainer({'[charge]': 1}), equation=",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.4090315999928862,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: Could not add Context Gaussian relation ForwardRelation(src=UnitsContainer({'[gaussian_charge]': 1}), dst=UnitsContainer({'[charge]': 1}), equation=",
+    "elapsed": 0.8227565999841318,
+    "gc_elapsed": 0.06644599995343015,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b2e0c56b7a": {
+   "cost": 2.3411287000053562,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.DimensionalityError: Cannot convert from 'turn' to 'mil' - In source units, more than one offset unit.",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.9362389000016265,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.errors.DimensionalityError: Cannot convert from 'turn' to 'mil' - In source units, more than one offset unit.",
+    "elapsed": 2.339513099985197,
+    "gc_elapsed": 0.13747539999894798,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b90c532226": {
+   "cost": 9.08867339999415,
+   "final": {
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] IndexError: range object index out of range",
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.397978099994361,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004298999963793904,
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] IndexError: range object index out of range",
+    "elapsed": 0.6897738999687135,
+    "gc_elapsed": 0.03521820000605658,
+    "hi_scope_setups": [
+     [
+      "sess_registry",
+      "session"
+     ]
+    ],
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "session_setups": [
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ba8a43f3f9": {
+   "cost": 2.272911199950613,
+   "final": {
+    "detail": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_addition[input_tuple25-expected_output25] [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (delta_degree_Celsius, degree_Celsius). See https://pint.readthedocs.io/en/stable/user",
+    "killer": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_addition[input_tuple25-expected_output25]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": 0.5146269000251777,
+    "detail": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_addition[input_tuple25-expected_output25] [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (delta_degree_Celsius, degree_Celsius). See https://pint.readthedocs.io/en/stable/user",
+    "elapsed": 2.2721320999553427,
+    "gc_elapsed": 0.13042469997890294,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestNonIntTypeOffsetUnitMathFloat",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_non_int.py::TestNonIntTypeOffsetUnitMathFloat::test_addition[input_tuple25-expected_output25]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "bc8f6435f9": {
+   "cost": 3.5503772999509238,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: Cannot define 'meter' (<class 'pint.delegates.txt_defparser.plain.UnitDefinition'>): the alias metre ",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 156,
+    "confirm_elapsed": 1.573608000006061,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] pint.delegates.txt_defparser.common.DefinitionSyntaxError: Cannot define 'meter' (<class 'pint.delegates.txt_defparser.plain.UnitDefinition'>): the alias metre ",
+    "elapsed": 3.532896900025662,
+    "gc_elapsed": 0.17486249998910353,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "becf0cd4ee": {
+   "cost": 19.338118200015742,
+   "final": {
+    "detail": "16 tests passed, activations=35 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 35,
+    "confirm_elapsed": null,
+    "detail": "16 tests passed, activations=35 [warm]",
+    "elapsed": 19.33727000001818,
+    "gc_elapsed": 0.1872972000273876,
+    "hi_scope_setups": [
+     [
+      "_xunit_setup_class_fixture_TestQuantity",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestQuantityWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestUnit",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 16,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d2b127c540": {
+   "cost": 6.455455399991479,
+   "final": {
+    "detail": "pint/testsuite/test_log_units.py::test_log_unit_arithmetic[10 dB-add-20 dB-30 dB] [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (decibel, decibel). See https://pint.readthedocs.io/en/stable/user/nonmult.html for gu",
+    "killer": "pint/testsuite/test_log_units.py::test_log_unit_arithmetic[10 dB-add-20 dB-30 dB]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 36,
+    "confirm_elapsed": 0.993536900030449,
+    "detail": "pint/testsuite/test_log_units.py::test_log_unit_arithmetic[10 dB-add-20 dB-30 dB] [warm] pint.errors.OffsetUnitCalculusError: Ambiguous operation with offset unit (decibel, decibel). See https://pint.readthedocs.io/en/stable/user/nonmult.html for gu",
+    "elapsed": 6.454182099958416,
+    "gc_elapsed": 0.11458940000738949,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "module_registry_auto_offset",
+      "module"
+     ]
+    ],
+    "killer": "pint/testsuite/test_log_units.py::test_log_unit_arithmetic[10 dB-add-20 dB-30 dB]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d4569a144c": {
+   "cost": 71.14051270001801,
+   "final": {
+    "detail": "pint/testsuite/test_issues.py::TestIssues::test_issue1066 [warm] AssertionError: Comparing Quantity(4, \"bargb\") and Quantity(5, \"bar\").  (Converted to 4 and 5.0): Magnitudes are not equal",
+    "killer": "pint/testsuite/test_issues.py::TestIssues::test_issue1066",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.476472800015472,
+   "recycled_session": [
+    "session:::tmp_path_factory",
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 382,
+    "confirm_elapsed": 0.7926267000148073,
+    "detail": "pint/testsuite/test_issues.py::TestIssues::test_issue1066 [warm] AssertionError: Comparing Quantity(4, \"bargb\") and Quantity(5, \"bar\").  (Converted to 4 and 5.0): Magnitudes are not equal",
+    "elapsed": 62.65317549998872,
+    "gc_elapsed": 0.16045819997088984,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ],
+     [
+      "tmp_path_factory",
+      "session"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ],
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_issues.py::TestIssues::test_issue1066",
+    "session_setups": [
+     "session:::tmp_path_factory",
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 170,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d4ef6e82d6": {
+   "cost": 3.012206299987156,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] IndexError: pop from empty list",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 1.1529018000001088,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] IndexError: pop from empty list",
+    "elapsed": 3.0106581000145525,
+    "gc_elapsed": 0.22188600001391023,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "dd66a2d933": {
+   "cost": 11.572568100003991,
+   "final": {
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] KeyError: 'values'",
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 8.26905090000946,
+   "recycled_session": [
+    "session:pint/testsuite::sess_registry"
+   ],
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 61,
+    "confirm_elapsed": 0.005142399983014911,
+    "detail": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0] [warm] KeyError: 'values'",
+    "elapsed": 3.302579099952709,
+    "gc_elapsed": 0.06841979996534064,
+    "hi_scope_setups": [
+     [
+      "module_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestIssues",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistry",
+      "class"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestRegistryWithDefaultRegistry",
+      "class"
+     ],
+     [
+      "sess_registry",
+      "session"
+     ]
+    ],
+    "killer": "pint/testsuite/test_wraps_varargs.py::test_fixed_varargs[False-0]",
+    "session_setups": [
+     "session:pint/testsuite::sess_registry"
+    ],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e65b4d4d9f": {
+   "cost": 1.1612511000130326,
+   "final": {
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile [warm] TypeError: Cannot divide <class 'int'> by UnitsContainer",
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.43015699996612966,
+    "detail": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile [warm] TypeError: Cannot divide <class 'int'> by UnitsContainer",
+    "elapsed": 1.1604848999995738,
+    "gc_elapsed": 0.07717109995428473,
+    "hi_scope_setups": [
+     [
+      "class_registry",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_contexts.py::TestDefinedContexts::test_textile",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "f1cc0b1f73": {
+   "cost": 0.7967841000063345,
+   "final": {
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: Could not add Context Gaussian relation ForwardRelation(src=UnitsContainer({'[gaussian_charge]': 1}), dst=UnitsContainer({'[charge]': 1}), equation=",
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.3834930000011809,
+    "detail": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn [warm] ValueError: Could not add Context Gaussian relation ForwardRelation(src=UnitsContainer({'[gaussian_charge]': 1}), dst=UnitsContainer({'[charge]': 1}), equation=",
+    "elapsed": 0.793469600030221,
+    "gc_elapsed": 0.06004190002568066,
+    "hi_scope_setups": [],
+    "killer": "pint/testsuite/test_angular_mil.py::test_angular_mil_fits_6400_in_a_turn",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "f89c0cb071": {
+   "cost": 9.078414799994789,
+   "final": {
+    "detail": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_mix_regular_log_units [warm] TypeError: unsupported operand type(s) for -: 'decimal.Decimal' and 'float'",
+    "killer": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_mix_regular_log_units",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 13,
+    "confirm_elapsed": 3.318838999955915,
+    "detail": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_mix_regular_log_units [warm] TypeError: unsupported operand type(s) for -: 'decimal.Decimal' and 'float'",
+    "elapsed": 9.077667699952144,
+    "gc_elapsed": 0.22139110002899542,
+    "hi_scope_setups": [
+     [
+      "decimal_registry",
+      "module"
+     ],
+     [
+      "_xunit_setup_class_fixture_TestLogarithmicQuantity",
+      "class"
+     ]
+    ],
+    "killer": "pint/testsuite/test_log_units.py::TestLogarithmicQuantity::test_mix_regular_log_units",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  }
+ },
+ "stats": {
+  "escalated:confirm-failed": 1,
+  "escalated:nonrerun-coverage": 2,
+  "fresh_kill_confirmed_by_null": 1,
+  "null_cost": 124.81362799997441,
+  "null_runs": 1,
+  "recycle:confirm-failed": 1,
+  "recycle:session-setup": 12,
+  "routed:import-time": 2,
+  "routed:non-rerunnable": 1,
+  "runs_with_session_setup_under_mutant": 12,
+  "warm_recycled": 13,
+  "workers_started": 20
+ },
+ "warm_workers_started": 16,
+ "warmup": []
+}

@@ -1,0 +1,4511 @@
+{
+ "elapsed": 525.1421126999776,
+ "events": [
+  {
+   "items": [
+    "ResourceWarning: Unclosed file <tempfile.SpooledTemporaryFile object at 0x0000021BC88B6290> (object function; )",
+    "ResourceWarning: unclosed file <_io.BufferedRandom name='C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\844112927846\\\\scratchpad\\\\tmp (object FileIO; )"
+   ],
+   "kind": "unraisable-at-boundary",
+   "mutant": "8a557842f3"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 57s [fresh]",
+   "kind": "ver8",
+   "mutant": "92dd8e16c9"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 99s [fresh]",
+   "kind": "ver8",
+   "mutant": "055488edc0"
+  }
+ ],
+ "force_order": null,
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 9375,
+  "per_test": 1.1719745222929936,
+  "range": 16384,
+  "threshold": 8192.0,
+  "waited": 1613.3202336000395,
+  "waits": 25
+ },
+ "null_cache": {
+  "6ddccf53a29999c6": {
+   "cost": 26.541526500019245,
+   "failures": [],
+   "n": 843
+  },
+  "85db465515717af5": {
+   "cost": 18.743499799980782,
+   "failures": [],
+   "n": 405
+  },
+  "8925c3e44b0de2eb": {
+   "cost": 35.48033350001788,
+   "failures": [],
+   "n": 1413
+  }
+ },
+ "order_safe": false,
+ "pool": 8,
+ "results": {
+  "02d81d6094": {
+   "cost": 2.063734699971974,
+   "final": {
+    "detail": "103 tests passed, activations=111 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 111,
+    "confirm_elapsed": null,
+    "detail": "103 tests passed, activations=111 [warm]",
+    "elapsed": 2.063032000034582,
+    "gc_elapsed": 0.07192740001482889,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 103,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "0425fb4677": {
+   "cost": 42.971471500000916,
+   "final": {
+    "activations": 1,
+    "cost": 42.971471500000916,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 9.535888499987777,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "045300aee4": {
+   "cost": 15.82614800002193,
+   "final": {
+    "activations": 1,
+    "cost": 15.82614800002193,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 2.471848500019405,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "055488edc0": {
+   "cost": 239.90728290000698,
+   "escalation": "timeout",
+   "final": {
+    "cost": 101.37197209999431,
+    "detail": "no result within 99s [fresh]",
+    "dump": "\\clones\\starlette\\.\\starlette\\testclient.py\", line 416 in handle_request\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 1073 in _send_single_request\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 1040 in _send_handling_redirects\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 1005 in _send_handling_auth\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 977 in send\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 794 in request\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\starlette\\.\\starlette\\testclient.py\", line 518 in request\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\httpx2\\_client.py\", line 1204 in post\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\starlette\\tests\\middleware\\test_base.py\", line 623 in test_read_request_stream_in_app_after_middleware_calls_stream\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\python.py\", line 187 in pytest_pyfunc_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\python.py\", line 1798 in runtest\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 184 in pytest_runtest_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 250 in <lambda>\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 361 in from_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 249 in call_and_report\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 139 in runtestprotocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 118 in pytest_runtest_protocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 181 in run_item\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 208 in run_list\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 342 in pytest_runtestloop\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 387 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 333 in wrap_session\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 380 in pytest_cmdline_main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 262 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 231 in main\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 367 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 2.7132487000199035,
+    "ver8": {
+     "cost": 249.44514079997316,
+     "first": {
+      "cost": 109.60110339999665,
+      "detail": "no result within 99s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 148.06236870004795
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 94.10878860001685,
+   "recycled": true,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 44.426522199995816
+  },
+  "071f17cf7e": {
+   "cost": 0.116505199985113,
+   "final": {
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.014983900007791817,
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "elapsed": 0.1157719999901019,
+    "gc_elapsed": 0.06864800001494586,
+    "hi_scope_setups": [],
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "09706bcdd4": {
+   "cost": 0.2826062999665737,
+   "final": {
+    "detail": "tests/test_authentication.py::test_authentication_required[asyncio] [warm] AssertionError: TestClient did not receive any response.",
+    "killer": "tests/test_authentication.py::test_authentication_required[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.04648119997000322,
+    "detail": "tests/test_authentication.py::test_authentication_required[asyncio] [warm] AssertionError: TestClient did not receive any response.",
+    "elapsed": 0.282113199995365,
+    "gc_elapsed": 0.061837099958211184,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_authentication.py::test_authentication_required[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0c9e23e429": {
+   "cost": 0.14375510002719238,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_multidict [warm] IndexError: list index out of range",
+    "killer": "tests/test_datastructures.py::test_multidict",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.005078200018033385,
+    "detail": "tests/test_datastructures.py::test_multidict [warm] IndexError: list index out of range",
+    "elapsed": 0.14314659999217838,
+    "gc_elapsed": 0.0656336999963969,
+    "hi_scope_setups": [],
+    "killer": "tests/test_datastructures.py::test_multidict",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1166ab6117": {
+   "cost": 11.051637500000652,
+   "final": {
+    "cost": 11.051637500000652,
+    "detail": "collection error: tests/test_applications.py: py:383: in __init__\n    assert path == \"\" or path.startswith(\"/\"), \"Routed paths must start with '/'\"\n           ^^^^^^^^^^^^^^^^^^^",
+    "startup": 10.923948900017422,
+    "verdict": "unviable"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "14f2b6029a": {
+   "cost": 0.10308390000136569,
+   "final": {
+    "detail": "tests/test_applications.py::test_routes [warm] AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+    "killer": "tests/test_applications.py::test_routes",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.005927499965764582,
+    "detail": "tests/test_applications.py::test_routes [warm] AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+    "elapsed": 0.10232310002902523,
+    "gc_elapsed": 0.06487150001339614,
+    "hi_scope_setups": [],
+    "killer": "tests/test_applications.py::test_routes",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "15bd440dd7": {
+   "cost": 0.0743825999670662,
+   "final": {
+    "detail": "1 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 6,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=6 [warm]",
+    "elapsed": 0.07371849997434765,
+    "gc_elapsed": 0.06846219999715686,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "15f3c29d19": {
+   "cost": 0.10720630001742393,
+   "final": {
+    "detail": "tests/test_websockets.py::test_send_denial_response[asyncio] [warm] starlette.websockets.WebSocketDisconnected: Cannot call \"send\" once a close message has been sent.",
+    "killer": "tests/test_websockets.py::test_send_denial_response[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.007076700043398887,
+    "detail": "tests/test_websockets.py::test_send_denial_response[asyncio] [warm] starlette.websockets.WebSocketDisconnected: Cannot call \"send\" once a close message has been sent.",
+    "elapsed": 0.1066628000116907,
+    "gc_elapsed": 0.03826499998103827,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_websockets.py::test_send_denial_response[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "16d8cdc522": {
+   "cost": 0.14520959998480976,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_url_query_params [warm] AssertionError: Too many arguments.",
+    "killer": "tests/test_datastructures.py::test_url_query_params",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003962900023907423,
+    "detail": "tests/test_datastructures.py::test_url_query_params [warm] AssertionError: Too many arguments.",
+    "elapsed": 0.14462259999709204,
+    "gc_elapsed": 0.07094370003324002,
+    "hi_scope_setups": [],
+    "killer": "tests/test_datastructures.py::test_url_query_params",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "177eae9ec6": {
+   "cost": 0.11191700003109872,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_uploadfile_rolling[asyncio-rolled] [warm] AssertionError: assert 0 == 4",
+    "killer": "tests/test_datastructures.py::test_uploadfile_rolling[asyncio-rolled]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.011941200005821884,
+    "detail": "tests/test_datastructures.py::test_uploadfile_rolling[asyncio-rolled] [warm] AssertionError: assert 0 == 4",
+    "elapsed": 0.11132530000759289,
+    "gc_elapsed": 0.055482399999164045,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_datastructures.py::test_uploadfile_rolling[asyncio-rolled]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1abea32b7a": {
+   "cost": 0.5996857000282034,
+   "final": {
+    "detail": "tests/test_config.py::test_config [warm] ValueError: Config 'BOOL_AS_INT' has value ''. Not a valid bool.",
+    "killer": "tests/test_config.py::test_config",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.012991800031159073,
+    "detail": "tests/test_config.py::test_config [warm] ValueError: Config 'BOOL_AS_INT' has value ''. Not a valid bool.",
+    "elapsed": 0.5991654999670573,
+    "gc_elapsed": 0.07345480000367388,
+    "hi_scope_setups": [],
+    "killer": "tests/test_config.py::test_config",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1b30fffa42": {
+   "cost": 0.801708500017412,
+   "final": {
+    "detail": "24 tests passed, activations=30 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 30,
+    "confirm_elapsed": null,
+    "detail": "24 tests passed, activations=30 [warm]",
+    "elapsed": 0.8012106000096537,
+    "gc_elapsed": 0.06957920000422746,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 24,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1bfaa81aa0": {
+   "cost": 0.2381230000173673,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_error_context_propagation[asyncio] [warm] AssertionError: assert None is not None",
+    "killer": "tests/middleware/test_base.py::test_error_context_propagation[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": 0.033501399972010404,
+    "detail": "tests/middleware/test_base.py::test_error_context_propagation[asyncio] [warm] AssertionError: assert None is not None",
+    "elapsed": 0.23753990000113845,
+    "gc_elapsed": 0.06861909996950999,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_error_context_propagation[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1c4b08e7c7": {
+   "cost": 0.3967787000001408,
+   "final": {
+    "detail": "10 tests passed, activations=46 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 46,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=46 [warm]",
+    "elapsed": 0.3961948999785818,
+    "gc_elapsed": 0.06762709998292848,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "21643ea158": {
+   "cost": 0.13967340003000572,
+   "final": {
+    "detail": "tests/middleware/test_gzip.py::test_gzip_trailers[asyncio-True-gzip] [warm] AssertionError: assert [] == [(b'grpc-status', b'0')]",
+    "killer": "tests/middleware/test_gzip.py::test_gzip_trailers[asyncio-True-gzip]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.014050899946596473,
+    "detail": "tests/middleware/test_gzip.py::test_gzip_trailers[asyncio-True-gzip] [warm] AssertionError: assert [] == [(b'grpc-status', b'0')]",
+    "elapsed": 0.13911389996064827,
+    "gc_elapsed": 0.08247860003029928,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_gzip.py::test_gzip_trailers[asyncio-True-gzip]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "231b8963ad": {
+   "cost": 0.6095290000084788,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_mutable_headers [warm] AssertionError: assert {'a': '2'} == {'a': '2', 'b': '4'}",
+    "killer": "tests/test_datastructures.py::test_mutable_headers",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 34,
+    "confirm_elapsed": 0.004482699965592474,
+    "detail": "tests/test_datastructures.py::test_mutable_headers [warm] AssertionError: assert {'a': '2'} == {'a': '2', 'b': '4'}",
+    "elapsed": 0.6089013000018895,
+    "gc_elapsed": 0.06973930000094697,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_datastructures.py::test_mutable_headers",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "247e92af3a": {
+   "cost": 0.8060445000301115,
+   "final": {
+    "detail": "tests/test_authentication.py::test_authentication_redirect[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_authentication.py::test_authentication_redirect[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.027869299985468388,
+    "detail": "tests/test_authentication.py::test_authentication_redirect[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.8054349000449292,
+    "gc_elapsed": 0.06765420001465827,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_authentication.py::test_authentication_redirect[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "281931e013": {
+   "cost": 0.3687437000335194,
+   "final": {
+    "detail": "tests/test_authentication.py::test_authentication_redirect[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_authentication.py::test_authentication_redirect[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.03263849997892976,
+    "detail": "tests/test_authentication.py::test_authentication_redirect[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.3682857000385411,
+    "gc_elapsed": 0.06741840002359822,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_authentication.py::test_authentication_redirect[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2c48ffdf47": {
+   "cost": 60.99858330003917,
+   "final": {
+    "detail": "754 tests passed, activations=1098 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1098,
+    "confirm_elapsed": null,
+    "detail": "754 tests passed, activations=1098 [warm]",
+    "elapsed": 18.655999200011138,
+    "gc_elapsed": 0.06865450000623241,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "refresh_convertor_types",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 754,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3767ec0ea9": {
+   "cost": 0.3057596999569796,
+   "final": {
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02804390003439039,
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.30522559996461496,
+    "gc_elapsed": 0.0684196000220254,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "39f31c8310": {
+   "cost": 1.0368596999906003,
+   "final": {
+    "detail": "tests/test_formparsers.py::test_max_fields_is_customizable_high[asyncio] [warm] starlette.formparsers.MultiPartException: Too many files. Maximum number of files is 2000.",
+    "killer": "tests/test_formparsers.py::test_max_fields_is_customizable_high[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4020,
+    "confirm_elapsed": 0.21422600001096725,
+    "detail": "tests/test_formparsers.py::test_max_fields_is_customizable_high[asyncio] [warm] starlette.formparsers.MultiPartException: Too many files. Maximum number of files is 2000.",
+    "elapsed": 1.0363768999814056,
+    "gc_elapsed": 0.0807173999492079,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_formparsers.py::test_max_fields_is_customizable_high[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 18,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "3a6aa7e595": {
+   "cost": 1.4297234999830835,
+   "final": {
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 400 == 206",
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02617229998577386,
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 400 == 206",
+    "elapsed": 0.14796819997718558,
+    "gc_elapsed": 0.06366189999971539,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3bf923f811": {
+   "cost": 16.95300400000997,
+   "final": {
+    "activations": 516,
+    "cost": 16.95300400000997,
+    "detail": "363 tests passed, activations=516 [fresh]",
+    "failures": [],
+    "startup": 7.211337999964599,
+    "teardown_error": null,
+    "tests_run": 363,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "3c9657a321": {
+   "cost": 112.03611540002748,
+   "final": {
+    "detail": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio] [warm] AssertionError: assert 'https://testserver:81/' == 'https://testserver/'",
+    "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 272,
+    "confirm_elapsed": 0.027421900012996048,
+    "detail": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio] [warm] AssertionError: assert 'https://testserver:81/' == 'https://testserver/'",
+    "elapsed": 1.7200431000092067,
+    "gc_elapsed": 0.04831959999864921,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 180,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "40587a3d0c": {
+   "cost": 0.11118300002999604,
+   "final": {
+    "detail": "5 tests passed, activations=35 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 35,
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=35 [warm]",
+    "elapsed": 0.11058029998093843,
+    "gc_elapsed": 0.063314100028947,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "4af5196b04": {
+   "cost": 21.21597030002158,
+   "final": {
+    "activations": 1,
+    "cost": 21.21597030002158,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 7.74753100000089,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "4feb006cbd": {
+   "cost": 0.1513291000155732,
+   "final": {
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 207 == 206",
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.026529300026595592,
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 207 == 206",
+    "elapsed": 0.150434699957259,
+    "gc_elapsed": 0.0630774000310339,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "52cfca0e2c": {
+   "cost": 0.7826449999702163,
+   "final": {
+    "detail": "tests/middleware/test_trusted_host.py::test_default_allowed_hosts [warm] AssertionError: Domain wildcard patterns must be like '*.example.com'.",
+    "killer": "tests/middleware/test_trusted_host.py::test_default_allowed_hosts",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 49,
+    "confirm_elapsed": 0.005909600004088134,
+    "detail": "tests/middleware/test_trusted_host.py::test_default_allowed_hosts [warm] AssertionError: Domain wildcard patterns must be like '*.example.com'.",
+    "elapsed": 0.7821074000094086,
+    "gc_elapsed": 0.07473920000484213,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_trusted_host.py::test_default_allowed_hosts",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 49,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5453b23ff8": {
+   "cost": 30.078308999945875,
+   "final": {
+    "activations": 127,
+    "cost": 11.334809199965093,
+    "detail": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio] [fresh] AssertionError: assert 'Not Found' == 'OK'",
+    "failures": [
+     "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]"
+    ],
+    "killer": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]",
+    "null_cost": 18.743499799980782,
+    "startup": 10.432219100010116,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "5630b31106": {
+   "cost": 79.54795920004835,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": 0.11845170002197847,
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "elapsed": 0.7883491000393406,
+    "gc_elapsed": 0.09451190003892407,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "57baea34bf": {
+   "cost": 0.421533000015188,
+   "final": {
+    "detail": "12 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": null,
+    "detail": "12 tests passed, activations=12 [warm]",
+    "elapsed": 0.42082010000012815,
+    "gc_elapsed": 0.0697974999784492,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 12,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5a95e6f24f": {
+   "cost": 0.31974199996329844,
+   "final": {
+    "detail": "22 tests passed, activations=27 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 27,
+    "confirm_elapsed": null,
+    "detail": "22 tests passed, activations=27 [warm]",
+    "elapsed": 0.3191948999883607,
+    "gc_elapsed": 0.06965840002521873,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 22,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5d0d458cd5": {
+   "cost": 1.0975824999623,
+   "final": {
+    "detail": "tests/middleware/test_opentelemetry.py::test_http_span_records_server_error[asyncio] [warm] assert 501 == 500",
+    "killer": "tests/middleware/test_opentelemetry.py::test_http_span_records_server_error[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 21,
+    "confirm_elapsed": 0.016476400021929294,
+    "detail": "tests/middleware/test_opentelemetry.py::test_http_span_records_server_error[asyncio] [warm] assert 501 == 500",
+    "elapsed": 1.0970734999864362,
+    "gc_elapsed": 0.07935569999972358,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_opentelemetry.py::test_http_span_records_server_error[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 11,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5fc4816ea6": {
+   "cost": 0.2440375000005588,
+   "final": {
+    "detail": "12 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": null,
+    "detail": "12 tests passed, activations=12 [warm]",
+    "elapsed": 0.24349299998721108,
+    "gc_elapsed": 0.07498400000622496,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 12,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5fdf797f84": {
+   "cost": 0.3414864000515081,
+   "final": {
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] httpx2.TooManyRedirects: Exceeded maximum allowed redirects.",
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 43,
+    "confirm_elapsed": 0.027631299977656454,
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] httpx2.TooManyRedirects: Exceeded maximum allowed redirects.",
+    "elapsed": 0.3409090000204742,
+    "gc_elapsed": 0.06809620000422001,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "613cfa4cd8": {
+   "cost": 0.15907529997639358,
+   "final": {
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 200 == 206",
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.022961400041822344,
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] assert 200 == 206",
+    "elapsed": 0.15848069998901337,
+    "gc_elapsed": 0.053033299976959825,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "614dc83078": {
+   "cost": 0.13785130000906065,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.13734439999097958,
+    "gc_elapsed": 0.06686149997403845,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "63cff3c93a": {
+   "cost": 46.04618989996379,
+   "final": {
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio] [warm] assert 406 == 405",
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.06858089996967465,
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio] [warm] assert 406 == 405",
+    "elapsed": 0.2911748999613337,
+    "gc_elapsed": 0.12489119998645037,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all_except_credentials[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "6609a717f2": {
+   "cost": 0.44702780002262443,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '449' == '448'",
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.05880330002401024,
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '449' == '448'",
+    "elapsed": 0.4464573999866843,
+    "gc_elapsed": 0.07368929998483509,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "66905a33a9": {
+   "cost": 0.22031800000695512,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio] [warm] AssertionError: assert '' == 'OK'",
+    "killer": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": 0.02164019999327138,
+    "detail": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio] [warm] AssertionError: assert '' == 'OK'",
+    "elapsed": 0.21940090000862256,
+    "gc_elapsed": 0.07922700000926852,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_state_data_across_multiple_middlewares[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "684b5ad342": {
+   "cost": 72.63144470000407,
+   "final": {
+    "detail": "1109 tests passed, activations=1521 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1521,
+    "confirm_elapsed": null,
+    "detail": "1109 tests passed, activations=1521 [warm]",
+    "elapsed": 11.660452299984172,
+    "gc_elapsed": 0.05297300004167482,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "refresh_convertor_types",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1109,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6850ca638a": {
+   "cost": 53.24431249999907,
+   "final": {
+    "activations": 1,
+    "cost": 17.76397899998119,
+    "detail": "tests/middleware/test_session.py::test_session[asyncio] [fresh] AssertionError: assert 1229760 == ((14 * 24) * 3600)",
+    "failures": [
+     "tests/middleware/test_session.py::test_session[asyncio]"
+    ],
+    "killer": "tests/middleware/test_session.py::test_session[asyncio]",
+    "null_cost": 35.48033350001788,
+    "startup": 9.338953599974047,
+    "teardown_error": null,
+    "tests_run": 293,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "68d2f4cfb2": {
+   "cost": 0.12374170002294704,
+   "final": {
+    "detail": "4 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 6,
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=6 [warm]",
+    "elapsed": 0.12318679998861626,
+    "gc_elapsed": 0.06653569999616593,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6b58b97f94": {
+   "cost": 0.17361600004369393,
+   "final": {
+    "detail": "6 tests passed, activations=16 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 16,
+    "confirm_elapsed": null,
+    "detail": "6 tests passed, activations=16 [warm]",
+    "elapsed": 0.1731216000043787,
+    "gc_elapsed": 0.06273000000510365,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6ef97f1a39": {
+   "cost": 0.8620463999686763,
+   "final": {
+    "detail": "tests/middleware/test_body_limit.py::test_mount_can_override_application_limit[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/middleware/test_body_limit.py::test_mount_can_override_application_limit[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.021074000047519803,
+    "detail": "tests/middleware/test_body_limit.py::test_mount_can_override_application_limit[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.4354055000003427,
+    "gc_elapsed": 0.06532190000871196,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_body_limit.py::test_mount_can_override_application_limit[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "71050479da": {
+   "cost": 0.12286760000279173,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_url [warm] AssertionError: assert <[ValueError('Invalid IPv6 URL') raised in repr()] URL object at 0x21bc8668550> == 'https://[fe::2]:123'",
+    "killer": "tests/test_datastructures.py::test_url",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.0053953000460751355,
+    "detail": "tests/test_datastructures.py::test_url [warm] AssertionError: assert <[ValueError('Invalid IPv6 URL') raised in repr()] URL object at 0x21bc8668550> == 'https://[fe::2]:123'",
+    "elapsed": 0.12227480002911761,
+    "gc_elapsed": 0.07655040000099689,
+    "hi_scope_setups": [],
+    "killer": "tests/test_datastructures.py::test_url",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "718cb2cbac": {
+   "cost": 0.10212939995108172,
+   "final": {
+    "detail": "2 tests passed, activations=28 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 28,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=28 [warm]",
+    "elapsed": 0.10164499998791143,
+    "gc_elapsed": 0.0714612000156194,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "71e59316a6": {
+   "cost": 1.1432257000124082,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '36' == '448'",
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 14,
+    "confirm_elapsed": 0.03084099997067824,
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '36' == '448'",
+    "elapsed": 1.1427245000377297,
+    "gc_elapsed": 0.11305819998960942,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "744508ecb8": {
+   "cost": 0.10474320000503212,
+   "final": {
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 16,
+    "confirm_elapsed": 0.015969600004609674,
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "elapsed": 0.10396139998920262,
+    "gc_elapsed": 0.057955100026447326,
+    "hi_scope_setups": [],
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "75b399dfb9": {
+   "cost": 0.19911889999639243,
+   "final": {
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_specific_origin[asyncio] [warm] AssertionError: assert 'X-Example, Content-Type' == 'Accept, Acce...pe, X-Example'",
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_specific_origin[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.026648700004443526,
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_specific_origin[asyncio] [warm] AssertionError: assert 'X-Example, Content-Type' == 'Accept, Acce...pe, X-Example'",
+    "elapsed": 0.19852340000215918,
+    "gc_elapsed": 0.07216320000588894,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_specific_origin[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "76c0f3d2bb": {
+   "cost": 0.5400236999848858,
+   "final": {
+    "detail": "20 tests passed, activations=32 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 32,
+    "confirm_elapsed": null,
+    "detail": "20 tests passed, activations=32 [warm]",
+    "elapsed": 0.5394309000112116,
+    "gc_elapsed": 0.06447690003551543,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 20,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "77a35fbf22": {
+   "cost": 0.3186200000345707,
+   "final": {
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] AssertionError: assert b'xxxxxxxxxxx...xxxxxxxxxxxxx' == b'xxxxxxxxxxx...xxxxxxxxxxxxx'",
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.039978899993002415,
+    "detail": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio] [warm] AssertionError: assert b'xxxxxxxxxxx...xxxxxxxxxxxxx' == b'xxxxxxxxxxx...xxxxxxxxxxxxx'",
+    "elapsed": 0.21779139997670427,
+    "gc_elapsed": 0.07617979997303337,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_gzip.py::test_gzip_ignored_on_range_responses[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "798a450ee3": {
+   "cost": 0.2548994999960996,
+   "final": {
+    "detail": "tests/middleware/test_session.py::test_domain_cookie[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/middleware/test_session.py::test_domain_cookie[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02287600003182888,
+    "detail": "tests/middleware/test_session.py::test_domain_cookie[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.25440909998724237,
+    "gc_elapsed": 0.06654390000039712,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_session.py::test_domain_cookie[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "7caf2a5782": {
+   "cost": 0.11610379995545372,
+   "final": {
+    "detail": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2 [warm] AssertionError: assert 'query' not in {'get': {'responses': {200: {'description': 'A list of users.', 'examples': [{'username': 'tom'}, {'username': 'lucy'}...t",
+    "killer": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.013175399973988533,
+    "detail": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2 [warm] AssertionError: assert 'query' not in {'get': {'responses': {200: {'description': 'A list of users.', 'examples': [{'username': 'tom'}, {'username': 'lucy'}...t",
+    "elapsed": 0.11536450003040954,
+    "gc_elapsed": 0.059023400011938065,
+    "hi_scope_setups": [],
+    "killer": "tests/test_schemas.py::test_query_schema_requires_openapi_3_2",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7cc5fb9c86": {
+   "cost": 1.105079700006172,
+   "final": {
+    "detail": "36 tests passed, activations=36 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 36,
+    "confirm_elapsed": null,
+    "detail": "36 tests passed, activations=36 [warm]",
+    "elapsed": 1.1044619000167586,
+    "gc_elapsed": 0.08832940005231649,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 36,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7cf175d2df": {
+   "cost": 0.355375399987679,
+   "final": {
+    "detail": "10 tests passed, activations=46 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 46,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=46 [warm]",
+    "elapsed": 0.35493670002324507,
+    "gc_elapsed": 0.058002499979920685,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7dc152c989": {
+   "cost": 0.10123279999243096,
+   "final": {
+    "detail": "tests/test_applications.py::test_routes [warm] AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+    "killer": "tests/test_applications.py::test_routes",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.005078000016510487,
+    "detail": "tests/test_applications.py::test_routes [warm] AssertionError: assert [Route(path='...dpoint'), ...] == [Route(path='...dpoint'), ...]",
+    "elapsed": 0.1005884000333026,
+    "gc_elapsed": 0.06588710000505671,
+    "hi_scope_setups": [],
+    "killer": "tests/test_applications.py::test_routes",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "81383af9f0": {
+   "cost": 42.86580169998342,
+   "final": {
+    "activations": 1,
+    "cost": 42.86580169998342,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 9.763112600019667,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "870d803375": {
+   "cost": 0.3801470000180416,
+   "final": {
+    "detail": "tests/test_responses.py::test_delete_cookie_partitioned[False] [warm] AssertionError: assert '' == '0'",
+    "killer": "tests/test_responses.py::test_delete_cookie_partitioned[False]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 21,
+    "confirm_elapsed": 0.005254600022453815,
+    "detail": "tests/test_responses.py::test_delete_cookie_partitioned[False] [warm] AssertionError: assert '' == '0'",
+    "elapsed": 0.3795328999985941,
+    "gc_elapsed": 0.06349739996949211,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_delete_cookie_partitioned[False]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 19,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "87a6a7ab6f": {
+   "cost": 0.3836613000021316,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] AssertionError: Unexpected message: {'type': 'http.response.body', 'body': b'Homepage'}",
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.04882790002739057,
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] AssertionError: Unexpected message: {'type': 'http.response.body', 'body': b'Homepage'}",
+    "elapsed": 0.38307500001974404,
+    "gc_elapsed": 0.07440839998889714,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "87b5297848": {
+   "cost": 0.728164599975571,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0-131071,196608-524287-None] [warm] IndexError: list index out of range",
+    "killer": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0-131071,196608-524287-None]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.028964199998881668,
+    "detail": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0-131071,196608-524287-None] [warm] IndexError: list index out of range",
+    "elapsed": 0.7276207999675535,
+    "gc_elapsed": 0.06581870000809431,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_stops_on_disconnect[asyncio-bytes=0-131071,196608-524287-None]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "8a557842f3": {
+   "cost": 0.33590750000439584,
+   "final": {
+    "detail": "tests/test_applications.py::test_class_route[asyncio] [warm] AssertionError",
+    "killer": "tests/test_applications.py::test_class_route[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.015168200014159083,
+    "detail": "tests/test_applications.py::test_class_route[asyncio] [warm] AssertionError",
+    "elapsed": 0.3354260000050999,
+    "gc_elapsed": 0.06992219999665394,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_applications.py::test_class_route[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [
+     "ResourceWarning: Unclosed file <tempfile.SpooledTemporaryFile object at 0x0000021BC88B6290> (object function; )",
+     "ResourceWarning: unclosed file <_io.BufferedRandom name='C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\844112927846\\\\scratchpad\\\\tmp (object FileIO; )"
+    ],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8aacf7339c": {
+   "cost": 45.75244379998185,
+   "final": {
+    "activations": 753,
+    "cost": 19.210917299962603,
+    "detail": "tests/test_responses.py::test_file_response[asyncio] [fresh] AssertionError: assert 'image/png; charset=utf-8' == 'image/png'",
+    "failures": [
+     "tests/test_responses.py::test_file_response[asyncio]"
+    ],
+    "killer": "tests/test_responses.py::test_file_response[asyncio]",
+    "null_cost": 26.541526500019245,
+    "startup": 7.28369399998337,
+    "teardown_error": null,
+    "tests_run": 529,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "8d643995b6": {
+   "cost": 0.7297766000265256,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_on_head_method[asyncio] [warm] TypeError: 'NoneType' object is not subscriptable",
+    "killer": "tests/test_responses.py::test_file_response_on_head_method[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 10,
+    "confirm_elapsed": 0.01948479999555275,
+    "detail": "tests/test_responses.py::test_file_response_on_head_method[asyncio] [warm] TypeError: 'NoneType' object is not subscriptable",
+    "elapsed": 0.7289295000373386,
+    "gc_elapsed": 0.06653380003990605,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_on_head_method[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "8e13d96466": {
+   "cost": 0.1115577999735251,
+   "final": {
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": 0.01540740003110841,
+    "detail": "tests/test_schemas.py::test_schema_generation [warm] AssertionError: assert {'openapi': '...a.'}}}}, ...}} == {'openapi': '...p.'}}}}, ...}}",
+    "elapsed": 0.11074079998070374,
+    "gc_elapsed": 0.07109219999983907,
+    "hi_scope_setups": [],
+    "killer": "tests/test_schemas.py::test_schema_generation",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "92dd8e16c9": {
+   "cost": 134.821320499992,
+   "escalation": "timeout",
+   "final": {
+    "cost": 59.52521130000241,
+    "detail": "no result within 57s [fresh]",
+    "dump": ".py\", line 992 in run\n  File \"C:\\Python313\\Lib\\threading.py\", line 1041 in _bootstrap_inner\n  File \"C:\\Python313\\Lib\\threading.py\", line 1012 in _bootstrap\n\nThread 0x00007c38 (most recent call first):\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 73 in reader\n  File \"C:\\Python313\\Lib\\threading.py\", line 992 in run\n  File \"C:\\Python313\\Lib\\threading.py\", line 1041 in _bootstrap_inner\n  File \"C:\\Python313\\Lib\\threading.py\", line 1012 in _bootstrap\n\nThread 0x00006504 (most recent call first):\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\blockbuster\\blockbuster.py\", line 81 in wrapper\n  File \"C:\\Python313\\Lib\\threading.py\", line 359 in wait\n  File \"C:\\Python313\\Lib\\concurrent\\futures\\_base.py\", line 451 in result\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\anyio\\from_thread.py\", line 347 in call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\starlette\\.\\starlette\\testclient.py\", line 572 in __enter__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\starlette\\tests\\middleware\\test_opentelemetry.py\", line 544 in test_non_http_scopes_are_not_traced\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\python.py\", line 187 in pytest_pyfunc_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\python.py\", line 1798 in runtest\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 184 in pytest_runtest_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 250 in <lambda>\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 361 in from_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 249 in call_and_report\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 139 in runtestprotocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\runner.py\", line 118 in pytest_runtest_protocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 181 in run_item\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 208 in run_list\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 342 in pytest_runtestloop\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 387 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 333 in wrap_session\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\main.py\", line 380 in pytest_cmdline_main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 262 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\venv-star\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 231 in main\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-session-fixtures\\lysis_spike\\worker.py\", line 367 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 2.7003910999628715,
+    "ver8": {
+     "cost": 96.71216169995023,
+     "first": {
+      "cost": 59.34397180000087,
+      "detail": "no result within 57s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 37.17725990002509
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 51.81900219997624,
+   "recycled": true,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 23.477107000013348
+  },
+  "9554cc7d39": {
+   "cost": 0.16321930004050955,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_range_416[asyncio] [warm] assert 417 == 416",
+    "killer": "tests/test_responses.py::test_file_response_range_416[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02286989998538047,
+    "detail": "tests/test_responses.py::test_file_response_range_416[asyncio] [warm] assert 417 == 416",
+    "elapsed": 0.16253719996893778,
+    "gc_elapsed": 0.06519500003196299,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_range_416[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "98013dc5c9": {
+   "cost": 1.0168070000363514,
+   "final": {
+    "detail": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[asyncio-False] [warm] ValueError: Port could not be cast to integer value as 'None'",
+    "killer": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[asyncio-False]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 52,
+    "confirm_elapsed": 0.013334200019016862,
+    "detail": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[asyncio-False] [warm] ValueError: Port could not be cast to integer value as 'None'",
+    "elapsed": 1.0161436999915168,
+    "gc_elapsed": 0.07089180004550144,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_opentelemetry.py::test_explicit_tracer_provider[asyncio-False]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 14,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "980947eeaa": {
+   "cost": 0.17409590003080666,
+   "final": {
+    "detail": "tests/test_authentication.py::test_authentication_required[asyncio] [warm] assert 401 == 400",
+    "killer": "tests/test_authentication.py::test_authentication_required[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.046091999975033104,
+    "detail": "tests/test_authentication.py::test_authentication_required[asyncio] [warm] assert 401 == 400",
+    "elapsed": 0.17362209997372702,
+    "gc_elapsed": 0.06693159998394549,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_authentication.py::test_authentication_required[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9bca907c3a": {
+   "cost": 2.211110800039023,
+   "final": {
+    "detail": "54 tests passed, activations=16045 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 16045,
+    "confirm_elapsed": null,
+    "detail": "54 tests passed, activations=16045 [warm]",
+    "elapsed": 2.2105199999641627,
+    "gc_elapsed": 0.10784349997993559,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 54,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "9cef56b17a": {
+   "cost": 0.09552029997576028,
+   "final": {
+    "detail": "tests/middleware/test_wsgi.py::test_build_environ [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/middleware/test_wsgi.py::test_build_environ",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.006052300042938441,
+    "detail": "tests/middleware/test_wsgi.py::test_build_environ [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.09499349998077378,
+    "gc_elapsed": 0.06504919996950775,
+    "hi_scope_setups": [],
+    "killer": "tests/middleware/test_wsgi.py::test_build_environ",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9d19074bd2": {
+   "cost": 0.06925880000926554,
+   "final": {
+    "detail": "1 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=9 [warm]",
+    "elapsed": 0.06869299995014444,
+    "gc_elapsed": 0.06271139997988939,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a07498830c": {
+   "cost": 0.7974111000075936,
+   "final": {
+    "detail": "8 tests passed, activations=18 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 18,
+    "confirm_elapsed": null,
+    "detail": "8 tests passed, activations=18 [warm]",
+    "elapsed": 0.7968311000149697,
+    "gc_elapsed": 0.0770576000213623,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a19930327d": {
+   "cost": 2.4174656000104733,
+   "final": {
+    "detail": "40 tests passed, activations=40 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 40,
+    "confirm_elapsed": null,
+    "detail": "40 tests passed, activations=40 [warm]",
+    "elapsed": 0.7950375999789685,
+    "gc_elapsed": 0.05375059996731579,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 40,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a407671777": {
+   "cost": 0.4755475999554619,
+   "final": {
+    "detail": "tests/test_routing.py::test_url_for_with_root_path[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_url_for_with_root_path[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.028144899988546968,
+    "detail": "tests/test_routing.py::test_url_for_with_root_path[asyncio] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.47496000002138317,
+    "gc_elapsed": 0.07333689997904003,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_routing.py::test_url_for_with_root_path[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "a434ca7556": {
+   "cost": 43.29174590000184,
+   "final": {
+    "activations": 1,
+    "cost": 43.29174590000184,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 10.410038399975747,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "a4440fae08": {
+   "cost": 0.5338285000179894,
+   "final": {
+    "detail": "tests/test_applications.py::test_app_mount[asyncio] [warm] AssertionError",
+    "killer": "tests/test_applications.py::test_app_mount[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.04069110000273213,
+    "detail": "tests/test_applications.py::test_app_mount[asyncio] [warm] AssertionError",
+    "elapsed": 0.53298330004327,
+    "gc_elapsed": 0.09304720000363886,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_applications.py::test_app_mount[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a568675ffe": {
+   "cost": 0.390812499972526,
+   "final": {
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '44' == '448'",
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 14,
+    "confirm_elapsed": 0.03179229999659583,
+    "detail": "tests/test_responses.py::test_file_response_range_multi[asyncio] [warm] AssertionError: assert '44' == '448'",
+    "elapsed": 0.38894119998440146,
+    "gc_elapsed": 0.06768110004486516,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_responses.py::test_file_response_range_multi[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a58f8a776d": {
+   "cost": 0.6090676999883726,
+   "final": {
+    "detail": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio] [warm] AssertionError: assert 'https://testserver:000080/' == 'https://testserver/'",
+    "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": 0.06657250004354864,
+    "detail": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio] [warm] AssertionError: assert 'https://testserver:000080/' == 'https://testserver/'",
+    "elapsed": 0.6086156000383198,
+    "gc_elapsed": 0.07358810002915561,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_https_redirect.py::test_https_redirect_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "aa4d3bf0df": {
+   "cost": 0.1475551999756135,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_formdata [warm] TypeError: '<' not supported between instances of 'UploadFile' and 'str'",
+    "killer": "tests/test_datastructures.py::test_formdata",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.00493819999974221,
+    "detail": "tests/test_datastructures.py::test_formdata [warm] TypeError: '<' not supported between instances of 'UploadFile' and 'str'",
+    "elapsed": 0.14694930001860484,
+    "gc_elapsed": 0.06914089998463169,
+    "hi_scope_setups": [],
+    "killer": "tests/test_datastructures.py::test_formdata",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "aab4751f06": {
+   "cost": 0.11465800000587478,
+   "final": {
+    "detail": "tests/test_exceptions.py::test_force_500_response[asyncio] [warm] assert 501 == 500",
+    "killer": "tests/test_exceptions.py::test_force_500_response[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.014043700008187443,
+    "detail": "tests/test_exceptions.py::test_force_500_response[asyncio] [warm] assert 501 == 500",
+    "elapsed": 0.11418630002299324,
+    "gc_elapsed": 0.07908450003014877,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_exceptions.py::test_force_500_response[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "aafdd80d3a": {
+   "cost": 0.15698600001633167,
+   "final": {
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio] [warm] assert 201 == 200",
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.039623500022571534,
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio] [warm] assert 201 == 200",
+    "elapsed": 0.15646500000730157,
+    "gc_elapsed": 0.07878480001818389,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "aec0e05073": {
+   "cost": 0.07398689998080954,
+   "final": {
+    "detail": "2 tests passed, activations=11 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=11 [warm]",
+    "elapsed": 0.07335500000044703,
+    "gc_elapsed": 0.06376140000065789,
+    "hi_scope_setups": [],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b2001bec8f": {
+   "cost": 0.15904400002909824,
+   "final": {
+    "detail": "tests/test_formparsers.py::test_max_part_size_exceeds_limit[asyncio-app1-expectation1] [warm] AssertionError: assert 'Part exceede...1073741824KB.' == 'Part exceede...ze of 1024KB.'",
+    "killer": "tests/test_formparsers.py::test_max_part_size_exceeds_limit[asyncio-app1-expectation1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.016507399966940284,
+    "detail": "tests/test_formparsers.py::test_max_part_size_exceeds_limit[asyncio-app1-expectation1] [warm] AssertionError: assert 'Part exceede...1073741824KB.' == 'Part exceede...ze of 1024KB.'",
+    "elapsed": 0.15853030001744628,
+    "gc_elapsed": 0.06420369999250397,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_formparsers.py::test_max_part_size_exceeds_limit[asyncio-app1-expectation1]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b256534477": {
+   "cost": 22.280121200019494,
+   "final": {
+    "activations": 516,
+    "cost": 22.280121200019494,
+    "detail": "363 tests passed, activations=516 [fresh]",
+    "failures": [],
+    "startup": 11.398973700008355,
+    "teardown_error": null,
+    "tests_run": 363,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "b28213aab7": {
+   "cost": 63.266974800033495,
+   "final": {
+    "detail": "tests/test_routing.py::test_route_converters[asyncio] [warm] AssertionError: assert '/int/7' == '/path-with-parentheses(7)'",
+    "killer": "tests/test_routing.py::test_route_converters[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 33,
+    "confirm_elapsed": 0.03915239998605102,
+    "detail": "tests/test_routing.py::test_route_converters[asyncio] [warm] AssertionError: assert '/int/7' == '/path-with-parentheses(7)'",
+    "elapsed": 0.5580041999928653,
+    "gc_elapsed": 0.07692319998750463,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "refresh_convertor_types",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_routing.py::test_route_converters[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b705a40185": {
+   "cost": 0.8331574000185356,
+   "final": {
+    "detail": "36 tests passed, activations=38 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 38,
+    "confirm_elapsed": null,
+    "detail": "36 tests passed, activations=38 [warm]",
+    "elapsed": 0.8326106000458822,
+    "gc_elapsed": 0.06922830000985414,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 36,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b8c2313bb0": {
+   "cost": 0.22496339998906478,
+   "final": {
+    "detail": "tests/middleware/test_session.py::test_session[asyncio] [warm] KeyError: 'set-cookie'",
+    "killer": "tests/middleware/test_session.py::test_session[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": 0.04071460000704974,
+    "detail": "tests/middleware/test_session.py::test_session[asyncio] [warm] KeyError: 'set-cookie'",
+    "elapsed": 0.22454259998630732,
+    "gc_elapsed": 0.07243880000896752,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_session.py::test_session[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "bc894e61ba": {
+   "cost": 24.116838000016287,
+   "final": {
+    "activations": 817,
+    "cost": 24.116838000016287,
+    "detail": "563 tests passed, activations=817 [fresh]",
+    "failures": [],
+    "startup": 9.928964900027495,
+    "teardown_error": null,
+    "tests_run": 563,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "be8a49cbda": {
+   "cost": 0.7527669999981299,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.05271000001812354,
+    "detail": "tests/middleware/test_base.py::test_custom_middleware[asyncio] [warm] TypeError: unsupported operand type(s) for -=: 'list' and 'list'",
+    "elapsed": 0.7514404999674298,
+    "gc_elapsed": 0.05977550003444776,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_custom_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c2ac950933": {
+   "cost": 0.5223019999684766,
+   "final": {
+    "detail": "28 tests passed, activations=42 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 42,
+    "confirm_elapsed": null,
+    "detail": "28 tests passed, activations=42 [warm]",
+    "elapsed": 0.5216609999770299,
+    "gc_elapsed": 0.07160350005142391,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 28,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c2c61b4677": {
+   "cost": 0.20851690002018586,
+   "final": {
+    "detail": "tests/test_routing.py::test_duplicated_param_names [warm] AssertionError: Regex pattern did not match.",
+    "killer": "tests/test_routing.py::test_duplicated_param_names",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.007387800025753677,
+    "detail": "tests/test_routing.py::test_duplicated_param_names [warm] AssertionError: Regex pattern did not match.",
+    "elapsed": 0.20804539998061955,
+    "gc_elapsed": 0.09289410000201315,
+    "hi_scope_setups": [],
+    "killer": "tests/test_routing.py::test_duplicated_param_names",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c585de2c23": {
+   "cost": 0.08492180000757799,
+   "final": {
+    "detail": "6 tests passed, activations=6 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 6,
+    "confirm_elapsed": null,
+    "detail": "6 tests passed, activations=6 [warm]",
+    "elapsed": 0.08446959999855608,
+    "gc_elapsed": 0.03832280001370236,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c5875699d4": {
+   "cost": 0.15533029998186976,
+   "final": {
+    "detail": "tests/middleware/test_errors.py::test_debug_html[asyncio] [warm] KeyError: 'content-type'",
+    "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01713489997200668,
+    "detail": "tests/middleware/test_errors.py::test_debug_html[asyncio] [warm] KeyError: 'content-type'",
+    "elapsed": 0.154972699994687,
+    "gc_elapsed": 0.07125500001711771,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c5cb3f6f5a": {
+   "cost": 15.338558999996167,
+   "final": {
+    "activations": 1,
+    "cost": 15.338558999996167,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 2.6082025000359863,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "c7e708c4ea": {
+   "cost": 0.17720049998024479,
+   "final": {
+    "detail": "tests/test_applications.py::test_app_mount[asyncio] [warm] TypeError: 'NoneType' object is not iterable",
+    "killer": "tests/test_applications.py::test_app_mount[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.052404999965801835,
+    "detail": "tests/test_applications.py::test_app_mount[asyncio] [warm] TypeError: 'NoneType' object is not iterable",
+    "elapsed": 0.17635160003555939,
+    "gc_elapsed": 0.06960400001844391,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_applications.py::test_app_mount[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "cab2f6279c": {
+   "cost": 2.6165830999962054,
+   "final": {
+    "detail": "78 tests passed, activations=82 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 82,
+    "confirm_elapsed": null,
+    "detail": "78 tests passed, activations=82 [warm]",
+    "elapsed": 2.6158088000374846,
+    "gc_elapsed": 0.09695510001620278,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 78,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "cbce6b2240": {
+   "cost": 0.1251907999976538,
+   "final": {
+    "detail": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio] [warm] assert 413 == 200",
+    "killer": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.020665599964559078,
+    "detail": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio] [warm] assert 413 == 200",
+    "elapsed": 0.12460699997609481,
+    "gc_elapsed": 0.07181160000618547,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_body_limit.py::test_body_size_limit[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ccac4e725d": {
+   "cost": 0.5889768000342883,
+   "final": {
+    "detail": "tests/test_config.py::test_config_strips_matching_quotes [warm] assert '\\'say \"hi\"\\'' == 'say \"hi\"'",
+    "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": 0.013184599985834211,
+    "detail": "tests/test_config.py::test_config_strips_matching_quotes [warm] assert '\\'say \"hi\"\\'' == 'say \"hi\"'",
+    "elapsed": 0.5884222000022419,
+    "gc_elapsed": 0.07070029998430982,
+    "hi_scope_setups": [],
+    "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ceecb9a011": {
+   "cost": 0.1966536000254564,
+   "final": {
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio] [warm] KeyError: 'bytes'",
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01300870004342869,
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio] [warm] KeyError: 'bytes'",
+    "elapsed": 0.19615700002759695,
+    "gc_elapsed": 0.06864349998068064,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d27cda7c47": {
+   "cost": 22.517463199968915,
+   "final": {
+    "activations": 1,
+    "cost": 22.517463199968915,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 5.959211699955631,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "d35ac45688": {
+   "cost": 0.21269570000004023,
+   "final": {
+    "detail": "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0] [warm] assert 200 == 400",
+    "killer": "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1006,
+    "confirm_elapsed": 0.02074270002776757,
+    "detail": "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0] [warm] assert 200 == 400",
+    "elapsed": 0.2120728000300005,
+    "gc_elapsed": 0.07086679997155443,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_formparsers.py::test_urlencoded_too_many_fields_raise[asyncio-app-expectation0]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d3864129da": {
+   "cost": 0.2996180999907665,
+   "final": {
+    "detail": "tests/test_websockets.py::test_websocket_binary_json[asyncio] [warm] KeyError: 'bytes'",
+    "killer": "tests/test_websockets.py::test_websocket_binary_json[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": 0.011805000016465783,
+    "detail": "tests/test_websockets.py::test_websocket_binary_json[asyncio] [warm] KeyError: 'bytes'",
+    "elapsed": 0.2988941000076011,
+    "gc_elapsed": 0.051557399972807616,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_websockets.py::test_websocket_binary_json[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d95c229528": {
+   "cost": 0.7704276000149548,
+   "final": {
+    "detail": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1] [warm] AssertionError: assert 'Too many fie...elds is 1000.' == 'Too many fil...iles is 1000.'",
+    "killer": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2017,
+    "confirm_elapsed": 0.09643949999008328,
+    "detail": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1] [warm] AssertionError: assert 'Too many fie...elds is 1000.' == 'Too many fil...iles is 1000.'",
+    "elapsed": 0.7698757000034675,
+    "gc_elapsed": 0.06536999996751547,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_formparsers.py::test_too_many_files_and_fields_raise[asyncio-app1-expectation1]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 14,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "daf88926cb": {
+   "cost": 0.14131300000008196,
+   "final": {
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] assert 401 == 400",
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.027279699977952987,
+    "detail": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio] [warm] assert 401 == 400",
+    "elapsed": 0.14087539998581633,
+    "gc_elapsed": 0.07228389999363571,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_trusted_host.py::test_trusted_host_middleware[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dbc0f811e7": {
+   "cost": 0.29037800000514835,
+   "final": {
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio] [warm] assert 1000 == 1001",
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": 0.013008400041144341,
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio] [warm] assert 1000 == 1001",
+    "elapsed": 0.2898377000237815,
+    "gc_elapsed": 0.066427499987185,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_disconnect[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "df27ce1cf2": {
+   "cost": 0.17977849999442697,
+   "final": {
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio] [warm] KeyError: 'access-control-allow-origin'",
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.03269339998951182,
+    "detail": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio] [warm] KeyError: 'access-control-allow-origin'",
+    "elapsed": 0.17928380001103505,
+    "gc_elapsed": 0.06382410001242533,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_cors.py::test_cors_allow_all[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e096cd89f0": {
+   "cost": 7.787328100006562,
+   "final": {
+    "cost": 7.787328100006562,
+    "detail": "collection error: tests/middleware/test_base.py:                            ^^^^^^^^^^^^^^^^^^\nstarlette\\routing.py:167: in compile_path\n    path_regex += re.escape(path[idx:]) +",
+    "startup": 7.677252299967222,
+    "verdict": "unviable"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "collection-time",
+   "stratum": "other"
+  },
+  "e58a3ef8dd": {
+   "cost": 2.8839254999766126,
+   "final": {
+    "detail": "125 tests passed, activations=179 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 179,
+    "confirm_elapsed": null,
+    "detail": "125 tests passed, activations=179 [warm]",
+    "elapsed": 2.883169100037776,
+    "gc_elapsed": 0.07289980002678931,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 125,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e9471b2853": {
+   "cost": 0.33189560001483187,
+   "final": {
+    "detail": "tests/middleware/test_opentelemetry.py::test_excluded_urls[asyncio-excluded_urls0-excluded_paths0] [warm] IndexError: list index out of range",
+    "killer": "tests/middleware/test_opentelemetry.py::test_excluded_urls[asyncio-excluded_urls0-excluded_paths0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02322569995885715,
+    "detail": "tests/middleware/test_opentelemetry.py::test_excluded_urls[asyncio-excluded_urls0-excluded_paths0] [warm] IndexError: list index out of range",
+    "elapsed": 0.3313063000096008,
+    "gc_elapsed": 0.08283480000682175,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_opentelemetry.py::test_excluded_urls[asyncio-excluded_urls0-excluded_paths0]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "eb8652b60e": {
+   "cost": 0.1871239000465721,
+   "final": {
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio] [warm] starlette.websockets.WebSocketDisconnected: Cannot call \"receive\" once a disconnect message has been received.",
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.012261199997738004,
+    "detail": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio] [warm] starlette.websockets.WebSocketDisconnected: Cannot call \"receive\" once a disconnect message has been received.",
+    "elapsed": 0.18664809997426346,
+    "gc_elapsed": 0.06403979996684939,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/test_endpoints.py::test_websocket_endpoint_on_connect[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ec0e59168c": {
+   "cost": 0.16926249995594844,
+   "final": {
+    "detail": "tests/middleware/test_errors.py::test_debug_html[asyncio] [warm] KeyError: 'content-type'",
+    "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01602929999353364,
+    "detail": "tests/middleware/test_errors.py::test_debug_html[asyncio] [warm] KeyError: 'content-type'",
+    "elapsed": 0.16884379996918142,
+    "gc_elapsed": 0.08260639995569363,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_errors.py::test_debug_html[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "f26d5b79d2": {
+   "cost": 0.11947589996270835,
+   "final": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=4 [warm]",
+    "elapsed": 0.11893910000799224,
+    "gc_elapsed": 0.06356219999724999,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ],
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f4e50cbf82": {
+   "cost": 34.95349459996214,
+   "final": {
+    "activations": 1,
+    "cost": 34.95349459996214,
+    "detail": "1413 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 7.054932899947744,
+    "teardown_error": null,
+    "tests_run": 1413,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "stratum": "import-time"
+  },
+  "f605a154a3": {
+   "cost": 0.15961629996309057,
+   "final": {
+    "detail": "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio] [warm] KeyError: 'content-encoding'",
+    "killer": "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.014662500005215406,
+    "detail": "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio] [warm] KeyError: 'content-encoding'",
+    "elapsed": 0.15913189999992028,
+    "gc_elapsed": 0.06319010001607239,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_cors.py::test_cors_vary_origin_with_gzip[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "fc42654515": {
+   "cost": 0.25659119995543733,
+   "final": {
+    "detail": "tests/middleware/test_base.py::test_asgi_pathsend_events[asyncio] [warm] AttributeError: 'NoneType' object has no attribute 'split'",
+    "killer": "tests/middleware/test_base.py::test_asgi_pathsend_events[asyncio]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01895260001765564,
+    "detail": "tests/middleware/test_base.py::test_asgi_pathsend_events[asyncio] [warm] AttributeError: 'NoneType' object has no attribute 'split'",
+    "elapsed": 0.2559289999771863,
+    "gc_elapsed": 0.0627538999542594,
+    "hi_scope_setups": [
+     [
+      "anyio_backend",
+      "module"
+     ]
+    ],
+    "killer": "tests/middleware/test_base.py::test_asgi_pathsend_events[asyncio]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ffe6cf2c5d": {
+   "cost": 0.5612178000155836,
+   "final": {
+    "detail": "tests/test_config.py::test_config_strips_matching_quotes [warm] assert 'say \"hi' == 'say \"hi\"'",
+    "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.013247599999886006,
+    "detail": "tests/test_config.py::test_config_strips_matching_quotes [warm] assert 'say \"hi' == 'say \"hi\"'",
+    "elapsed": 0.5607353000086732,
+    "gc_elapsed": 0.0614954000338912,
+    "hi_scope_setups": [],
+    "killer": "tests/test_config.py::test_config_strips_matching_quotes",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  }
+ },
+ "stats": {
+  "boundary_unraisable": 1,
+  "escalated:timeout": 2,
+  "fresh_kill_confirmed_by_null": 3,
+  "null_cost": 80.7653598000179,
+  "null_runs": 3,
+  "recycle:timeout": 2,
+  "routed:collection-time": 7,
+  "routed:import-time": 9,
+  "ver8_confirmations": 2,
+  "ver8_confirmed_timeout": 2,
+  "warm_recycled": 2,
+  "workers_started": 33
+ },
+ "warm_workers_started": 10,
+ "warmup": [
+  {
+   "elapsed": 0.2898088000365533,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 20.98349650000455,
+   "tests": 1
+  },
+  {
+   "elapsed": 47.21442939998815,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 4.602879400015809,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.2753101999987848,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.078101599996444,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.28516979998676106,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.064670799998567,
+   "tests": 1
+  },
+  {
+   "elapsed": 83.5170717999572,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 10.586895799962804,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.2858204999938607,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.103779800003394,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.2816840000450611,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.374500900041312,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.29572220001136884,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.3491191000212,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.27796520001720637,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.399796699988656,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.27600160002475604,
+   "failures": [],
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 21.404374600038864,
+   "tests": 1
+  }
+ ]
+}

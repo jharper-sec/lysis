@@ -1,0 +1,62 @@
+{
+ "body": 539,
+ "body_covered": 525,
+ "body_package_setup": 0,
+ "body_reached_during_collection": 13,
+ "body_sess_also": 13,
+ "body_sess_only": 0,
+ "body_sess_setup": 13,
+ "body_sess_teardown": 0,
+ "import_time": 111,
+ "import_time_reached_in_sess_setup": 48,
+ "population": 650,
+ "sess_by_module": {
+  "oauth2_provider.generators": 1,
+  "oauth2_provider.migrations.0012_add_token_checksum": 1,
+  "oauth2_provider.migrations.0015_refreshtoken_token_checksum": 1,
+  "oauth2_provider.migrations.0019_application_registration_source": 1,
+  "oauth2_provider.models": 2,
+  "oauth2_provider.settings": 7
+ },
+ "session_fixtures": [
+  "session:::_fail_for_invalid_template_variable",
+  "session:::django_db_blocker",
+  "session:::django_db_createdb",
+  "session:::django_db_keepdb",
+  "session:::django_db_modify_db_settings",
+  "session:::django_db_modify_db_settings_parallel_suffix",
+  "session:::django_db_modify_db_settings_tox_suffix",
+  "session:::django_db_modify_db_settings_xdist_suffix",
+  "session:::django_db_setup",
+  "session:::django_db_use_migrations",
+  "session:::django_test_environment",
+  "session:::pytestconfig",
+  "session:::tmp_path_factory",
+  "session:tests::oidc_key_"
+ ],
+ "session_fixtures_with_project_code": {
+  "session:::_fail_for_invalid_template_variable": 0,
+  "session:::django_db_blocker": 0,
+  "session:::django_db_createdb": 0,
+  "session:::django_db_keepdb": 0,
+  "session:::django_db_modify_db_settings": 0,
+  "session:::django_db_modify_db_settings_parallel_suffix": 0,
+  "session:::django_db_modify_db_settings_tox_suffix": 0,
+  "session:::django_db_modify_db_settings_xdist_suffix": 0,
+  "session:::django_db_setup": 13,
+  "session:::django_db_use_migrations": 0,
+  "session:::django_test_environment": 0,
+  "session:::pytestconfig": 0,
+  "session:::tmp_path_factory": 0,
+  "session:tests::oidc_key_": 0
+ },
+ "warmup": [
+  [
+   "tests/test_migration_db_alias.py::test_migration_0006_hashes_client_secret_on_non_default_alias",
+   "tests/test_oidc_views.py::test_load_id_token_wrong_aud",
+   "tests/test_models.py::test_check_redirect_to_uri_allowed_reports_every_candidate",
+   "tests/test_oauth2_validators.py::test_validate_id_token_no_token"
+  ],
+  []
+ ]
+}

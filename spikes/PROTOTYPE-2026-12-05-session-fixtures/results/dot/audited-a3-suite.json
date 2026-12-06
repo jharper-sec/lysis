@@ -1,0 +1,7160 @@
+{
+ "elapsed": 120.91573129995959,
+ "events": [],
+ "force_order": "suite",
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 3253,
+  "per_test": 0.0,
+  "range": 16384,
+  "threshold": 8192.0,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {},
+ "order_safe": true,
+ "pool": 2,
+ "results": {
+  "0132ff36b4": {
+   "cost": 0.27631849999306723,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten [warm] AssertionError: 400 != 200",
+    "killer": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.03445199999259785,
+    "detail": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten [warm] AssertionError: 400 != 200",
+    "elapsed": 0.27488719997927547,
+    "gc_elapsed": 0.13293980003800243,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "03b0801046": {
+   "cost": 1.1648661000072025,
+   "final": {
+    "detail": "tests/test_admin.py::test_refresh_token_admin_does_not_expose_token [warm] TypeError: unsupported operand type(s) for -=: 'tuple' and 'tuple'",
+    "killer": "tests/test_admin.py::test_refresh_token_admin_does_not_expose_token",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.008992200018838048,
+    "detail": "tests/test_admin.py::test_refresh_token_admin_does_not_expose_token [warm] TypeError: unsupported operand type(s) for -=: 'tuple' and 'tuple'",
+    "elapsed": 1.164367499994114,
+    "gc_elapsed": 0.11522189999232069,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_admin.py::test_refresh_token_admin_does_not_expose_token",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "041a9ee4aa": {
+   "cost": 0.24874799995450303,
+   "final": {
+    "detail": "tests/test_rest_framework.py::TestOAuth2Authentication::test_required_scope_not_in_response_by_default [warm] AssertionError: 'required_scopes' unexpectedly found in {'detail': ErrorDetail(string='You do not have permission to perform this action.', code='permission_den",
+    "killer": "tests/test_rest_framework.py::TestOAuth2Authentication::test_required_scope_not_in_response_by_default",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": 0.019541200017556548,
+    "detail": "tests/test_rest_framework.py::TestOAuth2Authentication::test_required_scope_not_in_response_by_default [warm] AssertionError: 'required_scopes' unexpectedly found in {'detail': ErrorDetail(string='You do not have permission to perform this action.', code='permission_den",
+    "elapsed": 0.24826530000427738,
+    "gc_elapsed": 0.1095064000110142,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Authentication",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_rest_framework.py::TestOAuth2Authentication::test_required_scope_not_in_response_by_default",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "047164d300": {
+   "cost": 0.33823819999815896,
+   "final": {
+    "detail": "tests/test_oidc_views.py::test_must_prompt[False] [warm] AssertionError: assert True == False",
+    "killer": "tests/test_oidc_views.py::test_must_prompt[False]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.06758900004206225,
+    "detail": "tests/test_oidc_views.py::test_must_prompt[False] [warm] AssertionError: assert True == False",
+    "elapsed": 0.33759910002117977,
+    "gc_elapsed": 0.15761699998984113,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_oidc_views.py::test_must_prompt[False]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0bc8cb82b5": {
+   "cost": 0.200101199967321,
+   "final": {
+    "detail": "tests/test_cimd.py::test_resolve_creates_public_application [warm] assert None is not None",
+    "killer": "tests/test_cimd.py::test_resolve_creates_public_application",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.01414179999846965,
+    "detail": "tests/test_cimd.py::test_resolve_creates_public_application [warm] assert None is not None",
+    "elapsed": 0.19957080000313,
+    "gc_elapsed": 0.1336308000027202,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_resolve_creates_public_application",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "130f71c93d": {
+   "cost": 0.12325340003008023,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.12266789999557659,
+    "gc_elapsed": 0.11411209998186678,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "14cf42c6e9": {
+   "cost": 0.2553639999823645,
+   "final": {
+    "detail": "tests/test_models.py::TestRedirectURIMismatchLogging::test_logged_registered_uris_are_escaped_truncated_and_capped [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_models.py::TestRedirectURIMismatchLogging::test_logged_registered_uris_are_escaped_truncated_and_capped",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.012063899950589985,
+    "detail": "tests/test_models.py::TestRedirectURIMismatchLogging::test_logged_registered_uris_are_escaped_truncated_and_capped [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.25487270002486184,
+    "gc_elapsed": 0.1376633999752812,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRedirectURIMismatchLogging",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_models.py::TestRedirectURIMismatchLogging::test_logged_registered_uris_are_escaped_truncated_and_capped",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "15e31d6f26": {
+   "cost": 0.1918007999775,
+   "final": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=4 [warm]",
+    "elapsed": 0.19131709996145219,
+    "gc_elapsed": 0.15873059997102246,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceMetadataMixin",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "173c257093": {
+   "cost": 0.12462550000054762,
+   "final": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=3 [warm]",
+    "elapsed": 0.12413830001605675,
+    "gc_elapsed": 0.11057980003533885,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "184df84f18": {
+   "cost": 0.3263114999863319,
+   "final": {
+    "detail": "tests/test_cimd.py::test_fetcher_pins_validated_ip [warm] IndexError: list index out of range",
+    "killer": "tests/test_cimd.py::test_fetcher_pins_validated_ip",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.08175589999882504,
+    "detail": "tests/test_cimd.py::test_fetcher_pins_validated_ip [warm] IndexError: list index out of range",
+    "elapsed": 0.3254350000061095,
+    "gc_elapsed": 0.11444700002903119,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_fetcher_pins_validated_ip",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1a7884a4eb": {
+   "cost": 2.0555176000343636,
+   "final": {
+    "detail": "tests/test_commands.py::CreateApplicationTest::test_application_created_normally_with_no_skipped_auth [warm] TypeError: Application() got unexpected keyword arguments: 'verbosity', 'traceback', 'no_color', 'force_color', 'skip_checks'",
+    "killer": "tests/test_commands.py::CreateApplicationTest::test_application_created_normally_with_no_skipped_auth",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 18,
+    "confirm_elapsed": 0.017792000027839094,
+    "detail": "tests/test_commands.py::CreateApplicationTest::test_application_created_normally_with_no_skipped_auth [warm] TypeError: Application() got unexpected keyword arguments: 'verbosity', 'traceback', 'no_color', 'force_color', 'skip_checks'",
+    "elapsed": 2.0549569000140764,
+    "gc_elapsed": 0.179282900004182,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_CreateApplicationTest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_commands.py::CreateApplicationTest::test_application_created_normally_with_no_skipped_auth",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1c5d7f2afa": {
+   "cost": 0.798384299967438,
+   "final": {
+    "detail": "tests/test_device.py::TestTokenViewDeviceGrantPreCheck::test_grant_approved_without_scopes_yields_token_without_scopes [warm] assert 400 == 200",
+    "killer": "tests/test_device.py::TestTokenViewDeviceGrantPreCheck::test_grant_approved_without_scopes_yields_token_without_scopes",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 6,
+    "confirm_elapsed": 0.03511280001839623,
+    "detail": "tests/test_device.py::TestTokenViewDeviceGrantPreCheck::test_grant_approved_without_scopes_yields_token_without_scopes [warm] assert 400 == 200",
+    "elapsed": 0.7977018999517895,
+    "gc_elapsed": 0.18973110005026683,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_device.py::TestTokenViewDeviceGrantPreCheck::test_grant_approved_without_scopes_yields_token_without_scopes",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2299d082b8": {
+   "cost": 0.3519382000085898,
+   "final": {
+    "detail": "tests/test_bcp_rfc9700.py::TestPkcePlainGate::test_iss_added_to_authorization_redirect [warm] IndexError: list assignment index out of range",
+    "killer": "tests/test_bcp_rfc9700.py::TestPkcePlainGate::test_iss_added_to_authorization_redirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.028010900015942752,
+    "detail": "tests/test_bcp_rfc9700.py::TestPkcePlainGate::test_iss_added_to_authorization_redirect [warm] IndexError: list assignment index out of range",
+    "elapsed": 0.3513533000368625,
+    "gc_elapsed": 0.15177940001012757,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_bcp_rfc9700.py::TestPkcePlainGate::test_iss_added_to_authorization_redirect",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "251ac7a872": {
+   "cost": 0.2543031999957748,
+   "final": {
+    "detail": "tests/test_cimd.py::test_fetcher_pins_validated_ip [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_cimd.py::test_fetcher_pins_validated_ip",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.08970270003192127,
+    "detail": "tests/test_cimd.py::test_fetcher_pins_validated_ip [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.2537933000130579,
+    "gc_elapsed": 0.11282750003738329,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_fetcher_pins_validated_ip",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "25a070eeba": {
+   "cost": 0.5709139000391588,
+   "final": {
+    "detail": "tests/test_bcp_rfc9700.py::TestOIDCDiscoveryGating::test_advertises_insecure_by_default [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_bcp_rfc9700.py::TestOIDCDiscoveryGating::test_advertises_insecure_by_default",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.016086800023913383,
+    "detail": "tests/test_bcp_rfc9700.py::TestOIDCDiscoveryGating::test_advertises_insecure_by_default [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.570394100039266,
+    "gc_elapsed": 0.2983735000016168,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCDiscoveryGating",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_bcp_rfc9700.py::TestOIDCDiscoveryGating::test_advertises_insecure_by_default",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2bfc94939e": {
+   "cost": 0.7623004000051878,
+   "final": {
+    "detail": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_reuse_protection_and_expiry [warm] AssertionError: with reuse protection, only revoked refresh tokens older than the expiry should be deleted.",
+    "killer": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_reuse_protection_and_expiry",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.04666790005285293,
+    "detail": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_reuse_protection_and_expiry [warm] AssertionError: with reuse protection, only revoked refresh tokens older than the expiry should be deleted.",
+    "elapsed": 0.7614483000361361,
+    "gc_elapsed": 0.13577679998707026,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_ClearTokensTest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClearExpired",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClearRevoked",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_reuse_protection_and_expiry",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "34d1febca2": {
+   "cost": 34.95430500002112,
+   "final": {
+    "activations": 1,
+    "cost": 34.95430500002112,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 5.866956299985759,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "354a4450f5": {
+   "cost": 3.939665400015656,
+   "final": {
+    "detail": "tests/test_oauth2_validators.py::TestOAuth2Validator::test_authenticate_request_body [warm] AssertionError: True is not false",
+    "killer": "tests/test_oauth2_validators.py::TestOAuth2Validator::test_authenticate_request_body",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 72,
+    "confirm_elapsed": 0.06177369999932125,
+    "detail": "tests/test_oauth2_validators.py::TestOAuth2Validator::test_authenticate_request_body [warm] AssertionError: True is not false",
+    "elapsed": 3.93880750000244,
+    "gc_elapsed": 0.16325219999998808,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRevocationView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Validator",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_oauth2_validators.py::TestOAuth2Validator::test_authenticate_request_body",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 64,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "35e0dfe662": {
+   "cost": 0.23713850002968684,
+   "final": {
+    "detail": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource [warm] AssertionError: '' != 'This is a protected resource'",
+    "killer": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.03710570000112057,
+    "detail": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource [warm] AssertionError: '' != 'This is a protected resource'",
+    "elapsed": 0.23640990001149476,
+    "gc_elapsed": 0.15916960005415604,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionAuth",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3d10aa65ce": {
+   "cost": 0.12763139995513484,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.1270154999801889,
+    "gc_elapsed": 0.11052280000876635,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeployChecks",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "40528ca561": {
+   "cost": 1.1580645000212826,
+   "final": {
+    "detail": "31 tests passed, activations=34 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 34,
+    "confirm_elapsed": null,
+    "detail": "31 tests passed, activations=34 [warm]",
+    "elapsed": 1.1571118999854662,
+    "gc_elapsed": 0.1427900000126101,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Validator",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 31,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "409c7ef5ec": {
+   "cost": 0.15313379996223375,
+   "final": {
+    "detail": "8 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": null,
+    "detail": "8 tests passed, activations=8 [warm]",
+    "elapsed": 0.1521051999880001,
+    "gc_elapsed": 0.11115740000968799,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "42cb34afe2": {
+   "cost": 0.3368058999767527,
+   "final": {
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token [warm] ValueError: day is out of range for month",
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.032385799975600094,
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token [warm] ValueError: day is out of range for month",
+    "elapsed": 0.3361502999905497,
+    "gc_elapsed": 0.1552685999777168,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistration",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "45ce1de5ae": {
+   "cost": 0.29083830001764,
+   "final": {
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_confidential_client [warm] AssertionError: assert 'none' == 'client_secret_basic'",
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_confidential_client",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.02720970002701506,
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_confidential_client [warm] AssertionError: assert 'none' == 'client_secret_basic'",
+    "elapsed": 0.2902305999887176,
+    "gc_elapsed": 0.1552077999804169,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistration",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_confidential_client",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "49fbcdfb78": {
+   "cost": 0.26899900002172217,
+   "final": {
+    "detail": "tests/test_client_credential.py::TestExtendedRequest::test_raises_error_with_invalid_hex_in_query_params [warm] ValueError: Invalid hex encoding in query string.",
+    "killer": "tests/test_client_credential.py::TestExtendedRequest::test_raises_error_with_invalid_hex_in_query_params",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01418319996446371,
+    "detail": "tests/test_client_credential.py::TestExtendedRequest::test_raises_error_with_invalid_hex_in_query_params [warm] ValueError: Invalid hex encoding in query string.",
+    "elapsed": 0.26842979999491945,
+    "gc_elapsed": 0.1780558999744244,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_client_credential.py::TestExtendedRequest::test_raises_error_with_invalid_hex_in_query_params",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "4af6de3cc6": {
+   "cost": 9.523464799975045,
+   "final": {
+    "detail": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default [warm] AssertionError: assert not True",
+    "killer": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 287,
+    "confirm_elapsed": 0.006360900006256998,
+    "detail": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default [warm] AssertionError: assert not True",
+    "elapsed": 9.521289299998898,
+    "gc_elapsed": 0.15901810000650585,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopes",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315Hybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopesHybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenIDConnectImplicitFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRedirectURIMismatchLogging",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistrationDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesSave",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenEndpointCors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestUILocalesParam",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 208,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "4b1d947852": {
+   "cost": 26.72197260003304,
+   "final": {
+    "activations": 1,
+    "cost": 26.72197260003304,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 5.597359700012021,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "4ede28c465": {
+   "cost": 0.13118630001554266,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.13063640001928434,
+    "gc_elapsed": 0.12299399997573346,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "51dcf7c3fb": {
+   "cost": 0.23562749999109656,
+   "final": {
+    "detail": "tests/test_application_views.py::TestApplicationRegistrationView::test_application_registration_user [warm] AssertionError: 200 != 302",
+    "killer": "tests/test_application_views.py::TestApplicationRegistrationView::test_application_registration_user",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.03287779999664053,
+    "detail": "tests/test_application_views.py::TestApplicationRegistrationView::test_application_registration_user [warm] AssertionError: 200 != 302",
+    "elapsed": 0.23482449998846278,
+    "gc_elapsed": 0.13612779998220503,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_application_views.py::TestApplicationRegistrationView::test_application_registration_user",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "55ac38e161": {
+   "cost": 27.579552299983334,
+   "final": {
+    "activations": 1,
+    "cost": 27.579552299983334,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 5.066398199996911,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "5670ba803e": {
+   "cost": 0.9015056000207551,
+   "final": {
+    "detail": "tests/test_oidc_views.py::test_validate_claims_wrong_iss [warm] AssertionError: assert not True",
+    "killer": "tests/test_oidc_views.py::test_validate_claims_wrong_iss",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": 0.01622960000531748,
+    "detail": "tests/test_oidc_views.py::test_validate_claims_wrong_iss [warm] AssertionError: assert not True",
+    "elapsed": 0.9009342000354081,
+    "gc_elapsed": 0.15741110005183145,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_oidc_views.py::test_validate_claims_wrong_iss",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "57aa740d8f": {
+   "cost": 0.12388110003666952,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.12343289999989793,
+    "gc_elapsed": 0.11516450002091005,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5d66491257": {
+   "cost": 0.8057607999653555,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params [warm] django.db.utils.IntegrityError: NOT NULL constraint failed: oauth2_provider_idtoken.scope",
+    "killer": "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.06172040000092238,
+    "detail": "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params [warm] django.db.utils.IntegrityError: NOT NULL constraint failed: oauth2_provider_idtoken.scope",
+    "elapsed": 0.8051235000020824,
+    "gc_elapsed": 0.15440990001661703,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "613c51b4c9": {
+   "cost": 0.17251129995565861,
+   "final": {
+    "detail": "tests/test_cimd.py::test_ip_is_public[64:ff9b::5db8:d822-True] [warm] AssertionError: assert False is True",
+    "killer": "tests/test_cimd.py::test_ip_is_public[64:ff9b::5db8:d822-True]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.008625700022093952,
+    "detail": "tests/test_cimd.py::test_ip_is_public[64:ff9b::5db8:d822-True] [warm] AssertionError: assert False is True",
+    "elapsed": 0.17201520001981407,
+    "gc_elapsed": 0.11694259999785572,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_ip_is_public[64:ff9b::5db8:d822-True]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "63aee76f77": {
+   "cost": 0.5725238000159152,
+   "final": {
+    "detail": "tests/test_cimd.py::test_fetcher_shares_one_deadline_across_ips [warm] AssertionError: assert [('93.184.216....216.36', 11)] == [('93.184.216...4.216.35', 2)]",
+    "killer": "tests/test_cimd.py::test_fetcher_shares_one_deadline_across_ips",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.08417459996417165,
+    "detail": "tests/test_cimd.py::test_fetcher_shares_one_deadline_across_ips [warm] AssertionError: assert [('93.184.216....216.36', 11)] == [('93.184.216...4.216.35', 2)]",
+    "elapsed": 0.5719306999817491,
+    "gc_elapsed": 0.11425629997393116,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_fetcher_shares_one_deadline_across_ips",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "64325c5dac": {
+   "cost": 0.8367143999785185,
+   "final": {
+    "detail": "tests/test_scopes.py::TestReadWriteScope::test_has_read_scope [warm] django.core.exceptions.ImproperlyConfigured: ProtectedResourceMixin requires either a definition of 'required_scopes' or an implementation of 'get_scopes()'",
+    "killer": "tests/test_scopes.py::TestReadWriteScope::test_has_read_scope",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 25,
+    "confirm_elapsed": 0.048549800005275756,
+    "detail": "tests/test_scopes.py::TestReadWriteScope::test_has_read_scope [warm] django.core.exceptions.ImproperlyConfigured: ProtectedResourceMixin requires either a definition of 'required_scopes' or an implementation of 'get_scopes()'",
+    "elapsed": 0.8360587000497617,
+    "gc_elapsed": 0.15603660000488162,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionAuth",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopedResourceMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_scopes.py::TestReadWriteScope::test_has_read_scope",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 25,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "67d190d8c6": {
+   "cost": 9.958528499992099,
+   "final": {
+    "detail": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default [warm] AssertionError: assert False",
+    "killer": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 288,
+    "confirm_elapsed": 0.005694799998309463,
+    "detail": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default [warm] AssertionError: assert False",
+    "elapsed": 9.957155100011732,
+    "gc_elapsed": 0.14947619999293238,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopes",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315Hybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopesHybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenIDConnectImplicitFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRedirectURIMismatchLogging",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistrationDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesSave",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenEndpointCors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestUILocalesParam",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_models.py::test_localhost_loopback_port_mismatch_rejected_by_default",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 208,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "67db8f0328": {
+   "cost": 0.30448980000801384,
+   "final": {
+    "detail": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period [warm] django.core.exceptions.ImproperlyConfigured: REFRESH_TOKEN_GRACE_PERIOD_SECONDS must not be negative",
+    "killer": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.040672200033441186,
+    "detail": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period [warm] django.core.exceptions.ImproperlyConfigured: REFRESH_TOKEN_GRACE_PERIOD_SECONDS must not be negative",
+    "elapsed": 0.30401640001218766,
+    "gc_elapsed": 0.13621720002265647,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClearRevoked",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "6e21d49515": {
+   "cost": 0.4182509999955073,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_deny [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_deny",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02636649995110929,
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_deny [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.4176408000057563,
+    "gc_elapsed": 0.1577071999781765,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_deny",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "6ef7648437": {
+   "cost": 29.511687199992593,
+   "final": {
+    "activations": 1,
+    "cost": 29.511687199992593,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 5.719150300021283,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "7210c91690": {
+   "cost": 0.18576540000503883,
+   "final": {
+    "detail": "tests/test_rest_framework.py::TestOAuth2Authentication::test_authentication_or_scope_denied [warm] AssertionError: 200 != 401",
+    "killer": "tests/test_rest_framework.py::TestOAuth2Authentication::test_authentication_or_scope_denied",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.018504800042137504,
+    "detail": "tests/test_rest_framework.py::TestOAuth2Authentication::test_authentication_or_scope_denied [warm] AssertionError: 200 != 401",
+    "elapsed": 0.18473989999620244,
+    "gc_elapsed": 0.11550990003161132,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Authentication",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_rest_framework.py::TestOAuth2Authentication::test_authentication_or_scope_denied",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7451da1ec0": {
+   "cost": 0.20874560001539066,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.2082325000083074,
+    "gc_elapsed": 0.11404879996553063,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "78914e1554": {
+   "cost": 0.36175430001458153,
+   "final": {
+    "detail": "tests/test_application_views.py::TestApplicationRegistrationViewRedirectURIWithWildcard::test_application_registration_invalid_2ld_not_startswith_wildcard_tld [warm] AssertionError: False is not true : Couldn't find 'wildcards must be at the beginning of the hostname' in the following response",
+    "killer": "tests/test_application_views.py::TestApplicationRegistrationViewRedirectURIWithWildcard::test_application_registration_invalid_2ld_not_startswith_wildcard_tld",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.05237960000522435,
+    "detail": "tests/test_application_views.py::TestApplicationRegistrationViewRedirectURIWithWildcard::test_application_registration_invalid_2ld_not_startswith_wildcard_tld [warm] AssertionError: False is not true : Couldn't find 'wildcards must be at the beginning of the hostname' in the following response",
+    "elapsed": 0.3610962000093423,
+    "gc_elapsed": 0.20257050002692267,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationViewRedirectURIWithWildcard",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_application_views.py::TestApplicationRegistrationViewRedirectURIWithWildcard::test_application_registration_invalid_2ld_not_startswith_wildcard_tld",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "79cd8aadeb": {
+   "cost": 0.4090896000270732,
+   "final": {
+    "detail": "tests/test_cimd.py::test_is_cimd_client_id[http://client.example.com/meta.json-False] [warm] AssertionError: assert True is False",
+    "killer": "tests/test_cimd.py::test_is_cimd_client_id[http://client.example.com/meta.json-False]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 33,
+    "confirm_elapsed": 0.007189599971752614,
+    "detail": "tests/test_cimd.py::test_is_cimd_client_id[http://client.example.com/meta.json-False] [warm] AssertionError: assert True is False",
+    "elapsed": 0.4084588999976404,
+    "gc_elapsed": 0.11588820000179112,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_is_cimd_client_id[http://client.example.com/meta.json-False]",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 26,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7b089e19d8": {
+   "cost": 0.2679970000172034,
+   "final": {
+    "detail": "tests/test_device.py::TestDeviceFlow::test_device_confirm_view_returns_400_on_incorrect_action [warm] assert 302 == 400",
+    "killer": "tests/test_device.py::TestDeviceFlow::test_device_confirm_view_returns_400_on_incorrect_action",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.026996799977496266,
+    "detail": "tests/test_device.py::TestDeviceFlow::test_device_confirm_view_returns_400_on_incorrect_action [warm] assert 302 == 400",
+    "elapsed": 0.2674144000047818,
+    "gc_elapsed": 0.1662034000037238,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_device.py::TestDeviceFlow::test_device_confirm_view_returns_400_on_incorrect_action",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7b168414fc": {
+   "cost": 0.9225332000060007,
+   "final": {
+    "detail": "17 tests passed, activations=26 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 26,
+    "confirm_elapsed": null,
+    "detail": "17 tests passed, activations=26 [warm]",
+    "elapsed": 0.9218049000483006,
+    "gc_elapsed": 0.2584501999663189,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistrationManagement",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRFullRoundtrip",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRRegistrationTokenStorage",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 17,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7bbeda05e0": {
+   "cost": 4.206307199958246,
+   "final": {
+    "detail": "80 tests passed, activations=127 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 127,
+    "confirm_elapsed": null,
+    "detail": "80 tests passed, activations=127 [warm]",
+    "elapsed": 4.204634800029453,
+    "gc_elapsed": 0.1493864000076428,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenStorageGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesSave",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenEndpointCors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Validator",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 80,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7dff6111c8": {
+   "cost": 9.474856399989221,
+   "final": {
+    "cost": 9.474856399989221,
+    "detail": "during import/collection: exit 1",
+    "verdict": "crashed"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "7ff3f28be5": {
+   "cost": 0.12651490001007915,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.1260484000085853,
+    "gc_elapsed": 0.11671099998056889,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "85567a69e3": {
+   "cost": 0.13078079995466396,
+   "final": {
+    "detail": "2 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=5 [warm]",
+    "elapsed": 0.130292100016959,
+    "gc_elapsed": 0.11564109998289496,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "987d8bfb80": {
+   "cost": 0.25541949999751523,
+   "final": {
+    "detail": "tests/test_cimd.py::test_resolve_concurrency_cap_fails_fast [warm] ValueError: Semaphore released too many times",
+    "killer": "tests/test_cimd.py::test_resolve_concurrency_cap_fails_fast",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": 0.009965500037651509,
+    "detail": "tests/test_cimd.py::test_resolve_concurrency_cap_fails_fast [warm] ValueError: Semaphore released too many times",
+    "elapsed": 0.25477960001444444,
+    "gc_elapsed": 0.11268980003660545,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_cimd.py::test_resolve_concurrency_cap_fails_fast",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9a0146bfdb": {
+   "cost": 0.9328566000331193,
+   "final": {
+    "detail": "14 tests passed, activations=19 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 19,
+    "confirm_elapsed": null,
+    "detail": "14 tests passed, activations=19 [warm]",
+    "elapsed": 0.9322471999912523,
+    "gc_elapsed": 0.2317816999857314,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowWithSwappedDeviceGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowTokenEndpointWithOauthlibDeviceCodeValidation",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 14,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a1c9992f34": {
+   "cost": 0.12706109997816384,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.12657389999367297,
+    "gc_elapsed": 0.11604179994901642,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a2f07ae1dc": {
+   "cost": 0.13813749997643754,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.13762610004050657,
+    "gc_elapsed": 0.11565930000506341,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a7a6f95b92": {
+   "cost": 0.13161250000121072,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.13109360000817105,
+    "gc_elapsed": 0.11909759999252856,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b22ecc5515": {
+   "cost": 0.22537539998302236,
+   "final": {
+    "detail": "tests/test_dcr_views.py::TestDCRDisabled::test_register_returns_404_when_disabled [warm] assert 405 == 404",
+    "killer": "tests/test_dcr_views.py::TestDCRDisabled::test_register_returns_404_when_disabled",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.011500899970997125,
+    "detail": "tests/test_dcr_views.py::TestDCRDisabled::test_register_returns_404_when_disabled [warm] assert 405 == 404",
+    "elapsed": 0.22486369998659939,
+    "gc_elapsed": 0.1685299999662675,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRDisabled",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_dcr_views.py::TestDCRDisabled::test_register_returns_404_when_disabled",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b5018e4f72": {
+   "cost": 0.25727820000611246,
+   "final": {
+    "detail": "tests/test_bcp_rfc9700.py::TestImplicitGrantGate::test_allowed_by_default [warm] AssertionError: DeprecationWarning not triggered",
+    "killer": "tests/test_bcp_rfc9700.py::TestImplicitGrantGate::test_allowed_by_default",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.034677800023928285,
+    "detail": "tests/test_bcp_rfc9700.py::TestImplicitGrantGate::test_allowed_by_default [warm] AssertionError: DeprecationWarning not triggered",
+    "elapsed": 0.2566773000289686,
+    "gc_elapsed": 0.15702969999983907,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_bcp_rfc9700.py::TestImplicitGrantGate::test_allowed_by_default",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b806475f49": {
+   "cost": 39.818115299975034,
+   "final": {
+    "detail": "tests/test_resource_validators.py::TestResourceJSONFieldValidation::test_rejects_non_list_value [warm] AssertionError: ValidationError not raised",
+    "killer": "tests/test_resource_validators.py::TestResourceJSONFieldValidation::test_rejects_non_list_value",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 1121,
+    "confirm_elapsed": 0.012809599982574582,
+    "detail": "tests/test_resource_validators.py::TestResourceJSONFieldValidation::test_rejects_non_list_value [warm] AssertionError: ValidationError not raised",
+    "elapsed": 39.81527989997994,
+    "gc_elapsed": 0.20205510000232607,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationFormFieldErrors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationViewRedirectURIWithWildcard",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationViewAllowedOriginWithWildcard",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationAdminHashClientSecretUX",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Backend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Middleware",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ExtraTokenMiddleware",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopes",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAccessTokenInQueryGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestMetadataGating",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCDiscoveryGating",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenStorageGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeployChecks",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestConfigValidationGates",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_CreateApplicationTest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_ClearTokensTest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCsrfSessionAuthenticated",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCsrfOpenRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistrationManagement",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCustomScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRTokenExpiry",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCREmptyPermissionClasses",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCustomPermissionClass",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRFullRoundtrip",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRRegistrationTokenStorage",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceDecorator",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowWithSwappedDeviceGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ValidatorValidateDeviceCode",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowTokenEndpointWithOauthlibDeviceCodeValidation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_DjangoChecksTestCase",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_SwappedModelConsistencyCheckTestCase",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestGenerators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315Hybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopesHybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenIDConnectImplicitFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionAuth",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopedResourceMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScopedResourceMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceMetadataMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestModels",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestCustomModels",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAccessTokenModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRefreshTokenModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClearExpired",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRefreshTokenExpireTimedelta",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestCustomPrimaryKeyTokens",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClearRevoked",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRedirectURIMismatchLogging",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestNinja",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestCustomOAuthLibCoreBackend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestJSONOAuthLibCoreBackend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCore",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ExtraTokenMiddleware",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ValidatorErrorResourceToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestConnectDiscoveryInfoView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestJwksInfoView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistrationDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthServerMetadataView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthProtectedResourceMetadataView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceValidatorPrefixMatch",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceValidatorIntegration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceJSONFieldValidation",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_resource_validators.py::TestResourceJSONFieldValidation::test_rejects_non_list_value",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 732,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "cae842c985": {
+   "cost": 0.12614599999506027,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.12560529995243996,
+    "gc_elapsed": 0.11615610000444576,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "cd2d92a223": {
+   "cost": 16.168837399978656,
+   "final": {
+    "detail": "304 tests passed, activations=551 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 551,
+    "confirm_elapsed": null,
+    "detail": "304 tests passed, activations=551 [warm]",
+    "elapsed": 16.16163270000834,
+    "gc_elapsed": 0.1933444999740459,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopes",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAccessTokenInQueryGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenStorageGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowWithSwappedDeviceGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowTokenEndpointWithOauthlibDeviceCodeValidation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315Hybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopesHybrid",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenIDConnectImplicitFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionAuth",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceMetadataMixin",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistrationDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceValidatorThroughViewStack",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesSave",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenEndpointCors",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 304,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "cd58fff685": {
+   "cost": 0.3973796999780461,
+   "final": {
+    "detail": "tests/test_oidc_views.py::test_validate_logout_request [warm] oauth2_provider.exceptions.ClientIdMissmatch: (invalid_request) Mismatch between the Client ID of the ID Token and the Client ID that was provided.",
+    "killer": "tests/test_oidc_views.py::test_validate_logout_request",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.09309550002217293,
+    "detail": "tests/test_oidc_views.py::test_validate_logout_request [warm] oauth2_provider.exceptions.ClientIdMissmatch: (invalid_request) Mismatch between the Client ID of the ID Token and the Client ID that was provided.",
+    "elapsed": 0.3968110000132583,
+    "gc_elapsed": 0.16676259995438159,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_oidc_views.py::test_validate_logout_request",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d27d06973a": {
+   "cost": 35.72868189995643,
+   "final": {
+    "activations": 1,
+    "cost": 35.72868189995643,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 4.803058099991176,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "d4edf71834": {
+   "cost": 11.997944300004747,
+   "final": {
+    "detail": "tests/test_generator.py::TestGenerators::test_generate_client_id [warm] AssertionError: 41 != 40",
+    "killer": "tests/test_generator.py::TestGenerators::test_generate_client_id",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "sess-also",
+   "warm": {
+    "activations": 171,
+    "confirm_elapsed": 0.013561400002799928,
+    "detail": "tests/test_generator.py::TestGenerators::test_generate_client_id [warm] AssertionError: 41 != 40",
+    "elapsed": 11.995218699972611,
+    "gc_elapsed": 0.1431070999824442,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationFormFieldErrors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationViewRedirectURIWithWildcard",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationRegistrationViewAllowedOriginWithWildcard",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestApplicationAdminHashClientSecretUX",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Backend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2Middleware",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ExtraTokenMiddleware",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDefaultScopes",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAccessTokenInQueryGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestMetadataGating",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCDiscoveryGating",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenStorageGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeployChecks",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestConfigValidationGates",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_CreateApplicationTest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_ClearTokensTest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCsrfSessionAuthenticated",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCsrfOpenRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistrationManagement",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCustomScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRTokenExpiry",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCREmptyPermissionClasses",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRCustomPermissionClass",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRDisabled",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRFullRoundtrip",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDCRRegistrationTokenStorage",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceDecorator",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowWithSwappedDeviceGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuth2ValidatorValidateDeviceCode",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowTokenEndpointWithOauthlibDeviceCodeValidation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_DjangoChecksTestCase",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_SwappedModelConsistencyCheckTestCase",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestGenerators",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_generator.py::TestGenerators::test_generate_client_id",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 372,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d6e3a35101": {
+   "cost": 35.036773600033484,
+   "final": {
+    "activations": 1,
+    "cost": 35.036773600033484,
+    "detail": "1186 tests passed, activations=1 [fresh]",
+    "failures": [],
+    "startup": 6.233581500011496,
+    "teardown_error": null,
+    "tests_run": 1186,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "d7e1c41ae1": {
+   "cost": 0.6156025999807753,
+   "final": {
+    "detail": "30 tests passed, activations=30 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 30,
+    "confirm_elapsed": null,
+    "detail": "30 tests passed, activations=30 [warm]",
+    "elapsed": 0.6149674000334926,
+    "gc_elapsed": 0.1398998000076972,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRedirectURIMismatchLogging",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRPInitiatedRegistration",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 30,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d8d9da0d9c": {
+   "cost": 0.5484770000330172,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth [warm] AssertionError: 400 != 200",
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": 0.045457599975634366,
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth [warm] AssertionError: 400 != 200",
+    "elapsed": 0.5476910999859683,
+    "gc_elapsed": 0.1557656999793835,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dcd78beaea": {
+   "cost": 3.2257146000047214,
+   "final": {
+    "cost": 3.2257146000047214,
+    "detail": "during import/collection: exit 1",
+    "verdict": "crashed"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "ddeec2fa07": {
+   "cost": 0.4252595999860205,
+   "final": {
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token [warm] ValueError: hour must be in 0..23",
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.03772590000880882,
+    "detail": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token [warm] ValueError: hour must be in 0..23",
+    "elapsed": 0.4246228000265546,
+    "gc_elapsed": 0.22201500000664964,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDynamicClientRegistration",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_dcr_views.py::TestDynamicClientRegistration::test_register_authorization_code_with_refresh_token",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "de162eaa8f": {
+   "cost": 0.7760655000456609,
+   "final": {
+    "detail": "tests/test_password.py::TestPasswordTokenView::test_bad_credentials [warm] AttributeError: 'NoneType' object has no attribute 'is_active'",
+    "killer": "tests/test_password.py::TestPasswordTokenView::test_bad_credentials",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.035861700016539544,
+    "detail": "tests/test_password.py::TestPasswordTokenView::test_bad_credentials [warm] AttributeError: 'NoneType' object has no attribute 'is_active'",
+    "elapsed": 0.7755633000051603,
+    "gc_elapsed": 0.2308175999787636,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordTokenView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_password.py::TestPasswordTokenView::test_bad_credentials",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e18c8b16d0": {
+   "cost": 12.744675700028893,
+   "final": {
+    "cost": 12.744675700028893,
+    "detail": "collection error: tests/test_introspection_auth.py: atterns + base_urlpatterns + management_urlpatterns + oidc_urlpatterns + dcr_urlpatterns\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "startup": 12.494495499995537,
+    "verdict": "unviable"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shared_from": "a3raw",
+   "stratum": "import-time"
+  },
+  "e3ad3855fa": {
+   "cost": 0.2078965000109747,
+   "final": {
+    "detail": "tests/test_decorators.py::TestProtectedResourceDecorator::test_access_denied_metadata_decorator_advertises_metadata [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_decorators.py::TestProtectedResourceDecorator::test_access_denied_metadata_decorator_advertises_metadata",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.011218000028748065,
+    "detail": "tests/test_decorators.py::TestProtectedResourceDecorator::test_access_denied_metadata_decorator_advertises_metadata [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.20722909999312833,
+    "gc_elapsed": 0.16683860000921413,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceDecorator",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_decorators.py::TestProtectedResourceDecorator::test_access_denied_metadata_decorator_advertises_metadata",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e692e358ed": {
+   "cost": 0.27678769995691255,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect [warm] AssertionError: 400 != 200",
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.035734199977014214,
+    "detail": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect [warm] AssertionError: 400 != 200",
+    "elapsed": 0.27602350001689047,
+    "gc_elapsed": 0.12654099997598678,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e8f914bba9": {
+   "cost": 0.7270065999473445,
+   "final": {
+    "detail": "tests/test_commands.py::CreateApplicationTest::test_validation_failed_message [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_commands.py::CreateApplicationTest::test_validation_failed_message",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.08328090002760291,
+    "detail": "tests/test_commands.py::CreateApplicationTest::test_validation_failed_message [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.726486700004898,
+    "gc_elapsed": 0.40336840000236407,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_CreateApplicationTest",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_commands.py::CreateApplicationTest::test_validation_failed_message",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ed969e269f": {
+   "cost": 0.21239459997741506,
+   "final": {
+    "detail": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource [warm] AssertionError: '' != 'This is a protected resource'",
+    "killer": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.02269229997182265,
+    "detail": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource [warm] AssertionError: '' != 'This is a protected resource'",
+    "elapsed": 0.21187539998209104,
+    "gc_elapsed": 0.15247919998364523,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionAuth",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_introspection_auth.py::TestTokenIntrospectionAuth::test_get_resource",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "edc521054e": {
+   "cost": 0.3849490000284277,
+   "final": {
+    "detail": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten [warm] KeyError: 'ui_locales'",
+    "killer": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.035240600001998246,
+    "detail": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten [warm] KeyError: 'ui_locales'",
+    "elapsed": 0.3842202000087127,
+    "gc_elapsed": 0.15430279995780438,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRegressionIssue315",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "f527c0fe5d": {
+   "cost": 0.32122509996406734,
+   "final": {
+    "detail": "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.009744299983140081,
+    "detail": "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.32069329998921603,
+    "gc_elapsed": 0.16497460001846775,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestJwksInfoView",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "fb84712463": {
+   "cost": 0.16868539998540655,
+   "final": {
+    "detail": "3 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=3 [warm]",
+    "elapsed": 0.16813659999752417,
+    "gc_elapsed": 0.11456690001068637,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestProtectedResourceDecorator",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "fc0505a0c1": {
+   "cost": 0.3716024999739602,
+   "final": {
+    "detail": "tests/test_resource_validators.py::TestResourceValidatorPrefixMatch::test_rejects_empty_userinfo [warm] AssertionError: True is not false",
+    "killer": "tests/test_resource_validators.py::TestResourceValidatorPrefixMatch::test_rejects_empty_userinfo",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 43,
+    "confirm_elapsed": 0.008282999973744154,
+    "detail": "tests/test_resource_validators.py::TestResourceValidatorPrefixMatch::test_rejects_empty_userinfo [warm] AssertionError: True is not false",
+    "elapsed": 0.3708703999873251,
+    "gc_elapsed": 0.1527683999738656,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceValidatorPrefixMatch",
+      "class"
+     ]
+    ],
+    "killer": "tests/test_resource_validators.py::TestResourceValidatorPrefixMatch::test_rejects_empty_userinfo",
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 23,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fce0e110a9": {
+   "cost": 0.5370628000237048,
+   "final": {
+    "detail": "5 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=8 [warm]",
+    "elapsed": 0.5365742999711074,
+    "gc_elapsed": 0.1085927999811247,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "fe90bdd883": {
+   "cost": 9.450767300033476,
+   "final": {
+    "detail": "215 tests passed, activations=1703 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "stratum": "other",
+   "warm": {
+    "activations": 1703,
+    "confirm_elapsed": null,
+    "detail": "215 tests passed, activations=1703 [warm]",
+    "elapsed": 9.44974040001398,
+    "gc_elapsed": 0.16207749996101484,
+    "hi_scope_setups": [
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeHSAlgorithm",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOIDCAuthorizationCodeProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestResourceIndicators",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordGrantGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPkcePlainGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenStorageGate",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedRefreshTokenRotation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHashedNonRotatingRefreshToken",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientCredential",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestExtendedRequest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestClientResourcePasswordBased",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenViewDeviceGrantPreCheck",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowWithSwappedDeviceGrantModel",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestDeviceFlowTokenEndpointWithOauthlibDeviceCodeValidation",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestHybridProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitAuthorizationCodeView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestImplicitTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOpenIDConnectImplicitFlow",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenIntrospectionViews",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestOAuthLibCoreBackendErrorHandling",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestCustomOAuthLibCoreBackend",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordTokenView",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestPasswordProtectedResource",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesSave",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestScopesProtection",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestReadWriteScope",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestTokenEndpointCors",
+      "class"
+     ],
+     [
+      "_django_setup_unittest",
+      "class"
+     ],
+     [
+      "_unittest_setUpClass_fixture_TestRevocationView",
+      "class"
+     ]
+    ],
+    "session_setups": [],
+    "session_setups_confirm": [],
+    "teardown_error": null,
+    "tests_run": 215,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  }
+ },
+ "stats": {
+  "routed:import-time": 9,
+  "workers_started": 2
+ },
+ "warm_workers_started": 2,
+ "warmup": [
+  {
+   "elapsed": 14.78012840001611,
+   "failures": [],
+   "session_setups": [
+    "session:::django_db_blocker",
+    "session:::_fail_for_invalid_template_variable",
+    "session:::django_test_environment",
+    "session:::django_db_use_migrations",
+    "session:::django_db_keepdb",
+    "session:::django_db_createdb",
+    "session:::django_db_modify_db_settings_tox_suffix",
+    "session:::django_db_modify_db_settings_xdist_suffix",
+    "session:::django_db_modify_db_settings_parallel_suffix",
+    "session:::django_db_modify_db_settings",
+    "session:::django_db_setup",
+    "session:::tmp_path_factory",
+    "session:tests::oidc_key_",
+    "session:::pytestconfig"
+   ],
+   "startup": 26.657590099959634,
+   "tests": 4
+  },
+  {
+   "elapsed": 27.735959700017702,
+   "failures": [],
+   "session_setups": [
+    "session:::django_db_blocker",
+    "session:::_fail_for_invalid_template_variable",
+    "session:::django_test_environment",
+    "session:::django_db_use_migrations",
+    "session:::django_db_keepdb",
+    "session:::django_db_createdb",
+    "session:::django_db_modify_db_settings_tox_suffix",
+    "session:::django_db_modify_db_settings_xdist_suffix",
+    "session:::django_db_modify_db_settings_parallel_suffix",
+    "session:::django_db_modify_db_settings",
+    "session:::django_db_setup",
+    "session:::tmp_path_factory",
+    "session:tests::oidc_key_",
+    "session:::pytestconfig"
+   ],
+   "startup": 28.59322300000349,
+   "tests": 4
+  }
+ ]
+}

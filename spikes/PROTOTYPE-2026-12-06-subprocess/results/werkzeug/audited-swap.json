@@ -1,0 +1,4828 @@
+{
+ "elapsed": 25.359778100002586,
+ "events": [
+  {
+   "items": [
+    "ResourceWarning: unclosed file <_io.BufferedReader name='C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\851856386684\\\\scratchpad\\\\clo (object FileIO; )"
+   ],
+   "kind": "unraisable-at-boundary",
+   "mutant": "450628d8a4"
+  }
+ ],
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 76,
+  "range": 16384,
+  "threshold": 8192.0,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {},
+ "order_safe": false,
+ "pool": 2,
+ "results": {
+  "011ce35eaa": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "014bb06418": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "018dc01b42": {
+   "cost": 1.376123900001403,
+   "final": {
+    "detail": "tests/test_urls.py::test_uri_port_0 [warm] AssertionError: assert 'http://d.test' == 'http://d.test:0'",
+    "killer": "tests/test_urls.py::test_uri_port_0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 317,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.001881399999547284,
+    "detail": "tests/test_urls.py::test_uri_port_0 [warm] AssertionError: assert 'http://d.test' == 'http://d.test:0'",
+    "elapsed": 1.375363400002243,
+    "gc_elapsed": 0.03314940000200295,
+    "killer": "tests/test_urls.py::test_uri_port_0",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04299410000021453,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0055252999991353136,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.036750499999470776,
+     "reverted": 1,
+     "scan_s": 0.013530100000934908,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 74,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "027e57e79c": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "04c1207caa": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "05631df68e": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "06f6c12636": {
+   "cost": 0.16331930000160355,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_url_request_descriptors_hosts [warm] werkzeug.exceptions.SecurityError: 400 Bad Request: Host 'example.com' is not trusted.",
+    "killer": "tests/test_wrappers.py::test_url_request_descriptors_hosts",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0026160000015806872,
+    "detail": "tests/test_wrappers.py::test_url_request_descriptors_hosts [warm] werkzeug.exceptions.SecurityError: 400 Bad Request: Host 'example.com' is not trusted.",
+    "elapsed": 0.1625555999999051,
+    "gc_elapsed": 0.024672200001077726,
+    "killer": "tests/test_wrappers.py::test_url_request_descriptors_hosts",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.031159799997112714,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009257699999579927,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.02565590000085649,
+     "reverted": 1,
+     "scan_s": 0.010872200000449084,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "076e38782c": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "08a3bc52f3": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "09425462a9": {
+   "cost": 0.1447614999997313,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_limiting [warm] Failed: DID NOT RAISE RequestEntityTooLarge",
+    "killer": "tests/test_formparser.py::TestFormParser::test_limiting",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 29,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.003545499999745516,
+    "detail": "tests/test_formparser.py::TestFormParser::test_limiting [warm] Failed: DID NOT RAISE RequestEntityTooLarge",
+    "elapsed": 0.14411140000083833,
+    "gc_elapsed": 0.019291399999929126,
+    "killer": "tests/test_formparser.py::TestFormParser::test_limiting",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.028173499998956686,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.015445299999555573,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.01988559999881545,
+     "reverted": 1,
+     "scan_s": 0.010008900000684662,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 22,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "0a56e78c1c": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "0d9000902a": {
+   "cost": 0.28633909999916796,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html] [warm] AssertionError: assert 'image/png' == 'text/html'",
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0038093000002845656,
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html] [warm] AssertionError: assert 'image/png' == 'text/html'",
+    "elapsed": 0.28577840000070864,
+    "gc_elapsed": 0.002183199998398777,
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0028399000002536923,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.016748500001995126,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.002601299998786999,
+     "reverted": 1,
+     "scan_s": 0.0008416999990004115,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "103eb68236": {
+   "cost": 1.2384869999987131,
+   "final": {
+    "detail": "tests/middleware/test_shared_data.py::test_shared_data_middleware [warm] AssertionError: assert 'text/plain' == 'text/plain; charset=utf-8'",
+    "killer": "tests/middleware/test_shared_data.py::test_shared_data_middleware",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 19,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.017487499997514533,
+    "detail": "tests/middleware/test_shared_data.py::test_shared_data_middleware [warm] AssertionError: assert 'text/plain' == 'text/plain; charset=utf-8'",
+    "elapsed": 1.237688099998195,
+    "gc_elapsed": 0.01864430000205175,
+    "killer": "tests/middleware/test_shared_data.py::test_shared_data_middleware",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.038879700001416495,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013662299999850802,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.022804200001701247,
+     "reverted": 1,
+     "scan_s": 0.013205100000050152,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 19,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "134b9287d8": {
+   "cost": 4.87903020000158,
+   "final": {
+    "detail": "128 tests passed, activations=10602 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 10602,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "128 tests passed, activations=10602 [warm]",
+    "elapsed": 4.87837810000201,
+    "gc_elapsed": 0.022272800000791904,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.028192400000989437,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.032410499999969034,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.022302299999864772,
+     "reverted": 1,
+     "scan_s": 0.009944699999323348,
+     "shape": "def/method/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 128,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1931eb7321": {
+   "cost": 0.10744219999833149,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestImmutableOrderedMultiDict::test_copies_are_mutable [warm] IndexError: list index out of range",
+    "killer": "tests/test_datastructures.py::TestImmutableOrderedMultiDict::test_copies_are_mutable",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0019376999989617616,
+    "detail": "tests/test_datastructures.py::TestImmutableOrderedMultiDict::test_copies_are_mutable [warm] IndexError: list index out of range",
+    "elapsed": 0.10684600000240607,
+    "gc_elapsed": 0.004131300000153715,
+    "killer": "tests/test_datastructures.py::TestImmutableOrderedMultiDict::test_copies_are_mutable",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.005635600002278807,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.003526899999997113,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.004834300001675729,
+     "reverted": 1,
+     "scan_s": 0.0015510999983234797,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1a0c36f9d0": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "1a94b8524a": {
+   "cost": 1.4813128000023426,
+   "final": {
+    "detail": "98 tests passed, activations=161 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 161,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "98 tests passed, activations=161 [warm]",
+    "elapsed": 1.480693400000746,
+    "gc_elapsed": 0.040193599998019636,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04885199999989709,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.021058199999970384,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.04149350000079721,
+     "reverted": 1,
+     "scan_s": 0.016051900001912145,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 98,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1aba99c285": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "1be7224a8a": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "1e2a9f266e": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "1f394787ed": {
+   "cost": 0.18645219999962137,
+   "final": {
+    "detail": "9 tests passed, activations=27 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 27,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "9 tests passed, activations=27 [warm]",
+    "elapsed": 0.1857854000008956,
+    "gc_elapsed": 0.017460099999880185,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.020101800000702497,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.11229780000212486,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.018111599998519523,
+     "reverted": 1,
+     "scan_s": 0.00659290000112378,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1f3fe66617": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "1f62b01fe7": {
+   "cost": 0.20218759999988833,
+   "final": {
+    "detail": "35 tests passed, activations=62 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 62,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "35 tests passed, activations=62 [warm]",
+    "elapsed": 0.20158810000066296,
+    "gc_elapsed": 0.02815539999937755,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.037981900000886526,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.001989000000321539,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0290631999996549,
+     "reverted": 1,
+     "scan_s": 0.012060299999575363,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 35,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2018eb4e34": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "2047db590a": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "2179d61f55": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "229844ae56": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "2469b2f2f2": {
+   "cost": 0.06836639999892213,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0037604999997711275,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.06775950000155717,
+    "gc_elapsed": 0.013920100001996616,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0209236000009696,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.002567599996837089,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.014389400002983166,
+     "reverted": 1,
+     "scan_s": 0.007090800001606112,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "259dffa672": {
+   "cost": 0.06997460000275169,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.06942250000065542,
+    "gc_elapsed": 0.015152399999351474,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.024687399996764725,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008389800001168624,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.016901599999982864,
+     "reverted": 1,
+     "scan_s": 0.00864960000035353,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "25af744491": {
+   "cost": 0.1558776999991096,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 30,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.002973899998323759,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.1549587999979849,
+    "gc_elapsed": 0.014312299997982336,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.018263100002513966,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.026842500003112946,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.014349599998240592,
+     "reverted": 1,
+     "scan_s": 0.0064578000019537285,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 17,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2901baa81d": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "2a833f1b15": {
+   "cost": 0.10256230000231881,
+   "final": {
+    "detail": "1 tests passed, activations=28 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 28,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=28 [warm]",
+    "elapsed": 0.10196630000064033,
+    "gc_elapsed": 0.01860780000060913,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.024791799998638453,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.02195909999863943,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.018701000000874046,
+     "reverted": 1,
+     "scan_s": 0.008605700000771321,
+     "shape": "def/method/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2b1b8d1e26": {
+   "cost": 0.08564009999827249,
+   "final": {
+    "detail": "2 tests passed, activations=2044 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "both",
+   "warm": {
+    "activations": 2044,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2044 [warm]",
+    "elapsed": 0.08512530000007246,
+    "gc_elapsed": 0.001074499999958789,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.001561799999763025,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013782000001810957,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0014987000031396747,
+     "reverted": 1,
+     "scan_s": 0.0003851000001304783,
+     "shape": "def/top/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2c3ddb54a2": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "2c73db6d46": {
+   "cost": 0.04763509999975213,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 'bytes 0-100/*' == 'bytes 0-98/*'",
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0015935000010358635,
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 'bytes 0-100/*' == 'bytes 0-98/*'",
+    "elapsed": 0.04710759999943548,
+    "gc_elapsed": 0.0025587999989511445,
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.004856899999140296,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.004113499999220949,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.003062400002818322,
+     "reverted": 1,
+     "scan_s": 0.001164100001915358,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2e7dd8ae61": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "2e86ac33e6": {
+   "cost": 1.2397449999989476,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 1.239184900001419,
+    "gc_elapsed": 0.016621099999611033,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.025059699997655116,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.002478599999449216,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.008059699997829739,
+     "reverted": 1,
+     "scan_s": 0.003468299997621216,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2f0ecab8ab": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3113692c32": {
+   "cost": 0.04637920000095619,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.045726799999101786,
+    "gc_elapsed": 0.00618640000175219,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.007824099997378653,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.005567600001086248,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0063326999988930766,
+     "reverted": 1,
+     "scan_s": 0.002296799997566268,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3ba3b37e86": {
+   "cost": 0.06944479999947362,
+   "final": {
+    "detail": "2 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 5,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=5 [warm]",
+    "elapsed": 0.06882630000109202,
+    "gc_elapsed": 0.008272300001408439,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00850189999982831,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012251500000274973,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.01123149999693851,
+     "reverted": 1,
+     "scan_s": 0.0026177999970968813,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3c7e18150e": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3ce2ecbb93": {
+   "cost": 0.015250600001309067,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.014735600001586135,
+    "gc_elapsed": 0.0011850999981106725,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0014730000002600718,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.005329800002073171,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0015012000003480352,
+     "reverted": 1,
+     "scan_s": 0.0003727000002982095,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3d27c4fda1": {
+   "cost": 0.1044965000000957,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] assert [(0, 2), (-5, None)] == [(0, 1), (-5, None)]",
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0020285999999032356,
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] assert [(0, 2), (-5, None)] == [(0, 1), (-5, None)]",
+    "elapsed": 0.10381390000111423,
+    "gc_elapsed": 0.012915899998915847,
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.019277700001111953,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008041100001719315,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.013895500000216998,
+     "reverted": 1,
+     "scan_s": 0.006565299998328555,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3ecec79476": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "403ab99574": {
+   "cost": 0.21366389999820967,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] AttributeError: 'NoneType' object has no attribute 'replace'",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.04892269999982091,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] AttributeError: 'NoneType' object has no attribute 'replace'",
+    "elapsed": 0.21316939999815077,
+    "gc_elapsed": 0.0097237000009045,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.010723899998993147,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.027753099999245023,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.010532200001762249,
+     "reverted": 1,
+     "scan_s": 0.003240499998355517,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "413835e21f": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "41449f9064": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "439e76974a": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "450628d8a4": {
+   "cost": 0.17909549999967567,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: tuple index out of range",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.004669800000556279,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: tuple index out of range",
+    "elapsed": 0.17843050000010408,
+    "gc_elapsed": 0.03125210000143852,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04045829999813577,
+     "born_closures_reverted": 1,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011360700002114754,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 2,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.03856860000087181,
+     "reverted": 3,
+     "scan_s": 0.013798799998767208,
+     "shape": "def/nested",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [
+     "ResourceWarning: unclosed file <_io.BufferedReader name='C:\\\\Users\\\\jonny\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\851856386684\\\\scratchpad\\\\clo (object FileIO; )"
+    ],
+    "verdict": "killed (exception)"
+   }
+  },
+  "469e872b44": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "49b5992017": {
+   "cost": 0.43366940000123577,
+   "final": {
+    "detail": "122 tests passed, activations=521 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 521,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "122 tests passed, activations=521 [warm]",
+    "elapsed": 0.4329257999997935,
+    "gc_elapsed": 0.018005399997491622,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.022820900001534028,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.028168799999548355,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.02020730000003823,
+     "reverted": 1,
+     "scan_s": 0.006908600000315346,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 122,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "4bfabc763c": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "4c7edae1c1": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "5095574dde": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "510a8bd61b": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "52267e2816": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "550d9d957c": {
+   "cost": 0.1392143999983091,
+   "final": {
+    "detail": "tests/test_internal.py::test_wrapper_internals [warm] AssertionError: assert 'Content-Length' in Headers([('Content-Type', 'text/plain; charset=utf-8')])",
+    "killer": "tests/test_internal.py::test_wrapper_internals",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.002533999999286607,
+    "detail": "tests/test_internal.py::test_wrapper_internals [warm] AssertionError: assert 'Content-Length' in Headers([('Content-Type', 'text/plain; charset=utf-8')])",
+    "elapsed": 0.13863810000111698,
+    "gc_elapsed": 0.03793539999969653,
+    "killer": "tests/test_internal.py::test_wrapper_internals",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04490499999883468,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008797800001048017,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.03352889999951003,
+     "reverted": 1,
+     "scan_s": 0.014436199999181554,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "559d0d5d92": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "574d73c2be": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "581a8ed278": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "587787da66": {
+   "cost": 0.27604300000166404,
+   "final": {
+    "detail": "54 tests passed, activations=93 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "both",
+   "warm": {
+    "activations": 93,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "54 tests passed, activations=93 [warm]",
+    "elapsed": 0.2753894000015862,
+    "gc_elapsed": 0.03389470000183792,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04033560000243597,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.004610500000126194,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 3,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.031882400002359645,
+     "reverted": 4,
+     "scan_s": 0.014266300000599585,
+     "shape": "def/nested",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 54,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "58e4d49028": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "60a9e34554": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "62a59439de": {
+   "cost": 0.05858580000131042,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.05775139999968815,
+    "gc_elapsed": 0.007003800001257332,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00878999999986263,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007291199999599485,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.007420499998261221,
+     "reverted": 1,
+     "scan_s": 0.0025205999991158023,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "645f9100c7": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "65ef01e358": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "66ac6df0e9": {
+   "cost": 0.12387980000130483,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.014589700000215089,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "elapsed": 0.12326060000123107,
+    "gc_elapsed": 0.008804299999610521,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.012677099999564234,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00485589999880176,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.012735000000247965,
+     "reverted": 1,
+     "scan_s": 0.0040442999998049345,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "699aa79613": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "6a61b8dd32": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "6a82f28b70": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "6c4fe08633": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "6def64fb3b": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "7118463e27": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "7570f90196": {
+   "cost": 2.209688200000528,
+   "final": {
+    "detail": "tests/middleware/test_http_proxy.py::test_http_proxy [warm] AssertionError: assert b'' == b'ROOT'",
+    "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 1.0840217000004486,
+    "detail": "tests/middleware/test_http_proxy.py::test_http_proxy [warm] AssertionError: assert b'' == b'ROOT'",
+    "elapsed": 2.20917780000309,
+    "gc_elapsed": 0.013499800003046403,
+    "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04653809999945224,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.004332099997554906,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.008497900002112146,
+     "reverted": 1,
+     "scan_s": 0.01651819999824511,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "76b0825675": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "786dc4dd01": {
+   "cost": 0.052008299997396534,
+   "final": {
+    "detail": "3 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 5,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=5 [warm]",
+    "elapsed": 0.051410000000032596,
+    "gc_elapsed": 0.0067572000007203314,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.008384500000829576,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0036279999985708855,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00782709999839426,
+     "reverted": 1,
+     "scan_s": 0.002178899998398265,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7c7f7b728d": {
+   "cost": 0.06614369999806513,
+   "final": {
+    "detail": "3 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 8,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=8 [warm]",
+    "elapsed": 0.06566509999902337,
+    "gc_elapsed": 0.007023799997114111,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.010237899998173816,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01236350000181119,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.007432800000970019,
+     "reverted": 1,
+     "scan_s": 0.003321100000903243,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7ca0fcc99e": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "823a87b947": {
+   "cost": 0.039581999997608364,
+   "final": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers0-None] [warm] AssertionError: assert 6 == None",
+    "killer": "tests/sansio/test_request.py::test_content_length[headers0-None]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.00298320000001695,
+    "detail": "tests/sansio/test_request.py::test_content_length[headers0-None] [warm] AssertionError: assert 6 == None",
+    "elapsed": 0.03895360000024084,
+    "gc_elapsed": 0.006603400001040427,
+    "killer": "tests/sansio/test_request.py::test_content_length[headers0-None]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.008693099996889941,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.003489299997454509,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.007730799999990268,
+     "reverted": 1,
+     "scan_s": 0.002538999997341307,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8a1fc89d17": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "8aa272dfb4": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "8bece3c078": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "8e31743541": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "8f539eeda2": {
+   "cost": 0.08383079999839538,
+   "final": {
+    "detail": "2 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 5,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=5 [warm]",
+    "elapsed": 0.08316240000203834,
+    "gc_elapsed": 0.011481800000183284,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.01941850000002887,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01034079999953974,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.011473800001112977,
+     "reverted": 1,
+     "scan_s": 0.006710199999361066,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "9018347ea2": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "940f5a0661": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "9411309795": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "941f95718b": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "958e83951f": {
+   "cost": 0.21650489999956335,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.018561100001534214,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "elapsed": 0.21596100000169827,
+    "gc_elapsed": 0.008946899997681612,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.015765600001032,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.015373099999123951,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.011426699998992262,
+     "reverted": 1,
+     "scan_s": 0.004295200000342447,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "977546af5b": {
+   "cost": 0.19644270000208053,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.007322699999349425,
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.195090799999889,
+    "gc_elapsed": 0.017087499996705446,
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.02456680000250344,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013139099999534665,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.019040399998630164,
+     "reverted": 1,
+     "scan_s": 0.00877309999850695,
+     "shape": "def/method/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "98388b2b34": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "99f7fc9e36": {
+   "cost": 1.5350025999978243,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 1.5345398999997997,
+    "gc_elapsed": 0.013458299999911105,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.031630600002245046,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.027454500002932036,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.007157399999414338,
+     "reverted": 1,
+     "scan_s": 0.011396699999750126,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "9acae07cd4": {
+   "cost": 0.06182940000144299,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_ranges [warm] IndexError: tuple index out of range",
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0024383000018133316,
+    "detail": "tests/test_wrappers.py::test_ranges [warm] IndexError: tuple index out of range",
+    "elapsed": 0.06129200000214041,
+    "gc_elapsed": 0.0028495000005932525,
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.003911700001481222,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.001852199999120785,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00331469999946421,
+     "reverted": 1,
+     "scan_s": 0.001149800002167467,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9cef0d75c3": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "9d35558a2c": {
+   "cost": 0.09391150000010384,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers1-Header items must be 2-item tuples.] [warm] Failed: DID NOT WARN. No warnings of type (<class 'werkzeug.middleware.lint.WSGIWarning'>,) were emitted.",
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers1-Header items must be 2-item tuples.]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 7,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.00283099999796832,
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers1-Header items must be 2-item tuples.] [warm] Failed: DID NOT WARN. No warnings of type (<class 'werkzeug.middleware.lint.WSGIWarning'>,) were emitted.",
+    "elapsed": 0.09343380000063917,
+    "gc_elapsed": 0.014130999999906635,
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers1-Header items must be 2-item tuples.]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.01953720000165049,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.018986700000823475,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.015962099998432677,
+     "reverted": 1,
+     "scan_s": 0.007063500001095235,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9db8a0392b": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "9e812c4f38": {
+   "cost": 1.2601316000000224,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[prefix] [warm] AssertionError: assert 'http://spam/' == 'http://spam/eggs/'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[prefix]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 20,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.004664800002501579,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[prefix] [warm] AssertionError: assert 'http://spam/' == 'http://spam/eggs/'",
+    "elapsed": 1.2595025000009628,
+    "gc_elapsed": 0.03492019999976037,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[prefix]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.04192689999763388,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011391600000933977,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.041236100001697196,
+     "reverted": 1,
+     "scan_s": 0.014360400000441587,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a0f6931301": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "a102860d11": {
+   "cost": 0.10345070000039414,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] IndexError: no such group",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0036094999995839316,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] IndexError: no such group",
+    "elapsed": 0.10286479999922449,
+    "gc_elapsed": 0.020109799999772804,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.027650399999401998,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.005977000000711996,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.025015999999595806,
+     "reverted": 1,
+     "scan_s": 0.009863499999482883,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "a3fd8352ca": {
+   "cost": 0.14274579999982961,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.004130999997869367,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "elapsed": 0.14191629999913857,
+    "gc_elapsed": 0.0191114999979618,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.024135600000590784,
+     "born_closures_reverted": 3,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.016722800002753502,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.018115900002158014,
+     "reverted": 1,
+     "scan_s": 0.008431199999904493,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "a480b8b6ed": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "a4eeaaf00f": {
+   "cost": 0.19149780000225292,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_204_and_1XX_response_has_no_content_length [warm] AssertionError: assert 'Content-Length' not in Headers([('Content-Type', 'text/plain; charset=utf-8'), ('Content-Length', '0')])",
+    "killer": "tests/test_wrappers.py::test_204_and_1XX_response_has_no_content_length",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 19,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0022629999984928872,
+    "detail": "tests/test_wrappers.py::test_204_and_1XX_response_has_no_content_length [warm] AssertionError: assert 'Content-Length' not in Headers([('Content-Type', 'text/plain; charset=utf-8'), ('Content-Length', '0')])",
+    "elapsed": 0.1909583999986353,
+    "gc_elapsed": 0.03542580000066664,
+    "killer": "tests/test_wrappers.py::test_204_and_1XX_response_has_no_content_length",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.045393000000331085,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008470299999316921,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.03597250000166241,
+     "reverted": 1,
+     "scan_s": 0.015006999998149695,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a5096d3fc7": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "a61d4f4b1b": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "a8764305a8": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "a8ba222ca9": {
+   "cost": 0.19188999999823864,
+   "final": {
+    "detail": "25 tests passed, activations=98 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 98,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "25 tests passed, activations=98 [warm]",
+    "elapsed": 0.19130539999969187,
+    "gc_elapsed": 0.009287699998822063,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.011697800000547431,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01702159999695141,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.012690799998381408,
+     "reverted": 1,
+     "scan_s": 0.004492700001719641,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 25,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "ab8f3f26cb": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "ad610fe997": {
+   "cost": 0.08075289999760571,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.003123899998172419,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.08009690000108094,
+    "gc_elapsed": 0.013458400000672555,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.018526600000768667,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.017766900000424357,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.01497689999814611,
+     "reverted": 1,
+     "scan_s": 0.006982099999731872,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "afe5274d64": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "b01e044720": {
+   "cost": 0.29211819999909494,
+   "final": {
+    "detail": "32 tests passed, activations=54 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 54,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "32 tests passed, activations=54 [warm]",
+    "elapsed": 0.2915751000000455,
+    "gc_elapsed": 0.016475699998409254,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.020790900001884438,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.1164048000027833,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.016287100002955412,
+     "reverted": 1,
+     "scan_s": 0.007857000000512926,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 32,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b1cd642fd4": {
+   "cost": 0.048804600002767984,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.04808390000107465,
+    "gc_elapsed": 0.005998600001476007,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.009106100002099993,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006522600000607781,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.006498400001873961,
+     "reverted": 1,
+     "scan_s": 0.002248200002213707,
+     "shape": "def/method/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b2323df9f9": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "b4c4294ea4": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "b4d23d0e4a": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "b788931709": {
+   "cost": 0.0494472999998834,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.048971399999572895,
+    "gc_elapsed": 0.003446599999733735,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.005848199998581549,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.03217349999977159,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.004722199999378063,
+     "reverted": 1,
+     "scan_s": 0.0020336000015959144,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b815975079": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "b884d5d30f": {
+   "cost": 0.11085280000042985,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0029458999997586943,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "elapsed": 0.1101831999985734,
+    "gc_elapsed": 0.0210177000008116,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.024440699999104254,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01666299999851617,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.022226900000532623,
+     "reverted": 1,
+     "scan_s": 0.006748799998604227,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b96dca2d75": {
+   "cost": 0.2266247999978077,
+   "final": {
+    "detail": "46 tests passed, activations=118 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 118,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "46 tests passed, activations=118 [warm]",
+    "elapsed": 0.22606540000197128,
+    "gc_elapsed": 0.021684499999537366,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.02773900000102003,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.014503800000966294,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.021897299997363007,
+     "reverted": 1,
+     "scan_s": 0.009711900002002949,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 46,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b989cedf51": {
+   "cost": 1.3975605000014184,
+   "final": {
+    "detail": "87 tests passed, activations=346 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 346,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "87 tests passed, activations=346 [warm]",
+    "elapsed": 1.3967484999993758,
+    "gc_elapsed": 0.030143200001475634,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.035310700000991346,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.003795099997660145,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.028462099999160273,
+     "reverted": 1,
+     "scan_s": 0.012575600001582643,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 87,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "bacc7bd3a6": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "bd13607bdd": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "bef39737cc": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "c12e2bafc1": {
+   "cost": 0.16198269999949844,
+   "final": {
+    "detail": "23 tests passed, activations=50 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 50,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "23 tests passed, activations=50 [warm]",
+    "elapsed": 0.16139919999841368,
+    "gc_elapsed": 0.024423499999102205,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.026743300000816816,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0034304999971936923,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.02297259999977541,
+     "reverted": 1,
+     "scan_s": 0.00849709999965853,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 23,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c2932907ee": {
+   "cost": 0.1196875000023283,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.11919029999990016,
+    "gc_elapsed": 0.006512600000860402,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00819480000063777,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01857430000018212,
+     "chain": [
+      "module",
+      "function",
+      "function"
+     ],
+     "direct": 0,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "via-enclosing",
+     "revert_s": 0.007745800001430325,
+     "reverted": 1,
+     "scan_s": 0.00287430000025779,
+     "shape": "def/nested",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c320a6ac9b": {
+   "cost": 0.10886589999790885,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] IndexError: bar",
+    "killer": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0018837000025087036,
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] IndexError: bar",
+    "elapsed": 0.1083595999989484,
+    "gc_elapsed": 0.0065537000009499025,
+    "killer": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.009552699997584568,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0018113000005541835,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.007924499997898238,
+     "reverted": 1,
+     "scan_s": 0.0027865000010933727,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c34c30c5e2": {
+   "cost": 0.06713070000114385,
+   "final": {
+    "detail": "1 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "both",
+   "warm": {
+    "activations": 44,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=44 [warm]",
+    "elapsed": 0.06651989999954822,
+    "gc_elapsed": 0.011556800000107614,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.013959500000055414,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013075200000457698,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 0,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "via-enclosing",
+     "revert_s": 0.012083300000085728,
+     "reverted": 1,
+     "scan_s": 0.005186499998671934,
+     "shape": "def/nested",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c39d3b3ae0": {
+   "cost": 0.044389000002411194,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.04383809999853838,
+    "gc_elapsed": 0.005808199999592034,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00755600000047707,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.005941799998254282,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0067710000002989545,
+     "reverted": 1,
+     "scan_s": 0.002262699999846518,
+     "shape": "def/method/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c43f22ffc7": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "c4b6eaa836": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "c69d6df0f3": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "c82e13fb0e": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "c8f2902fca": {
+   "cost": 0.1782792000012705,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.02291260000129114,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "elapsed": 0.1776049999971292,
+    "gc_elapsed": 0.006891900000482565,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.007605799997691065,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.004743299999972805,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00813930000003893,
+     "reverted": 1,
+     "scan_s": 0.0021529000005102716,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ca219a82ad": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "cc2b283615": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "cdbf1eb2ae": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "cfada3373c": {
+   "cost": 0.16672209999887855,
+   "final": {
+    "detail": "21 tests passed, activations=81 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 81,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "21 tests passed, activations=81 [warm]",
+    "elapsed": 0.16608629999973346,
+    "gc_elapsed": 0.017607300000236137,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0301882999992813,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.014406500002223765,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.019833800000924384,
+     "reverted": 1,
+     "scan_s": 0.010371600001235493,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 21,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d06a23cd57": {
+   "cost": 1.6179507999986527,
+   "final": {
+    "detail": "208 tests passed, activations=445 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 445,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "208 tests passed, activations=445 [warm]",
+    "elapsed": 1.617242599997553,
+    "gc_elapsed": 0.02575749999959953,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.032296600002155174,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.015942900001391536,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.024769600000581704,
+     "reverted": 1,
+     "scan_s": 0.01058779999948456,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 208,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d06d5dee93": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "d8cf5a84c7": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "da26b5315d": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "da80ed30e5": {
+   "cost": 0.21762479999961215,
+   "final": {
+    "detail": "49 tests passed, activations=132 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 132,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "49 tests passed, activations=132 [warm]",
+    "elapsed": 0.21699470000021392,
+    "gc_elapsed": 0.01837320000049658,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.025736499999766238,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011028700002498226,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.022122300000773976,
+     "reverted": 1,
+     "scan_s": 0.009254299999156501,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 49,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "dba2ea2f0e": {
+   "cost": 0.09169399999882444,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0028181999987282325,
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] werkzeug.exceptions.RequestedRangeNotSatisfiable: 416 Requested Range Not Satisfiable: The server cannot provide the requested range.",
+    "elapsed": 0.09109089999765274,
+    "gc_elapsed": 0.003037000002223067,
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.004893400000582915,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01081759999942733,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.004307499999413267,
+     "reverted": 1,
+     "scan_s": 0.0013116999980411492,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "df4771f35f": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "df7771f016": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "df8a5538e6": {
+   "cost": 1.4891931999991357,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_etag_response [warm] assert 'content-length' not in Headers([('ETag', '\"0a4d55a8d778e5022fab701977c5d840bbc486d0\"'), ('Cache-Control', 'must-revalidate, max-age=60'), ('Date', 'Sun,",
+    "killer": "tests/test_wrappers.py::test_etag_response",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 139,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0029371999989962205,
+    "detail": "tests/test_wrappers.py::test_etag_response [warm] assert 'content-length' not in Headers([('ETag', '\"0a4d55a8d778e5022fab701977c5d840bbc486d0\"'), ('Cache-Control', 'must-revalidate, max-age=60'), ('Date', 'Sun,",
+    "elapsed": 1.488535000000411,
+    "gc_elapsed": 0.03899909999745432,
+    "killer": "tests/test_wrappers.py::test_etag_response",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.05000890000155778,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008590299999923445,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.038633100000879494,
+     "reverted": 1,
+     "scan_s": 0.016485700001794612,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 81,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "dff987dcb1": {
+   "cost": 0.2841904000015347,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_validates_ranges[ranges0] [warm] Failed: DID NOT RAISE ValueError",
+    "killer": "tests/test_datastructures.py::test_range_validates_ranges[ranges0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 7,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0017656999989412725,
+    "detail": "tests/test_datastructures.py::test_range_validates_ranges[ranges0] [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 0.2834952000011981,
+    "gc_elapsed": 0.0007435000006807968,
+    "killer": "tests/test_datastructures.py::test_range_validates_ranges[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0009001999969768804,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.010359100000641774,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008564999989175703,
+     "reverted": 1,
+     "scan_s": 0.000234499999351101,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e18353d702": {
+   "cost": 0.08017349999863654,
+   "final": {
+    "detail": "13 tests passed, activations=293 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 293,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "13 tests passed, activations=293 [warm]",
+    "elapsed": 0.0797058999996807,
+    "gc_elapsed": 0.006596499999432126,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.009868600001937011,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.030556599998817546,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0072995999980776105,
+     "reverted": 1,
+     "scan_s": 0.003376399999979185,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 13,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e64f42ac24": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  },
+  "e82d9e0b79": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "ea2d559e3c": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "ecdd6137a4": {
+   "cost": 0.06221459999869694,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0029625999995914754,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.06165289999989909,
+    "gc_elapsed": 0.012974600002053194,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.016828299998451257,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0038315000019792933,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.013358299998799339,
+     "reverted": 1,
+     "scan_s": 0.005173800000193296,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ef35f8596e": {
+   "cost": 1.4308213999975123,
+   "final": {
+    "detail": "98 tests passed, activations=161 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 161,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "98 tests passed, activations=161 [warm]",
+    "elapsed": 1.4301650000015798,
+    "gc_elapsed": 0.03663550000055693,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0460304999978689,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.02302110000164248,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.034936399999423884,
+     "reverted": 1,
+     "scan_s": 0.015784000002895482,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 98,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f0d61089ee": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "child-only"
+  },
+  "f23d845004": {
+   "cost": 0.05271720000018831,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.05210300000180723,
+    "gc_elapsed": 0.005898999999772059,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.010181699999520788,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009818400001677219,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.006395300002623117,
+     "reverted": 1,
+     "scan_s": 0.002821300000505289,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f6b0bd41c7": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only"
+  },
+  "fa0df3e8e6": {
+   "cost": 0.12650790000043344,
+   "final": {
+    "detail": "10 tests passed, activations=38 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 38,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=38 [warm]",
+    "elapsed": 0.12580639999941923,
+    "gc_elapsed": 0.011711099999956787,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.018181799998274073,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01929519999976037,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.013442999999824679,
+     "reverted": 1,
+     "scan_s": 0.005294799997500377,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "fc4dda9e20": {
+   "cost": 0.2467456000013044,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header[v;a*=b-expect14] [warm] AssertionError: assert ('v', {'a*': 'b'}) == ('v', {'a': 'b'})",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_parse_options_header[v;a*=b-expect14]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 227,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": 0.0023063000007823575,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_options_header[v;a*=b-expect14] [warm] AssertionError: assert ('v', {'a*': 'b'}) == ('v', {'a': 'b'})",
+    "elapsed": 0.2461306000004697,
+    "gc_elapsed": 0.013576700002886355,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_parse_options_header[v;a*=b-expect14]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.018837300001905533,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.018460299997968832,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.013737099998252233,
+     "reverted": 1,
+     "scan_s": 0.0066426999983377755,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 57,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fe6a25b33e": {
+   "cost": 3.4805367999979353,
+   "final": {
+    "detail": "3 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 4,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=4 [warm]",
+    "elapsed": 3.479931600002601,
+    "gc_elapsed": 0.03332640000007814,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.03245440000318922,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.005354900000384077,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.029697900001337985,
+     "reverted": 1,
+     "scan_s": 0.010674400000425521,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "fe9d8909f9": {
+   "cost": 0.051455900000291876,
+   "final": {
+    "detail": "2 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 4,
+    "activations_child": null,
+    "activations_parent": null,
+    "child": null,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=4 [warm]",
+    "elapsed": 0.05093160000251373,
+    "gc_elapsed": 0.011687899997923523,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0171061999972153,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.004535599997325335,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.012894899999082554,
+     "reverted": 1,
+     "scan_s": 0.005483299999468727,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "ff5c546763": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "child-only"
+  }
+ },
+ "stats": {
+  "boundary_unraisable": 1,
+  "job_total_procs": 28,
+  "no_coverage": 90,
+  "swap_born_closures_reverted": 4,
+  "swap_reach:direct": 68,
+  "swap_reach:via-enclosing": 2,
+  "swap_runs_with_born_closures": 2,
+  "workers_started": 2
+ },
+ "warm_workers_started": 2,
+ "warmup": [
+  {
+   "elapsed": 0.36959090000163997,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.07658360000277753,
+    "frozen": 61737,
+    "index": {
+     "elapsed": 0.0422443999996176,
+     "functions": 1311,
+     "keys": 1082
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 8.235569599997689,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.3629350000010163,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.08345819999885862,
+    "frozen": 61737,
+    "index": {
+     "elapsed": 0.043680099999619415,
+     "functions": 1311,
+     "keys": 1082
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 8.522935699998925,
+   "tests": 1
+  }
+ ]
+}

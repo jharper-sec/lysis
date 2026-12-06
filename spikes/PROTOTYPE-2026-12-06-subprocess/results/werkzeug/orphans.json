@@ -1,0 +1,171 @@
+{
+ "kill_supervisor_job": [
+  {
+   "descendants_seen": 9,
+   "processes_at_kill": 4,
+   "survivor_cmds": [],
+   "survivors": 0,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 11,
+   "processes_at_kill": 4,
+   "survivor_cmds": [],
+   "survivors": 0,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 13,
+   "processes_at_kill": 4,
+   "survivor_cmds": [],
+   "survivors": 0,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 17,
+   "processes_at_kill": 4,
+   "survivor_cmds": [],
+   "survivors": 0,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 20,
+   "processes_at_kill": 4,
+   "survivor_cmds": [],
+   "survivors": 0,
+   "worker_survived": false
+  }
+ ],
+ "kill_supervisor_nojob": [
+  {
+   "descendants_seen": 31,
+   "processes_at_kill": 4,
+   "survivor_cmds": [
+    "reloader {\"reloader_type\": \"stat\", \"port\": 52470}",
+    "standard {\"use_reloader\": true, \"port\": 52446}"
+   ],
+   "survivors": 6,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 35,
+   "processes_at_kill": 4,
+   "survivor_cmds": [
+    "reloader {\"reloader_type\": \"stat\", \"port\": 52521}",
+    "reloader {\"reloader_type\": \"watchdog\", \"port\": 52527}",
+    "standard {\"use_reloader\": true, \"port\": 52497}"
+   ],
+   "survivors": 8,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 37,
+   "processes_at_kill": 6,
+   "survivor_cmds": [
+    "reloader {\"reloader_type\": \"stat\", \"port\": 52577}",
+    "reloader {\"reloader_type\": \"watchdog\", \"port\": 52583}",
+    "standard {\"use_reloader\": true, \"port\": 52553}"
+   ],
+   "survivors": 8,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 37,
+   "processes_at_kill": 4,
+   "survivor_cmds": [
+    "reloader {\"reloader_type\": \"stat\", \"port\": 52634}",
+    "reloader {\"reloader_type\": \"watchdog\", \"port\": 52640}",
+    "standard {\"use_reloader\": true, \"port\": 52610}"
+   ],
+   "survivors": 8,
+   "worker_survived": false
+  },
+  {
+   "descendants_seen": 37,
+   "processes_at_kill": 4,
+   "survivor_cmds": [
+    "reloader {\"reloader_type\": \"stat\", \"port\": 52691}",
+    "reloader {\"reloader_type\": \"watchdog\", \"port\": 52697}",
+    "standard {\"use_reloader\": true, \"port\": 52667}"
+   ],
+   "survivors": 8,
+   "worker_survived": false
+  }
+ ],
+ "kill_worker_job": [
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 9,
+   "survivor_cmds": [],
+   "survivors": 0
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 11,
+   "survivor_cmds": [],
+   "survivors": 0
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 13,
+   "survivor_cmds": [],
+   "survivors": 0
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 17,
+   "survivor_cmds": [],
+   "survivors": 0
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 21,
+   "survivor_cmds": [],
+   "survivors": 0
+  }
+ ],
+ "kill_worker_nojob": [
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 9,
+   "survivor_cmds": [
+    "standard {\"port\": 52156}"
+   ],
+   "survivors": 2
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 11,
+   "survivor_cmds": [
+    "standard {\"ssl_context\": \"adhoc\", \"port\": 52178}"
+   ],
+   "survivors": 2
+  },
+  {
+   "descendants_at_kill": 4,
+   "descendants_seen": 15,
+   "survivor_cmds": [
+    "standard {\"use_reloader\": true, \"port\": 52204}"
+   ],
+   "survivors": 4
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 19,
+   "survivor_cmds": [
+    "standard {\"port\": 52238}",
+    "standard {\"use_reloader\": true, \"port\": 52230}"
+   ],
+   "survivors": 4
+  },
+  {
+   "descendants_at_kill": 3,
+   "descendants_seen": 21,
+   "survivor_cmds": [
+    "standard {\"port\": 52276}",
+    "standard {\"use_reloader\": true, \"port\": 52264}"
+   ],
+   "survivors": 4
+  }
+ ]
+}

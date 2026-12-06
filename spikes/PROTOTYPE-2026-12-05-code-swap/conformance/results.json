@@ -1,0 +1,4694 @@
+{
+ "3.11": {
+  "python": "3.11.14",
+  "rows": [
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "b9ac0af251",
+    "line": 16,
+    "module": "confmod",
+    "mut": "a + b -> a - b",
+    "reach": "direct",
+    "scope": "add",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e6f2bf24f4",
+    "line": 20,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "fcfdda419a",
+    "line": 20,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a7418b34f3",
+    "line": 29,
+    "module": "confmod",
+    "mut": "self.v * n -> self.v / n",
+    "reach": "direct",
+    "scope": "Box.grow",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7510949c4d",
+    "line": 33,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5ebb64345c",
+    "line": 33,
+    "module": "confmod",
+    "mut": "x / 2 -> x * 2",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "051902043e",
+    "line": 37,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "685cec3f18",
+    "line": 37,
+    "module": "confmod",
+    "mut": "v - 1 -> v + 1",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "809c1c4186",
+    "line": 41,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b9d1269bda",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v >= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "19ea621f28",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v <= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d404133cda",
+    "line": 45,
+    "module": "confmod",
+    "mut": "12 -> 13",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b33a7fe550",
+    "line": 46,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c18a79dcaf",
+    "line": 46,
+    "module": "confmod",
+    "mut": "9 -> 10",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f4ff67b06f",
+    "line": 56,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f4da5a7c6",
+    "line": 56,
+    "module": "confmod",
+    "mut": "CALLS['n'] += 1 -> CALLS['n'] -= 1",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e22ac42cd7",
+    "line": 63,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "79fdcb655c",
+    "line": 63,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0cf2bc54a9",
+    "line": 68,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f7117ef663",
+    "line": 69,
+    "module": "confmod",
+    "mut": "CALLS['n'] - before -> CALLS['n'] + before",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "9d48f567e2",
+    "line": 75,
+    "module": "confmod",
+    "mut": "x + n -> x - n",
+    "reach": "direct",
+    "scope": "make_adder.adder",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a41558fb03",
+    "line": 83,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "194497966a",
+    "line": 83,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "71f3855697",
+    "line": 87,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "case_closure_at_import",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7fcf0ed36b",
+    "line": 91,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "20e6a037b7",
+    "line": 91,
+    "module": "confmod",
+    "mut": "x + 1 -> x - 1",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4c91382011",
+    "line": 95,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ad872a56ef",
+    "line": 95,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d24d405bfe",
+    "line": 100,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "31a2ca2732",
+    "line": 101,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7f14ce11c4",
+    "line": 102,
+    "module": "confmod",
+    "mut": "30 -> 31",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7094d21a33",
+    "line": 107,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f48f3483d7",
+    "line": 107,
+    "module": "confmod",
+    "mut": "r + 1 -> r - 1",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ca03815c8a",
+    "line": 116,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ac04bb0ca0",
+    "line": 116,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "18555a3efe",
+    "line": 116,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "comprehension/nested"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "82287a62df",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y >= 1",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "comprehension/nested"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "0ec6b2c659",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y <= 1",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "comprehension/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f7be0e34b",
+    "line": 116,
+    "module": "confmod",
+    "mut": "sum((x * 2 for x in xs)) + len([y for y in xs if y > 1]) -> sum((x * 2 for x in xs)) - len([y for y in xs if y > 1])",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b905a0dc43",
+    "line": 120,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "534b2839ba",
+    "line": 120,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a27c626b4",
+    "line": 120,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0485453c07",
+    "line": 125,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2b2ab4339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cbd9f1339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "x - 1 -> x + 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e3945ccd46",
+    "line": 131,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "aabdf3e276",
+    "line": 132,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7d5e08bf8f",
+    "line": 134,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e5d1c71c6c",
+    "line": 134,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ec5f619082",
+    "line": 134,
+    "module": "confmod",
+    "mut": "CALLS.get('agen_closed', 0) + 1 -> CALLS.get('agen_closed', 0) - 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5331667e81",
+    "line": 138,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "_drive",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "439a373af0",
+    "line": 152,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e313a96ae",
+    "line": 152,
+    "module": "confmod",
+    "mut": "k * 10 -> k / 10",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "945e3cb7ca",
+    "line": 156,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_contextmanager",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "4af044cd11",
+    "line": 163,
+    "module": "confmod",
+    "mut": "x * x -> x / x",
+    "reach": "direct",
+    "scope": "cached_square",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "faabeda991",
+    "line": 167,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "case_lru_cache",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "c76cfa98b9",
+    "line": 173,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "describe",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3964befb9f",
+    "line": 178,
+    "module": "confmod",
+    "mut": "100 -> 101",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cfa9496343",
+    "line": 178,
+    "module": "confmod",
+    "mut": "x + 100 -> x - 100",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "9b4c96507c",
+    "line": 182,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_singledispatch",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "115f620489",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1bbe856ce6",
+    "line": 191,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a6c14623f3",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1fcc2c2189",
+    "line": 201,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a2eafa1c9",
+    "line": 201,
+    "module": "confmod",
+    "mut": "self.x + 1 -> self.x - 1",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0d2689eb55",
+    "line": 209,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b370395e71",
+    "line": 209,
+    "module": "confmod",
+    "mut": "self.value * 3 -> self.value / 3",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "690c72599b",
+    "line": 213,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_dataclass_enum",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "b35ab4c869",
+    "line": 218,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "2",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "68e77ecb1f",
+    "line": 220,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "-1",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "84d62795cf",
+    "line": 220,
+    "module": "confmod",
+    "mut": "i += 1 -> i -= 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "571",
+      "575"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c0518eae98",
+    "line": 230,
+    "module": "confmod",
+    "mut": "b - a -> b + a",
+    "reach": "direct",
+    "scope": "case_preexisting_generator",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "aaff0caa35",
+    "line": 239,
+    "module": "confmod",
+    "mut": "x * k -> x / k",
+    "reach": "direct",
+    "scope": "make_scaler.scale",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "48ecad3fd9",
+    "line": 245,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "post_diff_guard": {
+     "case_lazy_state": "8"
+    },
+    "post_diff_swap": {
+     "case_lazy_state": "8"
+    },
+    "reach": "direct",
+    "scope": "get_scaler",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "795808ef34",
+    "line": 250,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_lazy_state",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "0087bc3140",
+    "line": 259,
+    "module": "confmod",
+    "mut": "f.__code__.co_name + '_rw' -> f.__code__.co_name - '_rw'",
+    "reach": "direct",
+    "scope": "rewrite",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "93796ae998",
+    "line": 265,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "983bfdfb95",
+    "line": 265,
+    "module": "confmod",
+    "mut": "x + 7 -> x - 7",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, 10)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "2cac5b6658",
+    "line": 270,
+    "module": "confmod",
+    "mut": "8 -> 9",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, -7)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "1411f87038",
+    "line": 270,
+    "module": "confmod",
+    "mut": "x + 8 -> x - 8",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ca86d41acd",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "392335111d",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "72f0480df2",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 6,
+    "hits_swap": 6,
+    "id": "540e83fdc3",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n < 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b3aa522a68",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n > 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f8bf2df491",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "23a90bcede",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 995,
+    "hits_swap": 995,
+    "id": "ee97a0a3f0",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n - 1 -> n + 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "a0849d82af",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n * fact(n - 1) -> n / fact(n - 1)",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "996d6b7e2d",
+    "line": 283,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_recursion",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5fd9ecdc06",
+    "line": 288,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e217a46a4",
+    "line": 288,
+    "module": "confmod",
+    "mut": "x + 2 -> x - 2",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "698c022fd6",
+    "line": 293,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_annotations",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "a1aabeeddc",
+    "line": 8,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "642b99a7b2",
+    "line": 10,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "c2f8e0c133",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "fd9dd58ea0",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "y * 2 -> y / 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "3017a4f3cf",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "0aca06b45a",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "7b8ca6b52b",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "02bc3fb728",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   }
+  ],
+  "summary": {
+   "active_differs": 5,
+   "born_closures_reverted": 1,
+   "guard_uninstrumentable_modules": [
+    "confmatch: ValueError: patterns may only match literals and attribute lookups"
+   ],
+   "hits_guard_zero": 5,
+   "hits_swap_zero": 9,
+   "ins_violations": 0,
+   "mutants": 101,
+   "post_differs_guard": 1,
+   "post_differs_swap": 1,
+   "pre_existing_gens": 3,
+   "reach": {
+    "direct": 94,
+    "unreachable": 2,
+    "via-enclosing": 5
+   },
+   "stale_live": 2,
+   "swap_errors": 0
+  }
+ },
+ "3.12": {
+  "python": "3.12.5",
+  "rows": [
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "b9ac0af251",
+    "line": 16,
+    "module": "confmod",
+    "mut": "a + b -> a - b",
+    "reach": "direct",
+    "scope": "add",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e6f2bf24f4",
+    "line": 20,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "fcfdda419a",
+    "line": 20,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a7418b34f3",
+    "line": 29,
+    "module": "confmod",
+    "mut": "self.v * n -> self.v / n",
+    "reach": "direct",
+    "scope": "Box.grow",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7510949c4d",
+    "line": 33,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5ebb64345c",
+    "line": 33,
+    "module": "confmod",
+    "mut": "x / 2 -> x * 2",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "051902043e",
+    "line": 37,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "685cec3f18",
+    "line": 37,
+    "module": "confmod",
+    "mut": "v - 1 -> v + 1",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "809c1c4186",
+    "line": 41,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b9d1269bda",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v >= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "19ea621f28",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v <= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d404133cda",
+    "line": 45,
+    "module": "confmod",
+    "mut": "12 -> 13",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b33a7fe550",
+    "line": 46,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c18a79dcaf",
+    "line": 46,
+    "module": "confmod",
+    "mut": "9 -> 10",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f4ff67b06f",
+    "line": 56,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f4da5a7c6",
+    "line": 56,
+    "module": "confmod",
+    "mut": "CALLS['n'] += 1 -> CALLS['n'] -= 1",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e22ac42cd7",
+    "line": 63,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "79fdcb655c",
+    "line": 63,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0cf2bc54a9",
+    "line": 68,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f7117ef663",
+    "line": 69,
+    "module": "confmod",
+    "mut": "CALLS['n'] - before -> CALLS['n'] + before",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "9d48f567e2",
+    "line": 75,
+    "module": "confmod",
+    "mut": "x + n -> x - n",
+    "reach": "direct",
+    "scope": "make_adder.adder",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a41558fb03",
+    "line": 83,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "194497966a",
+    "line": 83,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "71f3855697",
+    "line": 87,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "case_closure_at_import",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7fcf0ed36b",
+    "line": 91,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "20e6a037b7",
+    "line": 91,
+    "module": "confmod",
+    "mut": "x + 1 -> x - 1",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4c91382011",
+    "line": 95,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ad872a56ef",
+    "line": 95,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d24d405bfe",
+    "line": 100,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "31a2ca2732",
+    "line": 101,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7f14ce11c4",
+    "line": 102,
+    "module": "confmod",
+    "mut": "30 -> 31",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7094d21a33",
+    "line": 107,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f48f3483d7",
+    "line": 107,
+    "module": "confmod",
+    "mut": "r + 1 -> r - 1",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ca03815c8a",
+    "line": 116,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ac04bb0ca0",
+    "line": 116,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "18555a3efe",
+    "line": 116,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "82287a62df",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y >= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "0ec6b2c659",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y <= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f7be0e34b",
+    "line": 116,
+    "module": "confmod",
+    "mut": "sum((x * 2 for x in xs)) + len([y for y in xs if y > 1]) -> sum((x * 2 for x in xs)) - len([y for y in xs if y > 1])",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b905a0dc43",
+    "line": 120,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "534b2839ba",
+    "line": 120,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a27c626b4",
+    "line": 120,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0485453c07",
+    "line": 125,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2b2ab4339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cbd9f1339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "x - 1 -> x + 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e3945ccd46",
+    "line": 131,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "aabdf3e276",
+    "line": 132,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7d5e08bf8f",
+    "line": 134,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e5d1c71c6c",
+    "line": 134,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ec5f619082",
+    "line": 134,
+    "module": "confmod",
+    "mut": "CALLS.get('agen_closed', 0) + 1 -> CALLS.get('agen_closed', 0) - 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5331667e81",
+    "line": 138,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "_drive",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "439a373af0",
+    "line": 152,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e313a96ae",
+    "line": 152,
+    "module": "confmod",
+    "mut": "k * 10 -> k / 10",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "945e3cb7ca",
+    "line": 156,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_contextmanager",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "4af044cd11",
+    "line": 163,
+    "module": "confmod",
+    "mut": "x * x -> x / x",
+    "reach": "direct",
+    "scope": "cached_square",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "faabeda991",
+    "line": 167,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "case_lru_cache",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "c76cfa98b9",
+    "line": 173,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "describe",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3964befb9f",
+    "line": 178,
+    "module": "confmod",
+    "mut": "100 -> 101",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cfa9496343",
+    "line": 178,
+    "module": "confmod",
+    "mut": "x + 100 -> x - 100",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "9b4c96507c",
+    "line": 182,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_singledispatch",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "115f620489",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1bbe856ce6",
+    "line": 191,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a6c14623f3",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1fcc2c2189",
+    "line": 201,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a2eafa1c9",
+    "line": 201,
+    "module": "confmod",
+    "mut": "self.x + 1 -> self.x - 1",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0d2689eb55",
+    "line": 209,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b370395e71",
+    "line": 209,
+    "module": "confmod",
+    "mut": "self.value * 3 -> self.value / 3",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "690c72599b",
+    "line": 213,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_dataclass_enum",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "b35ab4c869",
+    "line": 218,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "2",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "68e77ecb1f",
+    "line": 220,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "-1",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "84d62795cf",
+    "line": 220,
+    "module": "confmod",
+    "mut": "i += 1 -> i -= 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "571",
+      "575"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c0518eae98",
+    "line": 230,
+    "module": "confmod",
+    "mut": "b - a -> b + a",
+    "reach": "direct",
+    "scope": "case_preexisting_generator",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "aaff0caa35",
+    "line": 239,
+    "module": "confmod",
+    "mut": "x * k -> x / k",
+    "reach": "direct",
+    "scope": "make_scaler.scale",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "48ecad3fd9",
+    "line": 245,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "post_diff_guard": {
+     "case_lazy_state": "8"
+    },
+    "post_diff_swap": {
+     "case_lazy_state": "8"
+    },
+    "reach": "direct",
+    "scope": "get_scaler",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "795808ef34",
+    "line": 250,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_lazy_state",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "0087bc3140",
+    "line": 259,
+    "module": "confmod",
+    "mut": "f.__code__.co_name + '_rw' -> f.__code__.co_name - '_rw'",
+    "reach": "direct",
+    "scope": "rewrite",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "93796ae998",
+    "line": 265,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "983bfdfb95",
+    "line": 265,
+    "module": "confmod",
+    "mut": "x + 7 -> x - 7",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, 10)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "2cac5b6658",
+    "line": 270,
+    "module": "confmod",
+    "mut": "8 -> 9",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, -7)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "1411f87038",
+    "line": 270,
+    "module": "confmod",
+    "mut": "x + 8 -> x - 8",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ca86d41acd",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "392335111d",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "72f0480df2",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 6,
+    "hits_swap": 6,
+    "id": "540e83fdc3",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n < 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b3aa522a68",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n > 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f8bf2df491",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "23a90bcede",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 995,
+    "hits_swap": 995,
+    "id": "ee97a0a3f0",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n - 1 -> n + 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "a0849d82af",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n * fact(n - 1) -> n / fact(n - 1)",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "996d6b7e2d",
+    "line": 283,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_recursion",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5fd9ecdc06",
+    "line": 288,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e217a46a4",
+    "line": 288,
+    "module": "confmod",
+    "mut": "x + 2 -> x - 2",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "698c022fd6",
+    "line": 293,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_annotations",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "a1aabeeddc",
+    "line": 8,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "642b99a7b2",
+    "line": 10,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "c2f8e0c133",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "fd9dd58ea0",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "y * 2 -> y / 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "3017a4f3cf",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "0aca06b45a",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "7b8ca6b52b",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "02bc3fb728",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   }
+  ],
+  "summary": {
+   "active_differs": 5,
+   "born_closures_reverted": 1,
+   "guard_uninstrumentable_modules": [
+    "confmatch: ValueError: patterns may only match literals and attribute lookups"
+   ],
+   "hits_guard_zero": 5,
+   "hits_swap_zero": 9,
+   "ins_violations": 0,
+   "mutants": 101,
+   "post_differs_guard": 1,
+   "post_differs_swap": 1,
+   "pre_existing_gens": 3,
+   "reach": {
+    "direct": 97,
+    "unreachable": 2,
+    "via-enclosing": 2
+   },
+   "stale_live": 2,
+   "swap_errors": 0
+  }
+ },
+ "3.13": {
+  "python": "3.13.1",
+  "rows": [
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "b9ac0af251",
+    "line": 16,
+    "module": "confmod",
+    "mut": "a + b -> a - b",
+    "reach": "direct",
+    "scope": "add",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e6f2bf24f4",
+    "line": 20,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "fcfdda419a",
+    "line": 20,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a7418b34f3",
+    "line": 29,
+    "module": "confmod",
+    "mut": "self.v * n -> self.v / n",
+    "reach": "direct",
+    "scope": "Box.grow",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7510949c4d",
+    "line": 33,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5ebb64345c",
+    "line": 33,
+    "module": "confmod",
+    "mut": "x / 2 -> x * 2",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "051902043e",
+    "line": 37,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "685cec3f18",
+    "line": 37,
+    "module": "confmod",
+    "mut": "v - 1 -> v + 1",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "809c1c4186",
+    "line": 41,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b9d1269bda",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v >= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "19ea621f28",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v <= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d404133cda",
+    "line": 45,
+    "module": "confmod",
+    "mut": "12 -> 13",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b33a7fe550",
+    "line": 46,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c18a79dcaf",
+    "line": 46,
+    "module": "confmod",
+    "mut": "9 -> 10",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f4ff67b06f",
+    "line": 56,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f4da5a7c6",
+    "line": 56,
+    "module": "confmod",
+    "mut": "CALLS['n'] += 1 -> CALLS['n'] -= 1",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e22ac42cd7",
+    "line": 63,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "79fdcb655c",
+    "line": 63,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0cf2bc54a9",
+    "line": 68,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f7117ef663",
+    "line": 69,
+    "module": "confmod",
+    "mut": "CALLS['n'] - before -> CALLS['n'] + before",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "9d48f567e2",
+    "line": 75,
+    "module": "confmod",
+    "mut": "x + n -> x - n",
+    "reach": "direct",
+    "scope": "make_adder.adder",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a41558fb03",
+    "line": 83,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "194497966a",
+    "line": 83,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "71f3855697",
+    "line": 87,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "case_closure_at_import",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7fcf0ed36b",
+    "line": 91,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "20e6a037b7",
+    "line": 91,
+    "module": "confmod",
+    "mut": "x + 1 -> x - 1",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4c91382011",
+    "line": 95,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ad872a56ef",
+    "line": 95,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d24d405bfe",
+    "line": 100,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "31a2ca2732",
+    "line": 101,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7f14ce11c4",
+    "line": 102,
+    "module": "confmod",
+    "mut": "30 -> 31",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7094d21a33",
+    "line": 107,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f48f3483d7",
+    "line": 107,
+    "module": "confmod",
+    "mut": "r + 1 -> r - 1",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ca03815c8a",
+    "line": 116,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ac04bb0ca0",
+    "line": 116,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "18555a3efe",
+    "line": 116,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "82287a62df",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y >= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "0ec6b2c659",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y <= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f7be0e34b",
+    "line": 116,
+    "module": "confmod",
+    "mut": "sum((x * 2 for x in xs)) + len([y for y in xs if y > 1]) -> sum((x * 2 for x in xs)) - len([y for y in xs if y > 1])",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b905a0dc43",
+    "line": 120,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "534b2839ba",
+    "line": 120,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a27c626b4",
+    "line": 120,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0485453c07",
+    "line": 125,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2b2ab4339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cbd9f1339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "x - 1 -> x + 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e3945ccd46",
+    "line": 131,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "aabdf3e276",
+    "line": 132,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7d5e08bf8f",
+    "line": 134,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e5d1c71c6c",
+    "line": 134,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ec5f619082",
+    "line": 134,
+    "module": "confmod",
+    "mut": "CALLS.get('agen_closed', 0) + 1 -> CALLS.get('agen_closed', 0) - 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5331667e81",
+    "line": 138,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "_drive",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "439a373af0",
+    "line": 152,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e313a96ae",
+    "line": 152,
+    "module": "confmod",
+    "mut": "k * 10 -> k / 10",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "945e3cb7ca",
+    "line": 156,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_contextmanager",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "4af044cd11",
+    "line": 163,
+    "module": "confmod",
+    "mut": "x * x -> x / x",
+    "reach": "direct",
+    "scope": "cached_square",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "faabeda991",
+    "line": 167,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "case_lru_cache",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "c76cfa98b9",
+    "line": 173,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "describe",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3964befb9f",
+    "line": 178,
+    "module": "confmod",
+    "mut": "100 -> 101",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cfa9496343",
+    "line": 178,
+    "module": "confmod",
+    "mut": "x + 100 -> x - 100",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "9b4c96507c",
+    "line": 182,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_singledispatch",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "115f620489",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1bbe856ce6",
+    "line": 191,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a6c14623f3",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1fcc2c2189",
+    "line": 201,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a2eafa1c9",
+    "line": 201,
+    "module": "confmod",
+    "mut": "self.x + 1 -> self.x - 1",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0d2689eb55",
+    "line": 209,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b370395e71",
+    "line": 209,
+    "module": "confmod",
+    "mut": "self.value * 3 -> self.value / 3",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "690c72599b",
+    "line": 213,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_dataclass_enum",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "b35ab4c869",
+    "line": 218,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "2",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "68e77ecb1f",
+    "line": 220,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "-1",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "84d62795cf",
+    "line": 220,
+    "module": "confmod",
+    "mut": "i += 1 -> i -= 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "571",
+      "575"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c0518eae98",
+    "line": 230,
+    "module": "confmod",
+    "mut": "b - a -> b + a",
+    "reach": "direct",
+    "scope": "case_preexisting_generator",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "aaff0caa35",
+    "line": 239,
+    "module": "confmod",
+    "mut": "x * k -> x / k",
+    "reach": "direct",
+    "scope": "make_scaler.scale",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "48ecad3fd9",
+    "line": 245,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "post_diff_guard": {
+     "case_lazy_state": "8"
+    },
+    "post_diff_swap": {
+     "case_lazy_state": "8"
+    },
+    "reach": "direct",
+    "scope": "get_scaler",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "795808ef34",
+    "line": 250,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_lazy_state",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "0087bc3140",
+    "line": 259,
+    "module": "confmod",
+    "mut": "f.__code__.co_name + '_rw' -> f.__code__.co_name - '_rw'",
+    "reach": "direct",
+    "scope": "rewrite",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "93796ae998",
+    "line": 265,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "983bfdfb95",
+    "line": 265,
+    "module": "confmod",
+    "mut": "x + 7 -> x - 7",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, 10)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "2cac5b6658",
+    "line": 270,
+    "module": "confmod",
+    "mut": "8 -> 9",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, -7)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "1411f87038",
+    "line": 270,
+    "module": "confmod",
+    "mut": "x + 8 -> x - 8",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ca86d41acd",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "392335111d",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "72f0480df2",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 6,
+    "hits_swap": 6,
+    "id": "540e83fdc3",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n < 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b3aa522a68",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n > 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f8bf2df491",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "23a90bcede",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 995,
+    "hits_swap": 995,
+    "id": "ee97a0a3f0",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n - 1 -> n + 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "a0849d82af",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n * fact(n - 1) -> n / fact(n - 1)",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "996d6b7e2d",
+    "line": 283,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_recursion",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5fd9ecdc06",
+    "line": 288,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e217a46a4",
+    "line": 288,
+    "module": "confmod",
+    "mut": "x + 2 -> x - 2",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "698c022fd6",
+    "line": 293,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_annotations",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "a1aabeeddc",
+    "line": 8,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "642b99a7b2",
+    "line": 10,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "c2f8e0c133",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "fd9dd58ea0",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "y * 2 -> y / 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "3017a4f3cf",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "0aca06b45a",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "7b8ca6b52b",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "02bc3fb728",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   }
+  ],
+  "summary": {
+   "active_differs": 5,
+   "born_closures_reverted": 1,
+   "guard_uninstrumentable_modules": [
+    "confmatch: ValueError: patterns may only match literals and attribute lookups"
+   ],
+   "hits_guard_zero": 5,
+   "hits_swap_zero": 9,
+   "ins_violations": 0,
+   "mutants": 101,
+   "post_differs_guard": 1,
+   "post_differs_swap": 1,
+   "pre_existing_gens": 3,
+   "reach": {
+    "direct": 97,
+    "unreachable": 2,
+    "via-enclosing": 2
+   },
+   "stale_live": 2,
+   "swap_errors": 0
+  }
+ },
+ "3.14": {
+  "python": "3.14.4",
+  "rows": [
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "b9ac0af251",
+    "line": 16,
+    "module": "confmod",
+    "mut": "a + b -> a - b",
+    "reach": "direct",
+    "scope": "add",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e6f2bf24f4",
+    "line": 20,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "fcfdda419a",
+    "line": 20,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_toplevel",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a7418b34f3",
+    "line": 29,
+    "module": "confmod",
+    "mut": "self.v * n -> self.v / n",
+    "reach": "direct",
+    "scope": "Box.grow",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7510949c4d",
+    "line": 33,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5ebb64345c",
+    "line": 33,
+    "module": "confmod",
+    "mut": "x / 2 -> x * 2",
+    "reach": "direct",
+    "scope": "Box.half",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "051902043e",
+    "line": 37,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "685cec3f18",
+    "line": 37,
+    "module": "confmod",
+    "mut": "v - 1 -> v + 1",
+    "reach": "direct",
+    "scope": "Box.make",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "809c1c4186",
+    "line": 41,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b9d1269bda",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v >= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "19ea621f28",
+    "line": 41,
+    "module": "confmod",
+    "mut": "self.v > 10 -> self.v <= 10",
+    "reach": "direct",
+    "scope": "Box.big",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d404133cda",
+    "line": 45,
+    "module": "confmod",
+    "mut": "12 -> 13",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b33a7fe550",
+    "line": 46,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c18a79dcaf",
+    "line": 46,
+    "module": "confmod",
+    "mut": "9 -> 10",
+    "reach": "direct",
+    "scope": "case_methods",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f4ff67b06f",
+    "line": 56,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f4da5a7c6",
+    "line": 56,
+    "module": "confmod",
+    "mut": "CALLS['n'] += 1 -> CALLS['n'] -= 1",
+    "reach": "direct",
+    "scope": "counted.wrapper",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e22ac42cd7",
+    "line": 63,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "79fdcb655c",
+    "line": 63,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "direct",
+    "scope": "twice",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0cf2bc54a9",
+    "line": 68,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f7117ef663",
+    "line": 69,
+    "module": "confmod",
+    "mut": "CALLS['n'] - before -> CALLS['n'] + before",
+    "reach": "direct",
+    "scope": "case_import_time_wrapper",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "9d48f567e2",
+    "line": 75,
+    "module": "confmod",
+    "mut": "x + n -> x - n",
+    "reach": "direct",
+    "scope": "make_adder.adder",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a41558fb03",
+    "line": 83,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "194497966a",
+    "line": 83,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_closure_per_call",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "71f3855697",
+    "line": 87,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "case_closure_at_import",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7fcf0ed36b",
+    "line": 91,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "20e6a037b7",
+    "line": 91,
+    "module": "confmod",
+    "mut": "x + 1 -> x - 1",
+    "reach": "direct",
+    "scope": "<lambda>",
+    "shape": "lambda/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4c91382011",
+    "line": 95,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ad872a56ef",
+    "line": 95,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_lambda_registry",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "d24d405bfe",
+    "line": 100,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "31a2ca2732",
+    "line": 101,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7f14ce11c4",
+    "line": 102,
+    "module": "confmod",
+    "mut": "30 -> 31",
+    "reach": "direct",
+    "scope": "inner_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7094d21a33",
+    "line": 107,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f48f3483d7",
+    "line": 107,
+    "module": "confmod",
+    "mut": "r + 1 -> r - 1",
+    "reach": "direct",
+    "scope": "outer_gen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ca03815c8a",
+    "line": 116,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "ac04bb0ca0",
+    "line": 116,
+    "module": "confmod",
+    "mut": "x * 2 -> x / 2",
+    "reach": "via-enclosing",
+    "scope": "total",
+    "shape": "genexpr/nested/gen"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "18555a3efe",
+    "line": 116,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "82287a62df",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y >= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 3,
+    "hits_swap": 3,
+    "id": "0ec6b2c659",
+    "line": 116,
+    "module": "confmod",
+    "mut": "y > 1 -> y <= 1",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3f7be0e34b",
+    "line": 116,
+    "module": "confmod",
+    "mut": "sum((x * 2 for x in xs)) + len([y for y in xs if y > 1]) -> sum((x * 2 for x in xs)) - len([y for y in xs if y > 1])",
+    "reach": "direct",
+    "scope": "total",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b905a0dc43",
+    "line": 120,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "534b2839ba",
+    "line": 120,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a27c626b4",
+    "line": 120,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "case_genexpr_comp",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0485453c07",
+    "line": 125,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2b2ab4339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cbd9f1339c",
+    "line": 126,
+    "module": "confmod",
+    "mut": "x - 1 -> x + 1",
+    "reach": "direct",
+    "scope": "afunc",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e3945ccd46",
+    "line": 131,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "aabdf3e276",
+    "line": 132,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "7d5e08bf8f",
+    "line": 134,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "e5d1c71c6c",
+    "line": 134,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ec5f619082",
+    "line": 134,
+    "module": "confmod",
+    "mut": "CALLS.get('agen_closed', 0) + 1 -> CALLS.get('agen_closed', 0) - 1",
+    "reach": "direct",
+    "scope": "agen",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5331667e81",
+    "line": 138,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "_drive",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "439a373af0",
+    "line": 152,
+    "module": "confmod",
+    "mut": "10 -> 11",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e313a96ae",
+    "line": 152,
+    "module": "confmod",
+    "mut": "k * 10 -> k / 10",
+    "reach": "direct",
+    "scope": "scaled",
+    "shape": "def/top/gen"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "945e3cb7ca",
+    "line": 156,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_contextmanager",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "4af044cd11",
+    "line": 163,
+    "module": "confmod",
+    "mut": "x * x -> x / x",
+    "reach": "direct",
+    "scope": "cached_square",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "faabeda991",
+    "line": 167,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "case_lru_cache",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "c76cfa98b9",
+    "line": 173,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "describe",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "3964befb9f",
+    "line": 178,
+    "module": "confmod",
+    "mut": "100 -> 101",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "cfa9496343",
+    "line": 178,
+    "module": "confmod",
+    "mut": "x + 100 -> x - 100",
+    "reach": "direct",
+    "scope": "_",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "9b4c96507c",
+    "line": 182,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_singledispatch",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "115f620489",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1bbe856ce6",
+    "line": 191,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "a6c14623f3",
+    "line": 191,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_partial_identity",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "1fcc2c2189",
+    "line": 201,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "4a2eafa1c9",
+    "line": 201,
+    "module": "confmod",
+    "mut": "self.x + 1 -> self.x - 1",
+    "reach": "direct",
+    "scope": "Point.__post_init__",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "0d2689eb55",
+    "line": 209,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b370395e71",
+    "line": 209,
+    "module": "confmod",
+    "mut": "self.value * 3 -> self.value / 3",
+    "reach": "direct",
+    "scope": "Color.shade",
+    "shape": "def/method"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "690c72599b",
+    "line": 213,
+    "module": "confmod",
+    "mut": "4 -> 5",
+    "reach": "direct",
+    "scope": "case_dataclass_enum",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "b35ab4c869",
+    "line": 218,
+    "module": "confmod",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "2",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "68e77ecb1f",
+    "line": 220,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "-1",
+      "1"
+     ]
+    },
+    "hits_guard": 2,
+    "hits_swap": 0,
+    "id": "84d62795cf",
+    "line": 220,
+    "module": "confmod",
+    "mut": "i += 1 -> i -= 1",
+    "reach": "direct",
+    "scope": "counter",
+    "shape": "def/top/gen"
+   },
+   {
+    "active_diff": {
+     "case_preexisting_generator": [
+      "571",
+      "575"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "c0518eae98",
+    "line": 230,
+    "module": "confmod",
+    "mut": "b - a -> b + a",
+    "reach": "direct",
+    "scope": "case_preexisting_generator",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "aaff0caa35",
+    "line": 239,
+    "module": "confmod",
+    "mut": "x * k -> x / k",
+    "reach": "direct",
+    "scope": "make_scaler.scale",
+    "shape": "def/nested"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "48ecad3fd9",
+    "line": 245,
+    "module": "confmod",
+    "mut": "3 -> 4",
+    "post_diff_guard": {
+     "case_lazy_state": "8"
+    },
+    "post_diff_swap": {
+     "case_lazy_state": "8"
+    },
+    "reach": "direct",
+    "scope": "get_scaler",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "795808ef34",
+    "line": 250,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "case_lazy_state",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 0,
+    "hits_swap": 0,
+    "id": "0087bc3140",
+    "line": 259,
+    "module": "confmod",
+    "mut": "f.__code__.co_name + '_rw' -> f.__code__.co_name - '_rw'",
+    "reach": "direct",
+    "scope": "rewrite",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "93796ae998",
+    "line": 265,
+    "module": "confmod",
+    "mut": "7 -> 8",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "983bfdfb95",
+    "line": 265,
+    "module": "confmod",
+    "mut": "x + 7 -> x - 7",
+    "reach": "direct",
+    "scope": "rebuilt",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, 10)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "2cac5b6658",
+    "line": 270,
+    "module": "confmod",
+    "mut": "8 -> 9",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "active_diff": {
+     "case_rebuilt_rewritten": [
+      "(8, -7)",
+      "(8, 9)"
+     ]
+    },
+    "hits_guard": 1,
+    "hits_swap": 0,
+    "id": "1411f87038",
+    "line": 270,
+    "module": "confmod",
+    "mut": "x + 8 -> x - 8",
+    "reach": "unreachable",
+    "scope": "rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "ca86d41acd",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "392335111d",
+    "line": 274,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_rebuilt_rewritten",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "72f0480df2",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 6,
+    "hits_swap": 6,
+    "id": "540e83fdc3",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n < 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "b3aa522a68",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n <= 1 -> n > 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "f8bf2df491",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 2,
+    "hits_swap": 2,
+    "id": "23a90bcede",
+    "line": 279,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 995,
+    "hits_swap": 995,
+    "id": "ee97a0a3f0",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n - 1 -> n + 1",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 4,
+    "hits_swap": 4,
+    "id": "a0849d82af",
+    "line": 279,
+    "module": "confmod",
+    "mut": "n * fact(n - 1) -> n / fact(n - 1)",
+    "reach": "direct",
+    "scope": "fact",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "996d6b7e2d",
+    "line": 283,
+    "module": "confmod",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_recursion",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "5fd9ecdc06",
+    "line": 288,
+    "module": "confmod",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "2e217a46a4",
+    "line": 288,
+    "module": "confmod",
+    "mut": "x + 2 -> x - 2",
+    "reach": "direct",
+    "scope": "annotated",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": 1,
+    "hits_swap": 1,
+    "id": "698c022fd6",
+    "line": 293,
+    "module": "confmod",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_annotations",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "a1aabeeddc",
+    "line": 8,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 3,
+    "id": "642b99a7b2",
+    "line": 10,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "c2f8e0c133",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "2 -> 3",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "fd9dd58ea0",
+    "line": 11,
+    "module": "confmatch",
+    "mut": "y * 2 -> y / 2",
+    "reach": "direct",
+    "scope": "kind",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "3017a4f3cf",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "0 -> 1",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "0aca06b45a",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "7b8ca6b52b",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "5 -> 6",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   },
+   {
+    "hits_guard": null,
+    "hits_swap": 1,
+    "id": "02bc3fb728",
+    "line": 17,
+    "module": "confmatch",
+    "mut": "1 -> 2",
+    "reach": "direct",
+    "scope": "case_match",
+    "shape": "def/top"
+   }
+  ],
+  "summary": {
+   "active_differs": 5,
+   "born_closures_reverted": 1,
+   "guard_uninstrumentable_modules": [
+    "confmatch: ValueError: patterns may only match literals and attribute lookups"
+   ],
+   "hits_guard_zero": 5,
+   "hits_swap_zero": 9,
+   "ins_violations": 0,
+   "mutants": 101,
+   "post_differs_guard": 1,
+   "post_differs_swap": 1,
+   "pre_existing_gens": 3,
+   "reach": {
+    "direct": 97,
+    "unreachable": 2,
+    "via-enclosing": 2
+   },
+   "stale_live": 2,
+   "swap_errors": 0
+  }
+ }
+}

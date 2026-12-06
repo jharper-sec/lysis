@@ -1,0 +1,5707 @@
+{
+ "elapsed": 133.31843320000007,
+ "events": [
+  {
+   "confirmed": "timeout",
+   "first": "no result within 31s [fresh]",
+   "kind": "ver8",
+   "mutant": "8d9c6d3617"
+  }
+ ],
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 1841,
+  "range": 16384,
+  "threshold": 8192.0,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {},
+ "order_safe": false,
+ "pool": 2,
+ "results": {
+  "00f8eeee43": {
+   "cost": 0.0033440999995946186,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0029579000001831446,
+    "gc_elapsed": 0.0006067000003895373,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "018dc01b42": {
+   "cost": 0.2775997999997344,
+   "final": {
+    "detail": "tests/test_urls.py::test_uri_port_0 [warm] AssertionError: assert 'http://d.test' == 'http://d.test:0'",
+    "killer": "tests/test_urls.py::test_uri_port_0",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 307,
+    "confirm_elapsed": 0.0020199000000502565,
+    "detail": "tests/test_urls.py::test_uri_port_0 [warm] AssertionError: assert 'http://d.test' == 'http://d.test:0'",
+    "elapsed": 0.27696889999970153,
+    "gc_elapsed": 0.008138600000165752,
+    "killer": "tests/test_urls.py::test_uri_port_0",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 73,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "02143af1ca": {
+   "cost": 0.048759899999822665,
+   "final": {
+    "detail": "13 tests passed, activations=18 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 18,
+    "confirm_elapsed": null,
+    "detail": "13 tests passed, activations=18 [warm]",
+    "elapsed": 0.04815189999953873,
+    "gc_elapsed": 0.0007611000000906643,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 13,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "026948ee58": {
+   "cost": 4.504726500000288,
+   "final": {
+    "detail": "128 tests passed, activations=21198 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 21198,
+    "confirm_elapsed": null,
+    "detail": "128 tests passed, activations=21198 [warm]",
+    "elapsed": 4.503906300000381,
+    "gc_elapsed": 0.004456600000594335,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 128,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "02fb9bf292": {
+   "cost": 0.09804050000002462,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] ValueError: invalid literal for int() with base 10: 'ple.com/'",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "lambda/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004904200000055425,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] ValueError: invalid literal for int() with base 10: 'ple.com/'",
+    "elapsed": 0.09730350000063481,
+    "gc_elapsed": 0.0029795000000376604,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "03fbd38d34": {
+   "cost": 0.34745639999982814,
+   "final": {
+    "detail": "37 tests passed, activations=66 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 66,
+    "confirm_elapsed": null,
+    "detail": "37 tests passed, activations=66 [warm]",
+    "elapsed": 0.3469906999998784,
+    "gc_elapsed": 0.00035399999978835694,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 37,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "042d97a996": {
+   "cost": 0.015533799999502662,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.002260000000205764,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.014696299999741314,
+    "gc_elapsed": 0.0018264000000272063,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0476776c0c": {
+   "cost": 0.015434099999765749,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0029567000001406996,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.014617699999689648,
+    "gc_elapsed": 0.0014689999998154235,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "054e705166": {
+   "cost": 0.04543860000012501,
+   "final": {
+    "detail": "tests/test_security.py::test_safe_join_windows_special[CON] [warm] AssertionError: assert 'a/CON' is None",
+    "killer": "tests/test_security.py::test_safe_join_windows_special[CON]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 36,
+    "confirm_elapsed": 0.0025377000001753913,
+    "detail": "tests/test_security.py::test_safe_join_windows_special[CON] [warm] AssertionError: assert 'a/CON' is None",
+    "elapsed": 0.04479399999945599,
+    "gc_elapsed": 0.006770800000595045,
+    "killer": "tests/test_security.py::test_safe_join_windows_special[CON]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "067f2e62f2": {
+   "cost": 0.06959590000042226,
+   "final": {
+    "detail": "27 tests passed, activations=30 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 30,
+    "confirm_elapsed": null,
+    "detail": "27 tests passed, activations=30 [warm]",
+    "elapsed": 0.0690495999997438,
+    "gc_elapsed": 0.00815500000044267,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 27,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "070614ea04": {
+   "cost": 0.013214200000220444,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.012703200000032666,
+    "gc_elapsed": 0.003599700000449957,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "072e5782f8": {
+   "cost": 0.08226319999994303,
+   "final": {
+    "detail": "14 tests passed, activations=37 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 37,
+    "confirm_elapsed": null,
+    "detail": "14 tests passed, activations=37 [warm]",
+    "elapsed": 0.08173710000028223,
+    "gc_elapsed": 0.003366199999618402,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 14,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "07e890ac8f": {
+   "cost": 0.021605599999929836,
+   "final": {
+    "detail": "1 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 44,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=44 [warm]",
+    "elapsed": 0.021004300000640796,
+    "gc_elapsed": 0.0015688999992562458,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "09dcf116c7": {
+   "cost": 0.17684680000002118,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] AttributeError: 'Call' object has no attribute 'value'",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 59,
+    "confirm_elapsed": 0.006016100000124425,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] AttributeError: 'Call' object has no attribute 'value'",
+    "elapsed": 0.17599589999917953,
+    "gc_elapsed": 0.004884500000116532,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 19,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "0aa123b554": {
+   "cost": 0.11699659999976575,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "killer": "tests/test_wrappers.py::test_request_application",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002854599999409402,
+    "detail": "tests/test_wrappers.py::test_request_application [warm] IndexError: tuple index out of range",
+    "elapsed": 0.11653829999977461,
+    "gc_elapsed": 0.008593100000325649,
+    "killer": "tests/test_wrappers.py::test_request_application",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "0bf90e4128": {
+   "cost": 0.10465949999979784,
+   "final": {
+    "detail": "tests/test_routing.py::test_basic_routing [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_routing.py::test_basic_routing",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.008177700000487675,
+    "detail": "tests/test_routing.py::test_basic_routing [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.10406160000002274,
+    "gc_elapsed": 0.003382999999303138,
+    "killer": "tests/test_routing.py::test_basic_routing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "132e7266dd": {
+   "cost": 0.04761359999974957,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] AssertionError: assert 0 < 0",
+    "killer": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.001500500000474858,
+    "detail": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface [warm] AssertionError: assert 0 < 0",
+    "elapsed": 0.04717160000018339,
+    "gc_elapsed": 0.000782900000558584,
+    "killer": "tests/test_datastructures.py::TestHeaderSet::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "134b9287d8": {
+   "cost": 4.42882710000049,
+   "final": {
+    "detail": "128 tests passed, activations=10602 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 10602,
+    "confirm_elapsed": null,
+    "detail": "128 tests passed, activations=10602 [warm]",
+    "elapsed": 4.4280736999999135,
+    "gc_elapsed": 0.0034004999997705454,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 128,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1560aed45e": {
+   "cost": 0.10778959999970539,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.010432899999614165,
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.10725210000055085,
+    "gc_elapsed": 0.005674499999258842,
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "1613e1a069": {
+   "cost": 0.055662699999629695,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004254699999364675,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.05499080000026879,
+    "gc_elapsed": 0.0015797999994902057,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "168946cb85": {
+   "cost": 0.004785200000696932,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.0044098999997004285,
+    "gc_elapsed": 0.0006985999998505577,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "18a026d728": {
+   "cost": 0.08255740000004153,
+   "final": {
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] assert \"Did you mean 'world' instead?\" in \"Could not build url for endpoint 'helloworld'. Did you forget to specify values ['id']?\"",
+    "killer": "tests/test_routing.py::test_error_message_suggestion",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.003116799999588693,
+    "detail": "tests/test_routing.py::test_error_message_suggestion [warm] assert \"Did you mean 'world' instead?\" in \"Could not build url for endpoint 'helloworld'. Did you forget to specify values ['id']?\"",
+    "elapsed": 0.08181539999986853,
+    "gc_elapsed": 0.002722400000493508,
+    "killer": "tests/test_routing.py::test_error_message_suggestion",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1f754f1cca": {
+   "cost": 0.13166019999971468,
+   "final": {
+    "detail": "48 tests passed, activations=68 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 68,
+    "confirm_elapsed": null,
+    "detail": "48 tests passed, activations=68 [warm]",
+    "elapsed": 0.1310724000004484,
+    "gc_elapsed": 0.004112099999474594,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 48,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "215e6082a9": {
+   "cost": 0.026726100000814768,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002730600000177219,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -=: 'bytes' and 'bytes'",
+    "elapsed": 0.026009000000158267,
+    "gc_elapsed": 0.005332300000191026,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "22ef3c7813": {
+   "cost": 0.049556800000573276,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: A WSGI app takes two arguments.",
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001889800000753894,
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: A WSGI app takes two arguments.",
+    "elapsed": 0.04892859999927168,
+    "gc_elapsed": 0.00255860000015673,
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2329ffd224": {
+   "cost": 0.14015829999971174,
+   "final": {
+    "detail": "tests/test_test.py::test_environ_builder_data [warm] TypeError: expected str, bytes or os.PathLike object, not NoneType",
+    "killer": "tests/test_test.py::test_environ_builder_data",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": 0.0025289000004704576,
+    "detail": "tests/test_test.py::test_environ_builder_data [warm] TypeError: expected str, bytes or os.PathLike object, not NoneType",
+    "elapsed": 0.13963590000003023,
+    "gc_elapsed": 0.000454899999567715,
+    "killer": "tests/test_test.py::test_environ_builder_data",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "23df50c809": {
+   "cost": 0.06131289999939327,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.HTTPWarning: 200 responses must have an empty content length.",
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0017353000002913177,
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.HTTPWarning: 200 responses must have an empty content length.",
+    "elapsed": 0.06079219999992347,
+    "gc_elapsed": 0.00217140000040672,
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "24075f960d": {
+   "cost": 0.010178999999880034,
+   "final": {
+    "detail": "6 tests passed, activations=62 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 62,
+    "confirm_elapsed": null,
+    "detail": "6 tests passed, activations=62 [warm]",
+    "elapsed": 0.00958249999985128,
+    "gc_elapsed": 0.0006606999995710794,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "243c428bb0": {
+   "cost": 0.06559739999920566,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_limiting [warm] werkzeug.exceptions.RequestEntityTooLarge: 413 Request Entity Too Large: The data value transmitted exceeds the capacity limit.",
+    "killer": "tests/test_formparser.py::TestFormParser::test_limiting",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.005802599999697122,
+    "detail": "tests/test_formparser.py::TestFormParser::test_limiting [warm] werkzeug.exceptions.RequestEntityTooLarge: 413 Request Entity Too Large: The data value transmitted exceeds the capacity limit.",
+    "elapsed": 0.06494000000020606,
+    "gc_elapsed": 0.011057599999730883,
+    "killer": "tests/test_formparser.py::TestFormParser::test_limiting",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "245d9b30d0": {
+   "cost": 0.0404541000007157,
+   "final": {
+    "detail": "10 tests passed, activations=14 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 14,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=14 [warm]",
+    "elapsed": 0.03997780000008788,
+    "gc_elapsed": 0.008226799999647483,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "248e9b43f6": {
+   "cost": 0.04069979999985662,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.04017649999968853,
+    "gc_elapsed": 0.0013017999999647145,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "259dffa672": {
+   "cost": 0.004876599999988684,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.0043099000004076515,
+    "gc_elapsed": 0.001270999999178457,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "25d6af3b9f": {
+   "cost": 0.15850030000001425,
+   "final": {
+    "detail": "57 tests passed, activations=65 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 65,
+    "confirm_elapsed": null,
+    "detail": "57 tests passed, activations=65 [warm]",
+    "elapsed": 0.15788100000008853,
+    "gc_elapsed": 0.008704799999577517,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 57,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "25f70f73a5": {
+   "cost": 0.05652349999945727,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html] [warm] AssertionError: assert None == 'text/html'",
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0023572000000058324,
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html] [warm] AssertionError: assert None == 'text/html'",
+    "elapsed": 0.05595850000008795,
+    "gc_elapsed": 0.0002525000008972711,
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2663bb48b4": {
+   "cost": 0.007950500000333705,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.007319699999243312,
+    "gc_elapsed": 0.005016799999793875,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "26d475ee6d": {
+   "cost": 0.07934040000054665,
+   "final": {
+    "detail": "29 tests passed, activations=33 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 33,
+    "confirm_elapsed": null,
+    "detail": "29 tests passed, activations=33 [warm]",
+    "elapsed": 0.07873889999973471,
+    "gc_elapsed": 0.008510800000294694,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 29,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "27dc2f76c1": {
+   "cost": 0.02941700000064884,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_etags [warm] AssertionError: assert [] == ['bar', 'blar', 'foo']",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_etags",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.00146980000045005,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_etags [warm] AssertionError: assert [] == ['bar', 'blar', 'foo']",
+    "elapsed": 0.028748699999596283,
+    "gc_elapsed": 0.0014393000001291512,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_etags",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2874f8c9b1": {
+   "cost": 0.16210980000050768,
+   "final": {
+    "detail": "tests/test_formparser.py::TestMultiPartParser::test_file_rfc2231_filename_continuations [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "killer": "tests/test_formparser.py::TestMultiPartParser::test_file_rfc2231_filename_continuations",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 199,
+    "confirm_elapsed": 0.0020346000001154607,
+    "detail": "tests/test_formparser.py::TestMultiPartParser::test_file_rfc2231_filename_continuations [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.16142859999945358,
+    "gc_elapsed": 0.0015877000005275477,
+    "killer": "tests/test_formparser.py::TestMultiPartParser::test_file_rfc2231_filename_continuations",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 40,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "28e39e4b0d": {
+   "cost": 0.06008479999945848,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_cookie [warm] IndexError: no such group",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_parse_cookie",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0016089999999167048,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_parse_cookie [warm] IndexError: no such group",
+    "elapsed": 0.05952129999968747,
+    "gc_elapsed": 0.002988599999298458,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_parse_cookie",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2999657f8b": {
+   "cost": 0.08137940000051458,
+   "final": {
+    "detail": "28 tests passed, activations=32 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 32,
+    "confirm_elapsed": null,
+    "detail": "28 tests passed, activations=32 [warm]",
+    "elapsed": 0.08080470000004425,
+    "gc_elapsed": 0.009243100000276172,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 28,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "29c07c4f34": {
+   "cost": 0.07588900000064314,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slash_encoding[/merge/%//path-/merge/%25/path] [warm] Failed: DID NOT RAISE RequestRedirect",
+    "killer": "tests/test_routing.py::test_merge_slash_encoding[/merge/%//path-/merge/%25/path]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.003450600000178383,
+    "detail": "tests/test_routing.py::test_merge_slash_encoding[/merge/%//path-/merge/%25/path] [warm] Failed: DID NOT RAISE RequestRedirect",
+    "elapsed": 0.07530359999964276,
+    "gc_elapsed": 0.0034058000001095934,
+    "killer": "tests/test_routing.py::test_merge_slash_encoding[/merge/%//path-/merge/%25/path]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "29f62e2915": {
+   "cost": 0.1431897000002209,
+   "final": {
+    "detail": "47 tests passed, activations=123 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 123,
+    "confirm_elapsed": null,
+    "detail": "47 tests passed, activations=123 [warm]",
+    "elapsed": 0.14259519999995973,
+    "gc_elapsed": 0.003564800000276591,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 47,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2a833f1b15": {
+   "cost": 0.021011499999985972,
+   "final": {
+    "detail": "1 tests passed, activations=28 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 28,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=28 [warm]",
+    "elapsed": 0.02057660000082251,
+    "gc_elapsed": 0.003520599999319529,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2ab6f36649": {
+   "cost": 0.03313770000022487,
+   "final": {
+    "detail": "tests/sansio/test_utils.py::test_get_host_missing [warm] TypeError: 'NoneType' object is not subscriptable",
+    "killer": "tests/sansio/test_utils.py::test_get_host_missing",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": 0.002016399999774876,
+    "detail": "tests/sansio/test_utils.py::test_get_host_missing [warm] TypeError: 'NoneType' object is not subscriptable",
+    "elapsed": 0.03265989999999874,
+    "gc_elapsed": 0.0068748999992749305,
+    "killer": "tests/sansio/test_utils.py::test_get_host_missing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2ae38a0a6e": {
+   "cost": 0.036190300000271236,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq [warm] assert <WWWAuthentic...sic realm=abc> == <WWWAuthentic...sic realm=abc>",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0019634999998743297,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq [warm] assert <WWWAuthentic...sic realm=abc> == <WWWAuthentic...sic realm=abc>",
+    "elapsed": 0.03564249999999447,
+    "gc_elapsed": 0.00034760000016831327,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_www_authenticate_eq",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2b96463e3a": {
+   "cost": 0.0625212000004467,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert '/' == '/parrot'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0038204000002224348,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert '/' == '/parrot'",
+    "elapsed": 0.061800899999980174,
+    "gc_elapsed": 0.0040924000004451955,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2c73db6d46": {
+   "cost": 0.029705799999646842,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 'bytes 0-100/*' == 'bytes 0-98/*'",
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0014414999996006372,
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 'bytes 0-100/*' == 'bytes 0-98/*'",
+    "elapsed": 0.02926469999965775,
+    "gc_elapsed": 0.0006241000000954955,
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2c8aad6bb7": {
+   "cost": 0.06986150000011548,
+   "final": {
+    "detail": "22 tests passed, activations=25 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 25,
+    "confirm_elapsed": null,
+    "detail": "22 tests passed, activations=25 [warm]",
+    "elapsed": 0.06930459999966843,
+    "gc_elapsed": 0.0071017999998730375,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 22,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2cdb6c4ac2": {
+   "cost": 0.10754050000014104,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.01769349999995029,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+    "elapsed": 0.1068542000002708,
+    "gc_elapsed": 0.0015202000004137517,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "2e30efe5f1": {
+   "cost": 0.04663150000033056,
+   "final": {
+    "detail": "tests/test_test.py::test_cookie_for_different_path [warm] AssertionError: assert 'No Cookie' == 'test=test'",
+    "killer": "tests/test_test.py::test_cookie_for_different_path",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.0024425000001429,
+    "detail": "tests/test_test.py::test_cookie_for_different_path [warm] AssertionError: assert 'No Cookie' == 'test=test'",
+    "elapsed": 0.04614529999980732,
+    "gc_elapsed": 0.008880499999577296,
+    "killer": "tests/test_test.py::test_cookie_for_different_path",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2e3f607009": {
+   "cost": 0.0044342999999571475,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.004062900000462832,
+    "gc_elapsed": 0.0015105000002222368,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2ea72f2bb2": {
+   "cost": 0.30969310000000405,
+   "final": {
+    "detail": "109 tests passed, activations=184 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 184,
+    "confirm_elapsed": null,
+    "detail": "109 tests passed, activations=184 [warm]",
+    "elapsed": 0.30902340000011463,
+    "gc_elapsed": 0.009986299999582116,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 109,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "306bd4f987": {
+   "cost": 0.06438869999965391,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_base_response [warm] AssertionError: assert [('Content-Ty...e=1; Path=/')] == [('Content-Ty...e=0; Path=/')]",
+    "killer": "tests/test_wrappers.py::test_base_response",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.002069099999971513,
+    "detail": "tests/test_wrappers.py::test_base_response [warm] AssertionError: assert [('Content-Ty...e=1; Path=/')] == [('Content-Ty...e=0; Path=/')]",
+    "elapsed": 0.0638490000001184,
+    "gc_elapsed": 0.006534600000122737,
+    "killer": "tests/test_wrappers.py::test_base_response",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "313e8b81a2": {
+   "cost": 0.06996849999995902,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.06956919999993261,
+    "gc_elapsed": 0.0011383999999452499,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "32e2952498": {
+   "cost": 0.11302919999980077,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "killer": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 97,
+    "confirm_elapsed": 0.006197699999574979,
+    "detail": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume [warm] werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try a",
+    "elapsed": 0.1123911999993652,
+    "gc_elapsed": 0.0035600999999587657,
+    "killer": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "337d8b4932": {
+   "cost": 4.262166599999546,
+   "final": {
+    "detail": "58 tests passed, activations=10235 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 10235,
+    "confirm_elapsed": null,
+    "detail": "58 tests passed, activations=10235 [warm]",
+    "elapsed": 4.261486500000501,
+    "gc_elapsed": 0.001609400000234018,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 58,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "37328b3a96": {
+   "cost": 0.23435929999959626,
+   "final": {
+    "detail": "tests/test_routing.py::test_nested_regex_groups [warm] re.PatternError: unbalanced parenthesis at position 98",
+    "killer": "tests/test_routing.py::test_nested_regex_groups",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0038521999995282385,
+    "detail": "tests/test_routing.py::test_nested_regex_groups [warm] re.PatternError: unbalanced parenthesis at position 98",
+    "elapsed": 0.23388059999979305,
+    "gc_elapsed": 0.004516199999670789,
+    "killer": "tests/test_routing.py::test_nested_regex_groups",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "37ed8022c1": {
+   "cost": 0.06574740000087331,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values1-matches1-None-en_US] [warm] AssertionError: assert None == 'en_US'",
+    "killer": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values1-matches1-None-en_US]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.002211199999692326,
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values1-matches1-None-en_US] [warm] AssertionError: assert None == 'en_US'",
+    "elapsed": 0.06506369999988237,
+    "gc_elapsed": 0.0003592000002754503,
+    "killer": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values1-matches1-None-en_US]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "38cfeb31f1": {
+   "cost": 0.07991080000010697,
+   "final": {
+    "detail": "tests/test_test.py::test_follow_local_redirect [warm] RuntimeError: Following external redirects is not supported.",
+    "killer": "tests/test_test.py::test_follow_local_redirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": 0.003355599999849801,
+    "detail": "tests/test_test.py::test_follow_local_redirect [warm] RuntimeError: Following external redirects is not supported.",
+    "elapsed": 0.0793893999998545,
+    "gc_elapsed": 0.008396799999900395,
+    "killer": "tests/test_test.py::test_follow_local_redirect",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "38fc39e71b": {
+   "cost": 0.04942070000015519,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] AttributeError: 'NoneType' object has no attribute 'ranges'",
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001551600000311737,
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] AttributeError: 'NoneType' object has no attribute 'ranges'",
+    "elapsed": 0.048803500000758504,
+    "gc_elapsed": 0.0013603999996121274,
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "392579475a": {
+   "cost": 0.052046999999220134,
+   "final": {
+    "detail": "tests/test_test.py::test_follow_redirect_body[301-False] [warm] assert 301 == 200",
+    "killer": "tests/test_test.py::test_follow_redirect_body[301-False]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": 0.003417099999751372,
+    "detail": "tests/test_test.py::test_follow_redirect_body[301-False] [warm] assert 301 == 200",
+    "elapsed": 0.05140839999967284,
+    "gc_elapsed": 0.007179699999142031,
+    "killer": "tests/test_test.py::test_follow_redirect_body[301-False]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3964b43d47": {
+   "cost": 0.06863030000022263,
+   "final": {
+    "detail": "tests/middleware/test_profiler.py::test_filename_format_function [warm] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'",
+    "killer": "tests/middleware/test_profiler.py::test_filename_format_function",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0038398999995479244,
+    "detail": "tests/middleware/test_profiler.py::test_filename_format_function [warm] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'",
+    "elapsed": 0.06792549999954645,
+    "gc_elapsed": 0.006082400000195776,
+    "killer": "tests/middleware/test_profiler.py::test_filename_format_function",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "3ce1192a56": {
+   "cost": 5.236018100000365,
+   "final": {
+    "activations": 179,
+    "cost": 5.236018100000365,
+    "detail": "58 tests passed, activations=179 [fresh]",
+    "failures": [],
+    "startup": 5.058979800000088,
+    "teardown_error": null,
+    "tests_run": 58,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "runtime",
+   "route": "non-rerunnable",
+   "shape": "def/method",
+   "stratum": "plain"
+  },
+  "3ce2ecbb93": {
+   "cost": 0.005760000000009313,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.005326200000126846,
+    "gc_elapsed": 0.0001382000000376138,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3d7017ebff": {
+   "cost": 0.05982309999944846,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None] [warm] AssertionError: assert 'en-US' == None",
+    "killer": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.0020204000002195244,
+    "detail": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None] [warm] AssertionError: assert 'en-US' == None",
+    "elapsed": 0.059204899999713234,
+    "gc_elapsed": 0.0002522999993743724,
+    "killer": "tests/test_datastructures.py::TestLanguageAccept::test_best_match_fallback[values2-matches2-None-None]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3e67eb340e": {
+   "cost": 0.061302200000682205,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0037392000003819703,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.06063229999926989,
+    "gc_elapsed": 0.0038870999997016042,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "412ee193c3": {
+   "cost": 0.05362559999957739,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_common_response_descriptors [warm] AssertionError: assert 'cookie' in HeaderSet([])",
+    "killer": "tests/test_wrappers.py::test_common_response_descriptors",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.002448700000059034,
+    "detail": "tests/test_wrappers.py::test_common_response_descriptors [warm] AssertionError: assert 'cookie' in HeaderSet([])",
+    "elapsed": 0.053070999999363266,
+    "gc_elapsed": 0.006041099999492872,
+    "killer": "tests/test_wrappers.py::test_common_response_descriptors",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "4261e9b17d": {
+   "cost": 0.07650590000048396,
+   "final": {
+    "detail": "tests/test_routing.py::test_defaults [warm] Failed: DID NOT RAISE RequestRedirect",
+    "killer": "tests/test_routing.py::test_defaults",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0038122000005387235,
+    "detail": "tests/test_routing.py::test_defaults [warm] Failed: DID NOT RAISE RequestRedirect",
+    "elapsed": 0.07604009999977279,
+    "gc_elapsed": 0.0035760999999183696,
+    "killer": "tests/test_routing.py::test_defaults",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "45798e4d7c": {
+   "cost": 0.015970600000400736,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_object_dumping [warm] assert None",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_object_dumping",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0028858000005129725,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_object_dumping [warm] assert None",
+    "elapsed": 0.015459899999768822,
+    "gc_elapsed": 0.0009606999992683996,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_object_dumping",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "46d5f22332": {
+   "cost": 0.025306499999715015,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_object_dumping [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_object_dumping",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0032929999997577397,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_object_dumping [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.02485629999955563,
+    "gc_elapsed": 0.0009366000003865338,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_object_dumping",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "47c3f8217e": {
+   "cost": 0.23977060000015626,
+   "final": {
+    "detail": "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test] [warm] AssertionError: assert 'http://d.test' == 'http://:p@d.test'",
+    "killer": "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 303,
+    "confirm_elapsed": 0.0018049000000246451,
+    "detail": "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test] [warm] AssertionError: assert 'http://d.test' == 'http://:p@d.test'",
+    "elapsed": 0.2390199000001303,
+    "gc_elapsed": 0.009388599999510916,
+    "killer": "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 69,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "48eb23b814": {
+   "cost": 0.07479800000055548,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'tuple' and 'tuple'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003919800000403484,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: unsupported operand type(s) for -: 'tuple' and 'tuple'",
+    "elapsed": 0.07416719999946508,
+    "gc_elapsed": 0.009036000000378408,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "4b6a5b7aa3": {
+   "cost": 0.14162599999963277,
+   "final": {
+    "detail": "31 tests passed, activations=83 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 83,
+    "confirm_elapsed": null,
+    "detail": "31 tests passed, activations=83 [warm]",
+    "elapsed": 0.1409377999998469,
+    "gc_elapsed": 0.004014799999822571,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 31,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "4c711b2eaa": {
+   "cost": 0.03991829999995389,
+   "final": {
+    "detail": "19 tests passed, activations=51 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 51,
+    "confirm_elapsed": null,
+    "detail": "19 tests passed, activations=51 [warm]",
+    "elapsed": 0.03943119999985356,
+    "gc_elapsed": 0.004584399999657762,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 19,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "4f68005fda": {
+   "cost": 0.058086800000637595,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] ValueError: (0, 1) is not a valid range.",
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001655199999731849,
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] ValueError: (0, 1) is not a valid range.",
+    "elapsed": 0.05752100000063365,
+    "gc_elapsed": 0.0006341000007523689,
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "5080f1c4ee": {
+   "cost": 1.7467674999998053,
+   "final": {
+    "detail": "tests/test_security.py::test_scrypt [warm] AssertionError: assert False",
+    "killer": "tests/test_security.py::test_scrypt",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.4299676000000545,
+    "detail": "tests/test_security.py::test_scrypt [warm] AssertionError: assert False",
+    "elapsed": 1.7460484000002907,
+    "gc_elapsed": 0.00751499999933003,
+    "killer": "tests/test_security.py::test_scrypt",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "54c85906cf": {
+   "cost": 0.0025294999995821854,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.002027300000008836,
+    "gc_elapsed": 0.00026640000032784883,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "55248284c8": {
+   "cost": 0.06309520000013435,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_type_forcing [warm] TypeError: cannot convert WSGI application into response objects without an environ",
+    "killer": "tests/test_wrappers.py::test_type_forcing",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.0017109999998865533,
+    "detail": "tests/test_wrappers.py::test_type_forcing [warm] TypeError: cannot convert WSGI application into response objects without an environ",
+    "elapsed": 0.0626207000004797,
+    "gc_elapsed": 0.00871389999974781,
+    "killer": "tests/test_wrappers.py::test_type_forcing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "563ebd1be5": {
+   "cost": 0.030627999999524036,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_dump_cookie [warm] assert {'Expires=Sun...ar baz blub\"'} == {'HttpOnly', ...ar baz blub\"'}",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_dump_cookie",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001891099999738799,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_dump_cookie [warm] assert {'Expires=Sun...ar baz blub\"'} == {'HttpOnly', ...ar baz blub\"'}",
+    "elapsed": 0.029922200000328303,
+    "gc_elapsed": 0.001960700000381621,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_dump_cookie",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "58b9356320": {
+   "cost": 0.013395099999797822,
+   "final": {
+    "detail": "6 tests passed, activations=36 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 36,
+    "confirm_elapsed": null,
+    "detail": "6 tests passed, activations=36 [warm]",
+    "elapsed": 0.012750799999594165,
+    "gc_elapsed": 0.0014743000001544715,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "594fc858f3": {
+   "cost": 0.02505750000000262,
+   "final": {
+    "detail": "tests/test_local.py::test_local_stack [warm] assert None == 42",
+    "killer": "tests/test_local.py::test_local_stack",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0016445999999632477,
+    "detail": "tests/test_local.py::test_local_stack [warm] assert None == 42",
+    "elapsed": 0.024429300000520016,
+    "gc_elapsed": 0.00181220000013127,
+    "killer": "tests/test_local.py::test_local_stack",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5b739dfb0d": {
+   "cost": 0.27187899999989895,
+   "final": {
+    "detail": "74 tests passed, activations=131 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 131,
+    "confirm_elapsed": null,
+    "detail": "74 tests passed, activations=131 [warm]",
+    "elapsed": 0.27120720000039,
+    "gc_elapsed": 0.009472699999605538,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 74,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5c99005de3": {
+   "cost": 0.13175260000025446,
+   "final": {
+    "detail": "46 tests passed, activations=117 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 117,
+    "confirm_elapsed": null,
+    "detail": "46 tests passed, activations=117 [warm]",
+    "elapsed": 0.13126399999964633,
+    "gc_elapsed": 0.005575500000304601,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 46,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5cac527737": {
+   "cost": 0.031668399999944086,
+   "final": {
+    "detail": "9 tests passed, activations=16 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 16,
+    "confirm_elapsed": null,
+    "detail": "9 tests passed, activations=16 [warm]",
+    "elapsed": 0.031202699999994365,
+    "gc_elapsed": 0.006346699999994598,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5cd4bcad74": {
+   "cost": 0.06213990000014746,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_basic_interface [warm] AssertionError: assert ([3], 3) in [('b', 2), ('c', 3)]",
+    "killer": "tests/test_datastructures.py::TestMultiDict::test_basic_interface",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.00244730000031268,
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_basic_interface [warm] AssertionError: assert ([3], 3) in [('b', 2), ('c', 3)]",
+    "elapsed": 0.06166430000030232,
+    "gc_elapsed": 0.0008234999995693215,
+    "killer": "tests/test_datastructures.py::TestMultiDict::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "62d6f71b95": {
+   "cost": 0.012495599999965634,
+   "final": {
+    "detail": "2 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=2 [warm]",
+    "elapsed": 0.011835799999971641,
+    "gc_elapsed": 0.0012415000001055887,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6c346581e0": {
+   "cost": 0.003050199999961478,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.0027073000001109904,
+    "gc_elapsed": 0.0006696999998894171,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6ce60cb6b5": {
+   "cost": 0.07640080000055605,
+   "final": {
+    "detail": "17 tests passed, activations=48 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 48,
+    "confirm_elapsed": null,
+    "detail": "17 tests passed, activations=48 [warm]",
+    "elapsed": 0.07560379999995348,
+    "gc_elapsed": 0.0026482999992367695,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 17,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6e8a172fdb": {
+   "cost": 0.08312310000019352,
+   "final": {
+    "detail": "tests/test_routing.py::test_build_values_multidict[int-1-/1] [warm] IndexError: list index out of range",
+    "killer": "tests/test_routing.py::test_build_values_multidict[int-1-/1]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004268499999852793,
+    "detail": "tests/test_routing.py::test_build_values_multidict[int-1-/1] [warm] IndexError: list index out of range",
+    "elapsed": 0.08243210000000545,
+    "gc_elapsed": 0.0031897999997454463,
+    "killer": "tests/test_routing.py::test_build_values_multidict[int-1-/1]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "6fe7207cf8": {
+   "cost": 0.09075969999958033,
+   "final": {
+    "detail": "tests/test_routing.py::test_basic_building [warm] AssertionError: assert 'http://example.org/tes/' == 'http://example.org/test/'",
+    "killer": "tests/test_routing.py::test_basic_building",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 7,
+    "confirm_elapsed": 0.010028499999862106,
+    "detail": "tests/test_routing.py::test_basic_building [warm] AssertionError: assert 'http://example.org/tes/' == 'http://example.org/test/'",
+    "elapsed": 0.09002330000021175,
+    "gc_elapsed": 0.0029816999995091464,
+    "killer": "tests/test_routing.py::test_basic_building",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7132cedac6": {
+   "cost": 0.06532419999984995,
+   "final": {
+    "detail": "tests/middleware/test_profiler.py::test_filename_format_function [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "killer": "tests/middleware/test_profiler.py::test_filename_format_function",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004197399999611662,
+    "detail": "tests/middleware/test_profiler.py::test_filename_format_function [warm] TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+    "elapsed": 0.06439999999929569,
+    "gc_elapsed": 0.006257900000491645,
+    "killer": "tests/middleware/test_profiler.py::test_filename_format_function",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "7293b8317a": {
+   "cost": 0.039076699999895936,
+   "final": {
+    "detail": "tests/test_local.py::test_local_stack [warm] IndexError: list index out of range",
+    "killer": "tests/test_local.py::test_local_stack",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001688599999397411,
+    "detail": "tests/test_local.py::test_local_stack [warm] IndexError: list index out of range",
+    "elapsed": 0.038533999999344815,
+    "gc_elapsed": 0.001999000000068918,
+    "killer": "tests/test_local.py::test_local_stack",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "732267269d": {
+   "cost": 0.08430690000022878,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003686500000185333,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "elapsed": 0.0835149000004094,
+    "gc_elapsed": 0.0023458999994545593,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "734ed0eb86": {
+   "cost": 0.2823333999995157,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length [warm] AssertionError: assert b'test' == b''",
+    "killer": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 135,
+    "confirm_elapsed": 0.001834699999562872,
+    "detail": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length [warm] AssertionError: assert b'test' == b''",
+    "elapsed": 0.28162000000065746,
+    "gc_elapsed": 0.009978699999919627,
+    "killer": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 78,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "760d86c117": {
+   "cost": 0.05220569999983127,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'' == b'Hello'",
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0019011999993381323,
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'' == b'Hello'",
+    "elapsed": 0.051646299999447365,
+    "gc_elapsed": 0.011058199999752105,
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "76289d623e": {
+   "cost": 0.05055720000018482,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert 'bytes 5-4/11' == 'bytes 0-4/11'",
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0024183000004995847,
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert 'bytes 5-4/11' == 'bytes 0-4/11'",
+    "elapsed": 0.05008150000048772,
+    "gc_elapsed": 0.0008091999998214305,
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7726235970": {
+   "cost": 0.022895299999618146,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.022205100000064704,
+    "gc_elapsed": 0.001403799999934563,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "77aee710ba": {
+   "cost": 0.1598666999998386,
+   "final": {
+    "detail": "tests/test_test.py::test_cookie_default_path [warm] AssertionError: assert Cookie(key='k', value='v', decoded_key='k', decoded_value='v', expires=None, max_age=None, domain='localhost', origin_only=True, path='/'",
+    "killer": "tests/test_test.py::test_cookie_default_path",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 125,
+    "confirm_elapsed": 0.002552599999944505,
+    "detail": "tests/test_test.py::test_cookie_default_path [warm] AssertionError: assert Cookie(key='k', value='v', decoded_key='k', decoded_value='v', expires=None, max_age=None, domain='localhost', origin_only=True, path='/'",
+    "elapsed": 0.15926179999951273,
+    "gc_elapsed": 0.007417499999974098,
+    "killer": "tests/test_test.py::test_cookie_default_path",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 30,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7a304ffc91": {
+   "cost": 0.050990400000046066,
+   "final": {
+    "detail": "23 tests passed, activations=36 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 36,
+    "confirm_elapsed": null,
+    "detail": "23 tests passed, activations=36 [warm]",
+    "elapsed": 0.05047649999960413,
+    "gc_elapsed": 0.009710900000754918,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 23,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7a678ee7be": {
+   "cost": 0.1655878000001394,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.023275599999578844,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "elapsed": 0.16507149999961257,
+    "gc_elapsed": 0.0015646000001652283,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "7f5eeb01cc": {
+   "cost": 0.2415913000004366,
+   "final": {
+    "detail": "7 tests passed, activations=15 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 15,
+    "confirm_elapsed": null,
+    "detail": "7 tests passed, activations=15 [warm]",
+    "elapsed": 0.2411072000004424,
+    "gc_elapsed": 0.0003820000001724111,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "813b1a3f61": {
+   "cost": 0.0522238000003199,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: Environ is not a WSGI 1.0 environ.",
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002156200000172248,
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: Environ is not a WSGI 1.0 environ.",
+    "elapsed": 0.05172779999975319,
+    "gc_elapsed": 0.001945299999533745,
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "82a98a1f17": {
+   "cost": 0.021539999999731663,
+   "final": {
+    "detail": "tests/test_debug.py::test_console_closure_variables [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "killer": "tests/test_debug.py::test_console_closure_variables",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002035299999988638,
+    "detail": "tests/test_debug.py::test_console_closure_variables [warm] TypeError: unsupported operand type(s) for -: 'list' and 'list'",
+    "elapsed": 0.021134900000106427,
+    "gc_elapsed": 0.0009427999993931735,
+    "killer": "tests/test_debug.py::test_console_closure_variables",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "840149273e": {
+   "cost": 0.020585600000231352,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert None == 'https://spam/parrot'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0038413000002037734,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert None == 'https://spam/parrot'",
+    "elapsed": 0.019842699999571778,
+    "gc_elapsed": 0.0029856999999537948,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "84b11333fd": {
+   "cost": 0.07649639999999636,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert [('Ccept', '*... 'text/html')] == [('Accept', '... 'text/html')]",
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 6,
+    "confirm_elapsed": 0.0037026999998488463,
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert [('Ccept', '*... 'text/html')] == [('Accept', '... 'text/html')]",
+    "elapsed": 0.07584450000013021,
+    "gc_elapsed": 0.0007464999998774147,
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "861978db49": {
+   "cost": 0.01893740000014077,
+   "final": {
+    "detail": "8 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": null,
+    "detail": "8 tests passed, activations=12 [warm]",
+    "elapsed": 0.018455200000062177,
+    "gc_elapsed": 0.0008821000001262291,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "867c74b2cf": {
+   "cost": 0.15545709999969404,
+   "final": {
+    "detail": "43 tests passed, activations=72 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 72,
+    "confirm_elapsed": null,
+    "detail": "43 tests passed, activations=72 [warm]",
+    "elapsed": 0.15476339999986521,
+    "gc_elapsed": 0.00149039999996603,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 43,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "87600e8a6c": {
+   "cost": 0.014052199999241566,
+   "final": {
+    "detail": "3 tests passed, activations=8 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 8,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=8 [warm]",
+    "elapsed": 0.013658200000463694,
+    "gc_elapsed": 0.007770700000037323,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "8b3943d546": {
+   "cost": 0.02055190000010043,
+   "final": {
+    "detail": "1 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 44,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=44 [warm]",
+    "elapsed": 0.01984489999995276,
+    "gc_elapsed": 0.0019644000003609108,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "8cf448204f": {
+   "cost": 0.27639060000001336,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_wildcard_specificity [warm] AssertionError: assert 'asterisk' == 'star'",
+    "killer": "tests/test_datastructures.py::TestAccept::test_accept_wildcard_specificity",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "lambda/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": 0.0013545999991038116,
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_wildcard_specificity [warm] AssertionError: assert 'asterisk' == 'star'",
+    "elapsed": 0.27586969999993016,
+    "gc_elapsed": 0.0001416000004610396,
+    "killer": "tests/test_datastructures.py::TestAccept::test_accept_wildcard_specificity",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8d9c6d3617": {
+   "cost": 64.3801985,
+   "escalation": "timeout",
+   "final": {
+    "cost": 42.61651630000051,
+    "detail": "no result within 31s [fresh]",
+    "dump": "Timeout (0:00:28.227373)!\nThread 0x000038e0 (most recent call first):\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-code-swap\\lysis_spike\\worker.py\", line 83 in reader\n  File \"C:\\Python313\\Lib\\threading.py\", line 992 in run\n  File \"C:\\Python313\\Lib\\threading.py\", line 1041 in _bootstrap_inner\n  File \"C:\\Python313\\Lib\\threading.py\", line 1012 in _bootstrap\n\nThread 0x00004848 (most recent call first):\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\werkzeug\\src\\werkzeug\\sansio\\http.py\", line 152 in parse_cookie\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\werkzeug\\src\\werkzeug\\sansio\\request.py\", line 245 in cookies\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\werkzeug\\src\\werkzeug\\utils.py\", line 100 in __get__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\werkzeug\\tests\\sansio\\test_request.py\", line 30 in test_cookies\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\python.py\", line 187 in pytest_pyfunc_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\python.py\", line 1798 in runtest\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 184 in pytest_runtest_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 250 in <lambda>\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 361 in from_call\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 249 in call_and_report\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 139 in runtestprotocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\runner.py\", line 118 in pytest_runtest_protocol\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-code-swap\\lysis_spike\\worker.py\", line 213 in run_item\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-code-swap\\lysis_spike\\worker.py\", line 240 in run_list\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-code-swap\\lysis_spike\\worker.py\", line 400 in pytest_runtestloop\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\main.py\", line 387 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\main.py\", line 333 in wrap_session\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\main.py\", line 380 in pytest_cmdline_main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_execution.py\", line 147 in _multicall\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_manager.py\", line 183 in _hookexec\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\pluggy\\_caller.py\", line 197 in __call__\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 262 in _main\n  File \"C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\323248132869\\scratchpad\\real\\venv-werkzeug\\Lib\\site-packages\\_pytest\\config\\__init__.py\", line 231 in main\n  File \"C:\\Users\\jonny\\Projects\\lysis\\spikes\\PROTOTYPE-2026-12-05-code-swap\\lysis_spike\\worker.py\", line 432 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 11.365657800000008,
+    "ver8": {
+     "cost": 42.644557599999644,
+     "first": {
+      "cost": 46.89434750000055,
+      "detail": "no result within 31s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 5.800000508315861e-06
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 11.138328299999557,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 10.625353899999936
+  },
+  "9005922e4c": {
+   "cost": 0.10710349999953905,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.004934700000376324,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.1065613000000667,
+    "gc_elapsed": 0.00442399999974441,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9179a631f8": {
+   "cost": 0.04911790000005567,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert 6 == 3",
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": 0.0016426999991381308,
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert 6 == 3",
+    "elapsed": 0.04850669999996171,
+    "gc_elapsed": 0.0006420999998226762,
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "93b25a02b3": {
+   "cost": 0.021213400000306137,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.02071819999946456,
+    "gc_elapsed": 0.0010515999993003788,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "93e185ea7c": {
+   "cost": 4.31220519999988,
+   "final": {
+    "detail": "tests/test_routing.py::test_alias_redirects [warm] AssertionError: assert 'http://examp...m/users/page/' == 'http://examp.../users/page/2'",
+    "killer": "tests/test_routing.py::test_alias_redirects",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 892,
+    "confirm_elapsed": 0.006828600000517326,
+    "detail": "tests/test_routing.py::test_alias_redirects [warm] AssertionError: assert 'http://examp...m/users/page/' == 'http://examp.../users/page/2'",
+    "elapsed": 4.311593100000209,
+    "gc_elapsed": 0.029205800000454474,
+    "killer": "tests/test_routing.py::test_alias_redirects",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 101,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "955d7545e7": {
+   "cost": 0.06203989999994519,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert '192.168.0.2' == '192.168.0.1'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.004002000000582484,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AssertionError: assert '192.168.0.2' == '192.168.0.1'",
+    "elapsed": 0.06147600000076636,
+    "gc_elapsed": 0.002496400000381982,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "977546af5b": {
+   "cost": 0.1126814999997805,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.006484499999714899,
+    "detail": "tests/test_routing.py::test_strict_slashes_redirect [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.11183750000054715,
+    "gc_elapsed": 0.0025807000001805136,
+    "killer": "tests/test_routing.py::test_strict_slashes_redirect",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "984b9a6b14": {
+   "cost": 0.06764400000065507,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_ranges [warm] AssertionError: Bad range provided",
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0020251999994798098,
+    "detail": "tests/test_wrappers.py::test_ranges [warm] AssertionError: Bad range provided",
+    "elapsed": 0.06717190000017581,
+    "gc_elapsed": 0.0008184999996956321,
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9a669f7b7d": {
+   "cost": 0.01981930000056309,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.019130099999529193,
+    "gc_elapsed": 0.0014361000003191293,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "9c204c8348": {
+   "cost": 0.27993100000003324,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length [warm] AssertionError: assert b'test' == b''",
+    "killer": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 135,
+    "confirm_elapsed": 0.0018575000003693276,
+    "detail": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length [warm] AssertionError: assert b'test' == b''",
+    "elapsed": 0.2791627000005974,
+    "gc_elapsed": 0.010451399999510613,
+    "killer": "tests/test_wrappers.py::test_malformed_204_response_has_no_content_length",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 78,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9e1fe2f8a3": {
+   "cost": 0.07542060000014317,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AttributeError: 'NoneType' object has no attribute 'upper'",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003773399999772664,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] AttributeError: 'NoneType' object has no attribute 'upper'",
+    "elapsed": 0.07450119999975868,
+    "gc_elapsed": 0.001931499999955122,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9f5dd49336": {
+   "cost": 0.046430700000200886,
+   "final": {
+    "detail": "10 tests passed, activations=12 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 12,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=12 [warm]",
+    "elapsed": 0.04592010000033042,
+    "gc_elapsed": 0.0069653000000471366,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a1b63bbef8": {
+   "cost": 0.03719989999990503,
+   "final": {
+    "detail": "tests/test_formparser.py::TestFormParser::test_parse_form_post_data_trailing_CR [warm] AssertionError: assert b'\\x00\\x00\\x0...x00\\x00\\x00\\r' == b'\\x00\\x00\\x0...x00\\x00\\x00\\r'",
+    "killer": "tests/test_formparser.py::TestFormParser::test_parse_form_post_data_trailing_CR",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0059946000001218636,
+    "detail": "tests/test_formparser.py::TestFormParser::test_parse_form_post_data_trailing_CR [warm] AssertionError: assert b'\\x00\\x00\\x0...x00\\x00\\x00\\r' == b'\\x00\\x00\\x0...x00\\x00\\x00\\r'",
+    "elapsed": 0.0363787999995111,
+    "gc_elapsed": 0.0020291000000725035,
+    "killer": "tests/test_formparser.py::TestFormParser::test_parse_form_post_data_trailing_CR",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a37681cccc": {
+   "cost": 0.0600957999995444,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert 6 == 3",
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 24,
+    "confirm_elapsed": 0.002097499999763386,
+    "detail": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface [warm] AssertionError: assert 6 == 3",
+    "elapsed": 0.05952140000044892,
+    "gc_elapsed": 0.0005184000001463573,
+    "killer": "tests/test_datastructures.py::TestEnvironHeaders::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a4b7f9e36d": {
+   "cost": 0.05119809999996505,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'Hello World' == b'Hello'",
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0021159999996598344,
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'Hello World' == b'Hello'",
+    "elapsed": 0.05055929999980435,
+    "gc_elapsed": 0.009840400000030058,
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a6c49e0c20": {
+   "cost": 0.019831600000543403,
+   "final": {
+    "detail": "5 tests passed, activations=14 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 14,
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=14 [warm]",
+    "elapsed": 0.019233499999245396,
+    "gc_elapsed": 0.009079500000552798,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a7ca6bf5f8": {
+   "cost": 0.06500119999964227,
+   "final": {
+    "detail": "24 tests passed, activations=27 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 27,
+    "confirm_elapsed": null,
+    "detail": "24 tests passed, activations=27 [warm]",
+    "elapsed": 0.06441439999980503,
+    "gc_elapsed": 0.008858900000632275,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 24,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a7db579b36": {
+   "cost": 0.18532979999963572,
+   "final": {
+    "detail": "55 tests passed, activations=94 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 94,
+    "confirm_elapsed": null,
+    "detail": "55 tests passed, activations=94 [warm]",
+    "elapsed": 0.18475560000024416,
+    "gc_elapsed": 0.01132789999974193,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 55,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a91077c8ac": {
+   "cost": 0.12644670000008773,
+   "final": {
+    "detail": "46 tests passed, activations=118 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 118,
+    "confirm_elapsed": null,
+    "detail": "46 tests passed, activations=118 [warm]",
+    "elapsed": 0.12587560000065423,
+    "gc_elapsed": 0.004813200000171491,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 46,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a958f2bd56": {
+   "cost": 0.007775900000524416,
+   "final": {
+    "detail": "1 tests passed, activations=2 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=2 [warm]",
+    "elapsed": 0.007385099999737577,
+    "gc_elapsed": 0.004165800000009767,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a97a42444e": {
+   "cost": 0.1519815000001472,
+   "final": {
+    "detail": "50 tests passed, activations=80 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 80,
+    "confirm_elapsed": null,
+    "detail": "50 tests passed, activations=80 [warm]",
+    "elapsed": 0.15131810000002588,
+    "gc_elapsed": 0.010481600000275648,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 50,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "aa84b45dcd": {
+   "cost": 0.0024273999997603823,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.0021357999994506827,
+    "gc_elapsed": 0.00045839999984309543,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "abe4f208f9": {
+   "cost": 0.03571190000002389,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_authorization_eq",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0014830999998594052,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_authorization_eq [warm] assert <Authorizatio...uIHNlc2FtZQ==> == <Authorizatio...uIHNlc2FtZQ==>",
+    "elapsed": 0.03522789999988163,
+    "gc_elapsed": 0.00031089999993128004,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_authorization_eq",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ada68ca82a": {
+   "cost": 0.23495749999983673,
+   "final": {
+    "detail": "tests/test_security.py::test_default_password_method [warm] TypeError: 'float' object cannot be interpreted as an integer",
+    "killer": "tests/test_security.py::test_default_password_method",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.21399289999953908,
+    "detail": "tests/test_security.py::test_default_password_method [warm] TypeError: 'float' object cannot be interpreted as an integer",
+    "elapsed": 0.23421950000010838,
+    "gc_elapsed": 0.00645150000036665,
+    "killer": "tests/test_security.py::test_default_password_method",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ae9d45057e": {
+   "cost": 0.055341799999951036,
+   "final": {
+    "detail": "tests/test_http.py::TestHTTPUtility::test_mime_accept [warm] assert 0.5 == 0.6",
+    "killer": "tests/test_http.py::TestHTTPUtility::test_mime_accept",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 48,
+    "confirm_elapsed": 0.002155500000299071,
+    "detail": "tests/test_http.py::TestHTTPUtility::test_mime_accept [warm] assert 0.5 == 0.6",
+    "elapsed": 0.05485139999927924,
+    "gc_elapsed": 0.00023750000036670826,
+    "killer": "tests/test_http.py::TestHTTPUtility::test_mime_accept",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b1cd642fd4": {
+   "cost": 0.020515700000032666,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.020122099999753118,
+    "gc_elapsed": 0.0010032999998657033,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b269c76bd0": {
+   "cost": 0.0046716000006199465,
+   "final": {
+    "detail": "2 tests passed, activations=13 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 13,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=13 [warm]",
+    "elapsed": 0.004234999999425781,
+    "gc_elapsed": 0.0006780000003345776,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b3938270a3": {
+   "cost": 0.04831019999983255,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] AttributeError: 'NoneType' object has no attribute 'ranges'",
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0015675000004193862,
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] AttributeError: 'NoneType' object has no attribute 'ranges'",
+    "elapsed": 0.04783859999952256,
+    "gc_elapsed": 0.0014080000000831205,
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b502c256ab": {
+   "cost": 0.09133050000036746,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_basic_interface [warm] IndexError: list index out of range",
+    "killer": "tests/test_datastructures.py::TestMultiDict::test_basic_interface",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0022835999998278567,
+    "detail": "tests/test_datastructures.py::TestMultiDict::test_basic_interface [warm] IndexError: list index out of range",
+    "elapsed": 0.09083540000028734,
+    "gc_elapsed": 0.0007753999998385552,
+    "killer": "tests/test_datastructures.py::TestMultiDict::test_basic_interface",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b788931709": {
+   "cost": 0.0027234999997745035,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.002330700000129582,
+    "gc_elapsed": 0.0006765999996787286,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b885bd9b2e": {
+   "cost": 4.1116594000004625,
+   "final": {
+    "detail": "tests/test_routing.py::test_greedy [warm] re.PatternError: bad character in group name '__werkzeug_-1' at position 30",
+    "killer": "tests/test_routing.py::test_greedy",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 10016,
+    "confirm_elapsed": 0.004493100000217964,
+    "detail": "tests/test_routing.py::test_greedy [warm] re.PatternError: bad character in group name '__werkzeug_-1' at position 30",
+    "elapsed": 4.11092809999991,
+    "gc_elapsed": 0.027304199999889534,
+    "killer": "tests/test_routing.py::test_greedy",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "b957a30a3a": {
+   "cost": 0.04690089999985503,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html] [warm] AssertionError: assert None == 'text/html'",
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0020187000000078115,
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html] [warm] AssertionError: assert None == 'text/html'",
+    "elapsed": 0.04634669999995822,
+    "gc_elapsed": 0.000304399999549787,
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values0-matches0-None-text/html]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "ba31fdde44": {
+   "cost": 0.10233999999945809,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.005370800000491727,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] TypeError: unsupported operand type(s) for -=: 'str' and 'str'",
+    "elapsed": 0.10174560000086785,
+    "gc_elapsed": 0.002164900000025227,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "bc30241866": {
+   "cost": 0.10426400000051217,
+   "final": {
+    "detail": "36 tests passed, activations=61 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 61,
+    "confirm_elapsed": null,
+    "detail": "36 tests passed, activations=61 [warm]",
+    "elapsed": 0.1036880999999994,
+    "gc_elapsed": 0.0007718000006207149,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 36,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "bc9943cb17": {
+   "cost": 0.07613300000048184,
+   "final": {
+    "detail": "tests/test_test.py::test_client_response_wrapper [warm] TypeError: Cannot create a consistent method resolution order (MRO) for bases TestResponse, CustomTestResponse",
+    "killer": "tests/test_test.py::test_client_response_wrapper",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.002423599999929138,
+    "detail": "tests/test_test.py::test_client_response_wrapper [warm] TypeError: Cannot create a consistent method resolution order (MRO) for bases TestResponse, CustomTestResponse",
+    "elapsed": 0.07562739999957557,
+    "gc_elapsed": 0.00744849999955477,
+    "killer": "tests/test_test.py::test_client_response_wrapper",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "bed5ab8ed0": {
+   "cost": 0.0042736000004879315,
+   "final": {
+    "detail": "2 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=3 [warm]",
+    "elapsed": 0.0038064999998823623,
+    "gc_elapsed": 0.0010017000004154397,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "bf0d3d323e": {
+   "cost": 0.27150910000000295,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert 'tinker' is None",
+    "killer": "tests/test_datastructures.py::TestAccept::test_accept_basic",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 10,
+    "confirm_elapsed": 0.0016243000000031316,
+    "detail": "tests/test_datastructures.py::TestAccept::test_accept_basic [warm] AssertionError: assert 'tinker' is None",
+    "elapsed": 0.27096139999957813,
+    "gc_elapsed": 0.0001247000000148546,
+    "killer": "tests/test_datastructures.py::TestAccept::test_accept_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c06eaae2e0": {
+   "cost": 0.05376030000024912,
+   "final": {
+    "detail": "9 tests passed, activations=20 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 20,
+    "confirm_elapsed": null,
+    "detail": "9 tests passed, activations=20 [warm]",
+    "elapsed": 0.05334880000009434,
+    "gc_elapsed": 0.0034006000005319947,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c0ec6d20e7": {
+   "cost": 0.06078139999954146,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: list index out of range",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003527899999426154,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: list index out of range",
+    "elapsed": 0.0600985999999466,
+    "gc_elapsed": 0.0036654999994425452,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c11f0e5ad7": {
+   "cost": 0.019040099999983795,
+   "final": {
+    "detail": "1 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 4,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=4 [warm]",
+    "elapsed": 0.018305300000065472,
+    "gc_elapsed": 0.001349300000583753,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c166b5e770": {
+   "cost": 0.03212280000025203,
+   "final": {
+    "detail": "13 tests passed, activations=293 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 293,
+    "confirm_elapsed": null,
+    "detail": "13 tests passed, activations=293 [warm]",
+    "elapsed": 0.03171129999918776,
+    "gc_elapsed": 0.0008103999998638756,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 13,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c2932907ee": {
+   "cost": 0.0755462000006446,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.07517920000009326,
+    "gc_elapsed": 0.0015575000006720074,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c332cf7882": {
+   "cost": 0.11301319999984116,
+   "final": {
+    "detail": "35 tests passed, activations=106 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 106,
+    "confirm_elapsed": null,
+    "detail": "35 tests passed, activations=106 [warm]",
+    "elapsed": 0.11246370000026218,
+    "gc_elapsed": 0.006598500000109198,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 35,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c39d3b3ae0": {
+   "cost": 0.020282200000110606,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.019832599999972444,
+    "gc_elapsed": 0.001223299999765004,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c5889b2e31": {
+   "cost": 0.058645500000238826,
+   "final": {
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: Header items must be 2-item tuples.",
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0020048999995196937,
+    "detail": "tests/middleware/test_lint.py::test_lint_middleware [warm] werkzeug.middleware.lint.WSGIWarning: Header items must be 2-item tuples.",
+    "elapsed": 0.05808770000021468,
+    "gc_elapsed": 0.0019937999995818245,
+    "killer": "tests/middleware/test_lint.py::test_lint_middleware",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c5e4413d48": {
+   "cost": 0.07490059999963705,
+   "final": {
+    "detail": "32 tests passed, activations=43 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 43,
+    "confirm_elapsed": null,
+    "detail": "32 tests passed, activations=43 [warm]",
+    "elapsed": 0.07412469999962923,
+    "gc_elapsed": 0.0014689999998154235,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 32,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "c746a1e8fa": {
+   "cost": 0.05097680000017135,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] RuntimeError: url rule <Rule (unbound)> already bound to map None",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003836300000330084,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] RuntimeError: url rule <Rule (unbound)> already bound to map None",
+    "elapsed": 0.05020590000003722,
+    "gc_elapsed": 0.0036322000005384325,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "c7f6df9db5": {
+   "cost": 0.061730899999929534,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png] [warm] AssertionError: assert 'text/plain' == 'image/png'",
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.001966700000593846,
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png] [warm] AssertionError: assert 'text/plain' == 'image/png'",
+    "elapsed": 0.06123260000003938,
+    "gc_elapsed": 0.00021239999932731735,
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values4-matches4-None-image/png]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c86ea299d0": {
+   "cost": 0.01563979999991716,
+   "final": {
+    "detail": "tests/sansio/test_utils.py::test_get_host[http-None-server14-[::1]:8080] [warm] AssertionError: assert '' == '[::1]:8080'",
+    "killer": "tests/sansio/test_utils.py::test_get_host[http-None-server14-[::1]:8080]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0027723000002879417,
+    "detail": "tests/sansio/test_utils.py::test_get_host[http-None-server14-[::1]:8080] [warm] AssertionError: assert '' == '[::1]:8080'",
+    "elapsed": 0.015178300000115996,
+    "gc_elapsed": 0.004533199999968929,
+    "killer": "tests/sansio/test_utils.py::test_get_host[http-None-server14-[::1]:8080]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c8f2902fca": {
+   "cost": 0.14426540000022214,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.021572200000264274,
+    "detail": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception [warm] DeprecationWarning: Deprecated in 3.13. Use exc_type_str instead.",
+    "elapsed": 0.14366940000036266,
+    "gc_elapsed": 0.0014152000003377907,
+    "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "cab62c3892": {
+   "cost": 3.041582500000004,
+   "final": {
+    "detail": "tests/test_security.py::test_pbkdf2 [warm] _hashlib.UnsupportedDigestmodError: [digital envelope routines] unsupported",
+    "killer": "tests/test_security.py::test_pbkdf2",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 2.0293079000002763,
+    "detail": "tests/test_security.py::test_pbkdf2 [warm] _hashlib.UnsupportedDigestmodError: [digital envelope routines] unsupported",
+    "elapsed": 3.040881499999159,
+    "gc_elapsed": 0.007233599999381113,
+    "killer": "tests/test_security.py::test_pbkdf2",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "cb3370453a": {
+   "cost": 0.0637432000003173,
+   "final": {
+    "detail": "26 tests passed, activations=108 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 108,
+    "confirm_elapsed": null,
+    "detail": "26 tests passed, activations=108 [warm]",
+    "elapsed": 0.0631957000005059,
+    "gc_elapsed": 0.0006049999992683297,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 26,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "ccabe0f715": {
+   "cost": 0.022072100000514183,
+   "final": {
+    "detail": "1 tests passed, activations=3 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=3 [warm]",
+    "elapsed": 0.021679600000425125,
+    "gc_elapsed": 0.0010496999993847567,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "cd9c4392d3": {
+   "cost": 0.01389750000089407,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugRepr::test_basic_repr [warm] assert '[<span class...span></span>]' == '[<span class...er\">2</span>]'",
+    "killer": "tests/test_debug.py::TestDebugRepr::test_basic_repr",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.0013490000001183944,
+    "detail": "tests/test_debug.py::TestDebugRepr::test_basic_repr [warm] assert '[<span class...span></span>]' == '[<span class...er\">2</span>]'",
+    "elapsed": 0.01349240000035934,
+    "gc_elapsed": 0.0007622000002811546,
+    "killer": "tests/test_debug.py::TestDebugRepr::test_basic_repr",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "cf4d96927a": {
+   "cost": 0.03010790000007546,
+   "final": {
+    "detail": "tests/test_wsgi.py::test_limited_stream_disconnection [warm] Failed: DID NOT RAISE ClientDisconnected",
+    "killer": "tests/test_wsgi.py::test_limited_stream_disconnection",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.001846799999839277,
+    "detail": "tests/test_wsgi.py::test_limited_stream_disconnection [warm] Failed: DID NOT RAISE ClientDisconnected",
+    "elapsed": 0.029578599999695143,
+    "gc_elapsed": 0.013456600000608887,
+    "killer": "tests/test_wsgi.py::test_limited_stream_disconnection",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "cfc75faa35": {
+   "cost": 0.0034691000000748318,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.002866300000277988,
+    "gc_elapsed": 6.2199999774748e-05,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d293e9984b": {
+   "cost": 0.026896700000179408,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0022188000002643093,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] ValueError: Invalid form-data cannot parse beyond State.EPILOGUE",
+    "elapsed": 0.026370399999905203,
+    "gc_elapsed": 0.0037597999998979503,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d33742eb82": {
+   "cost": 0.016004099999918253,
+   "final": {
+    "detail": "5 tests passed, activations=87 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 87,
+    "confirm_elapsed": null,
+    "detail": "5 tests passed, activations=87 [warm]",
+    "elapsed": 0.01550649999990128,
+    "gc_elapsed": 0.0008300999998027692,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d370b7363f": {
+   "cost": 0.008858299999701558,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.008457199999611476,
+    "gc_elapsed": 0.005489100000886538,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d53b1bf6ce": {
+   "cost": 0.09530199999971956,
+   "final": {
+    "detail": "tests/test_routing.py::test_basic_routing [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "killer": "tests/test_routing.py::test_basic_routing",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.007195400000455265,
+    "detail": "tests/test_routing.py::test_basic_routing [warm] TypeError: argument of type 'NoneType' is not iterable",
+    "elapsed": 0.09474410000075295,
+    "gc_elapsed": 0.0028234000001248205,
+    "killer": "tests/test_routing.py::test_basic_routing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d5f499dd26": {
+   "cost": 0.24359590000040043,
+   "final": {
+    "detail": "64 tests passed, activations=174 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 174,
+    "confirm_elapsed": null,
+    "detail": "64 tests passed, activations=174 [warm]",
+    "elapsed": 0.24275710000074469,
+    "gc_elapsed": 0.003666000000521308,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 64,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d60ab35048": {
+   "cost": 0.028194299999995565,
+   "final": {
+    "detail": "3 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=5 [warm]",
+    "elapsed": 0.027652199999465665,
+    "gc_elapsed": 0.0016744000004109694,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d681e6e456": {
+   "cost": 0.019458400000075926,
+   "final": {
+    "detail": "1 tests passed, activations=38 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 38,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=38 [warm]",
+    "elapsed": 0.01893709999967541,
+    "gc_elapsed": 4.020000051241368e-05,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "d9618a21f6": {
+   "cost": 0.10120239999923797,
+   "final": {
+    "detail": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume [warm] werkzeug.routing.exceptions.WebsocketMismatch: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "killer": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 2,
+    "confirm_elapsed": 0.007421400000566791,
+    "detail": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume [warm] werkzeug.routing.exceptions.WebsocketMismatch: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.10055180000017572,
+    "gc_elapsed": 0.002722300000641553,
+    "killer": "tests/test_routing.py::test_strict_slashes_leaves_dont_consume",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "da00aa13e2": {
+   "cost": 0.00561569999990752,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.005206300000281772,
+    "gc_elapsed": 0.003465199999482138,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "dc44ebccac": {
+   "cost": 0.007247800000186544,
+   "final": {
+    "detail": "3 tests passed, activations=5 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 5,
+    "confirm_elapsed": null,
+    "detail": "3 tests passed, activations=5 [warm]",
+    "elapsed": 0.006789899999603222,
+    "gc_elapsed": 0.0016651999994792277,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "ddb1ed5936": {
+   "cost": 0.005234599999312195,
+   "final": {
+    "detail": "2 tests passed, activations=10 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 10,
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=10 [warm]",
+    "elapsed": 0.004872900000009395,
+    "gc_elapsed": 0.0018239999999423162,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "df4c930aa7": {
+   "cost": 0.018269600000166974,
+   "final": {
+    "detail": "tests/sansio/test_request.py::test_content_length[headers0-None] [warm] AssertionError: assert 6 == None",
+    "killer": "tests/sansio/test_request.py::test_content_length[headers0-None]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002693800000088231,
+    "detail": "tests/sansio/test_request.py::test_content_length[headers0-None] [warm] AssertionError: assert 6 == None",
+    "elapsed": 0.01762849999977334,
+    "gc_elapsed": 0.0064746000007289695,
+    "killer": "tests/sansio/test_request.py::test_content_length[headers0-None]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "df6ad02415": {
+   "cost": 0.055102399999668705,
+   "final": {
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: list index out of range",
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0038734999998268904,
+    "detail": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for] [warm] IndexError: list index out of range",
+    "elapsed": 0.0542539999996734,
+    "gc_elapsed": 0.004676999999901454,
+    "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e10039d09c": {
+   "cost": 0.026407600000311504,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.002383400000326219,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] TypeError: unsupported operand type(s) for -: 'bytes' and 'bytes'",
+    "elapsed": 0.02561859999968874,
+    "gc_elapsed": 0.004629600000043865,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e161058a10": {
+   "cost": 0.04311110000071494,
+   "final": {
+    "detail": "26 tests passed, activations=108 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 108,
+    "confirm_elapsed": null,
+    "detail": "26 tests passed, activations=108 [warm]",
+    "elapsed": 0.042557400000077905,
+    "gc_elapsed": 0.0004208999998809304,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 26,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e312c0e8ce": {
+   "cost": 0.0535926999991716,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'' == b'Hello'",
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0020048999995196937,
+    "detail": "tests/test_wrappers.py::test_range_request_basic [warm] AssertionError: assert b'' == b'Hello'",
+    "elapsed": 0.053031299999929615,
+    "gc_elapsed": 0.008428099999946426,
+    "killer": "tests/test_wrappers.py::test_range_request_basic",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e4eecfab3f": {
+   "cost": 0.01924849999977596,
+   "final": {
+    "detail": "9 tests passed, activations=9 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 9,
+    "confirm_elapsed": null,
+    "detail": "9 tests passed, activations=9 [warm]",
+    "elapsed": 0.018838599999980943,
+    "gc_elapsed": 0.002188200000091456,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e51c3a4cbf": {
+   "cost": 0.014850700000351935,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugRepr::test_mapping_repr [warm] assert '{<span class...span></span>}' == '{<span class...span></span>}'",
+    "killer": "tests/test_debug.py::TestDebugRepr::test_mapping_repr",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0015016999996078084,
+    "detail": "tests/test_debug.py::TestDebugRepr::test_mapping_repr [warm] assert '{<span class...span></span>}' == '{<span class...span></span>}'",
+    "elapsed": 0.014383299999281007,
+    "gc_elapsed": 0.0010505999998713378,
+    "killer": "tests/test_debug.py::TestDebugRepr::test_mapping_repr",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e72c8a74b4": {
+   "cost": 0.09884559999954945,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] AttributeError: 'State' object has no attribute 'weight'",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "lambda/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.005280299999867566,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] AttributeError: 'State' object has no attribute 'weight'",
+    "elapsed": 0.09815080000043963,
+    "gc_elapsed": 0.002676400000382273,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e7313cd5e7": {
+   "cost": 0.016942199999903096,
+   "final": {
+    "detail": "tests/test_debug.py::TestDebugRepr::test_mapping_repr [warm] assert '{<span class...span></span>}' == '{<span class...span></span>}'",
+    "killer": "tests/test_debug.py::TestDebugRepr::test_mapping_repr",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 11,
+    "confirm_elapsed": 0.0014667000004919828,
+    "detail": "tests/test_debug.py::TestDebugRepr::test_mapping_repr [warm] assert '{<span class...span></span>}' == '{<span class...span></span>}'",
+    "elapsed": 0.016504299999724026,
+    "gc_elapsed": 0.0009444999996048864,
+    "killer": "tests/test_debug.py::TestDebugRepr::test_mapping_repr",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e73a707655": {
+   "cost": 0.12959309999951074,
+   "final": {
+    "detail": "31 tests passed, activations=52 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 52,
+    "confirm_elapsed": null,
+    "detail": "31 tests passed, activations=52 [warm]",
+    "elapsed": 0.128859200000079,
+    "gc_elapsed": 0.002185800000006566,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 31,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e75db8121c": {
+   "cost": 0.05469470000025467,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_ranges [warm] TypeError: __bool__ should return bool, returned str",
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0021534000006795395,
+    "detail": "tests/test_wrappers.py::test_ranges [warm] TypeError: __bool__ should return bool, returned str",
+    "elapsed": 0.05422030000045197,
+    "gc_elapsed": 0.0008510999996360624,
+    "killer": "tests/test_wrappers.py::test_ranges",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e8aaa88579": {
+   "cost": 0.02980039999965811,
+   "final": {
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 100 == 99",
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0016286000000036438,
+    "detail": "tests/test_http.py::TestRange::test_content_range_parsing [warm] AssertionError: assert 100 == 99",
+    "elapsed": 0.02920520000043325,
+    "gc_elapsed": 0.0018413999996482744,
+    "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e97826da53": {
+   "cost": 0.06588780000038241,
+   "final": {
+    "detail": "tests/test_routing.py::test_defaults [warm] Failed: DID NOT RAISE RequestRedirect",
+    "killer": "tests/test_routing.py::test_defaults",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.003501700000015262,
+    "detail": "tests/test_routing.py::test_defaults [warm] Failed: DID NOT RAISE RequestRedirect",
+    "elapsed": 0.0654525999998441,
+    "gc_elapsed": 0.0031601999999111285,
+    "killer": "tests/test_routing.py::test_defaults",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e97f750dfe": {
+   "cost": 0.02233200000046054,
+   "final": {
+    "detail": "1 tests passed, activations=20 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 20,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=20 [warm]",
+    "elapsed": 0.021813300000758318,
+    "gc_elapsed": 0.002371300000049814,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e9846aaa8a": {
+   "cost": 0.08469100000002072,
+   "final": {
+    "detail": "tests/test_send_file.py::test_max_age[0-False] [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "killer": "tests/test_send_file.py::test_max_age[0-False]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 19,
+    "confirm_elapsed": 0.0032397999993918347,
+    "detail": "tests/test_send_file.py::test_max_age[0-False] [warm] werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.",
+    "elapsed": 0.08421259999977337,
+    "gc_elapsed": 0.007119800000509713,
+    "killer": "tests/test_send_file.py::test_max_age[0-False]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 18,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e9bffd0089": {
+   "cost": 0.14952350000021397,
+   "final": {
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] werkzeug.routing.exceptions.RequestRedirect: 308 Permanent Redirect: http://localhost/no/merge",
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 27,
+    "confirm_elapsed": 0.007611800000631774,
+    "detail": "tests/test_routing.py::test_merge_slashes_match [warm] werkzeug.routing.exceptions.RequestRedirect: 308 Permanent Redirect: http://localhost/no/merge",
+    "elapsed": 0.148773899999469,
+    "gc_elapsed": 0.004714600000625069,
+    "killer": "tests/test_routing.py::test_merge_slashes_match",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 19,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ed47c88b82": {
+   "cost": 0.012451599999621976,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.011996100000033039,
+    "gc_elapsed": 0.006365199999891047,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f1cbb45636": {
+   "cost": 0.10007730000052106,
+   "final": {
+    "detail": "29 tests passed, activations=35 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 35,
+    "confirm_elapsed": null,
+    "detail": "29 tests passed, activations=35 [warm]",
+    "elapsed": 0.09920430000056513,
+    "gc_elapsed": 0.0035722000002351706,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 29,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f955d198c9": {
+   "cost": 0.43224259999988135,
+   "final": {
+    "detail": "tests/test_wrappers.py::test_response_init_status_empty_string [warm] Failed: DID NOT RAISE ValueError",
+    "killer": "tests/test_wrappers.py::test_response_init_status_empty_string",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 368,
+    "confirm_elapsed": 0.0017046999992089695,
+    "detail": "tests/test_wrappers.py::test_response_init_status_empty_string [warm] Failed: DID NOT RAISE ValueError",
+    "elapsed": 0.4313615999999456,
+    "gc_elapsed": 0.006899599999997008,
+    "killer": "tests/test_wrappers.py::test_response_init_status_empty_string",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 160,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "f9911d96d5": {
+   "cost": 0.07219529999929364,
+   "final": {
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html] [warm] AssertionError: assert 'image/png' == 'text/html'",
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html]",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "nested-etc",
+   "warm": {
+    "activations": 16,
+    "confirm_elapsed": 0.00280789999942499,
+    "detail": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html] [warm] AssertionError: assert 'image/png' == 'text/html'",
+    "elapsed": 0.07171510000080161,
+    "gc_elapsed": 0.00020850000055361306,
+    "killer": "tests/test_datastructures.py::TestMIMEAccept::test_mime_accept[values3-matches3-None-text/html]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fa0df3e8e6": {
+   "cost": 0.0455511000000115,
+   "final": {
+    "detail": "10 tests passed, activations=38 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 38,
+    "confirm_elapsed": null,
+    "detail": "10 tests passed, activations=38 [warm]",
+    "elapsed": 0.044737199999872246,
+    "gc_elapsed": 0.0015987999995559221,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 10,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "fb381c3657": {
+   "cost": 0.06259509999927104,
+   "final": {
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] ValueError: (0, 1) is not a valid range.",
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "plain",
+   "warm": {
+    "activations": 1,
+    "confirm_elapsed": 0.0018011000001934008,
+    "detail": "tests/test_datastructures.py::test_range_to_header[ranges0] [warm] ValueError: (0, 1) is not a valid range.",
+    "elapsed": 0.06205180000051769,
+    "gc_elapsed": 0.0007784999997966224,
+    "killer": "tests/test_datastructures.py::test_range_to_header[ranges0]",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ff13d1b1ae": {
+   "cost": 0.015210699999443023,
+   "final": {
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "plain",
+   "warm": {
+    "activations": 3,
+    "confirm_elapsed": 0.00258880000001227,
+    "detail": "tests/sansio/test_multipart.py::test_decoder_simple [warm] assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+    "elapsed": 0.014533099999425758,
+    "gc_elapsed": 0.0018579999996291008,
+    "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": null,
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  }
+ },
+ "stats": {
+  "escalated:timeout": 1,
+  "recycle:timeout": 1,
+  "routed:non-rerunnable": 1,
+  "ver8_confirmations": 1,
+  "ver8_confirmed_timeout": 1,
+  "warm_recycled": 1,
+  "workers_started": 6
+ },
+ "warm_workers_started": 3,
+ "warmup": [
+  {
+   "elapsed": 0.06624590000046737,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.020757300000695977,
+    "frozen": 62432,
+    "index": null,
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 5.076601700000538,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.08595560000048863,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.03179720000025554,
+    "frozen": 62432,
+    "index": null,
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 5.08240509999996,
+   "tests": 1
+  },
+  {
+   "elapsed": 0.2359623999991527,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.08946389999982785,
+    "frozen": 62432,
+    "index": null,
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory"
+   ],
+   "startup": 10.893069400000059,
+   "tests": 1
+  }
+ ]
+}

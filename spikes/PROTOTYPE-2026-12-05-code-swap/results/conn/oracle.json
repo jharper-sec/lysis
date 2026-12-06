@@ -1,0 +1,483 @@
+{
+ "elapsed": 141.83468449999964,
+ "results": {
+  "130702b3b8": {
+   "activations": 1,
+   "cost": 31.80522370000017,
+   "detail": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml] [fresh] TypeError: flask.app.Flask() argument after ** must be a mapping, not NoneType",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]",
+   "startup": 28.761017100000572,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "1e58f7bd2b": {
+   "activations": 7,
+   "cost": 20.515337899999395,
+   "detail": "tests/test_cli.py::test_run_in_very_verbose_mode[AsyncApp] [fresh] AssertionError: expected call not found.",
+   "failures": [
+    "tests/test_cli.py::test_run_in_very_verbose_mode[AsyncApp]"
+   ],
+   "killer": "tests/test_cli.py::test_run_in_very_verbose_mode[AsyncApp]",
+   "startup": 16.127562100000432,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (assertion)"
+  },
+  "1e8cfdd3d6": {
+   "activations": 2,
+   "cost": 31.885110299999724,
+   "detail": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp] [fresh] assert 401 == 200",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]",
+   "startup": 28.556545699999333,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "22f6f89dbe": {
+   "activations": 1,
+   "cost": 16.955318600000282,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 16.16511410000021,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "2980f77ae5": {
+   "activations": 2,
+   "cost": 12.354515200000606,
+   "detail": "tests/test_resolver_methodview.py::test_method_resolver_integration[swagger.yaml-FlaskApp] [fresh] connexion.exceptions.ResolverError: Cannot resolve operationId \"fakeapi.example_method_class.pets.{petId}View.search\"! Import error was \"No module named 'fakeap",
+   "failures": [
+    "tests/test_resolver_methodview.py::test_method_resolver_integration[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/test_resolver_methodview.py::test_method_resolver_integration[swagger.yaml-FlaskApp]",
+   "startup": 10.804490900000019,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "2bedb64630": {
+   "activations": 70,
+   "cost": 28.503013700000338,
+   "detail": "12 tests passed, activations=70 [fresh]",
+   "failures": [],
+   "startup": 27.74841600000036,
+   "teardown_error": null,
+   "tests_run": 12,
+   "verdict": "survived"
+  },
+  "3801d4fa96": {
+   "activations": 60,
+   "cost": 22.732381599999826,
+   "detail": "13 tests passed, activations=60 [fresh]",
+   "failures": [],
+   "startup": 21.026459700000487,
+   "teardown_error": null,
+   "tests_run": 13,
+   "verdict": "survived"
+  },
+  "3eba31d980": {
+   "activations": 118,
+   "cost": 20.105329699999857,
+   "detail": "70 tests passed, activations=118 [fresh]",
+   "failures": [],
+   "startup": 11.801068199999463,
+   "teardown_error": null,
+   "tests_run": 70,
+   "verdict": "survived"
+  },
+  "48bf746a99": {
+   "activations": 10902,
+   "cost": 18.379424699999618,
+   "detail": "6 tests passed, activations=10902 [fresh]",
+   "failures": [],
+   "startup": 11.826243900000009,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "541df12bad": {
+   "activations": 1,
+   "cost": 9.07959110000047,
+   "detail": "tests/api/test_bootstrap.py::test_no_swagger_ui[swagger.yaml] [fresh] TypeError: 'coroutine' object is not callable",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_no_swagger_ui[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_no_swagger_ui[swagger.yaml]",
+   "startup": 7.177195600000232,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "5b10e48228": {
+   "activations": 1,
+   "cost": 8.338217800000166,
+   "detail": "1 tests passed, activations=1 [fresh]",
+   "failures": [],
+   "startup": 6.9416183000003,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "5c595eeb28": {
+   "activations": 445,
+   "cost": 8.459914899999603,
+   "detail": "41 tests passed, activations=445 [fresh]",
+   "failures": [],
+   "startup": 7.23661809999976,
+   "teardown_error": null,
+   "tests_run": 41,
+   "verdict": "survived"
+  },
+  "5ced56e9d2": {
+   "activations": 52,
+   "cost": 8.955898400000478,
+   "detail": "13 tests passed, activations=52 [fresh]",
+   "failures": [],
+   "startup": 7.22079500000018,
+   "teardown_error": null,
+   "tests_run": 13,
+   "verdict": "survived"
+  },
+  "5e54f82a7e": {
+   "activations": 1,
+   "cost": 8.523619999999937,
+   "detail": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml] [fresh] TypeError: 'NoneType' object is not iterable",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]",
+   "startup": 7.23847509999996,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "64004da080": {
+   "activations": 4,
+   "cost": 8.381209899999703,
+   "detail": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp] [fresh] assert 500 == 200",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]",
+   "startup": 7.227171599999565,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "7057b2b135": {
+   "activations": 14,
+   "cost": 8.365956100000403,
+   "detail": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp] [fresh] AssertionError: assert 'Goodbye jsan...Secure: None)' == 'Goodbye jsan...e: test-user)'",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]",
+   "startup": 7.253930800000489,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "75e7ad948c": {
+   "activations": 1,
+   "cost": 8.768055200000163,
+   "detail": "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp] [fresh] assert 200 == 400",
+   "failures": [
+    "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp]",
+   "startup": 7.213388699999996,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "83f4f99a12": {
+   "activations": 21,
+   "cost": 8.78275069999927,
+   "detail": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp] [fresh] assert 500 == 415",
+   "failures": [
+    "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]",
+   "startup": 7.025404300000446,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "8ae20e1ad5": {
+   "activations": 34,
+   "cost": 10.22047609999936,
+   "detail": "30 tests passed, activations=34 [fresh]",
+   "failures": [],
+   "startup": 7.065567599999667,
+   "teardown_error": null,
+   "tests_run": 30,
+   "verdict": "survived"
+  },
+  "93219bf99d": {
+   "activations": 1,
+   "cost": 8.16586229999939,
+   "detail": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml] [fresh] assert '\"Goodbye jsantos\"\\n' == 'Goodbye jsantos'",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]",
+   "startup": 6.9393084000003,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "95aa93c8cc": {
+   "activations": 41754,
+   "cost": 43.541769000000386,
+   "detail": "208 tests passed, activations=41754 [fresh]",
+   "failures": [],
+   "startup": 7.173658499999874,
+   "teardown_error": null,
+   "tests_run": 208,
+   "verdict": "survived"
+  },
+  "97a4d2f3b6": {
+   "activations": 1,
+   "cost": 8.534703700000136,
+   "detail": "tests/api/test_bootstrap.py::test_swagger_json_app[swagger.yaml] [fresh] assert 201 == 200",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_swagger_json_app[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_swagger_json_app[swagger.yaml]",
+   "startup": 7.212803400000666,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "982e495a24": {
+   "activations": 1740,
+   "cost": 7.804502800000591,
+   "detail": "4 tests passed, activations=1740 [fresh]",
+   "failures": [],
+   "startup": 6.904232099999717,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "survived"
+  },
+  "a1c426180a": {
+   "activations": 1,
+   "cost": 8.087478899999951,
+   "detail": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml] [fresh] connexion.exceptions.InvalidSpecification: 'openapi' is a required property",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]",
+   "startup": 6.846677599999566,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a52a02a20e": {
+   "activations": 1548,
+   "cost": 19.89293439999983,
+   "detail": "218 tests passed, activations=1548 [fresh]",
+   "failures": [],
+   "startup": 6.881575299999895,
+   "teardown_error": null,
+   "tests_run": 218,
+   "verdict": "survived"
+  },
+  "a6b487be57": {
+   "activations": 2,
+   "cost": 8.3451685,
+   "detail": "tests/api/test_parameters.py::test_nullable_parameter[swagger.yaml-FlaskApp] [fresh] AssertionError: assert {'detail': 'The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is",
+   "failures": [
+    "tests/api/test_parameters.py::test_nullable_parameter[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_parameters.py::test_nullable_parameter[swagger.yaml-FlaskApp]",
+   "startup": 7.055300400000306,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "a6ef403743": {
+   "activations": 301,
+   "cost": 18.938217500000064,
+   "detail": "111 tests passed, activations=301 [fresh]",
+   "failures": [],
+   "startup": 6.85291369999959,
+   "teardown_error": null,
+   "tests_run": 111,
+   "verdict": "survived"
+  },
+  "a76dfb630e": {
+   "activations": 10,
+   "cost": 8.6244056000005,
+   "detail": "tests/api/test_headers.py::test_headers_jsonifier[swagger.yaml-FlaskApp] [fresh] assert 500 == 201",
+   "failures": [
+    "tests/api/test_headers.py::test_headers_jsonifier[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_headers.py::test_headers_jsonifier[swagger.yaml-FlaskApp]",
+   "startup": 7.338618199999473,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (assertion)"
+  },
+  "b01273cde0": {
+   "activations": 1,
+   "cost": 8.013861600000382,
+   "detail": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml] [fresh] TypeError: can't multiply sequence by non-int of type 'WindowsPath'",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_app_with_relative_path[swagger.yaml]",
+   "startup": 7.088497000000643,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "b091b5f652": {
+   "activations": 2,
+   "cost": 8.42273380000006,
+   "detail": "tests/api/test_parameters.py::test_parameter_validation[swagger.yaml-FlaskApp] [fresh] assert 200 == 400",
+   "failures": [
+    "tests/api/test_parameters.py::test_parameter_validation[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_parameters.py::test_parameter_validation[swagger.yaml-FlaskApp]",
+   "startup": 7.097350900000492,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "b30a6220f8": {
+   "activations": 11,
+   "cost": 8.94419310000012,
+   "detail": "tests/api/test_parameters.py::test_array_form_param[swagger.yaml-FlaskApp] [fresh] AssertionError: assert {'detail': 'T...'about:blank'} == ['squash', 'banana']",
+   "failures": [
+    "tests/api/test_parameters.py::test_array_form_param[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_parameters.py::test_array_form_param[swagger.yaml-FlaskApp]",
+   "startup": 7.188858800000162,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "killed (assertion)"
+  },
+  "b89330f45c": {
+   "activations": 2,
+   "cost": 7.970544699999664,
+   "detail": "tests/api/test_secure_api.py::test_security_over_nonexistent_endpoints[swagger.yaml-FlaskApp] [fresh] assert 401 == 404",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security_over_nonexistent_endpoints[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security_over_nonexistent_endpoints[swagger.yaml-FlaskApp]",
+   "startup": 6.952461799999583,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "b9863772f8": {
+   "activations": 1,
+   "cost": 8.202748099999553,
+   "detail": "tests/api/test_bootstrap.py::test_resolve_method[swagger.yaml-FlaskApp] [fresh] assert '{\"type\": \"ab...status\": 500}' == '\"DummyClass\"\\n'",
+   "failures": [
+    "tests/api/test_bootstrap.py::test_resolve_method[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_bootstrap.py::test_resolve_method[swagger.yaml-FlaskApp]",
+   "startup": 6.9373983000004955,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "c3c686b989": {
+   "activations": 793,
+   "cost": 28.60754100000031,
+   "detail": "440 tests passed, activations=793 [fresh]",
+   "failures": [],
+   "startup": 7.056906800000434,
+   "teardown_error": null,
+   "tests_run": 440,
+   "verdict": "survived"
+  },
+  "c88d378402": {
+   "activations": 347,
+   "cost": 11.500243999999839,
+   "detail": "tests/api/test_headers.py::test_headers_jsonifier[openapi.yaml-FlaskApp] [fresh] assert 500 == 201",
+   "failures": [
+    "tests/api/test_headers.py::test_headers_jsonifier[openapi.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_headers.py::test_headers_jsonifier[openapi.yaml-FlaskApp]",
+   "startup": 7.051466900000378,
+   "teardown_error": null,
+   "tests_run": 94,
+   "verdict": "killed (assertion)"
+  },
+  "e9ce5aa918": {
+   "activations": 28,
+   "cost": 9.207720400000653,
+   "detail": "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp] [fresh] assert 400 == 200",
+   "failures": [
+    "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_parameters.py::test_formdata_file_upload[swagger.yaml-FlaskApp]",
+   "startup": 7.276429900000039,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (assertion)"
+  },
+  "ef78be8bcf": {
+   "activations": 5,
+   "cost": 8.306789500000377,
+   "detail": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp] [fresh] assert 401 == 200",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]",
+   "startup": 7.21384610000041,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f5cb87af27": {
+   "activations": 1,
+   "cost": 8.212258699999438,
+   "detail": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp] [fresh] assert 501 == 500",
+   "failures": [
+    "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]",
+   "startup": 7.16416560000016,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f5d6266768": {
+   "activations": 1,
+   "cost": 8.269135800000186,
+   "detail": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp] [fresh] KeyError: 'scheme'",
+   "failures": [
+    "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_secure_api.py::test_security[swagger.yaml-FlaskApp]",
+   "startup": 7.069981699999516,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "f66d1bd89b": {
+   "activations": 1,
+   "cost": 8.097770200000014,
+   "detail": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp] [fresh] assert 500 == 415",
+   "failures": [
+    "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]"
+   ],
+   "killer": "tests/api/test_errors.py::test_errors[swagger.yaml-FlaskApp]",
+   "startup": 7.069182600000204,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  }
+ }
+}

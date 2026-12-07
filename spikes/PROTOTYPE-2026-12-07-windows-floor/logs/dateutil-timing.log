@@ -1,0 +1,54 @@
+--- dateutil: importtime
+  F: 492 imports; self time by origin (ms) {'third-party': 1545, 'pytest': 866, 'stdlib': 804, 'project': 87, 'lysis': 17, 'tests': 6}; marks {'session': [1.0843, 1.0312], 'sessionstart': [1.5395, 1.4688], 'collection': [1.5544, 1.4844], 'ready': [3.5199, 3.375], 'loop_done': [3.5219, 3.375], 'end': [5.0308, 4.8281]}
+  Fc: 492 imports; self time by origin (ms) {'third-party': 533, 'stdlib': 468, 'pytest': 241, 'project': 30, 'lysis': 8, 'tests': 3}; marks {'session': [0.4199, 0.3438], 'sessionstart': [0.6324, 0.5156], 'collection': [0.6453, 0.5312], 'ready': [1.5654, 1.4062], 'loop_done': [1.5684, 1.4062], 'end': [2.1216, 1.8906]}
+--- dateutil: importtime done in 8s
+--- dateutil: timing
+  timing Fc 09a3b9866a ok wall 2.88s ready 1.75s cpu 2.22s ran 30
+  timing F  09a3b9866a ok wall 6.01s ready 3.30s cpu 5.28s ran 30
+  timing R  09a3b9866a ok wall 1.21s ready 0.57s cpu 1.14s ran 30
+  timing F  5716f00885 ok wall 29.37s ready 4.68s cpu 28.02s ran 2537
+  timing Fc 5716f00885 ok wall 25.57s ready 2.10s cpu 24.53s ran 2537
+  timing F  646b779157 ok wall 7.80s ready 3.19s cpu 7.28s ran 739
+  timing R  646b779157 ok wall 3.54s ready 0.60s cpu 3.20s ran 739
+  timing R  5716f00885 ok wall 23.09s ready 0.79s cpu 22.06s ran 2537
+  timing Fc 646b779157 ok wall 5.63s ready 1.92s cpu 4.89s ran 739
+  timing Fc 8afa4c80e1 ok wall 29.82s ready 2.45s cpu 27.69s ran 3017
+  timing F  ace2a8cae8 ok wall 5.91s ready 3.61s cpu 5.45s ran 1
+  timing R  ace2a8cae8 ok wall 1.45s ready 0.78s cpu 1.34s ran 1
+  timing Fc bda7b6171e ok wall 3.85s ready 2.72s cpu 2.61s ran 4
+  timing F  cec78c87f5 ok wall 6.24s ready 4.25s cpu 5.72s ran 1
+  timing R  cec78c87f5 ok wall 1.33s ready 0.98s cpu 1.23s ran 1
+  timing F  8afa4c80e1 ok wall 33.54s ready 3.97s cpu 31.94s ran 3017
+  timing R  8afa4c80e1 ok wall 27.37s ready 1.00s cpu 26.16s ran 3017
+  timing Fc d3bfd6bd6a ok wall 29.29s ready 2.52s cpu 27.11s ran 2996
+  timing Fc ace2a8cae8 ok wall 3.39s ready 2.15s cpu 2.72s ran 1
+  timing F  df89cb6322 ok wall 7.97s ready 3.78s cpu 7.33s ran 585
+  timing F  bda7b6171e ok wall 6.18s ready 4.14s cpu 5.80s ran 4
+  timing R  bda7b6171e ok wall 1.47s ready 0.89s cpu 1.34s ran 4
+  timing R  df89cb6322 ok wall 3.35s ready 0.77s cpu 3.19s ran 585
+  timing Fc cec78c87f5 ok wall 3.22s ready 2.30s cpu 2.53s ran 1
+  timing Fc e6e9625ce9 ok wall 3.31s ready 2.12s cpu 2.66s ran 1
+  timing F  ee21de30ea ok wall 5.41s ready 3.24s cpu 4.91s ran 30
+  timing R  ee21de30ea ok wall 1.14s ready 0.58s cpu 1.05s ran 30
+  timing Fc fb35573971 ok wall 3.28s ready 2.16s cpu 2.64s ran 1
+  timing F  d3bfd6bd6a ok wall 30.23s ready 4.24s cpu 29.20s ran 2996
+  timing R  d3bfd6bd6a ok wall 24.96s ready 0.82s cpu 24.33s ran 2996
+  timing Fc df89cb6322 ok wall 4.43s ready 1.64s cpu 3.98s ran 585
+  timing F  e6e9625ce9 ok wall 4.98s ready 3.04s cpu 4.62s ran 1
+  timing R  e6e9625ce9 ok wall 1.23s ready 0.64s cpu 1.19s ran 1
+  timing Fc ee21de30ea ok wall 2.31s ready 1.48s cpu 1.86s ran 30
+  timing F  fb35573971 ok wall 4.94s ready 3.07s cpu 4.47s ran 1
+  timing R  fb35573971 ok wall 1.25s ready 0.62s cpu 1.23s ran 1
+--- dateutil: timing done in 215s
+--- dateutil: analyze
+  Fc vs F: verdict 63/63 equal, outcome vectors differ 0, collected differ 0, probe hits differ 0  []
+  R vs F: verdict 63/63 equal, outcome vectors differ 0, collected differ 0, probe hits differ 0  []
+  F: verdicts {'killed': 28, 'unviable': 18, 'survived': 17}; wall mean 28.8s (under load), ready median 4.45s
+  Fc: verdicts {'killed': 28, 'unviable': 18, 'survived': 17}; wall mean 22.6s (under load), ready median 1.93s
+  R: verdicts {'killed': 28, 'unviable': 18, 'survived': 17}; wall mean 20.0s (under load), ready median 0.65s
+  G: {'killed': 28, 'unviable': 18, 'survived': 17}; F vs G detection differences 0 []
+  timing F : {'n': 12, 'wall_mean': 12.38, 'wall_median': 6.213, 'ready_median': 3.696, 'cpu_mean': 11.668, 'loop_median': 0.545, 'sessionstart_median': 2.035, 'collection_median': 2.052, 'startup_median': 0.271}
+  timing Fc: {'n': 12, 'wall_mean': 9.748, 'wall_median': 3.62, 'ready_median': 2.136, 'cpu_mean': 8.786, 'loop_median': 0.44, 'sessionstart_median': 1.125, 'collection_median': 1.142, 'startup_median': 0.283}
+  timing R : {'n': 12, 'wall_mean': 7.616, 'wall_median': 1.459, 'ready_median': 0.774, 'cpu_mean': 7.289, 'loop_median': 0.434, 'sessionstart_median': 0.04, 'collection_median': 0.043, 'startup_median': 0.0}
+  timing verdicts equal across F/Fc/R: 12/12
+--- dateutil: analyze done in 3s

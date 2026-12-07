@@ -1,0 +1,54 @@
+--- werkzeug: importtime
+  F: 304 imports; self time by origin (ms) {'pytest': 867, 'stdlib': 482, 'lysis': 17, 'third-party': 6}; marks {'session': [1.0739, 0.9375], 'sessionstart': [1.5004, 1.3281], 'collection': [1.5127, 1.3438], 'ready': [4.5216, 4.2969], 'loop_done': [4.5229, 4.2969], 'end': [4.5646, 4.3281]}
+  Fc: 304 imports; self time by origin (ms) {'stdlib': 322, 'pytest': 265, 'lysis': 8, 'third-party': 5}; marks {'session': [0.4516, 0.3281], 'sessionstart': [0.6958, 0.5156], 'collection': [0.7092, 0.5156], 'ready': [1.47, 1.125], 'loop_done': [1.4712, 1.125], 'end': [1.5166, 1.1562]}
+--- werkzeug: importtime done in 7s
+--- werkzeug: timing
+  timing Fc 160c55e87e ok wall 1.60s ready 1.30s cpu 1.27s ran 3
+  timing F  160c55e87e ok wall 3.04s ready 2.76s cpu 2.81s ran 3
+  timing R  160c55e87e ok wall 0.53s ready 0.16s cpu 0.50s ran 3
+  timing Fc 200aee820f ok wall 2.80s ready 1.81s cpu 2.42s ran 212
+  timing F  200aee820f ok wall 6.15s ready 5.04s cpu 5.78s ran 212
+  timing R  200aee820f ok wall 2.25s ready 0.83s cpu 1.89s ran 212
+  timing F  26bbe04326 ok wall 4.35s ready 4.09s cpu 3.86s ran 13
+  timing R  26bbe04326 ok wall 0.65s ready 0.31s cpu 0.58s ran 13
+  timing Fc 26bbe04326 ok wall 1.67s ready 1.42s cpu 1.33s ran 13
+  timing Fc 2d212e6ada ok wall 1.22s ready 1.10s cpu 0.92s ran 17
+  timing F  2d212e6ada ok wall 2.43s ready 2.34s cpu 2.23s ran 17
+  timing R  2d212e6ada ok wall 0.33s ready 0.13s cpu 0.28s ran 17
+  timing Fc 3e40368932 ok wall 2.07s ready 2.04s cpu 1.70s ran 0
+  timing F  3e40368932 ok wall 4.27s ready 4.24s cpu 3.95s ran 0
+  timing R  3e40368932 ok wall 0.95s ready 0.85s cpu 0.89s ran 0
+  timing Fc 4bfabc763c ok wall 2.96s ready 2.88s cpu 2.55s ran 21
+  timing F  4bfabc763c ok wall 6.32s ready 6.22s cpu 6.08s ran 21
+  timing F  642ca4b6cc ok wall 2.67s ready 2.39s cpu 2.45s ran 3
+  timing R  642ca4b6cc ok wall 0.55s ready 0.18s cpu 0.55s ran 3
+  timing R  4bfabc763c ok wall 1.97s ready 1.80s cpu 1.86s ran 21
+  timing Fc 642ca4b6cc ok wall 1.53s ready 1.24s cpu 1.20s ran 3
+  timing Fc 69c616920c ok wall 7.94s ready 1.61s cpu 7.36s ran 500
+  timing F  69c616920c ok wall 10.31s ready 4.04s cpu 9.91s ran 500
+  timing F  7bbb490156 ok wall 5.57s ready 4.42s cpu 5.23s ran 244
+  timing R  7bbb490156 ok wall 1.74s ready 0.58s cpu 1.62s ran 244
+  timing Fc c4921b66a9 ok wall 2.75s ready 1.77s cpu 2.44s ran 147
+  timing R  69c616920c ok wall 7.02s ready 0.49s cpu 6.78s ran 500
+  timing Fc 7bbb490156 ok wall 2.99s ready 1.81s cpu 2.62s ran 244
+  timing F  fb54ee2a7e ok wall 5.51s ready 4.39s cpu 5.16s ran 241
+  timing R  fb54ee2a7e ok wall 1.57s ready 0.54s cpu 1.55s ran 241
+  timing Fc fe95e28f2a ok wall 2.74s ready 1.73s cpu 2.38s ran 241
+  timing F  c4921b66a9 ok wall 6.19s ready 5.29s cpu 5.77s ran 147
+  timing R  c4921b66a9 ok wall 1.42s ready 0.65s cpu 1.31s ran 147
+  timing Fc fb54ee2a7e ok wall 2.30s ready 1.42s cpu 1.97s ran 241
+  timing F  fe95e28f2a ok wall 4.55s ready 3.66s cpu 4.31s ran 241
+  timing R  fe95e28f2a ok wall 1.42s ready 0.46s cpu 1.34s ran 241
+--- werkzeug: timing done in 65s
+--- werkzeug: analyze
+  Fc vs F: verdict 63/63 equal, outcome vectors differ 0, collected differ 0, probe hits differ 0  []
+  R vs F: verdict 63/63 equal, outcome vectors differ 0, collected differ 0, probe hits differ 0  []
+  F: verdicts {'survived': 41, 'killed': 9, 'unviable': 6, 'killed (collection)': 7}; wall mean 5.8s (under load), ready median 4.26s
+  Fc: verdicts {'survived': 41, 'killed': 9, 'unviable': 6, 'killed (collection)': 7}; wall mean 3.2s (under load), ready median 1.43s
+  R: verdicts {'survived': 41, 'killed': 9, 'unviable': 6, 'killed (collection)': 7}; wall mean 3.2s (under load), ready median 0.70s
+  G: {'survived': 41, 'killed': 9, 'unviable': 6, 'killed (collection)': 7}; F vs G detection differences 0 []
+  timing F : {'n': 12, 'wall_mean': 5.114, 'wall_median': 5.028, 'ready_median': 4.167, 'cpu_mean': 4.796, 'loop_median': 0.544, 'sessionstart_median': 1.873, 'collection_median': 1.888, 'startup_median': 0.189}
+  timing Fc: {'n': 12, 'wall_mean': 2.716, 'wall_median': 2.523, 'ready_median': 1.673, 'cpu_mean': 2.346, 'loop_median': 0.551, 'sessionstart_median': 0.932, 'collection_median': 0.948, 'startup_median': 0.195}
+  timing R : {'n': 12, 'wall_mean': 1.699, 'wall_median': 1.422, 'ready_median': 0.515, 'cpu_mean': 1.596, 'loop_median': 0.462, 'sessionstart_median': 0.029, 'collection_median': 0.033, 'startup_median': 0.0}
+  timing verdicts equal across F/Fc/R: 12/12
+--- werkzeug: analyze done in 1s

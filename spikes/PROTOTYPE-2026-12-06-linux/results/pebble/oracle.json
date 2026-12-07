@@ -1,0 +1,922 @@
+{
+ "copies_restored": true,
+ "elapsed": 8147.119856189998,
+ "results": {
+  "0284a08fb1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 141.25506012900223,
+   "detail": "334 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.49369664500045474,
+   "teardown_error": null,
+   "tests_run": 334,
+   "verdict": "survived"
+  },
+  "050b373aa2": {
+   "cost": 1210.482707932999,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f8c537fe6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f8c53fff6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f8c60abf6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f8c637506c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f8c63e8f380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-1/test/test_asynchronous_process_fork.py\", line 449 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.4152023949973227,
+   "ver8": {
+    "cost": 1210.482836534,
+    "first": {
+     "cost": 1210.6063273909967,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 2.016000507865101e-06
+   },
+   "verdict": "timeout"
+  },
+  "06943d304d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8449869260002743,
+   "detail": "pebble.common.types.ProcessExpired: Abnormal termination",
+   "failures": [
+    "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.5368086000016774,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "09105c43a5": {
+   "cost": 87.24535501400169,
+   "detail": "no result within 87s [fresh]",
+   "dump": "Timeout (0:01:23.704117)!\nThread 0x00007facd27fc6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007facd2ffd6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007facd37fe6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007facda6436c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007facdad82380 [python] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/base_pool.py\", line 96 in _wait_queue_depletion\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/base_pool.py\", line 82 in join\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/scratch/cprime/pebble-3/test/test_process_pool_fork.py\", line 280 in test_process_pool_future_limit\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.4762724550018902,
+   "ver8": {
+    "cost": 87.24546527399798,
+    "first": {
+     "cost": 87.19855512200229,
+     "detail": "no result within 87s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.1170013749506325e-06
+   },
+   "verdict": "timeout"
+  },
+  "1031af5441": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 93.61180877700099,
+   "detail": "195 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.42493955900135916,
+   "teardown_error": null,
+   "tests_run": 195,
+   "verdict": "survived"
+  },
+  "14389952ef": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 98.09285452700351,
+   "detail": "193 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4357032719999552,
+   "teardown_error": null,
+   "tests_run": 193,
+   "verdict": "survived"
+  },
+  "146b582d95": {
+   "cost": 1210.5479718200004,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f13fdf466c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f13fe74b6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f13fef506c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f1405be16c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f1406320380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-0/test/test_asynchronous_process_fork.py\", line 449 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.52755609399901,
+   "ver8": {
+    "cost": 1210.5481144620026,
+    "first": {
+     "cost": 1210.469432023001,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 2.148000930901617e-06
+   },
+   "verdict": "timeout"
+  },
+  "1636ffb2b8": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 94.76382561699938,
+   "detail": "195 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.49027766000290285,
+   "teardown_error": null,
+   "tests_run": 195,
+   "verdict": "survived"
+  },
+  "1803ba4f20": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 100.63666345399906,
+   "detail": "205 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.43858082899896544,
+   "teardown_error": null,
+   "tests_run": 205,
+   "verdict": "survived"
+  },
+  "22679abc85": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 115.66939465800169,
+   "detail": "255 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.5767584450004506,
+   "teardown_error": null,
+   "tests_run": 255,
+   "verdict": "survived"
+  },
+  "2298d1e2d9": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 94.84065637399908,
+   "detail": "195 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4295899519966042,
+   "teardown_error": null,
+   "tests_run": 195,
+   "verdict": "survived"
+  },
+  "2c80174a67": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 93.04773910299991,
+   "detail": "195 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.5014864989971102,
+   "teardown_error": null,
+   "tests_run": 195,
+   "verdict": "survived"
+  },
+  "2dcbc9b4c6": {
+   "cost": 1210.5039543409985,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedea7fc6c0 [Thread-5 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedeaffd6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedeb7fe6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedebfff6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedf322b6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fedf396a380 [python] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/base_pool.py\", line 96 in _wait_queue_depletion\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/base_pool.py\", line 82 in join\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/scratch/cprime/pebble-2/test/test_process_pool_fork.py\", line 921 in test_pool_deadlock_stop_cancel\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.4351667599985376,
+   "ver8": {
+    "cost": 1210.5041083329997,
+    "first": {
+     "cost": 1210.519759933999,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.4220022421795875e-06
+   },
+   "verdict": "timeout"
+  },
+  "2e557e0bc0": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6013046660009422,
+   "detail": "RuntimeError: The Pool is not active",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.4228923080008826,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3492deed1f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6262503210018622,
+   "detail": "ValueError: chunksize must be >= 1",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_map"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_map",
+   "startup": 0.42447832800098695,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3514966a31": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.135494586000277,
+   "detail": "AssertionError: TimeoutError not raised",
+   "failures": [
+    "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_decorated_ignoring_sigterm"
+   ],
+   "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_decorated_ignoring_sigterm",
+   "startup": 0.4233084849984152,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "killed (assertion)"
+  },
+  "3532ac8e30": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6474290430014662,
+   "detail": "concurrent.futures.process.BrokenProcessPool: All workers expired",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.42741327399926377,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "3664d1c451": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.024786211997707,
+   "detail": "AssertionError: 81513 != 81519",
+   "failures": [
+    "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.4193825520014798,
+   "teardown_error": null,
+   "tests_run": 17,
+   "verdict": "killed (assertion)"
+  },
+  "3abb55700b": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 91.53902078000101,
+   "detail": "195 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4202490910029155,
+   "teardown_error": null,
+   "tests_run": 195,
+   "verdict": "survived"
+  },
+  "3c297c295f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 97.99376648299949,
+   "detail": "199 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.43021531100021093,
+   "teardown_error": null,
+   "tests_run": 199,
+   "verdict": "survived"
+  },
+  "3c341b20fa": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.537593649001792,
+   "detail": "AssertionError: BrokenProcessPool not raised by result",
+   "failures": [
+    "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch"
+   ],
+   "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch",
+   "startup": 0.4347423520011944,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "3d1df25f75": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 76.96010426700013,
+   "detail": "AssertionError: RuntimeError not raised",
+   "failures": [
+    "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_initializer"
+   ],
+   "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_initializer",
+   "startup": 0.4316198050000821,
+   "teardown_error": null,
+   "tests_run": 75,
+   "verdict": "killed (assertion)"
+  },
+  "3ee260c42c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6967203320018598,
+   "detail": "pebble.common.types.ProcessExpired: Abnormal termination",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.4239440969977295,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "432d1fb6b7": {
+   "cost": 1210.591157070001,
+   "detail": "no result within 1210s [fresh]",
+   "dump": " 1045 in _bootstrap\n\nThread 0x00007efd4effd6c0 [Thread-5 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efd4f7fe6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efd4ffff6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efd5c9676c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efd5f6186c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efd5fd57380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-3/test/test_asynchronous_process_forkserver.py\", line 422 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.5252771110026515,
+   "ver8": {
+    "cost": 1210.5912852879992,
+    "first": {
+     "cost": 1210.4975008600013,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 2.4000000848900527e-06
+   },
+   "verdict": "timeout"
+  },
+  "43a497eeba": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 27.531866889999947,
+   "detail": "pebble.common.types.ProcessExpired: Abnormal termination",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock",
+   "startup": 0.5257862430007663,
+   "teardown_error": null,
+   "tests_run": 73,
+   "verdict": "killed (exception)"
+  },
+  "44ac412bd8": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 97.58092693900107,
+   "detail": "205 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.41640663200087147,
+   "teardown_error": null,
+   "tests_run": 205,
+   "verdict": "survived"
+  },
+  "479f860ce3": {
+   "cost": 1210.4973854810014,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f7dd18376c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f7dd1f76380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-1/test/test_asynchronous_process_forkserver.py\", line 313 in test_frozen_error_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.42708480799774406,
+   "ver8": {
+    "cost": 1210.4976594539985,
+    "first": {
+     "cost": 1210.4940549620005,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 9.130017133429646e-07
+   },
+   "verdict": "timeout"
+  },
+  "48f65b374b": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 93.5092352419997,
+   "detail": "208 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.429693917001714,
+   "teardown_error": null,
+   "tests_run": 208,
+   "verdict": "survived"
+  },
+  "4a6cf41ea5": {
+   "cost": 336.81007967799815,
+   "detail": "no result within 336s [fresh]",
+   "dump": "Timeout (0:05:33.378532)!\nThread 0x00007f064effd6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f06565366c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f0656c75380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-0/test/test_asynchronous_thread.py\", line 233 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.41296770100234426,
+   "ver8": {
+    "cost": 336.81020455399994,
+    "first": {
+     "cost": 336.81745091300036,
+     "detail": "no result within 336s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.3930002751294523e-06
+   },
+   "verdict": "timeout"
+  },
+  "562343b730": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8822932090006361,
+   "detail": "RuntimeError: The Pool is still running",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_active_error"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_active_error",
+   "startup": 0.42563801299911574,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "579d52538a": {
+   "cost": 1210.4841222439973,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "n\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab467fc6c0 [Thread-5 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab46ffd6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab477fe6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab47fff6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab4f08d6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fab4f7cc380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 102 in _stop_pool\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/scratch/cprime/pebble-2/test/test_process_pool_fork.py\", line 226 in test_process_pool_broken_pickling_error\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.4152623219997622,
+   "ver8": {
+    "cost": 1210.484402596001,
+    "first": {
+     "cost": 1210.4744240599975,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 9.77001036517322e-07
+   },
+   "verdict": "timeout"
+  },
+  "5809939d6f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5793506449990673,
+   "detail": "ValueError: chunksize must be >= 1",
+   "failures": [
+    "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map"
+   ],
+   "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map",
+   "startup": 0.4280573750002077,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "605b434107": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.561424485000316,
+   "detail": "AssertionError: 12514 != 12510",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.4119685949990526,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "612d0728ee": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.48370799600161263,
+   "detail": "AssertionError: 140049797904064 != 140049814722240",
+   "failures": [
+    "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated",
+   "startup": 0.40684078599952045,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "651543bdcd": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.249968904998241,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4137630840014026,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "6609398b61": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5705736560012156,
+   "detail": "TypeError: '>' not supported between instances of 'float' and 'NoneType'",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_callback"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_callback",
+   "startup": 0.4127964620020066,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "6b56e19995": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8440752969981986,
+   "detail": "pebble.common.types.ProcessExpired: Abnormal termination",
+   "failures": [
+    "test/test_asynchronous_process_spawn.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_spawn.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.41048390099967946,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception)"
+  },
+  "7066eb76da": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 107.56399241899999,
+   "detail": "235 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4097424149986182,
+   "teardown_error": null,
+   "tests_run": 235,
+   "verdict": "survived"
+  },
+  "7835cf5ff2": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 107.49805197800015,
+   "detail": "236 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.41453901400018367,
+   "teardown_error": null,
+   "tests_run": 236,
+   "verdict": "survived"
+  },
+  "7e5ca8aeab": {
+   "cost": 1210.542255274002,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f22d3fff6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f22e0c8a6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f22e148f6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-0/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f22e41206c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f22e485f380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-0/test/test_asynchronous_process_fork.py\", line 449 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.5251589110011992,
+   "ver8": {
+    "cost": 1210.542469789998,
+    "first": {
+     "cost": 1210.6034706140017,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.605996658327058e-06
+   },
+   "verdict": "timeout"
+  },
+  "85d09a4370": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 98.51075579900134,
+   "detail": "211 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4147862999998324,
+   "teardown_error": null,
+   "tests_run": 211,
+   "verdict": "survived"
+  },
+  "8df98d803a": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 87.38196128900017,
+   "detail": "153 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.42306662400005735,
+   "teardown_error": null,
+   "tests_run": 153,
+   "verdict": "survived"
+  },
+  "8f14bf836d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.9450775059995067,
+   "detail": "RuntimeError: Future in unexpected state",
+   "failures": [
+    "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_callable_objects"
+   ],
+   "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_callable_objects",
+   "startup": 0.4295891809997556,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (exception)"
+  },
+  "979c389299": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5290408950022538,
+   "detail": "RuntimeError: The Pool is not active",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.42023686599713983,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9b4bdc3446": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.47344816899931175,
+   "detail": "IndexError: tuple index out of range",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_not_decorated_results"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_not_decorated_results",
+   "startup": 0.42709294100131956,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "9b627d3ca1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.651086187997862,
+   "detail": "6 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.42525178299911204,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "a3b6a1cf0d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6080958189995727,
+   "detail": "RuntimeError: Unexpected error within the Pool",
+   "failures": [
+    "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated"
+   ],
+   "killer": "test/test_asynchronous_process_fork.py::TestProcessAsynchronous::test_pool_decorated",
+   "startup": 0.4260940460007987,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "ac729d64b1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6267218149987457,
+   "detail": "ValueError: chunksize must be >= 1",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_map"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_map",
+   "startup": 0.42500437700073235,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "afaad3631f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 98.15304965999894,
+   "detail": "205 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4231688719992235,
+   "teardown_error": null,
+   "tests_run": 205,
+   "verdict": "survived"
+  },
+  "b4658daef7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.847863691000384,
+   "detail": "6 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4233665560022928,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "b5e269cf75": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 126.23691129399958,
+   "detail": "concurrent.futures.process.BrokenProcessPool: All workers expired",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_different_process"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_different_process",
+   "startup": 0.42291019600088475,
+   "teardown_error": null,
+   "tests_run": 19,
+   "verdict": "killed (exception)"
+  },
+  "bdad517940": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 39.45697098199889,
+   "detail": "AssertionError: CancelledError not raised",
+   "failures": [
+    "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_map_cancel"
+   ],
+   "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_map_cancel",
+   "startup": 0.41867488600109937,
+   "teardown_error": null,
+   "tests_run": 99,
+   "verdict": "killed (assertion)"
+  },
+  "c696aa3f86": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 3.8224806060025003,
+   "detail": "TypeError: '>=' not supported between instances of 'int' and 'NoneType'",
+   "failures": [
+    "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_not_decorated_results"
+   ],
+   "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_not_decorated_results",
+   "startup": 0.4177604850010539,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception)"
+  },
+  "c70f1efd87": {
+   "cost": 1210.497731157,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f610d4d46c0 [Thread-5 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f610dcf96c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f610e4fe6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f610ed036c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f61159976c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f61160d6380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/process.py\", line 105 in _stop_pool\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/scratch/cprime/pebble-3/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/scratch/cprime/pebble-3/test/test_process_pool_fork.py\", line 627 in test_process_pool_active_error\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.42881434299852117,
+   "ver8": {
+    "cost": 1210.497881018,
+    "first": {
+     "cost": 1210.4895067729994,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 9.10000380827114e-07
+   },
+   "verdict": "timeout"
+  },
+  "cd51f7ef5a": {
+   "cost": 336.8184452709975,
+   "detail": "no result within 336s [fresh]",
+   "dump": "\", line 1045 in _bootstrap\n\nThread 0x00007efeb49456c0 [Thread-5 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efeb514a6c0 [Thread-4 (worke] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 203 in get_next_task\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 193 in worker_thread\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efeb594f6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efeb61546c0 [Thread-2 (worke] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 203 in get_next_task\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 193 in worker_thread\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efebcde26c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007efebd521380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 179 in join_worker\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 159 in stop\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/thread.py\", line 74 in _stop_pool\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/base_pool.py\", line 84 in join\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/scratch/cprime/pebble-1/test/test_thread_pool.py\", line 126 in test_process_pool_frozen_error\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.4211474029980309,
+   "ver8": {
+    "cost": 336.8186186259991,
+    "first": {
+     "cost": 336.8209668740019,
+     "detail": "no result within 336s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 8.679999154992402e-07
+   },
+   "verdict": "timeout"
+  },
+  "cefb179fe9": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.863135331001104,
+   "detail": "concurrent.futures._base.CancelledError",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_child_pebble"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_child_pebble",
+   "startup": 0.4318032230003155,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (exception)"
+  },
+  "d4e908c623": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8769289499978186,
+   "detail": "RecursionError: maximum recursion depth exceeded",
+   "failures": [
+    "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_active_error"
+   ],
+   "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_active_error",
+   "startup": 0.41700574700007564,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "d7a6b0f2db": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 93.19412085300064,
+   "detail": "208 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4105886459983594,
+   "teardown_error": null,
+   "tests_run": 208,
+   "verdict": "survived"
+  },
+  "df2de3ff83": {
+   "cost": 1210.5908066999982,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f3f7d0686c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f7d86d6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f7e0726c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-2/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f84d046c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f85443380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-2/test/test_asynchronous_process_fork.py\", line 449 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.5248338419987704,
+   "ver8": {
+    "cost": 1210.5910369539997,
+    "first": {
+     "cost": 1210.4993491259993,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 8.950009942054749e-07
+   },
+   "verdict": "timeout"
+  },
+  "dfb0a4f40e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 84.55659375300093,
+   "detail": "200 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.41011737900043954,
+   "teardown_error": null,
+   "tests_run": 200,
+   "verdict": "survived"
+  },
+  "e0b9bd8f07": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.4868713310024759,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.4200337119982578,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "e3c7d9f4f6": {
+   "cost": 1210.4541030649998,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x00007f97b1f146c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f97b27196c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f97b2f1e6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/scratch/cprime/pebble-1/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f97b9bb16c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f97ba2f0380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/scratch/cprime/pebble-1/test/test_asynchronous_process_fork.py\", line 449 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.43670793500132277,
+   "ver8": {
+    "cost": 1210.454227033999,
+    "first": {
+     "cost": 1210.4892835400024,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 2.716999006224796e-06
+   },
+   "verdict": "timeout"
+  },
+  "f1bd5e8a65": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 10.505706358999305,
+   "detail": "AssertionError: CancelledError not raised by result",
+   "failures": [
+    "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_cancel_decorated"
+   ],
+   "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_cancel_decorated",
+   "startup": 0.41793686500022886,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f3fcb8c6e7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 97.75537392000115,
+   "detail": "205 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.41181134499856853,
+   "teardown_error": null,
+   "tests_run": 205,
+   "verdict": "survived"
+  },
+  "f9ddc37e96": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 24.36235744199803,
+   "detail": "RuntimeError: The Pool is still running",
+   "failures": [
+    "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_callback"
+   ],
+   "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_callback",
+   "startup": 0.42351659599808045,
+   "teardown_error": null,
+   "tests_run": 75,
+   "verdict": "killed (exception)"
+  }
+ }
+}

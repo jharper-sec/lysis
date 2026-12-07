@@ -1,0 +1,5414 @@
+{
+ "elapsed": 9482.401376345999,
+ "events": [
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "479f860ce3"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "432d1fb6b7"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "d4e908c623"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "c70f1efd87"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "579d52538a"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "e3c7d9f4f6"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 334s [fresh]",
+   "kind": "ver8",
+   "mutant": "4a6cf41ea5"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 334s [fresh]",
+   "kind": "ver8",
+   "mutant": "cd51f7ef5a"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "146b582d95"
+  },
+  {
+   "confirmed": "timeout",
+   "first": "no result within 1210s [fresh]",
+   "kind": "ver8",
+   "mutant": "7e5ca8aeab"
+  }
+ ],
+ "level": "win",
+ "mech": "cgroup",
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 738,
+  "range": 28232,
+  "threshold": 23997.2,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {
+  "0168896e9edf2b5b": {
+   "cost": 98.25980013499975,
+   "failures": [],
+   "n": 211
+  },
+  "298d06cf314649c8": {
+   "cost": 133.40353677799976,
+   "failures": [],
+   "n": 288
+  },
+  "2f20d975c8aef1b3": {
+   "cost": 102.62113173600028,
+   "failures": [],
+   "n": 208
+  },
+  "6bd4bc428f2843aa": {
+   "cost": 92.16222737099997,
+   "failures": [],
+   "n": 195
+  },
+  "db2da68a688aa752": {
+   "cost": 2.7415215790006187,
+   "failures": [],
+   "n": 3
+  }
+ },
+ "order_safe": true,
+ "pool": 3,
+ "results": {
+  "0284a08fb1": {
+   "cost": 145.413032466,
+   "final": {
+    "detail": "334 tests passed, activations=9569 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4377285020000272,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/nested",
+   "stratum": "both",
+   "warm": {
+    "activations": 9569,
+    "activations_child": 158,
+    "activations_parent": 9411,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 118,
+     "child_hits": 158,
+     "children": 210,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 3
+     },
+     "loaded": 183,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "334 tests passed, activations=9569 [warm]",
+    "elapsed": 144.97443571799977,
+    "gc_elapsed": 0.0044109309992563794,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006621809998250683,
+     "born_closures_reverted": 96,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0037834430004295427,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 0,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "via-enclosing",
+     "revert_s": 0.002352000999962911,
+     "reverted": 1,
+     "scan_s": 0.000302741999803402,
+     "shape": "def/nested",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 334,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "050b373aa2": {
+   "cost": 0.05261233099918172,
+   "final": {
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [warm] TypeError: exceptions must derive from BaseException",
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0017546770004628343,
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [warm] TypeError: exceptions must derive from BaseException",
+    "elapsed": 0.051956143000097654,
+    "gc_elapsed": 0.0008569239998905687,
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005594450003627571,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.014078299999709998,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0007677349994992255,
+     "reverted": 1,
+     "scan_s": 0.00019406000046728877,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "06943d304d": {
+   "cost": 0.6692322299986699,
+   "final": {
+    "detail": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.43862801699924603,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.020190000999718904,
+    "detail": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "elapsed": 0.23006600000007893,
+    "gc_elapsed": 0.0007945950001158053,
+    "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005188320001252578,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012251763000676874,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 0,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "via-enclosing",
+     "revert_s": 0.000593445999584219,
+     "reverted": 1,
+     "scan_s": 0.00016915499963943148,
+     "shape": "genexpr/nested/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "09105c43a5": {
+   "cost": 2.0329983699994045,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.9670102599993697,
+    "detail": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch [fresh] concurrent.futures.process.BrokenProcessPool",
+    "failures": [
+     "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch"
+    ],
+    "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch",
+    "null_cost": 0.0,
+    "startup": 0.5398411040005158,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.5076705920000677,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.232619963999241,
+    "detail": "killer failed again with mutant OFF: concurrent.futures.process.BrokenProcessPool",
+    "elapsed": 0.5578323779991479,
+    "gc_elapsed": 0.0008794440000201575,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006498200000351062,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013080552000246826,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005918999995628837,
+     "reverted": 1,
+     "scan_s": 0.00029451499904098455,
+     "shape": "def/top/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.5583175179999671
+  },
+  "1031af5441": {
+   "cost": 100.86872463899999,
+   "final": {
+    "activations": 398,
+    "activations_child": 397,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 397,
+     "child_hits": 397,
+     "children": 201,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 403,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 100.86872463899999,
+    "detail": "195 tests passed, activations=398 [fresh]",
+    "failures": [],
+    "startup": 0.4910327609995875,
+    "teardown_error": null,
+    "tests_run": 195,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "14389952ef": {
+   "cost": 74.83698621599979,
+   "final": {
+    "detail": "127 tests passed, activations=174 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4860624880002433,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 174,
+    "activations_child": 174,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 165,
+     "child_hits": 174,
+     "children": 142,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 267,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "127 tests passed, activations=174 [warm]",
+    "elapsed": 74.3502771679996,
+    "gc_elapsed": 0.0022586710001633037,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0007326509985432494,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01449537699954817,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.001493203999416437,
+     "reverted": 1,
+     "scan_s": 0.00032735200147726573,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 127,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "146b582d95": {
+   "cost": 1811.4014284849982,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.721433224,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "Timeout (0:20:07)!\nThread 0x00007fd1450556c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fd14585a6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fd14605f6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fd14cd1d6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fd14d45c380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/clones/pebble/test/test_asynchronous_process_forkserver.py\", line 422 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.4989451919991552,
+    "ver8": {
+     "cost": 1210.721604683,
+     "first": {
+      "cost": 1210.7639358640008,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 8.199986041290686e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.5241152769995097,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "child-only",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.1558799839986
+  },
+  "1636ffb2b8": {
+   "cost": 98.96574197600057,
+   "final": {
+    "activations": 403,
+    "activations_child": 402,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 402,
+     "child_hits": 402,
+     "children": 201,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 406,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 98.96574197600057,
+    "detail": "195 tests passed, activations=403 [fresh]",
+    "failures": [],
+    "startup": 0.4560427329997765,
+    "teardown_error": null,
+    "tests_run": 195,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "1803ba4f20": {
+   "cost": 107.10952373000055,
+   "final": {
+    "detail": "205 tests passed, activations=207 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.44201382200026273,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 207,
+    "activations_child": 2,
+    "activations_parent": 205,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 171,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 311,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "205 tests passed, activations=207 [warm]",
+    "elapsed": 106.66676136299975,
+    "gc_elapsed": 0.0033582879996174597,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005615049994958099,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013200031999986095,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0018998479999936535,
+     "reverted": 1,
+     "scan_s": 0.00018861399985325988,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 205,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "22679abc85": {
+   "cost": 121.13935533899985,
+   "final": {
+    "detail": "255 tests passed, activations=504 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.5647883199999342,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 504,
+    "activations_child": 2,
+    "activations_parent": 502,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 185,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 345,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "255 tests passed, activations=504 [warm]",
+    "elapsed": 120.57376455300027,
+    "gc_elapsed": 0.0032035369999903196,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00018933799992737477,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011816388999704941,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0025218320001840766,
+     "reverted": 1,
+     "scan_s": 6.551800015586196e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 255,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "2298d1e2d9": {
+   "cost": 99.13075377200039,
+   "final": {
+    "activations": 398,
+    "activations_child": 397,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 397,
+     "child_hits": 397,
+     "children": 201,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 402,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 99.13075377200039,
+    "detail": "195 tests passed, activations=398 [fresh]",
+    "failures": [],
+    "startup": 0.462838367000586,
+    "teardown_error": null,
+    "tests_run": 195,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "2c80174a67": {
+   "cost": 98.49180764099947,
+   "final": {
+    "activations": 398,
+    "activations_child": 397,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 397,
+     "child_hits": 397,
+     "children": 201,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 402,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 98.49180764099947,
+    "detail": "195 tests passed, activations=398 [fresh]",
+    "failures": [],
+    "startup": 0.5827596439994522,
+    "teardown_error": null,
+    "tests_run": 195,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "2dcbc9b4c6": {
+   "cost": 3.9510858820003705,
+   "final": {
+    "activations": 20,
+    "activations_child": 19,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 19,
+     "child_hits": 19,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 19,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 3.9510858820003705,
+    "detail": "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback [fresh] RecursionError: maximum recursion depth exceeded",
+    "failures": [
+     "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback"
+    ],
+    "killer": "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback",
+    "null_cost": 0.0,
+    "startup": 0.46012235499983944,
+    "teardown_error": null,
+    "tests_run": 19,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "2e557e0bc0": {
+   "cost": 0.012021281000215822,
+   "final": {
+    "detail": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated [warm] RuntimeError: The Pool is not active",
+    "killer": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0010769959999379353,
+    "detail": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated [warm] RuntimeError: The Pool is not active",
+    "elapsed": 0.011343651000061072,
+    "gc_elapsed": 0.00026388499964014045,
+    "killer": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003450259996498062,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0006255200000850891,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.000325189999784925,
+     "reverted": 1,
+     "scan_s": 0.00012673899982473813,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "3492deed1f": {
+   "cost": 0.7371423739987222,
+   "final": {
+    "detail": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty [warm] ValueError: chunksize must be >= 1",
+    "killer": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.47865031999936036,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.10491851099959604,
+    "detail": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty [warm] ValueError: chunksize must be >= 1",
+    "elapsed": 0.2578792100002829,
+    "gc_elapsed": 0.0009200960002999636,
+    "killer": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005920460007473594,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012965353000254254,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0007970440001372481,
+     "reverted": 1,
+     "scan_s": 0.00022822800019639544,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "3514966a31": {
+   "cost": 103.40909551599998,
+   "final": {
+    "activations": 2,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.7879637799996999,
+    "detail": "test/test_asynchronous_process_spawn.py::TestProcessAsynchronous::test_timeout_decorated [fresh] AssertionError: TimeoutError not raised",
+    "failures": [
+     "test/test_asynchronous_process_spawn.py::TestProcessAsynchronous::test_timeout_decorated"
+    ],
+    "killer": "test/test_asynchronous_process_spawn.py::TestProcessAsynchronous::test_timeout_decorated",
+    "null_cost": 102.62113173600028,
+    "startup": 0.5514679989996694,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3532ac8e30": {
+   "cost": 99.53826607500014,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.6737142290003248,
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [fresh] concurrent.futures.process.BrokenProcessPool: All workers expired",
+    "failures": [
+     "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated"
+    ],
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "null_cost": 98.25980013499975,
+    "startup": 0.47324178500002745,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.442932644999928,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.014902812999935122,
+    "detail": "killer failed again with mutant OFF: RuntimeError: Unexpected error within the Pool",
+    "elapsed": 0.16130768099992565,
+    "gc_elapsed": 0.0003654199999800767,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002477710004313849,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00916618599967478,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.000291999000182841,
+     "reverted": 1,
+     "scan_s": 8.338799943885533e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.16181906600013463
+  },
+  "3664d1c451": {
+   "cost": 2.227412920000461,
+   "final": {
+    "activations": 10,
+    "activations_child": 9,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 9,
+     "child_hits": 9,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 9,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 2.227412920000461,
+    "detail": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated [fresh] AssertionError: 72827 != 72833",
+    "failures": [
+     "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated"
+    ],
+    "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+    "null_cost": 0.0,
+    "startup": 0.4803838529996938,
+    "teardown_error": null,
+    "tests_run": 8,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3abb55700b": {
+   "cost": 98.32353060500009,
+   "final": {
+    "activations": 390,
+    "activations_child": 389,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 389,
+     "child_hits": 389,
+     "children": 201,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 389,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 98.32353060500009,
+    "detail": "195 tests passed, activations=390 [fresh]",
+    "failures": [],
+    "startup": 0.46465249299944844,
+    "teardown_error": null,
+    "tests_run": 195,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3c297c295f": {
+   "cost": 78.30870167100056,
+   "final": {
+    "detail": "130 tests passed, activations=294 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.44632569599980343,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 294,
+    "activations_child": 294,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 294,
+     "child_hits": 294,
+     "children": 164,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 315,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "130 tests passed, activations=294 [warm]",
+    "elapsed": 77.86158190599963,
+    "gc_elapsed": 0.0030064980001043295,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005541210002775188,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012633954999728303,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0014580659999410273,
+     "reverted": 1,
+     "scan_s": 0.00017888599995785626,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 130,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3c341b20fa": {
+   "cost": 4.814172890999544,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.9294328979995043,
+    "detail": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch [fresh] AssertionError: BrokenProcessPool not raised by result",
+    "failures": [
+     "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch"
+    ],
+    "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_worker_launch",
+    "null_cost": 2.7415215790006187,
+    "startup": 0.5188830000006419,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.5090632359988376,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.21851746299944352,
+    "detail": "killer failed again with mutant OFF: AssertionError: BrokenProcessPool not raised by result",
+    "elapsed": 0.6334888290002709,
+    "gc_elapsed": 0.0009433140003238805,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000682451998727629,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01359672699982184,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008213080000132322,
+     "reverted": 1,
+     "scan_s": 0.00029626800096593797,
+     "shape": "def/top/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.634155178000583
+  },
+  "3d1df25f75": {
+   "cost": 298.56948203599995,
+   "final": {
+    "activations": 365,
+    "activations_child": 364,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 364,
+     "child_hits": 364,
+     "children": 147,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 364,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 298.56948203599995,
+    "detail": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_initializer [fresh] AssertionError: RuntimeError not raised",
+    "failures": [
+     "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_initializer"
+    ],
+    "killer": "test/test_process_pool_forkserver.py::TestProcessPool::test_process_pool_broken_initializer",
+    "null_cost": 0.0,
+    "startup": 0.5349034549999487,
+    "teardown_error": null,
+    "tests_run": 193,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3ee260c42c": {
+   "cost": 1.4524400040008913,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.6649670030001289,
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [fresh] pebble.common.types.ProcessExpired: Abnormal termination",
+    "failures": [
+     "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated"
+    ],
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "null_cost": 0.0,
+    "startup": 0.4676287380007125,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4420695480002905,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.1980945850000353,
+    "detail": "killer failed again with mutant OFF: pebble.common.types.ProcessExpired: Abnormal termination",
+    "elapsed": 0.3448110629997245,
+    "gc_elapsed": 0.00043106999964948045,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00025758699939615326,
+     "born_closures_reverted": 2,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01020338400030596,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004234319994793623,
+     "reverted": 1,
+     "scan_s": 8.577100015827455e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.3454034530004719
+  },
+  "432d1fb6b7": {
+   "cost": 1210.5551344410005,
+   "final": {
+    "cost": 1210.5551344410005,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "e 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f0dffb6c0 [Thread-12 (task] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f0e7fc6c0 [Thread-11 (mess] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f0effd6c0 [Thread-10 (pool] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f0f7fe6c0 [Thread-9 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f16f8f6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f3f176ce380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/clones/pebble/test/test_asynchronous_process_forkserver.py\", line 422 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.4898075979999703,
+    "ver8": {
+     "cost": 1210.5552543230006,
+     "first": {
+      "cost": 1210.5563814869997,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 1.824999344535172e-06
+    },
+    "verdict": "timeout"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "43a497eeba": {
+   "cost": 48.555299696000475,
+   "final": {
+    "detail": "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "killer": "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4494361510005547,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 283,
+    "activations_child": 117,
+    "activations_parent": 166,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 117,
+     "child_hits": 117,
+     "children": 69,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 120,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.6142694509999274,
+    "detail": "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "elapsed": 48.10505922199991,
+    "gc_elapsed": 0.0018694359996516141,
+    "killer": "test/test_process_pool_fork.py::TestProcessPoolDeadlockOnResult::test_pool_deadlock",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00024834199939505197,
+     "born_closures_reverted": 48,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009187743000438786,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0014507449996017385,
+     "reverted": 1,
+     "scan_s": 8.238699956564233e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 166,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "44ac412bd8": {
+   "cost": 104.0447954550009,
+   "final": {
+    "detail": "205 tests passed, activations=207 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.44453394300035143,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 207,
+    "activations_child": 2,
+    "activations_parent": 205,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 171,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 311,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "205 tests passed, activations=207 [warm]",
+    "elapsed": 103.59959304699987,
+    "gc_elapsed": 0.0028577310004038736,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005224000005910057,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012168084000222734,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.002589593000266177,
+     "reverted": 1,
+     "scan_s": 0.0001723830000628368,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 205,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "479f860ce3": {
+   "cost": 1210.7066835610003,
+   "final": {
+    "cost": 1210.7066835610003,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "Timeout (0:20:07)!\nThread 0x00007f03cffff6c0 [Thread-41 (mess] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f03dd5456c0 [Thread-40 (pool] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f03ddd466c0 [Thread-39 (task] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f03e49e76c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f03e5126380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/clones/pebble/test/test_asynchronous_process_forkserver.py\", line 313 in test_frozen_error_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.6405750879998777,
+    "ver8": {
+     "cost": 1210.7068121920006,
+     "first": {
+      "cost": 1210.610282265,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 1.6209996829275042e-06
+    },
+    "verdict": "timeout"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "48f65b374b": {
+   "cost": 100.13003599800004,
+   "final": {
+    "activations": 439,
+    "activations_child": 438,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 438,
+     "child_hits": 438,
+     "children": 209,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 439,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 100.13003599800004,
+    "detail": "208 tests passed, activations=439 [fresh]",
+    "failures": [],
+    "startup": 0.48667463899982977,
+    "teardown_error": null,
+    "tests_run": 208,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "4a6cf41ea5": {
+   "cost": 497.5447250369998,
+   "escalation": "timeout",
+   "final": {
+    "cost": 334.8519441259996,
+    "detail": "no result within 334s [fresh]",
+    "dump": "Timeout (0:05:31.323952)!\nThread 0x00007f8755d846c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f875d21a6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f875d959380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/concurrent/futures/_base.py\", line 449 in result\n  File \"/work/clones/pebble/test/test_concurrent_thread.py\", line 177 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.511585861999265,
+    "ver8": {
+     "cost": 334.85210066000036,
+     "first": {
+      "cost": 334.83750689000044,
+      "detail": "no result within 334s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 8.549995982320979e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.5120476100000815,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "parent-only",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 162.18073330100015
+  },
+  "562343b730": {
+   "cost": 0.12669387599999027,
+   "final": {
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] RuntimeError: The Pool is still running",
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.1020243479997589,
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] RuntimeError: The Pool is still running",
+    "elapsed": 0.1256616949999625,
+    "gc_elapsed": 0.00048177899998336216,
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004287020001356723,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0037624789997607877,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00046172699967428343,
+     "reverted": 1,
+     "scan_s": 0.00015039900017654872,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "579d52538a": {
+   "cost": 1811.0477856499983,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.533416981999,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "al/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff8237fe6c0 [Thread-11 (task] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff823fff6c0 [Thread-10 (mess] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff830f846c0 [Thread-9 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff8317896c0 [Thread-8 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff83944c6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007ff839b8b380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 102 in _stop_pool\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 84 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/clones/pebble/test/test_process_pool_spawn.py\", line 479 in test_process_pool_map_empty\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.4676482610002495,
+    "ver8": {
+     "cost": 1210.5336093760006,
+     "first": {
+      "cost": 1210.5549952209994,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 8.100005288724788e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4491845859993191,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.0651840820001
+  },
+  "5809939d6f": {
+   "cost": 0.22967354399952455,
+   "final": {
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] ValueError: chunksize must be >= 1",
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.10190194699862332,
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] ValueError: chunksize must be >= 1",
+    "elapsed": 0.22903556200071762,
+    "gc_elapsed": 0.00027509699975780677,
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00024257100085378624,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009846321001532488,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002104619998135604,
+     "reverted": 1,
+     "scan_s": 8.14159993751673e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "605b434107": {
+   "cost": 0.5655266900002971,
+   "final": {
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [warm] AssertionError: 79345 != 79342",
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4383176210003512,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0020341190002000076,
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated [warm] AssertionError: 79345 != 79342",
+    "elapsed": 0.1265667970001232,
+    "gc_elapsed": 0.0012033499997414765,
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005587219993685721,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012612219999937224,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008850759995766566,
+     "reverted": 1,
+     "scan_s": 0.0001843089994508773,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 7,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "612d0728ee": {
+   "cost": 134.51214092900045,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 4,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.5986283239999466,
+    "detail": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated [fresh] AssertionError: 139831334115008 != 139830847600320",
+    "failures": [
+     "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated"
+    ],
+    "killer": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated",
+    "null_cost": 133.40353677799976,
+    "startup": 0.5206777589992271,
+    "teardown_error": null,
+    "tests_run": 2,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4964585960005934,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 4,
+    "activations_child": 0,
+    "activations_parent": 4,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0034214999996038387,
+    "detail": "killer failed again with mutant OFF: AssertionError: 140472576095936 != 140472601274048",
+    "elapsed": 0.012949654999829363,
+    "gc_elapsed": 0.00022722900030203164,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003429589996812865,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007934090008347994,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002380540008743992,
+     "reverted": 1,
+     "scan_s": 0.00017180000031657983,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.013517231000150787
+  },
+  "651543bdcd": {
+   "cost": 3.7888987659998747,
+   "final": {
+    "detail": "2 tests passed, activations=44 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.45085605699932785,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 44,
+    "activations_child": 44,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 44,
+     "child_hits": 44,
+     "children": 24,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 44,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "2 tests passed, activations=44 [warm]",
+    "elapsed": 3.3374044660004074,
+    "gc_elapsed": 0.0009080629997697542,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005530839998755255,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013053260999186023,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005935090002822108,
+     "reverted": 1,
+     "scan_s": 0.0001880310001070029,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "6609398b61": {
+   "cost": 0.13178524599970842,
+   "final": {
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] TypeError: '>' not supported between instances of 'float' and 'NoneType'",
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.10155597699986174,
+    "detail": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error [warm] TypeError: '>' not supported between instances of 'float' and 'NoneType'",
+    "elapsed": 0.13120797800002038,
+    "gc_elapsed": 0.00034696400007305783,
+    "killer": "test/test_thread_pool.py::TestThreadPool::test_thread_pool_map_error",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003283390001342923,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011382414000308927,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003039830003217503,
+     "reverted": 1,
+     "scan_s": 0.0001178760003313073,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "6b56e19995": {
+   "cost": 0.6788341649998983,
+   "final": {
+    "detail": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4484447730001193,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.011709076999977697,
+    "detail": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated [warm] pebble.common.types.ProcessExpired: Abnormal termination",
+    "elapsed": 0.2297614659996725,
+    "gc_elapsed": 0.0005523820000234991,
+    "killer": "test/test_asynchronous_process_forkserver.py::TestProcessAsynchronous::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00030187099991962896,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009799045000363549,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004559480003081262,
+     "reverted": 1,
+     "scan_s": 0.00010231900023427443,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "7066eb76da": {
+   "cost": 113.11738223700013,
+   "final": {
+    "detail": "235 tests passed, activations=510 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4643895849999353,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 510,
+    "activations_child": 2,
+    "activations_parent": 508,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 148,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 271,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "235 tests passed, activations=510 [warm]",
+    "elapsed": 112.65223492699988,
+    "gc_elapsed": 0.0036548060002132843,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003436419997342455,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011102441999810253,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.002044210999883944,
+     "reverted": 1,
+     "scan_s": 0.00013504699973054812,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 235,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7835cf5ff2": {
+   "cost": 114.19079032799982,
+   "final": {
+    "detail": "236 tests passed, activations=527 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.5361120479997226,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 527,
+    "activations_child": 2,
+    "activations_parent": 525,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 148,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 272,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "236 tests passed, activations=527 [warm]",
+    "elapsed": 113.65395220299979,
+    "gc_elapsed": 0.004064084999754414,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003737789998012886,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0006484589998763113,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.002578573999926448,
+     "reverted": 1,
+     "scan_s": 0.00014472599968939903,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 236,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "7e5ca8aeab": {
+   "cost": 1811.311159322,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.6978878949994,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "Timeout (0:20:07)!\nThread 0x00007f258902b6c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f25898306c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f258a0356c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f2590cf26c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f2591431380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/clones/pebble/test/test_asynchronous_process_forkserver.py\", line 422 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.480040877000647,
+    "ver8": {
+     "cost": 1210.6980883840006,
+     "first": {
+      "cost": 1210.7140157149988,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 1.0709991329349577e-06
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.47161799800051085,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "child-only",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.1416534290001
+  },
+  "85d09a4370": {
+   "cost": 106.09987834500043,
+   "final": {
+    "detail": "211 tests passed, activations=720 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4479411230004189,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 720,
+    "activations_child": 298,
+    "activations_parent": 422,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 296,
+     "child_hits": 298,
+     "children": 173,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 315,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "211 tests passed, activations=720 [warm]",
+    "elapsed": 105.65105722699991,
+    "gc_elapsed": 0.0025863320006465074,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00024479599960613996,
+     "born_closures_reverted": 96,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009583216000464745,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0018996629996763659,
+     "reverted": 1,
+     "scan_s": 8.035399969230639e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 211,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "8df98d803a": {
+   "cost": 95.3148402820002,
+   "final": {
+    "detail": "153 tests passed, activations=2602 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4648127660002501,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 2602,
+    "activations_child": 5,
+    "activations_parent": 2597,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 2,
+     "child_hits": 5,
+     "children": 141,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 269,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "153 tests passed, activations=2602 [warm]",
+    "elapsed": 94.84927811599982,
+    "gc_elapsed": 0.002546032000282139,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003299380000498786,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009989990000121907,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0014501380001092912,
+     "reverted": 1,
+     "scan_s": 0.00011265300008744816,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 153,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "8f14bf836d": {
+   "cost": 0.01634196300028634,
+   "final": {
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated [warm] RuntimeError: Future in unexpected state",
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0019436900001892354,
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated [warm] RuntimeError: Future in unexpected state",
+    "elapsed": 0.015760351000153605,
+    "gc_elapsed": 0.00046185900009731995,
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00034691499968175776,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.002482371000041894,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004324929996073479,
+     "reverted": 1,
+     "scan_s": 0.00016899899992495193,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "979c389299": {
+   "cost": 0.038235969000197656,
+   "final": {
+    "detail": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated [warm] RuntimeError: The Pool is not active",
+    "killer": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 3,
+    "activations_child": 0,
+    "activations_parent": 3,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.002128146999893943,
+    "detail": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated [warm] RuntimeError: The Pool is not active",
+    "elapsed": 0.03778097600024921,
+    "gc_elapsed": 0.0004815359998247004,
+    "killer": "test/test_asynchronous_thread.py::TestThreadAsynchronous::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00034975699963979423,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0010022579999713344,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003608339998208976,
+     "reverted": 1,
+     "scan_s": 0.0001335430001745408,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9b4bdc3446": {
+   "cost": 0.28482304799990743,
+   "final": {
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_not_decorated_results [warm] IndexError: tuple index out of range",
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_not_decorated_results",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.2568046139999751,
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_not_decorated_results [warm] IndexError: tuple index out of range",
+    "elapsed": 0.28425988199978747,
+    "gc_elapsed": 0.00030109699991953676,
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_not_decorated_results",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0001480410001022392,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.010153783000077965,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00022121299980426556,
+     "reverted": 1,
+     "scan_s": 4.875799959336291e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "9b627d3ca1": {
+   "cost": 3.7626022820004437,
+   "final": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4447542390007584,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 4,
+    "activations_child": 4,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 4,
+     "child_hits": 4,
+     "children": 6,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 8,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=4 [warm]",
+    "elapsed": 3.3173616470003253,
+    "gc_elapsed": 0.0012179329996797605,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005549170000449521,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.01262415100063663,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008033570002226043,
+     "reverted": 1,
+     "scan_s": 0.00017565199959790334,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a3b6a1cf0d": {
+   "cost": 0.012963992000095459,
+   "final": {
+    "detail": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated [warm] RuntimeError: Unexpected error within the Pool",
+    "killer": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0007584179998048057,
+    "detail": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated [warm] RuntimeError: Unexpected error within the Pool",
+    "elapsed": 0.012465999000141892,
+    "gc_elapsed": 0.000294318999749521,
+    "killer": "test/test_concurrent_thread.py::TestThreadConcurrent::test_pool_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004987870001968986,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007933560000310536,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00032209800019700197,
+     "reverted": 1,
+     "scan_s": 0.00026109200007340405,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ac729d64b1": {
+   "cost": 0.7314069230005771,
+   "final": {
+    "detail": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty [warm] ValueError: chunksize must be >= 1",
+    "killer": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.47510127300029126,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.1037979489992722,
+    "detail": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty [warm] ValueError: chunksize must be >= 1",
+    "elapsed": 0.2557952299994213,
+    "gc_elapsed": 0.0006702979999317904,
+    "killer": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_empty",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0007978929997989326,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013268943000184663,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005736290004278999,
+     "reverted": 1,
+     "scan_s": 0.00033690599957481027,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "afaad3631f": {
+   "cost": 103.97681900800035,
+   "final": {
+    "detail": "205 tests passed, activations=207 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.43833068900039507,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 207,
+    "activations_child": 2,
+    "activations_parent": 205,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 171,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 311,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "205 tests passed, activations=207 [warm]",
+    "elapsed": 103.53780444699987,
+    "gc_elapsed": 0.002789986000607314,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005838369997945847,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012255408999408246,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0019952100001319195,
+     "reverted": 1,
+     "scan_s": 0.00020686500010924647,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 205,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b4658daef7": {
+   "cost": 3.7594987730008143,
+   "final": {
+    "detail": "4 tests passed, activations=4 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.44347216700043646,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 4,
+    "activations_child": 4,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 4,
+     "child_hits": 4,
+     "children": 6,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 8,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "4 tests passed, activations=4 [warm]",
+    "elapsed": 3.3155036640000617,
+    "gc_elapsed": 0.0014235409998946125,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005771199994342169,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.012992605999897933,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008125300000756397,
+     "reverted": 1,
+     "scan_s": 0.00018483399981050752,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "b5e269cf75": {
+   "cost": 123.72050779100027,
+   "final": {
+    "detail": "test/test_process_pool_fork.py::TestAsyncIOProcessPool::test_process_pool_multiple_futures [warm] concurrent.futures.process.BrokenProcessPool: All workers expired",
+    "killer": "test/test_process_pool_fork.py::TestAsyncIOProcessPool::test_process_pool_multiple_futures",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4360360489999948,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 31,
+    "activations_child": 0,
+    "activations_parent": 31,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 7,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.11140666799929022,
+    "detail": "test/test_process_pool_fork.py::TestAsyncIOProcessPool::test_process_pool_multiple_futures [warm] concurrent.futures.process.BrokenProcessPool: All workers expired",
+    "elapsed": 123.28346475199942,
+    "gc_elapsed": 0.0007287640000868123,
+    "killer": "test/test_process_pool_fork.py::TestAsyncIOProcessPool::test_process_pool_multiple_futures",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002682169997569872,
+     "born_closures_reverted": 3,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.010535536000134016,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005860559995198855,
+     "reverted": 1,
+     "scan_s": 0.00010207800005446188,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 31,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "bdad517940": {
+   "cost": 77.38447503899988,
+   "final": {
+    "activations": 354,
+    "activations_child": 353,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 353,
+     "child_hits": 353,
+     "children": 169,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 353,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 77.38447503899988,
+    "detail": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_cancel [fresh] AssertionError: CancelledError not raised",
+    "failures": [
+     "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_cancel"
+    ],
+    "killer": "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_map_cancel",
+    "null_cost": 0.0,
+    "startup": 0.5225801850001517,
+    "teardown_error": null,
+    "tests_run": 184,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "c696aa3f86": {
+   "cost": 0.8841833730002691,
+   "final": {
+    "detail": "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback [warm] AssertionError: False is not true : None",
+    "killer": "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.5119269530000565,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.17090143499990518,
+    "detail": "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback [warm] AssertionError: False is not true : None",
+    "elapsed": 0.37172014099996886,
+    "gc_elapsed": 0.0003737179999916407,
+    "killer": "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0001857299998846429,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.010614480000185722,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002351140001337626,
+     "reverted": 1,
+     "scan_s": 5.8925999837811105e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c70f1efd87": {
+   "cost": 1811.0999859709991,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.5847267459994,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "al/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb308b16c0 [Thread-5 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb310b66c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb318bb6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb320c06c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb38d5f6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007fcb3949e380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 105 in _stop_pool\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 84 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/clones/pebble/test/test_process_pool_spawn.py\", line 479 in test_process_pool_map_empty\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.5191395100000591,
+    "ver8": {
+     "cost": 1210.5848591779995,
+     "first": {
+      "cost": 1210.552146395,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 1.1129995982628316e-06
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4505698980001398,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.0646893269995
+  },
+  "cd51f7ef5a": {
+   "cost": 497.45624148800016,
+   "escalation": "timeout",
+   "final": {
+    "cost": 334.825537581999,
+    "detail": "no result within 334s [fresh]",
+    "dump": "5 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92f52846c0 [Thread-5 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92f5a896c0 [Thread-4 (worke] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 203 in get_next_task\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 193 in worker_thread\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92f628e6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92f6a936c0 [Thread-2 (worke] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 203 in get_next_task\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 193 in worker_thread\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92fd72b6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f92fde6a380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 179 in join_worker\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 159 in stop\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 74 in _stop_pool\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 84 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/clones/pebble/test/test_thread_pool.py\", line 336 in test_thread_pool_map_error\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.4850932350000221,
+    "ver8": {
+     "cost": 334.82565047299977,
+     "first": {
+      "cost": 334.88129639399995,
+      "detail": "no result within 334s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 8.279985195258632e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.45158894800078997,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "parent-only",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 162.17911495800035
+  },
+  "cefb179fe9": {
+   "cost": 1.5165521690005335,
+   "final": {
+    "detail": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_expired_worker [warm] concurrent.futures._base.CancelledError",
+    "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_expired_worker",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4357668940001531,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "genexpr/nested/gen",
+   "stratum": "both",
+   "warm": {
+    "activations": 4,
+    "activations_child": 0,
+    "activations_parent": 4,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 3,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.21201113300048746,
+    "detail": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_expired_worker [warm] concurrent.futures._base.CancelledError",
+    "elapsed": 1.0801265940008307,
+    "gc_elapsed": 0.00077253000017663,
+    "killer": "test/test_process_pool_fork.py::TestProcessPool::test_process_pool_expired_worker",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006150099998194491,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0010083670003950829,
+     "chain": [
+      "module",
+      "class-body",
+      "function",
+      "function"
+     ],
+     "direct": 0,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "via-enclosing",
+     "revert_s": 0.0006466779996117111,
+     "reverted": 1,
+     "scan_s": 0.00021403900063887704,
+     "shape": "genexpr/nested/gen",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 1
+    },
+    "teardown_error": null,
+    "tests_run": 4,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d4e908c623": {
+   "cost": 1811.0050519039996,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.5214037059995,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "Timeout (0:20:07)!\nThread 0x00007f289bfff6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 144 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f28a8c7f6c0 [Thread-2 (worke] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 203 in get_next_task\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 193 in worker_thread\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f28ab9176c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f28ac056380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 1134 in join\n  File \"/work/clones/pebble/./pebble/pool/thread.py\", line 73 in _stop_pool\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 87 in join\n  File \"/work/clones/pebble/./pebble/pool/base_pool.py\", line 54 in __exit__\n  File \"/work/clones/pebble/test/test_thread_pool.py\", line 336 in test_thread_pool_map_error\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.5044823090001955,
+    "ver8": {
+     "cost": 1210.521530729,
+     "first": {
+      "cost": 1210.5011865300003,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 7.060007192194462e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4672161670000605,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.016432031
+  },
+  "d7a6b0f2db": {
+   "cost": 103.04689006799981,
+   "final": {
+    "activations": 432,
+    "activations_child": 431,
+    "child": {
+     "born_alive": 4,
+     "child_hit_procs": 431,
+     "child_hits": 431,
+     "children": 209,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 439,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 103.04689006799981,
+    "detail": "208 tests passed, activations=432 [fresh]",
+    "failures": [],
+    "startup": 0.48007710599995335,
+    "teardown_error": null,
+    "tests_run": 208,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "df2de3ff83": {
+   "cost": 0.7115740929998537,
+   "final": {
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_decorated_dead_process [warm] concurrent.futures._base.CancelledError",
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_decorated_dead_process",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.5620826280000983,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 3,
+    "activations_child": 0,
+    "activations_parent": 3,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.005037286999595381,
+    "detail": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_decorated_dead_process [warm] concurrent.futures._base.CancelledError",
+    "elapsed": 0.14872778199969616,
+    "gc_elapsed": 0.0004903150002064649,
+    "killer": "test/test_concurrent_process_fork.py::TestProcessConcurrent::test_decorated_dead_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00020459999996091938,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011422837000282016,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00028655200003413484,
+     "reverted": 1,
+     "scan_s": 5.203499995332095e-05,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 3,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "dfb0a4f40e": {
+   "cost": 94.15601522899988,
+   "final": {
+    "detail": "200 tests passed, activations=593 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4509278729997277,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 593,
+    "activations_child": 5,
+    "activations_parent": 588,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 5,
+     "children": 112,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 178,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "200 tests passed, activations=593 [warm]",
+    "elapsed": 93.70438187399986,
+    "gc_elapsed": 0.0029111750000083703,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00042230000008203206,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.011578193999866926,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0019039399999201123,
+     "reverted": 1,
+     "scan_s": 0.00017678099993645446,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 200,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e0b9bd8f07": {
+   "cost": 0.013510560000213445,
+   "final": {
+    "detail": "1 tests passed, activations=1 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, activations=1 [warm]",
+    "elapsed": 0.01296313199964061,
+    "gc_elapsed": 0.0001375820002067485,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0001764779999575694,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.010785033000047406,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00015577099975416786,
+     "reverted": 1,
+     "scan_s": 6.071400002838345e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "e3c7d9f4f6": {
+   "cost": 1811.2463422329993,
+   "escalation": "timeout",
+   "final": {
+    "cost": 1210.680804059999,
+    "detail": "no result within 1210s [fresh]",
+    "dump": "Timeout (0:20:07)!\nThread 0x00007f958dd556c0 [Thread-4 (messa] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/channel.py\", line 62 in unix_poll\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 436 in receive\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 251 in process_next_message\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 218 in message_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f958e55a6c0 [Thread-3 (pool_] (most recent call first):\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 210 in pool_manager_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f958ed5f6c0 [Thread-2 (task_] (most recent call first):\n  File \"/usr/local/lib/python3.14/threading.py\", line 369 in wait\n  File \"/usr/local/lib/python3.14/queue.py\", line 199 in get\n  File \"/work/clones/pebble/./pebble/pool/process.py\", line 192 in task_scheduler_loop\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f9595a1c6c0 [Thread-1 (reade] (most recent call first):\n  File \"/work/spike/lysis_spike/worker.py\", line 87 in reader\n  File \"/usr/local/lib/python3.14/threading.py\", line 1025 in run\n  File \"/usr/local/lib/python3.14/threading.py\", line 1083 in _bootstrap_inner\n  File \"/usr/local/lib/python3.14/threading.py\", line 1045 in _bootstrap\n\nThread 0x00007f959615b380 [python] (most recent call first):\n  File \"/usr/local/lib/python3.14/selectors.py\", line 452 in select\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 2026 in _run_once\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 678 in run_forever\n  File \"/usr/local/lib/python3.14/asyncio/base_events.py\", line 707 in run_until_complete\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 128 in run\n  File \"/usr/local/lib/python3.14/asyncio/runners.py\", line 205 in run\n  File \"/work/clones/pebble/test/test_asynchronous_process_forkserver.py\", line 422 in test_pool_decorated\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/usr/local/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/spike/lysis_spike/worker.py\", line 274 in run_item\n  File \"/work/spike/lysis_spike/worker.py\", line 301 in run_list\n  File \"/work/spike/lysis_spike/worker.py\", line 513 in pytest_runtestloop\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/work/venv-pebble/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/work/venv-pebble/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/work/spike/lysis_spike/worker.py\", line 556 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.46698196200031816,
+    "ver8": {
+     "cost": 1210.6809840239994,
+     "first": {
+      "cost": 1210.6705748839995,
+      "detail": "no result within 1210s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 9.69999746303074e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.42906799299998966,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top/gen",
+   "stratum": "child-only",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 600.1364701800003
+  },
+  "f1bd5e8a65": {
+   "cost": 10.26265510300027,
+   "final": {
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated [warm] AssertionError: CancelledError not raised by result",
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 1,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0023843180001676956,
+    "detail": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated [warm] AssertionError: CancelledError not raised by result",
+    "elapsed": 10.262171275000128,
+    "gc_elapsed": 0.00040653599990037037,
+    "killer": "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_cancel_decorated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00038639500007775496,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0009794580000743736,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002776020000965218,
+     "reverted": 1,
+     "scan_s": 0.00017502599985164125,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f3fcb8c6e7": {
+   "cost": 107.52255097699981,
+   "final": {
+    "detail": "205 tests passed, activations=207 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.4950657580002371,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 207,
+    "activations_child": 2,
+    "activations_parent": 205,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 2,
+     "child_hits": 2,
+     "children": 171,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 4,
+      "resource_tracker": 1
+     },
+     "loaded": 311,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "205 tests passed, activations=207 [warm]",
+    "elapsed": 107.02657183500014,
+    "gc_elapsed": 0.003834028000710532,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000597753999500128,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.013217672999417118,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.002071844000056444,
+     "reverted": 1,
+     "scan_s": 0.00020679600038420176,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 205,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "f9ddc37e96": {
+   "cost": 96.43822484300017,
+   "final": {
+    "activations": 20,
+    "activations_child": 19,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 19,
+     "child_hits": 19,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 19,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 4.275997472000199,
+    "detail": "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback [fresh] RuntimeError: The Pool is still running",
+    "failures": [
+     "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback"
+    ],
+    "killer": "test/test_process_pool_forkserver.py::TestAsyncIOProcessPool::test_process_pool_callback",
+    "null_cost": 92.16222737099997,
+    "startup": 0.6054075199999716,
+    "teardown_error": null,
+    "tests_run": 19,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  }
+ },
+ "resumed_from": 0,
+ "stats": {
+  "child_procs": 2243,
+  "escalated:confirm-failed": 5,
+  "escalated:timeout": 8,
+  "fresh_kill_confirmed_by_null": 11,
+  "null_cost": 429.1882175990004,
+  "null_hits": 6,
+  "null_runs": 5,
+  "recycle:child-born-alive": 26,
+  "recycle:confirm-failed": 5,
+  "recycle:timeout": 8,
+  "routed:import-time": 15,
+  "runs_child_activated": 19,
+  "runs_child_born_alive": 28,
+  "runs_child_only_activation": 7,
+  "swap_born_closures_reverted": 245,
+  "swap_reach:direct": 39,
+  "swap_reach:via-enclosing": 3,
+  "swap_runs_with_born_closures": 5,
+  "tree_leftover_procs": 260,
+  "tree_leftover_workers": 68,
+  "tree_peak_mem_mb_max": 1550,
+  "ver8_confirmations": 10,
+  "ver8_confirmed_timeout": 10,
+  "warm_recycled": 39,
+  "workers_started": 85
+ },
+ "warm_workers_started": 42,
+ "warmup": [
+  {
+   "elapsed": 0.029519193999931304,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.029184545999669353,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.0131336040003589,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5146722730000874,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.026976429000114877,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02652533799982848,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.010705045999657159,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5370953910000935,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.019882317999872612,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019578031999571976,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008381586999803403,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.43043849599962414,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01989960599985352,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019451608000053966,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008497359000102733,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5155707270000676,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02031370099984997,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019905088000086835,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00884796800028198,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.44220767500019065,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01981683099984366,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019430198000009113,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008188816000256338,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42611496800009263,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01957313399998384,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019089024000095378,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008139567999933206,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4422988510000323,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.024119820000123582,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02369656999962899,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009396677000040654,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.47020069300015166,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.024783332999504637,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02418083700013085,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009023536999848147,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.45318954000049416,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.021065056000225013,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.020375787000375567,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008569664999413362,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.45345732800069527,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020131999000113865,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019791374999840627,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008286272999612265,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42989566100004595,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02452994499981287,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.023965332999068778,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.012492764999478823,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4989480630010803,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.03323147999981302,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.032776474000002054,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.015851745999952982,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5427214139999705,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02099447299951862,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02063171899953886,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008053170000493992,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4160396320003201,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02229425400037144,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.0219264760007718,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009524322999823198,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4250149090003106,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.022213043000192556,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02183885599970381,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008458765999421303,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4266108419997181,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.022649204999652284,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.022243876999709755,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009045705999596976,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.41971023400037666,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020505541000602534,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.0201393300003474,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007806835999872419,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4209893869992811,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.019135133999952814,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.018694807999963814,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007711667999501515,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4161723469997014,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01958418000049278,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019210201000532834,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00845727399973839,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42897300899949187,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02460837100079516,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02404168500106607,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00849494300018705,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.48385797499940963,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.022348448999764514,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.021956339000098524,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009570521000568988,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.48467028999948525,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.025206051001077867,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.024794941000436665,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009755999999470077,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4458330159995967,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.03360973400003786,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.03324798200037549,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.015822790000129316,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5444436949996998,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02786374799961777,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.027110236999760673,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.009893991999888385,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.5333528639998804,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.021700048000184324,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.021185330000207614,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.0091347190000306,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.48960877700028504,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020607937000022503,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.020239165000020876,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008469284000057087,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4460232209999049,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.018434190000334638,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.018057241999485996,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.0082025869996869,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42299474900028144,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020210495999890554,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.01976654200007033,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00836890200025664,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.41497742000046856,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020500091999565484,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02012605700019776,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00797002200033603,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4174594480000451,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.017973162999624037,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.017631396999604476,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007826813000065158,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4197835129998566,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.019161923999490682,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.018793994999214192,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007588709000629024,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42474343100002443,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020084804999896733,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.019672968000122637,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007681395999497909,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.41755611400003545,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01943738400041184,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.018798308000441466,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007921799000541796,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.42606721300035133,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01970894100031728,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.01931722799963609,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.007739063000371971,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4305527989999973,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02014307599984022,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.01976036199994269,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00970709800003533,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.423924239000371,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.018531979000727006,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.01809645899993484,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.00825982600053976,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4243976819998352,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.02132943900051032,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.020799545000045327,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008011339000404405,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4071479449994513,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.020081349999600207,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.01972499300063646,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008390159999180469,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.4653666260001046,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.028313672000876977,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02773951000017405,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.012498123998739175,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.46731308399830596,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.026501309001105255,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.02595512199877703,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.010359719000916812,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.48475207299998146,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.019131361999825458,
+   "failures": [],
+   "freeze": {
+    "collected": 607,
+    "elapsed": 0.018795633000991074,
+    "frozen": 54271,
+    "index": {
+     "elapsed": 0.008170818000508007,
+     "functions": 482,
+     "keys": 335
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.43190944500020123,
+   "tests": 0
+  }
+ ]
+}

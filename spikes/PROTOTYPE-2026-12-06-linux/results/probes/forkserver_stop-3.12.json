@@ -1,0 +1,26 @@
+{
+ "python": "3.12.16",
+ "results": [
+  {
+   "how": "leave",
+   "pool_before": 2,
+   "stop_s": 0.0,
+   "session_pool_after": 3,
+   "new_pool": 4
+  },
+  {
+   "how": "_stop",
+   "pool_before": 2,
+   "stop_returned": false,
+   "stop_s": 5.0,
+   "session_pool_after": 3
+  },
+  {
+   "how": "sigkill",
+   "pool_before": 2,
+   "stop_s": 0.5,
+   "session_pool_after": "BrokenProcessPool: A child process terminated abruptly, the process pool is not usable anymore",
+   "new_pool": 4
+  }
+ ]
+}

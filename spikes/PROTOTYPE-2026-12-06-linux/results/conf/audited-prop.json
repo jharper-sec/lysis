@@ -1,0 +1,5687 @@
+{
+ "elapsed": 63.648669460000065,
+ "events": [],
+ "level": "posix",
+ "mech": "cgroup",
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 0,
+  "range": 28232,
+  "threshold": 23997.2,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {
+  "3726d5576d207b97": {
+   "cost": 0.46880212599990045,
+   "failures": [],
+   "n": 1
+  },
+  "8f95bceadf358680": {
+   "cost": 0.38230091300010827,
+   "failures": [],
+   "n": 1
+  },
+  "a586f814b5807b4a": {
+   "cost": 21.754161710999824,
+   "failures": [],
+   "n": 29
+  },
+  "b3e8324e93c66590": {
+   "cost": 0.44387707499981843,
+   "failures": [],
+   "n": 1
+  },
+  "e4d488425b374733": {
+   "cost": 0.4054162610000276,
+   "failures": [],
+   "n": 1
+  }
+ },
+ "order_safe": true,
+ "pool": 2,
+ "results": {
+  "02a7a33363": {
+   "cost": 0.08065048000003117,
+   "final": {
+    "detail": "tests/test_children.py::test_killed [warm] AssertionError: assert '36' == '35'",
+    "killer": "tests/test_children.py::test_killed",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0307212539999,
+    "detail": "tests/test_children.py::test_killed [warm] AssertionError: assert '36' == '35'",
+    "elapsed": 0.08020934900014254,
+    "gc_elapsed": 0.00040133600009539805,
+    "killer": "tests/test_children.py::test_killed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005678170000464888,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00033452100001341023,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00036176700018586416,
+     "reverted": 1,
+     "scan_s": 0.0003319969998756278,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "03bfcf4f96": {
+   "cost": 0.7857744160000948,
+   "escalation": "not-activated",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.39843030099996213,
+    "detail": "tests/test_children.py::test_long_lived [fresh] AssertionError: assert '37' == '36'",
+    "failures": [
+     "tests/test_children.py::test_long_lived"
+    ],
+    "killer": "tests/test_children.py::test_long_lived",
+    "null_cost": 0.38230091300010827,
+    "startup": 0.30703026099990893,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.0,
+   "recycled": false,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 0,
+    "activations_child": 0,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, mutated code never ran [warm]",
+    "elapsed": 0.004711854000106541,
+    "gc_elapsed": 0.0003096320001532149,
+    "reason": "not-activated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004784360000940069,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00035704499987332383,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00037002199997004936,
+     "reverted": 1,
+     "scan_s": 0.0002487740000560734,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "not activated"
+   },
+   "warm_cost": 0.005043202000024394
+  },
+  "07ff084cfd": {
+   "cost": 22.967019532999757,
+   "final": {
+    "activations": 16,
+    "activations_child": 15,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 15,
+     "child_hits": 15,
+     "children": 17,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "E",
+      "IEs",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 2,
+     "forked": 2,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 15,
+     "older_alive": 0,
+     "python_spawns": 13,
+     "spawn_how": {
+      "fork_exec": 13,
+      "posix_spawn": 2
+     },
+     "spawns": 15,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 1.2128578219999326,
+    "detail": "tests/test_children.py::test_import_child [fresh] AssertionError: assert '24' == '21'",
+    "failures": [
+     "tests/test_children.py::test_import_child"
+    ],
+    "killer": "tests/test_children.py::test_import_child",
+    "null_cost": 21.754161710999824,
+    "startup": 0.3437743550000505,
+    "teardown_error": null,
+    "tests_run": 15,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "08e859fa8a": {
+   "cost": 0.09427287399989837,
+   "final": {
+    "detail": "tests/test_children.py::test_stderr_empty [warm] AssertionError: assert ('' == '' and '40' == '39'",
+    "killer": "tests/test_children.py::test_stderr_empty",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0362627380000049,
+    "detail": "tests/test_children.py::test_stderr_empty [warm] AssertionError: assert ('' == '' and '40' == '39'",
+    "elapsed": 0.09356890200001544,
+    "gc_elapsed": 0.000388247000046249,
+    "killer": "tests/test_children.py::test_stderr_empty",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006888050002089585,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0006057779999082413,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004791090000253462,
+     "reverted": 1,
+     "scan_s": 0.0003756619998966926,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0adc38817e": {
+   "cost": 0.09157822499992108,
+   "final": {
+    "detail": "tests/test_children.py::test_run_script [warm] AssertionError: assert '15' == '14'",
+    "killer": "tests/test_children.py::test_run_script",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03557090100002824,
+    "detail": "tests/test_children.py::test_run_script [warm] AssertionError: assert '15' == '14'",
+    "elapsed": 0.09113791899994794,
+    "gc_elapsed": 0.00018375700005890394,
+    "killer": "tests/test_children.py::test_run_script",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00016062200006672356,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00024177499994948448,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00015835899989724567,
+     "reverted": 1,
+     "scan_s": 5.823400010740443e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0c2b170bb0": {
+   "cost": 0.1057738720000998,
+   "final": {
+    "detail": "tests/test_children.py::test_posix_spawn_environ [warm] AssertionError: assert '-20' == '26'",
+    "killer": "tests/test_children.py::test_posix_spawn_environ",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03495014300006005,
+    "detail": "tests/test_children.py::test_posix_spawn_environ [warm] AssertionError: assert '-20' == '26'",
+    "elapsed": 0.10530838900012895,
+    "gc_elapsed": 0.00038235800002439646,
+    "killer": "tests/test_children.py::test_posix_spawn_environ",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004330550000304356,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003616389999478997,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00028432399994926527,
+     "reverted": 1,
+     "scan_s": 0.00024285399990731094,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0e06afc06c": {
+   "cost": 0.1635672469999463,
+   "final": {
+    "detail": "tests/test_children.py::test_grandchild [warm] AssertionError: assert '-28' == '34'",
+    "killer": "tests/test_children.py::test_grandchild",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 2,
+     "spawn_how": {
+      "fork_exec": 1,
+      "posix_spawn": 1
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0706493270001829,
+    "detail": "tests/test_children.py::test_grandchild [warm] AssertionError: assert '-28' == '34'",
+    "elapsed": 0.16301114199995936,
+    "gc_elapsed": 0.00040875100012272014,
+    "killer": "tests/test_children.py::test_grandchild",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000517095000077461,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034308099998270336,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00036787199996979325,
+     "reverted": 1,
+     "scan_s": 0.00027664100002766645,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "0f60ff4cc5": {
+   "cost": 0.09891442799994365,
+   "final": {
+    "detail": "tests/test_children.py::test_run_script [warm] AssertionError: assert '-8' == '14'",
+    "killer": "tests/test_children.py::test_run_script",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.04232320300002357,
+    "detail": "tests/test_children.py::test_run_script [warm] AssertionError: assert '-8' == '14'",
+    "elapsed": 0.09844606399997247,
+    "gc_elapsed": 0.00018111100007445202,
+    "killer": "tests/test_children.py::test_run_script",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002848070000709413,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034226200000375684,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00017400399997313798,
+     "reverted": 1,
+     "scan_s": 0.00016097599996101053,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1089ddcb0d": {
+   "cost": 0.09688937100008843,
+   "final": {
+    "detail": "tests/test_children.py::test_run_m [warm] AssertionError: assert '18' == '17'",
+    "killer": "tests/test_children.py::test_run_m",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.040695252999967124,
+    "detail": "tests/test_children.py::test_run_m [warm] AssertionError: assert '18' == '17'",
+    "elapsed": 0.09643288999996003,
+    "gc_elapsed": 0.00020754999991368095,
+    "killer": "tests/test_children.py::test_run_m",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002746200000274257,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003533039998728782,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00018227800001113792,
+     "reverted": 1,
+     "scan_s": 0.00014895100002831896,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "15b29a8822": {
+   "cost": 0.06673049400001219,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_forkserver_process [warm] assert -23 == 29",
+    "killer": "tests/test_children.py::test_mp_forkserver_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.017385915999966528,
+    "detail": "tests/test_children.py::test_mp_forkserver_process [warm] assert -23 == 29",
+    "elapsed": 0.06624731600004452,
+    "gc_elapsed": 0.0007223120001071948,
+    "killer": "tests/test_children.py::test_mp_forkserver_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00047420000009879004,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004092429999218439,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004692549998708273,
+     "reverted": 1,
+     "scan_s": 0.0002677560000847734,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1ecec8fa11": {
+   "cost": 0.09002864400008548,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_forkserver_pool [warm] assert [-24] == [30]",
+    "killer": "tests/test_children.py::test_mp_forkserver_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.030731156000001647,
+    "detail": "tests/test_children.py::test_mp_forkserver_pool [warm] assert [-24] == [30]",
+    "elapsed": 0.08961408700020002,
+    "gc_elapsed": 0.00032686800000192306,
+    "killer": "tests/test_children.py::test_mp_forkserver_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004946960000324907,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003440609998506261,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003383040000244364,
+     "reverted": 1,
+     "scan_s": 0.00027901999987989257,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "1ef2c98bdc": {
+   "cost": 0.5708744839998872,
+   "escalation": "not-activated",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 2,
+     "spawn_how": {
+      "fork_exec": 2
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.5639444939999976,
+    "detail": "tests/test_children.py::test_fs_long_lived [fresh] assert -31 == 37",
+    "failures": [
+     "tests/test_children.py::test_fs_long_lived"
+    ],
+    "killer": "tests/test_children.py::test_fs_long_lived",
+    "null_cost": 0.0,
+    "startup": 0.351701520000006,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.0,
+   "recycled": false,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 0,
+    "activations_child": 0,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, mutated code never ran [warm]",
+    "elapsed": 0.006453467000028468,
+    "gc_elapsed": 0.0003197739999905025,
+    "reason": "not-activated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0008761920000779355,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007996429999366228,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003684179998799664,
+     "reverted": 1,
+     "scan_s": 0.0005718600000363949,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "not activated"
+   },
+   "warm_cost": 0.006929989999889585
+  },
+  "20507de1bd": {
+   "cost": 1.37937812999985,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.4316863320000266,
+    "detail": "tests/test_children.py::test_born_server [fresh] AssertionError: assert '45' == '44'",
+    "failures": [
+     "tests/test_children.py::test_born_server"
+    ],
+    "killer": "tests/test_children.py::test_born_server",
+    "null_cost": 0.4054162610000276,
+    "startup": 0.3147722399999111,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.4852396009998756,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.00491312500003005,
+    "detail": "killer failed again with mutant OFF: AssertionError: assert '45' == '44'",
+    "elapsed": 0.05662729699997726,
+    "gc_elapsed": 0.0004410290000578243,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006338870000490715,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003307669999230711,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005480919999172329,
+     "reverted": 1,
+     "scan_s": 0.00035420400013208564,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.057035935999920184
+  },
+  "2128ffc3fa": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "uncovered"
+  },
+  "2275c091a0": {
+   "cost": 0.08901568500004942,
+   "final": {
+    "detail": "tests/test_children.py::test_environ_clear [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_environ_clear",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03422623899996324,
+    "detail": "tests/test_children.py::test_environ_clear [warm] AssertionError: ",
+    "elapsed": 0.08852961700017659,
+    "gc_elapsed": 0.00028483199980655627,
+    "killer": "tests/test_children.py::test_environ_clear",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00031924300014907203,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034218600012536626,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00023374600004899548,
+     "reverted": 1,
+     "scan_s": 0.00017774100001588522,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "244eaef3f0": {
+   "cost": 0.16014734400005182,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_spawn_process [warm] assert 32 == 31",
+    "killer": "tests/test_children.py::test_mp_spawn_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.06845154300003742,
+    "detail": "tests/test_children.py::test_mp_spawn_process [warm] assert 32 == 31",
+    "elapsed": 0.1597726249999596,
+    "gc_elapsed": 0.0003556169999683334,
+    "killer": "tests/test_children.py::test_mp_spawn_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004525230001490854,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003715410000495467,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003305769998860342,
+     "reverted": 1,
+     "scan_s": 0.00025258499999836204,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "26a531beca": {
+   "cost": 0.0920088749999195,
+   "final": {
+    "detail": "tests/test_children.py::test_run_spawn [warm] AssertionError: assert '-9' == '15'",
+    "killer": "tests/test_children.py::test_run_spawn",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.035712308000029225,
+    "detail": "tests/test_children.py::test_run_spawn [warm] AssertionError: assert '-9' == '15'",
+    "elapsed": 0.09150275499996496,
+    "gc_elapsed": 0.0002206819999628351,
+    "killer": "tests/test_children.py::test_run_spawn",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002523769999243086,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003369879998444958,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00018508700009078893,
+     "reverted": 1,
+     "scan_s": 0.000135039000042525,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "2d2b61bd30": {
+   "cost": 0.1531046359998527,
+   "final": {
+    "detail": "tests/test_children.py::test_os_execve [warm] AssertionError: assert '-19' == '25'",
+    "killer": "tests/test_children.py::test_os_execve",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 1,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "execve": 1,
+      "fork_exec": 1
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.06911026400007358,
+    "detail": "tests/test_children.py::test_os_execve [warm] AssertionError: assert '-19' == '25'",
+    "elapsed": 0.15269423899985668,
+    "gc_elapsed": 0.00029217799988146,
+    "killer": "tests/test_children.py::test_os_execve",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003681359999063716,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00033411699996577227,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002611979998619063,
+     "reverted": 1,
+     "scan_s": 0.00020703600011984236,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "30902115d7": {
+   "cost": 0.8926646859997618,
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.44878761099994335,
+    "detail": "tests/test_children.py::test_run_m [fresh] AssertionError: assert '' == '17'",
+    "failures": [
+     "tests/test_children.py::test_run_m"
+    ],
+    "killer": "tests/test_children.py::test_run_m",
+    "null_cost": 0.44387707499981843,
+    "startup": 0.3461372220001522,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "33df81d292": {
+   "cost": 0.09087898699999641,
+   "final": {
+    "detail": "tests/test_children.py::test_os_system [warm] AssertionError: assert '25' == '24'",
+    "killer": "tests/test_children.py::test_os_system",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.034608206000029895,
+    "detail": "tests/test_children.py::test_os_system [warm] AssertionError: assert '25' == '24'",
+    "elapsed": 0.09046874199998456,
+    "gc_elapsed": 0.0002854249999018066,
+    "killer": "tests/test_children.py::test_os_system",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00035243999991507735,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003225279999696795,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002606210000521969,
+     "reverted": 1,
+     "scan_s": 0.00019909199977519165,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3bbc068a2c": {
+   "cost": 0.017042432999915036,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_fork_process [warm] assert -21 == 27",
+    "killer": "tests/test_children.py::test_mp_fork_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.004028841999797805,
+    "detail": "tests/test_children.py::test_mp_fork_process [warm] assert -21 == 27",
+    "elapsed": 0.016574803999901633,
+    "gc_elapsed": 0.0003653579999536305,
+    "killer": "tests/test_children.py::test_mp_fork_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004742419998819969,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004891190001217183,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00031310700001085934,
+     "reverted": 1,
+     "scan_s": 0.0002722439999160997,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "3e1da0ab20": {
+   "cost": 0.9876297410000916,
+   "escalation": "not-activated",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {
+      "forkserver": 1,
+      "resource_tracker": 1
+     },
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 2,
+     "spawn_how": {
+      "fork_exec": 2
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.5133216100000482,
+    "detail": "tests/test_children.py::test_fs_long_lived [fresh] assert 38 == 37",
+    "failures": [
+     "tests/test_children.py::test_fs_long_lived"
+    ],
+    "killer": "tests/test_children.py::test_fs_long_lived",
+    "null_cost": 0.46880212599990045,
+    "startup": 0.3307336249999935,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.0,
+   "recycled": false,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 0,
+    "activations_child": 0,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, mutated code never ran [warm]",
+    "elapsed": 0.005140364999988378,
+    "gc_elapsed": 0.00023470800010727544,
+    "reason": "not-activated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005231130000993289,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00037280099991221505,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00035591899995779386,
+     "reverted": 1,
+     "scan_s": 0.0002970329999243404,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "not activated"
+   },
+   "warm_cost": 0.005506005000142977
+  },
+  "3ee5cd163b": {
+   "cost": 0.09457334900002934,
+   "final": {
+    "detail": "tests/test_children.py::test_environ_clear [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_environ_clear",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03446301400003904,
+    "detail": "tests/test_children.py::test_environ_clear [warm] AssertionError: ",
+    "elapsed": 0.09408399899984943,
+    "gc_elapsed": 0.00024290599981213745,
+    "killer": "tests/test_children.py::test_environ_clear",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00032251899983748444,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004102150001017435,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00020849399993494444,
+     "reverted": 1,
+     "scan_s": 0.00017468100008954934,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "46bde21317": {
+   "cost": 0.09536480900010247,
+   "final": {
+    "detail": "tests/test_children.py::test_posix_spawn_environ [warm] AssertionError: assert '27' == '26'",
+    "killer": "tests/test_children.py::test_posix_spawn_environ",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03800285800002712,
+    "detail": "tests/test_children.py::test_posix_spawn_environ [warm] AssertionError: assert '27' == '26'",
+    "elapsed": 0.09489932099995713,
+    "gc_elapsed": 0.00030663300003652694,
+    "killer": "tests/test_children.py::test_posix_spawn_environ",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003857550000248011,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003350790000240522,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00027150599999004044,
+     "reverted": 1,
+     "scan_s": 0.0002196270002059464,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "512df8b74e": {
+   "cost": 0.09104770699991604,
+   "final": {
+    "detail": "tests/test_children.py::test_shell_cmd [warm] AssertionError: assert '42' == '41'",
+    "killer": "tests/test_children.py::test_shell_cmd",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03419174500004374,
+    "detail": "tests/test_children.py::test_shell_cmd [warm] AssertionError: assert '42' == '41'",
+    "elapsed": 0.09067673699996703,
+    "gc_elapsed": 0.00039314300011028536,
+    "killer": "tests/test_children.py::test_shell_cmd",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005952600001819519,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00035189200002605503,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004099400000541209,
+     "reverted": 1,
+     "scan_s": 0.0003291660000286356,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "55ac4dccc7": {
+   "cost": 0.08969018200014034,
+   "final": {
+    "detail": "tests/test_children.py::test_isolated [warm] AssertionError: assert '22' == '21'",
+    "killer": "tests/test_children.py::test_isolated",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "IEs"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03561012399995889,
+    "detail": "tests/test_children.py::test_isolated [warm] AssertionError: assert '22' == '21'",
+    "elapsed": 0.0891420460000063,
+    "gc_elapsed": 0.00025794299995141046,
+    "killer": "tests/test_children.py::test_isolated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00032304700016538845,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003267390000019077,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002272120000270661,
+     "reverted": 1,
+     "scan_s": 0.00017834400000538153,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "56c1ad0de4": {
+   "cost": 0.1831363630001306,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_spawn_pool [warm] assert [-26] == [32]",
+    "killer": "tests/test_children.py::test_mp_spawn_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0806510630000048,
+    "detail": "tests/test_children.py::test_mp_spawn_pool [warm] assert [-26] == [32]",
+    "elapsed": 0.18274086499991427,
+    "gc_elapsed": 0.00033517599990773306,
+    "killer": "tests/test_children.py::test_mp_spawn_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004727489999822865,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003487490000679827,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003578930000003311,
+     "reverted": 1,
+     "scan_s": 0.000260943000057523,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5a57a15e5b": {
+   "cost": 0.10249754100004793,
+   "final": {
+    "detail": "tests/test_children.py::test_import_child [warm] AssertionError: assert '0.42857142857142855' == '21'",
+    "killer": "tests/test_children.py::test_import_child",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03459076599983746,
+    "detail": "tests/test_children.py::test_import_child [warm] AssertionError: assert '0.42857142857142855' == '21'",
+    "elapsed": 0.10202531899994938,
+    "gc_elapsed": 0.00014778900003875606,
+    "killer": "tests/test_children.py::test_import_child",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00017494999997325067,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00891837799986206,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001390190000165603,
+     "reverted": 1,
+     "scan_s": 5.8396999975229846e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5aee4c1c98": {
+   "cost": 0.01581611000005978,
+   "final": {
+    "detail": "tests/test_children.py::test_os_fork [warm] AssertionError: assert b'34' == b'33'",
+    "killer": "tests/test_children.py::test_os_fork",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.002611247999993793,
+    "detail": "tests/test_children.py::test_os_fork [warm] AssertionError: assert b'34' == b'33'",
+    "elapsed": 0.01542026399988572,
+    "gc_elapsed": 0.0003361200001563702,
+    "killer": "tests/test_children.py::test_os_fork",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004748839999137999,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00032500099996468634,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003613630001382262,
+     "reverted": 1,
+     "scan_s": 0.0002586890000202402,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5d4acb004c": {
+   "cost": 0.09159891300009804,
+   "final": {
+    "detail": "tests/test_children.py::test_async_exec [warm] AssertionError: assert '-37' == '43'",
+    "killer": "tests/test_children.py::test_async_exec",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03432622600007562,
+    "detail": "tests/test_children.py::test_async_exec [warm] AssertionError: assert '-37' == '43'",
+    "elapsed": 0.09118770899999618,
+    "gc_elapsed": 0.000498182999990604,
+    "killer": "tests/test_children.py::test_async_exec",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006430480000290117,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004604609998750675,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004622330000074726,
+     "reverted": 1,
+     "scan_s": 0.00031687399996371823,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "5e0cff09b4": {
+   "cost": 0.09325815200008947,
+   "final": {
+    "detail": "tests/test_children.py::test_shell_env [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_shell_env",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.034538908000058655,
+    "detail": "tests/test_children.py::test_shell_env [warm] AssertionError: ",
+    "elapsed": 0.09274678800011316,
+    "gc_elapsed": 0.00038777400004619267,
+    "killer": "tests/test_children.py::test_shell_env",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006156010001632239,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00037496199979614175,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00040174399987336074,
+     "reverted": 1,
+     "scan_s": 0.0003541819999099971,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "606d4fc9eb": {
+   "cost": 0.00719213800016405,
+   "final": {
+    "detail": "tests/test_children.py::test_inproc [warm] assert 14 == 13",
+    "killer": "tests/test_children.py::test_inproc",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.00040522199992665264,
+    "detail": "tests/test_children.py::test_inproc [warm] assert 14 == 13",
+    "elapsed": 0.006773571999929118,
+    "gc_elapsed": 0.0001315019999310607,
+    "killer": "tests/test_children.py::test_inproc",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00021429600019473583,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003653589999430551,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00015751599994473509,
+     "reverted": 1,
+     "scan_s": 0.00010503700013941852,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "67e8657943": {
+   "cost": 0.15520403100003932,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_spawn_process [warm] assert -25 == 31",
+    "killer": "tests/test_children.py::test_mp_spawn_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.06841276400018614,
+    "detail": "tests/test_children.py::test_mp_spawn_process [warm] assert -25 == 31",
+    "elapsed": 0.1548364440000114,
+    "gc_elapsed": 0.0004485699998895143,
+    "killer": "tests/test_children.py::test_mp_spawn_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00045567399979518086,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00037461500005520065,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003380439998181828,
+     "reverted": 1,
+     "scan_s": 0.00024653800005580706,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "68e8f1d85f": {
+   "cost": 0.09883848599997691,
+   "final": {
+    "detail": "tests/test_children.py::test_os_system [warm] AssertionError: assert '-18' == '24'",
+    "killer": "tests/test_children.py::test_os_system",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03682149499991283,
+    "detail": "tests/test_children.py::test_os_system [warm] AssertionError: assert '-18' == '24'",
+    "elapsed": 0.09838462099992284,
+    "gc_elapsed": 0.00027475199999571487,
+    "killer": "tests/test_children.py::test_os_system",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003621949999796925,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003416199999719538,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00024185400002352253,
+     "reverted": 1,
+     "scan_s": 0.0002048599999397993,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "6a3228fbb4": {
+   "cost": 0.021449139000196737,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_fork_process [warm] assert 28 == 27",
+    "killer": "tests/test_children.py::test_mp_fork_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.005249412000011944,
+    "detail": "tests/test_children.py::test_mp_fork_process [warm] assert 28 == 27",
+    "elapsed": 0.021029059999818855,
+    "gc_elapsed": 0.002075396999998702,
+    "killer": "tests/test_children.py::test_mp_fork_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00043790400013676845,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00047103900010370126,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00045118200000615616,
+     "reverted": 1,
+     "scan_s": 0.0002551330001097085,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "6b4561f73f": {
+   "cost": 0.022419807000005676,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_fork_pool [warm] assert [-22] == [28]",
+    "killer": "tests/test_children.py::test_mp_fork_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.006047170000101687,
+    "detail": "tests/test_children.py::test_mp_fork_pool [warm] assert [-22] == [28]",
+    "elapsed": 0.021873957000025257,
+    "gc_elapsed": 0.00040118499987329415,
+    "killer": "tests/test_children.py::test_mp_fork_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005946979999862378,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0005668870001045434,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003405239999665355,
+     "reverted": 1,
+     "scan_s": 0.0003383189998658054,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "723c24563c": {
+   "cost": 0.09788308099996357,
+   "final": {
+    "detail": "tests/test_children.py::test_run_spawn [warm] AssertionError: assert '16' == '15'",
+    "killer": "tests/test_children.py::test_run_spawn",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03454043600004297,
+    "detail": "tests/test_children.py::test_run_spawn [warm] AssertionError: assert '16' == '15'",
+    "elapsed": 0.09729924400016898,
+    "gc_elapsed": 0.0001837989998421108,
+    "killer": "tests/test_children.py::test_run_spawn",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002476170000136335,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034309199986637395,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001629319999665313,
+     "reverted": 1,
+     "scan_s": 0.000133220999941841,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "758128d109": {
+   "cost": 0.013921542000161935,
+   "final": {
+    "detail": "tests/test_children.py::test_os_fork [warm] AssertionError: assert b'-27' == b'33'",
+    "killer": "tests/test_children.py::test_os_fork",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.002282850999790753,
+    "detail": "tests/test_children.py::test_os_fork [warm] AssertionError: assert b'-27' == b'33'",
+    "elapsed": 0.013469978999864907,
+    "gc_elapsed": 0.0002748580000115908,
+    "killer": "tests/test_children.py::test_os_fork",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005166429998553212,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00038894199997230317,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003677800000332354,
+     "reverted": 1,
+     "scan_s": 0.00028759900010300044,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "76075a8585": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "uncovered"
+  },
+  "76c91216bd": {
+   "cost": 0.09303293900006793,
+   "final": {
+    "detail": "tests/test_children.py::test_env_explicit_spawn [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_env_explicit_spawn",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.038405606999958763,
+    "detail": "tests/test_children.py::test_env_explicit_spawn [warm] AssertionError: ",
+    "elapsed": 0.09264806999999564,
+    "gc_elapsed": 0.00024648199996590847,
+    "killer": "tests/test_children.py::test_env_explicit_spawn",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000309466000089742,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003398950000246259,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00021506200005205756,
+     "reverted": 1,
+     "scan_s": 0.00017254499994123762,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "78fd905d19": {
+   "cost": 0.09303032200000416,
+   "final": {
+    "detail": "tests/test_children.py::test_run_c [warm] AssertionError: assert '-10' == '16'",
+    "killer": "tests/test_children.py::test_run_c",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03689596799995343,
+    "detail": "tests/test_children.py::test_run_c [warm] AssertionError: assert '-10' == '16'",
+    "elapsed": 0.09261467099986476,
+    "gc_elapsed": 0.00021085399998810317,
+    "killer": "tests/test_children.py::test_run_c",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002708560000428406,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003416179999931046,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00018063300012727268,
+     "reverted": 1,
+     "scan_s": 0.00014606300010200357,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "7b5a633c4f": {
+   "cost": 0.08938446800016209,
+   "final": {
+    "detail": "tests/test_children.py::test_env_dump [warm] assert 41 == 40",
+    "killer": "tests/test_children.py::test_env_dump",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.033273591999886776,
+    "detail": "tests/test_children.py::test_env_dump [warm] assert 41 == 40",
+    "elapsed": 0.08885797200014167,
+    "gc_elapsed": 0.00037988799999766343,
+    "killer": "tests/test_children.py::test_env_dump",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005788229998415773,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003439069998876221,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00037943000006634975,
+     "reverted": 1,
+     "scan_s": 0.00032838399988577294,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8906e50378": {
+   "cost": 0.006093436000128349,
+   "final": {
+    "detail": "tests/test_children.py::test_inproc [warm] assert -7 == 13",
+    "killer": "tests/test_children.py::test_inproc",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.00032127700001183257,
+    "detail": "tests/test_children.py::test_inproc [warm] assert -7 == 13",
+    "elapsed": 0.005680755000184945,
+    "gc_elapsed": 9.96409999061143e-05,
+    "killer": "tests/test_children.py::test_inproc",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00016250699991360307,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00026568499993118166,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00015675600002396095,
+     "reverted": 1,
+     "scan_s": 6.047800002306758e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8b94cbc1b1": {
+   "cost": 0.14972414299995762,
+   "final": {
+    "detail": "tests/test_children.py::test_os_execve [warm] AssertionError: assert '26' == '25'",
+    "killer": "tests/test_children.py::test_os_execve",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 1,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "execve": 1,
+      "fork_exec": 1
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.06332479000002422,
+    "detail": "tests/test_children.py::test_os_execve [warm] AssertionError: assert '26' == '25'",
+    "elapsed": 0.14928286400004254,
+    "gc_elapsed": 0.00029672100004063395,
+    "killer": "tests/test_children.py::test_os_execve",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00036101199998483935,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003350760000557784,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002607220001209498,
+     "reverted": 1,
+     "scan_s": 0.00019991199997093645,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "90c1cf76d5": {
+   "cost": 0.09029055799987873,
+   "final": {
+    "detail": "tests/test_children.py::test_env_explicit [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_env_explicit",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03576818800002002,
+    "detail": "tests/test_children.py::test_env_explicit [warm] AssertionError: ",
+    "elapsed": 0.08981316900008096,
+    "gc_elapsed": 0.0002215259999047703,
+    "killer": "tests/test_children.py::test_env_explicit",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000282251000044198,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003462729998773284,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00019329399992784602,
+     "reverted": 1,
+     "scan_s": 0.00015221400008158525,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "936602578d": {
+   "cost": 0.09910163599988664,
+   "final": {
+    "detail": "tests/test_children.py::test_isolated [warm] AssertionError: assert '-15' == '21'",
+    "killer": "tests/test_children.py::test_isolated",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "IEs"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03789853300008872,
+    "detail": "tests/test_children.py::test_isolated [warm] AssertionError: assert '-15' == '21'",
+    "elapsed": 0.09849229700012074,
+    "gc_elapsed": 0.00024904299993977475,
+    "killer": "tests/test_children.py::test_isolated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003516849999414262,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003383559999292629,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00024981199999274395,
+     "reverted": 1,
+     "scan_s": 0.00020244300003469107,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "954136c07d": {
+   "cost": 0.09387700899992524,
+   "final": {
+    "detail": "tests/test_children.py::test_ignore_env [warm] AssertionError: assert '-16' == '22'",
+    "killer": "tests/test_children.py::test_ignore_env",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "E"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03412561699997241,
+    "detail": "tests/test_children.py::test_ignore_env [warm] AssertionError: assert '-16' == '22'",
+    "elapsed": 0.09344148400009544,
+    "gc_elapsed": 0.0003041710001525644,
+    "killer": "tests/test_children.py::test_ignore_env",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003404040000987152,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00033501000007163384,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00025599900004635856,
+     "reverted": 1,
+     "scan_s": 0.00018999000008079747,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "976e6ee0ff": {
+   "cost": 0.09013444700008222,
+   "final": {
+    "detail": "tests/test_children.py::test_async_exec [warm] AssertionError: assert '44' == '43'",
+    "killer": "tests/test_children.py::test_async_exec",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.033806136999828595,
+    "detail": "tests/test_children.py::test_async_exec [warm] AssertionError: assert '44' == '43'",
+    "elapsed": 0.08972317899997506,
+    "gc_elapsed": 0.0003960070000630367,
+    "killer": "tests/test_children.py::test_async_exec",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005779050000001007,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034343499987699033,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00041754800008675375,
+     "reverted": 1,
+     "scan_s": 0.00031840499991631077,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "99e09f63c8": {
+   "cost": 0.08891059100005805,
+   "final": {
+    "detail": "tests/test_children.py::test_env_explicit_spawn [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_env_explicit_spawn",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "posix_spawn": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.034191689999943264,
+    "detail": "tests/test_children.py::test_env_explicit_spawn [warm] AssertionError: ",
+    "elapsed": 0.08850829599987264,
+    "gc_elapsed": 0.00029052600007162255,
+    "killer": "tests/test_children.py::test_env_explicit_spawn",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000306098999999449,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004235440001139068,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0002703580000797956,
+     "reverted": 1,
+     "scan_s": 0.00016749199994592345,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9aa0c51272": {
+   "cost": 0.06989459200008241,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_forkserver_process [warm] assert 30 == 29",
+    "killer": "tests/test_children.py::test_mp_forkserver_process",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.02334858700010045,
+    "detail": "tests/test_children.py::test_mp_forkserver_process [warm] assert 30 == 29",
+    "elapsed": 0.06936461500004043,
+    "gc_elapsed": 0.0005089650001082191,
+    "killer": "tests/test_children.py::test_mp_forkserver_process",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005347219998839137,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004734149999876536,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00045103599995854893,
+     "reverted": 1,
+     "scan_s": 0.00031754199994793453,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9afe870d42": {
+   "cost": 0.09834245399997599,
+   "final": {
+    "detail": "tests/test_children.py::test_env_explicit [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_env_explicit",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.035610018999932436,
+    "detail": "tests/test_children.py::test_env_explicit [warm] AssertionError: ",
+    "elapsed": 0.09789062799995918,
+    "gc_elapsed": 0.00022012199997334392,
+    "killer": "tests/test_children.py::test_env_explicit",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002943809997759672,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034014200014098606,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00020389400015119463,
+     "reverted": 1,
+     "scan_s": 0.00016171200013559428,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "9edbc920c1": {
+   "cost": 0.1039288449999276,
+   "final": {
+    "detail": "tests/test_children.py::test_setsid_child [warm] AssertionError: assert '46' == '45'",
+    "killer": "tests/test_children.py::test_setsid_child",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.035755997000023854,
+    "detail": "tests/test_children.py::test_setsid_child [warm] AssertionError: assert '46' == '45'",
+    "elapsed": 0.10335756800009221,
+    "gc_elapsed": 0.00015200799998638104,
+    "killer": "tests/test_children.py::test_setsid_child",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00013060099990980234,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.009161026999890964,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00014082000006965245,
+     "reverted": 1,
+     "scan_s": 3.875499987771036e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "a7c6824bda": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "uncovered"
+  },
+  "ad1a27a199": {
+   "cost": 0.08952286799990361,
+   "final": {
+    "detail": "tests/test_children.py::test_env_dump [warm] assert -34 == 40",
+    "killer": "tests/test_children.py::test_env_dump",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03387234100000569,
+    "detail": "tests/test_children.py::test_env_dump [warm] assert -34 == 40",
+    "elapsed": 0.08913957799995842,
+    "gc_elapsed": 0.00038971399999354617,
+    "killer": "tests/test_children.py::test_env_dump",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005273209999359096,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003795830000399292,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00040395099995294004,
+     "reverted": 1,
+     "scan_s": 0.0002821599998696911,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "b07b25271d": {
+   "cost": 0.07976910499996848,
+   "final": {
+    "detail": "tests/test_children.py::test_killed [warm] AssertionError: assert '-29' == '35'",
+    "killer": "tests/test_children.py::test_killed",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.02943758399987928,
+    "detail": "tests/test_children.py::test_killed [warm] AssertionError: assert '-29' == '35'",
+    "elapsed": 0.0793854010000814,
+    "gc_elapsed": 0.00039824300006330304,
+    "killer": "tests/test_children.py::test_killed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005263599998670543,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00035681600002135383,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004052419999425183,
+     "reverted": 1,
+     "scan_s": 0.00028720700015583134,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "bc97fdaf1d": {
+   "cost": 0.18628635599998233,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_spawn_pool [warm] assert [33] == [32]",
+    "killer": "tests/test_children.py::test_mp_spawn_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.08406688200011558,
+    "detail": "tests/test_children.py::test_mp_spawn_pool [warm] assert [33] == [32]",
+    "elapsed": 0.18595671399998537,
+    "gc_elapsed": 0.00043094400007248623,
+    "killer": "tests/test_children.py::test_mp_spawn_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004541410000911128,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00032283099994856457,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003301289998489665,
+     "reverted": 1,
+     "scan_s": 0.00024555999993935984,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "be0818866e": {
+   "cost": 0.09188264499994148,
+   "final": {
+    "detail": "tests/test_children.py::test_run_m [warm] AssertionError: assert '-11' == '17'",
+    "killer": "tests/test_children.py::test_run_m",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.034699603000035495,
+    "detail": "tests/test_children.py::test_run_m [warm] AssertionError: assert '-11' == '17'",
+    "elapsed": 0.091476608999983,
+    "gc_elapsed": 0.00021773000003122434,
+    "killer": "tests/test_children.py::test_run_m",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002789259999644855,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00034461600012036797,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001916800001708907,
+     "reverted": 1,
+     "scan_s": 0.00015304699991247617,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "be822777d8": {
+   "cost": 0.08941179099997498,
+   "final": {
+    "detail": "tests/test_children.py::test_ignore_env [warm] AssertionError: assert '23' == '22'",
+    "killer": "tests/test_children.py::test_ignore_env",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "E"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.035680616999798076,
+    "detail": "tests/test_children.py::test_ignore_env [warm] AssertionError: assert '23' == '22'",
+    "elapsed": 0.08871063099991261,
+    "gc_elapsed": 0.00025485499986643845,
+    "killer": "tests/test_children.py::test_ignore_env",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003426190000936913,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.000338300000066738,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00022504899993691652,
+     "reverted": 1,
+     "scan_s": 0.00019527699987520464,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c54395105b": {
+   "cost": 0.09254527400003099,
+   "final": {
+    "detail": "tests/test_children.py::test_stderr_empty [warm] AssertionError: assert ('' == '' and '-33' == '39'",
+    "killer": "tests/test_children.py::test_stderr_empty",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0345707690000836,
+    "detail": "tests/test_children.py::test_stderr_empty [warm] AssertionError: assert ('' == '' and '-33' == '39'",
+    "elapsed": 0.09206155100014257,
+    "gc_elapsed": 0.0005490160001500044,
+    "killer": "tests/test_children.py::test_stderr_empty",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005855089998476615,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00035825400004796393,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005321910000475327,
+     "reverted": 1,
+     "scan_s": 0.0003427850001571642,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "c62c763de7": {
+   "cost": 0.40477465900016796,
+   "escalation": "not-activated",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.3993912079999973,
+    "detail": "tests/test_children.py::test_long_lived [fresh] AssertionError: assert '-30' == '36'",
+    "failures": [
+     "tests/test_children.py::test_long_lived"
+    ],
+    "killer": "tests/test_children.py::test_long_lived",
+    "null_cost": 0.0,
+    "startup": 0.30887312799995925,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.0,
+   "recycled": false,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 0,
+    "activations_child": 0,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "1 tests passed, mutated code never ran [warm]",
+    "elapsed": 0.00492997500009551,
+    "gc_elapsed": 0.00024031799989643332,
+    "reason": "not-activated",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005589460001829138,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00039612700015823066,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003588080001009075,
+     "reverted": 1,
+     "scan_s": 0.00033318300006612844,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "not activated"
+   },
+   "warm_cost": 0.00538345100017068
+  },
+  "cc53e7d6ac": {
+   "cost": 0.08836268400000336,
+   "final": {
+    "detail": "tests/test_children.py::test_run_c [warm] AssertionError: assert '17' == '16'",
+    "killer": "tests/test_children.py::test_run_c",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.033813425000062125,
+    "detail": "tests/test_children.py::test_run_c [warm] AssertionError: assert '17' == '16'",
+    "elapsed": 0.08795369900008154,
+    "gc_elapsed": 0.00020046899999215384,
+    "killer": "tests/test_children.py::test_run_c",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002591319998828112,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00033589500003472494,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00019067299990638276,
+     "reverted": 1,
+     "scan_s": 0.0001400660000854259,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "cf0f77be40": {
+   "cost": 0.09462012499989214,
+   "final": {
+    "detail": "tests/test_children.py::test_shell_env [warm] AssertionError: ",
+    "killer": "tests/test_children.py::test_shell_env",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.035432096000022284,
+    "detail": "tests/test_children.py::test_shell_env [warm] AssertionError: ",
+    "elapsed": 0.09405697200008944,
+    "gc_elapsed": 0.0004737780000141356,
+    "killer": "tests/test_children.py::test_shell_env",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005624590000934404,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003272459998697741,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0004455289999896195,
+     "reverted": 1,
+     "scan_s": 0.0003054220001104113,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d1e9101d72": {
+   "cost": 40.111571395000055,
+   "final": {
+    "detail": "tests/test_children.py::test_daemon [warm] AssertionError: assert '-40' == '46'",
+    "killer": "tests/test_children.py::test_daemon",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 2,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 20.038204546000088,
+    "detail": "tests/test_children.py::test_daemon [warm] AssertionError: assert '-40' == '46'",
+    "elapsed": 40.11062010899991,
+    "gc_elapsed": 0.00017569000010553282,
+    "killer": "tests/test_children.py::test_daemon",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00015104699991752568,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008555423999951017,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001671279999300168,
+     "reverted": 1,
+     "scan_s": 4.579899996315362e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d658df98a6": {
+   "cost": 0.0,
+   "final": {
+    "detail": "no covering test",
+    "verdict": "no coverage"
+   },
+   "path": "none",
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "uncovered"
+  },
+  "d9d4af4042": {
+   "cost": 0.08867682599998261,
+   "final": {
+    "detail": "tests/test_children.py::test_setsid_child [warm] AssertionError: assert '-39' == '45'",
+    "killer": "tests/test_children.py::test_setsid_child",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.036316802999863285,
+    "detail": "tests/test_children.py::test_setsid_child [warm] AssertionError: assert '-39' == '45'",
+    "elapsed": 0.08802579999996851,
+    "gc_elapsed": 0.00016983399996206572,
+    "killer": "tests/test_children.py::test_setsid_child",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0002173010000205977,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003757759998279653,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001521459998912178,
+     "reverted": 1,
+     "scan_s": 0.00010331699991183996,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "d9eb255066": {
+   "cost": 40.091673004000086,
+   "final": {
+    "detail": "tests/test_children.py::test_daemon [warm] AssertionError: assert '47' == '46'",
+    "killer": "tests/test_children.py::test_daemon",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 3,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 2,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 20.036138690999906,
+    "detail": "tests/test_children.py::test_daemon [warm] AssertionError: assert '47' == '46'",
+    "elapsed": 40.091184885000075,
+    "gc_elapsed": 0.00018569600001683284,
+    "killer": "tests/test_children.py::test_daemon",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00022263200003180827,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.000365957999974853,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001532960000076855,
+     "reverted": 1,
+     "scan_s": 0.00011354299999766226,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "da4350c7f1": {
+   "cost": 0.45101191700018717,
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.45101191700018717,
+    "detail": "tests/test_children.py::test_run_m [fresh] AssertionError: assert '' == '17'",
+    "failures": [
+     "tests/test_children.py::test_run_m"
+    ],
+    "killer": "tests/test_children.py::test_run_m",
+    "null_cost": 0.0,
+    "startup": 0.34898353099993074,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "e4d51b8ba6": {
+   "cost": 0.021076786000094216,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_fork_pool [warm] assert [29] == [28]",
+    "killer": "tests/test_children.py::test_mp_fork_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.005718235999893295,
+    "detail": "tests/test_children.py::test_mp_fork_pool [warm] assert [29] == [28]",
+    "elapsed": 0.02057277299991256,
+    "gc_elapsed": 0.00040476200001648976,
+    "killer": "tests/test_children.py::test_mp_fork_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0003954979999889474,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003918350000731152,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00032273800002258213,
+     "reverted": 1,
+     "scan_s": 0.00020534899999802292,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "e80ee32690": {
+   "cost": 0.9882734560001154,
+   "escalation": "confirm-failed",
+   "final": {
+    "activations": 1,
+    "activations_child": 1,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.4341798509999535,
+    "detail": "tests/test_children.py::test_born_server [fresh] AssertionError: assert '-38' == '44'",
+    "failures": [
+     "tests/test_children.py::test_born_server"
+    ],
+    "killer": "tests/test_children.py::test_born_server",
+    "null_cost": 0.0,
+    "startup": 0.31834639800013065,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.48735033299999486,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 1,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.004873155999803203,
+    "detail": "killer failed again with mutant OFF: AssertionError: assert '-38' == '44'",
+    "elapsed": 0.06623966300003303,
+    "gc_elapsed": 0.00013499700003194448,
+    "reason": "confirm-failed",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00020158500001343782,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008786976000010327,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0001439940001546347,
+     "reverted": 1,
+     "scan_s": 6.907700003466744e-05,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "suspect"
+   },
+   "warm_cost": 0.06674327200016705
+  },
+  "eb40ca2dc2": {
+   "cost": 0.09170943000003717,
+   "final": {
+    "detail": "tests/test_children.py::test_shell_cmd [warm] AssertionError: assert '-35' == '41'",
+    "killer": "tests/test_children.py::test_shell_cmd",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {
+      "fork_exec": 1
+     },
+     "spawns": 1,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03444356600016363,
+    "detail": "tests/test_children.py::test_shell_cmd [warm] AssertionError: assert '-35' == '41'",
+    "elapsed": 0.09129014699988147,
+    "gc_elapsed": 0.0003839959999822895,
+    "killer": "tests/test_children.py::test_shell_cmd",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005410549999851355,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00032943599990176153,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00040824500001690467,
+     "reverted": 1,
+     "scan_s": 0.0002777219999643421,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "f88de8dc38": {
+   "cost": 0.16014865000011014,
+   "final": {
+    "detail": "tests/test_children.py::test_grandchild [warm] AssertionError: assert '35' == '34'",
+    "killer": "tests/test_children.py::test_grandchild",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 2,
+     "spawn_how": {
+      "fork_exec": 1,
+      "posix_spawn": 1
+     },
+     "spawns": 2,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.06897156999980325,
+    "detail": "tests/test_children.py::test_grandchild [warm] AssertionError: assert '35' == '34'",
+    "elapsed": 0.15969569499998215,
+    "gc_elapsed": 0.00043646499989336007,
+    "killer": "tests/test_children.py::test_grandchild",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00045074699983160826,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00036067099995307217,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.00037949900001876813,
+     "reverted": 1,
+     "scan_s": 0.0002303219998793793,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "fdca16955c": {
+   "cost": 0.0896090969999932,
+   "final": {
+    "detail": "tests/test_children.py::test_mp_forkserver_pool [warm] assert [31] == [30]",
+    "killer": "tests/test_children.py::test_mp_forkserver_pool",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "child-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 1,
+    "activations_parent": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 1,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 1,
+     "forked": 1,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03249041300000499,
+    "detail": "tests/test_children.py::test_mp_forkserver_pool [warm] assert [31] == [30]",
+    "elapsed": 0.08921728299992537,
+    "gc_elapsed": 0.0005079180000393535,
+    "killer": "tests/test_children.py::test_mp_forkserver_pool",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004967120000856085,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00036168599990560324,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0003603769998790085,
+     "reverted": 1,
+     "scan_s": 0.0002876270000342629,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  }
+ },
+ "resumed_from": 0,
+ "stats": {
+  "child_procs": 65,
+  "escalated:confirm-failed": 2,
+  "escalated:not-activated": 4,
+  "fresh_kill_confirmed_by_null": 9,
+  "no_coverage": 4,
+  "null_cost": 23.45455808599968,
+  "null_hits": 4,
+  "null_runs": 5,
+  "recycle:confirm-failed": 2,
+  "routed:import-time": 3,
+  "runs_child_activated": 59,
+  "runs_child_born_alive": 2,
+  "runs_child_only_activation": 59,
+  "swap_reach:direct": 65,
+  "tree_leftover_procs": 29,
+  "tree_leftover_workers": 12,
+  "tree_peak_mem_mb_max": 102,
+  "warm_recycled": 2,
+  "workers_started": 18
+ },
+ "warm_workers_started": 4,
+ "warmup": [
+  {
+   "elapsed": 0.18942938899999717,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.01368945099989105,
+    "frozen": 40227,
+    "index": {
+     "elapsed": 0.0066863179999927524,
+     "functions": 35,
+     "keys": 35
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory",
+    "session:tests/test_children.py::server",
+    "session:tests/test_children.py::fs_pool"
+   ],
+   "startup": 0.3145314349999353,
+   "tests": 3
+  },
+  {
+   "elapsed": 0.1942841039999621,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.012728565000088565,
+    "frozen": 40227,
+    "index": {
+     "elapsed": 0.006084731000100874,
+     "functions": 35,
+     "keys": 35
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory",
+    "session:tests/test_children.py::server",
+    "session:tests/test_children.py::fs_pool"
+   ],
+   "startup": 0.3138727780001318,
+   "tests": 3
+  },
+  {
+   "elapsed": 0.18066028700013703,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.013274248000016087,
+    "frozen": 40227,
+    "index": {
+     "elapsed": 0.005676041000015175,
+     "functions": 35,
+     "keys": 35
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory",
+    "session:tests/test_children.py::server",
+    "session:tests/test_children.py::fs_pool"
+   ],
+   "startup": 0.30415180099998906,
+   "tests": 3
+  },
+  {
+   "elapsed": 0.18170228600001792,
+   "failures": [],
+   "freeze": {
+    "collected": 0,
+    "elapsed": 0.012050673999965511,
+    "frozen": 40227,
+    "index": {
+     "elapsed": 0.005889697999919008,
+     "functions": 35,
+     "keys": 35
+    },
+    "ok": true
+   },
+   "session_setups": [
+    "session:::tmp_path_factory",
+    "session:tests/test_children.py::server",
+    "session:tests/test_children.py::fs_pool"
+   ],
+   "startup": 0.30527444700010165,
+   "tests": 3
+  }
+ ]
+}

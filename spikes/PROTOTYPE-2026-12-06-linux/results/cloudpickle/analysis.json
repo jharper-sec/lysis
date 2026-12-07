@@ -1,0 +1,2957 @@
+{
+ "child_tests": 62,
+ "coverage_children": {
+  "child_hit_procs": 0,
+  "child_hits": 0,
+  "children": 146,
+  "execve": 0,
+  "fork_hit_procs": 0,
+  "forked": 36,
+  "grandchildren": 14,
+  "loaded": 0,
+  "python_spawns": 110,
+  "spawns": 110,
+  "unbootstrapped": 0
+ },
+ "elapsed": {
+  "prop": 903.6519590600001,
+  "prop-win": 904.170031352
+ },
+ "reruns": {},
+ "rows": [
+  {
+   "id": "e43218bbd3",
+   "line": 97,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "unviable",
+   "prop": "unviable",
+   "prop-win": "unviable",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "55008d7817",
+   "line": 110,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    335,
+    6
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 6,
+    "child_hits": 6,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    335,
+    82
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 52,
+    "child_hits": 82,
+    "children": 88,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 14,
+    "forked": 24,
+    "grandchildren": 10,
+    "infra": {
+     "forkserver": 11,
+     "resource_tracker": 11
+    },
+    "loaded": 66,
+    "older_alive": 0,
+    "python_spawns": 64,
+    "spawn_how": {
+     "fork_exec": 64
+    },
+    "spawns": 64,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "cea0833f43",
+   "line": 185,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    3711,
+    7
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 7,
+    "child_hits": 7,
+    "children": 10,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 22,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    3711,
+    73
+   ],
+   "prop_child": {
+    "born_alive": 1,
+    "child_hit_procs": 13,
+    "child_hits": 73,
+    "children": 32,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 7,
+    "forked": 14,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 30,
+    "older_alive": 0,
+    "python_spawns": 18,
+    "spawn_how": {
+     "fork_exec": 10,
+     "posix_spawn": 8
+    },
+    "spawns": 18,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "b718b21ede",
+   "line": 185,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "1160a0ea34",
+   "line": 186,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "timeout",
+   "prop": "timeout",
+   "prop-win": "timeout",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "warm->fresh:timeout",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "warm->fresh:timeout",
+   "stratum": "both"
+  },
+  {
+   "id": "be3a23ec36",
+   "line": 194,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "2fdde06b08",
+   "line": 194,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "0f5c672941",
+   "line": 194,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "8527874957",
+   "line": 194,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-negate",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "1117ef2deb",
+   "line": 216,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    3770,
+    12
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 12,
+    "child_hits": 12,
+    "children": 12,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 32,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    3770,
+    2344
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 86,
+    "child_hits": 2344,
+    "children": 144,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 18,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 116,
+    "older_alive": 0,
+    "python_spawns": 108,
+    "spawn_how": {
+     "fork_exec": 98,
+     "posix_spawn": 10
+    },
+    "spawns": 108,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "eea045ff20",
+   "line": 225,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    5890,
+    20
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 1,
+    "child_hits": 20,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 1,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    5890,
+    20
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 1,
+    "child_hits": 20,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 1,
+    "older_alive": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "posix_spawn": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "03a33a875e",
+   "line": 226,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    5880,
+    103
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 1,
+    "child_hits": 103,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 1,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    5880,
+    104
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 1,
+    "child_hits": 104,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 1,
+    "older_alive": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "posix_spawn": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "514a4a1e54",
+   "line": 227,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    6844,
+    242
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 2,
+    "child_hits": 242,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 2,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    6844,
+    244
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 2,
+    "child_hits": 244,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 2,
+    "older_alive": 0,
+    "python_spawns": 2,
+    "spawn_how": {
+     "posix_spawn": 2
+    },
+    "spawns": 2,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "3b66299c55",
+   "line": 253,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "0b50ee32ff",
+   "line": 255,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    3699,
+    10
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 10,
+    "child_hits": 10,
+    "children": 10,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 30,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    3699,
+    2340
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 84,
+    "child_hits": 2340,
+    "children": 144,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 18,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 15,
+     "resource_tracker": 15
+    },
+    "loaded": 114,
+    "older_alive": 0,
+    "python_spawns": 108,
+    "spawn_how": {
+     "fork_exec": 100,
+     "posix_spawn": 8
+    },
+    "spawns": 108,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "e99ae2bf9f",
+   "line": 278,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    3768,
+    10
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 10,
+    "child_hits": 10,
+    "children": 10,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 30,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    3768,
+    2342
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 84,
+    "child_hits": 2342,
+    "children": 142,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 18,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 114,
+    "older_alive": 0,
+    "python_spawns": 106,
+    "spawn_how": {
+     "fork_exec": 98,
+     "posix_spawn": 8
+    },
+    "spawns": 106,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "5b6dea349d",
+   "line": 286,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    3768,
+    10
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 10,
+    "child_hits": 10,
+    "children": 10,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 30,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    3768,
+    2342
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 84,
+    "child_hits": 2342,
+    "children": 142,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 18,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 114,
+    "older_alive": 0,
+    "python_spawns": 106,
+    "spawn_how": {
+     "fork_exec": 98,
+     "posix_spawn": 8
+    },
+    "spawns": 106,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "9ba0cc0b12",
+   "line": 318,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    630,
+    8
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 8,
+    "child_hits": 8,
+    "children": 6,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 26,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    628,
+    426
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 74,
+    "child_hits": 426,
+    "children": 132,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 12,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 104,
+    "older_alive": 0,
+    "python_spawns": 96,
+    "spawn_how": {
+     "fork_exec": 92,
+     "posix_spawn": 4
+    },
+    "spawns": 96,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "383bbe34f1",
+   "line": 381,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    39818,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 6,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    40888,
+    3438
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 2,
+    "child_hits": 3438,
+    "children": 24,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 12,
+    "grandchildren": 2,
+    "infra": {
+     "forkserver": 2,
+     "resource_tracker": 2
+    },
+    "loaded": 20,
+    "older_alive": 0,
+    "python_spawns": 12,
+    "spawn_how": {
+     "fork_exec": 8,
+     "posix_spawn": 4
+    },
+    "spawns": 12,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "eec01dd7ba",
+   "line": 384,
+   "module": "cloudpickle.cloudpickle",
+   "op": "arithmetic",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "20442454da",
+   "line": 392,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "cc86e1a22a",
+   "line": 392,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "ab031973a7",
+   "line": 392,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "3b5821e3bd",
+   "line": 392,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-negate",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    null,
+    null
+   ],
+   "prop-win_child": null,
+   "prop-win_path": "fresh-routed:import-time",
+   "prop_act": [
+    null,
+    null
+   ],
+   "prop_child": null,
+   "prop_path": "fresh-routed:import-time",
+   "stratum": "import-child"
+  },
+  {
+   "id": "69c4e5160f",
+   "line": 410,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "a3461064f9",
+   "line": 432,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    276,
+    6
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 6,
+    "child_hits": 6,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    276,
+    80
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 50,
+    "child_hits": 80,
+    "children": 84,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 14,
+    "forked": 24,
+    "grandchildren": 10,
+    "infra": {
+     "forkserver": 10,
+     "resource_tracker": 10
+    },
+    "loaded": 64,
+    "older_alive": 0,
+    "python_spawns": 60,
+    "spawn_how": {
+     "fork_exec": 60
+    },
+    "spawns": 60,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "177cb3fb50",
+   "line": 432,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    276,
+    6
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 6,
+    "child_hits": 6,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    276,
+    80
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 50,
+    "child_hits": 80,
+    "children": 84,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 14,
+    "forked": 24,
+    "grandchildren": 10,
+    "infra": {
+     "forkserver": 10,
+     "resource_tracker": 10
+    },
+    "loaded": 64,
+    "older_alive": 0,
+    "python_spawns": 60,
+    "spawn_how": {
+     "fork_exec": 60
+    },
+    "spawns": 60,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "fd873d6c6c",
+   "line": 433,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "510ecf2fac",
+   "line": 585,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "07ac4d0238",
+   "line": 627,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "363232cfec",
+   "line": 737,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    626,
+    8
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 8,
+    "child_hits": 8,
+    "children": 6,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 26,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    626,
+    426
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 74,
+    "child_hits": 426,
+    "children": 132,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 12,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 104,
+    "older_alive": 0,
+    "python_spawns": 96,
+    "spawn_how": {
+     "fork_exec": 92,
+     "posix_spawn": 4
+    },
+    "spawns": 96,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "5e5c52da3d",
+   "line": 769,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    26,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    26,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "e65bb7fe7a",
+   "line": 793,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    6,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    6,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "be6d73f363",
+   "line": 793,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    275,
+    6
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 6,
+    "child_hits": 6,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    275,
+    80
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 50,
+    "child_hits": 80,
+    "children": 84,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 14,
+    "forked": 24,
+    "grandchildren": 10,
+    "infra": {
+     "forkserver": 10,
+     "resource_tracker": 10
+    },
+    "loaded": 64,
+    "older_alive": 0,
+    "python_spawns": 60,
+    "spawn_how": {
+     "fork_exec": 60
+    },
+    "spawns": 60,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "92bc3ccba1",
+   "line": 971,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    11,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    11,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "dcdc69e3f3",
+   "line": 983,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "cde3ad4133",
+   "line": 985,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "45e26d5e35",
+   "line": 997,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "parent-only"
+  },
+  {
+   "id": "614d50422b",
+   "line": 1063,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    275,
+    6
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 6,
+    "child_hits": 6,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 14,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    275,
+    80
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 50,
+    "child_hits": 80,
+    "children": 84,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 14,
+    "forked": 24,
+    "grandchildren": 10,
+    "infra": {
+     "forkserver": 10,
+     "resource_tracker": 10
+    },
+    "loaded": 64,
+    "older_alive": 0,
+    "python_spawns": 60,
+    "spawn_how": {
+     "fork_exec": 60
+    },
+    "spawns": 60,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "d450c240cf",
+   "line": 1063,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    1,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    1,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "12f94680e0",
+   "line": 1182,
+   "module": "cloudpickle.cloudpickle",
+   "op": "compare-boundary",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    23,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    23,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "7e430bb558",
+   "line": 1199,
+   "module": "cloudpickle.cloudpickle",
+   "op": "number",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    2,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    2,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "ef8088d8ea",
+   "line": 1199,
+   "module": "cloudpickle.cloudpickle",
+   "op": "boolean",
+   "oracle": "killed",
+   "prop": "killed",
+   "prop-win": "killed",
+   "prop-win_act": [
+    10,
+    0
+   ],
+   "prop-win_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    10,
+    0
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "34e9836cdf",
+   "line": 1318,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    626,
+    8
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 8,
+    "child_hits": 8,
+    "children": 6,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 26,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    626,
+    426
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 74,
+    "child_hits": 426,
+    "children": 132,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 12,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 104,
+    "older_alive": 0,
+    "python_spawns": 96,
+    "spawn_how": {
+     "fork_exec": 92,
+     "posix_spawn": 4
+    },
+    "spawns": 96,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  },
+  {
+   "id": "15945f50ac",
+   "line": 1333,
+   "module": "cloudpickle.cloudpickle",
+   "op": "none-check->truthiness",
+   "oracle": "survived",
+   "prop": "survived",
+   "prop-win": "survived",
+   "prop-win_act": [
+    532,
+    22
+   ],
+   "prop-win_child": {
+    "born_alive": 2,
+    "child_hit_procs": 22,
+    "child_hits": 22,
+    "children": 10,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 30,
+    "older_alive": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop-win_path": "warm",
+   "prop_act": [
+    532,
+    354
+   ],
+   "prop_child": {
+    "born_alive": 0,
+    "child_hit_procs": 102,
+    "child_hits": 354,
+    "children": 142,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "",
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 36,
+    "forked": 36,
+    "grandchildren": 14,
+    "infra": {
+     "forkserver": 14,
+     "resource_tracker": 14
+    },
+    "loaded": 114,
+    "older_alive": 0,
+    "python_spawns": 106,
+    "spawn_how": {
+     "fork_exec": 98,
+     "posix_spawn": 8
+    },
+    "spawns": 106,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "prop_path": "warm",
+   "stratum": "both"
+  }
+ ],
+ "stats": {
+  "prop": {
+   "child_procs": 1594,
+   "escalated:timeout": 1,
+   "fresh_kill_confirmed_by_null": 3,
+   "null_cost": 30.49782973399988,
+   "null_hits": 1,
+   "null_runs": 2,
+   "recycle:child-born-alive": 1,
+   "recycle:timeout": 1,
+   "routed:import-time": 9,
+   "runs_child_activated": 18,
+   "runs_child_born_alive": 1,
+   "swap_reach:direct": 35,
+   "tree_leftover_procs": 20,
+   "tree_leftover_workers": 10,
+   "tree_peak_mem_mb_max": 399,
+   "ver8_confirmations": 1,
+   "ver8_confirmed_timeout": 1,
+   "warm_recycled": 2,
+   "workers_started": 18
+  },
+  "prop-win": {
+   "child_procs": 100,
+   "escalated:timeout": 1,
+   "fresh_kill_confirmed_by_null": 3,
+   "null_cost": 35.615485215000035,
+   "null_hits": 1,
+   "null_runs": 2,
+   "recycle:child-born-alive": 15,
+   "recycle:timeout": 1,
+   "routed:import-time": 9,
+   "runs_child_activated": 17,
+   "runs_child_born_alive": 15,
+   "swap_reach:direct": 35,
+   "tree_leftover_procs": 44,
+   "tree_leftover_workers": 22,
+   "tree_peak_mem_mb_max": 351,
+   "ver8_confirmations": 1,
+   "ver8_confirmed_timeout": 1,
+   "warm_recycled": 16,
+   "workers_started": 32
+  }
+ },
+ "summary": {
+  "all": {
+   "n": 45,
+   "oracle": {
+    "killed": 21,
+    "survived": 22,
+    "timeout": 1,
+    "unviable": 1
+   },
+   "prop": {
+    "child_activated": 18,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "fresh-routed:import-time": 9,
+     "warm": 35,
+     "warm->fresh:timeout": 1
+    },
+    "verdicts": {
+     "killed": 21,
+     "survived": 22,
+     "timeout": 1,
+     "unviable": 1
+    }
+   },
+   "prop-win": {
+    "child_activated": 17,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "fresh-routed:import-time": 9,
+     "warm": 35,
+     "warm->fresh:timeout": 1
+    },
+    "verdicts": {
+     "killed": 21,
+     "survived": 22,
+     "timeout": 1,
+     "unviable": 1
+    }
+   }
+  },
+  "both": {
+   "n": 30,
+   "oracle": {
+    "killed": 14,
+    "survived": 15,
+    "timeout": 1
+   },
+   "prop": {
+    "child_activated": 18,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "warm": 29,
+     "warm->fresh:timeout": 1
+    },
+    "verdicts": {
+     "killed": 14,
+     "survived": 15,
+     "timeout": 1
+    }
+   },
+   "prop-win": {
+    "child_activated": 17,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "warm": 29,
+     "warm->fresh:timeout": 1
+    },
+    "verdicts": {
+     "killed": 14,
+     "survived": 15,
+     "timeout": 1
+    }
+   }
+  },
+  "child-only": {
+   "n": 0,
+   "oracle": {},
+   "prop": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {},
+    "verdicts": {}
+   },
+   "prop-win": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {},
+    "verdicts": {}
+   }
+  },
+  "import-child": {
+   "n": 9,
+   "oracle": {
+    "killed": 3,
+    "survived": 5,
+    "unviable": 1
+   },
+   "prop": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "fresh-routed:import-time": 9
+    },
+    "verdicts": {
+     "killed": 3,
+     "survived": 5,
+     "unviable": 1
+    }
+   },
+   "prop-win": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "fresh-routed:import-time": 9
+    },
+    "verdicts": {
+     "killed": 3,
+     "survived": 5,
+     "unviable": 1
+    }
+   }
+  },
+  "parent-only": {
+   "n": 6,
+   "oracle": {
+    "killed": 4,
+    "survived": 2
+   },
+   "prop": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "warm": 6
+    },
+    "verdicts": {
+     "killed": 4,
+     "survived": 2
+    }
+   },
+   "prop-win": {
+    "child_activated": 0,
+    "child_only_activation": 0,
+    "disagree": 0,
+    "false_kills": 0,
+    "flips": 0,
+    "missed_kills": 0,
+    "paths": {
+     "warm": 6
+    },
+    "verdicts": {
+     "killed": 4,
+     "survived": 2
+    }
+   }
+  }
+ },
+ "tests": 274,
+ "warm_cost_median": {
+  "prop": 0.23077060900004653,
+  "prop-win": 0.2804420790000677
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "python": "3.12.16",
+ "kernel": "5.15.167.4-microsoft-standard-WSL2",
+ "crashes": {
+  "exit 0": {
+   "direct": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 0,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 0,
+     "oom_kills": null
+    }
+   }
+  },
+  "sys.exit(3)": {
+   "direct": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 3,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 3,
+     "oom_kills": null
+    }
+   }
+  },
+  "os._exit(139)": {
+   "direct": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 139,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 139,
+     "oom_kills": null
+    }
+   }
+  },
+  "uncaught exception": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RuntimeError: x"
+   },
+   "cgroup": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RuntimeError: x",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RuntimeError: x",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": null
+    }
+   }
+  },
+  "null deref (ctypes)": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "os.abort()": {
+   "direct": {
+    "rc": -6,
+    "seen_as": "signal SIGABRT",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -6,
+    "seen_as": "signal SIGABRT",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 6,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 134,
+    "seen_as": "signal SIGABRT (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 6,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "raise SIGSEGV": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "faulthandler._sigfpe": {
+   "direct": {
+    "rc": -8,
+    "seen_as": "signal SIGFPE",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -8,
+    "seen_as": "signal SIGFPE",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 8,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 136,
+    "seen_as": "signal SIGFPE (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 8,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "raise SIGBUS": {
+   "direct": {
+    "rc": -7,
+    "seen_as": "signal SIGBUS",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -7,
+    "seen_as": "signal SIGBUS",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 7,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 135,
+    "seen_as": "signal SIGBUS (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 7,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "Python recursion (limit 10**6)": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded"
+   },
+   "cgroup": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": null
+    }
+   }
+  },
+  "C stack overflow": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded while encoding a JSON object"
+   },
+   "cgroup": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded while encoding a JSON object",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "RecursionError: maximum recursion depth exceeded while encoding a JSON object",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": null
+    }
+   }
+  },
+  "SIGKILL self": {
+   "direct": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 137,
+    "seen_as": "signal SIGKILL (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "SIGTERM self": {
+   "direct": {
+    "rc": -15,
+    "seen_as": "signal SIGTERM",
+    "stderr_tail": ""
+   },
+   "cgroup": {
+    "rc": -15,
+    "seen_as": "signal SIGTERM",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 15,
+     "worker_exit": null,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 143,
+    "seen_as": "signal SIGTERM (128+n)",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 15,
+     "worker_exit": null,
+     "oom_kills": null
+    }
+   }
+  },
+  "MemoryError (RLIMIT_AS 1 GB)": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "MemoryError"
+   },
+   "cgroup": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "MemoryError",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": 0
+    }
+   },
+   "pidns": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "stderr_tail": "MemoryError",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "oom_kills": null
+    }
+   }
+  },
+  "OOM kill (cgroup 512 MB)": {
+   "cgroup": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "oom_kills": 1
+    }
+   }
+  }
+ }
+}

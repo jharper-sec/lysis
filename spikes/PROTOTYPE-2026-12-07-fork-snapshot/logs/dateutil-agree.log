@@ -1,0 +1,290 @@
+--- dateutil: zygotes
+  zygote (shared): fork point collection after 0.51s (in-process 0.44s), threads ['MainThread'], capture suspended, rss 37 MB, 9 target modules loaded
+  zygote dateutil.tz._common: fork point import:dateutil.tz._common after 0.49s (in-process 0.42s), threads ['MainThread'], capture started, rss 36 MB, 6 target modules loaded
+  zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.46s (in-process 0.39s), threads ['MainThread'], capture started, rss 35 MB, 8 target modules loaded
+  zygote dateutil.tz.tz: fork point import:dateutil.tz.tz after 0.51s (in-process 0.44s), threads ['MainThread'], capture started, rss 35 MB, 4 target modules loaded
+  deep zygote dateutil.easter: fork point import:dateutil.easter after 0.51s (in-process 0.45s), threads ['MainThread'], capture started, rss 37 MB, 9 target modules loaded
+  deep zygote dateutil.relativedelta: fork point import:dateutil.relativedelta after 0.55s (in-process 0.49s), threads ['MainThread'], capture started, rss 38 MB, 12 target modules loaded
+  deep zygote dateutil.rrule: fork point import:dateutil.rrule after 0.53s (in-process 0.46s), threads ['MainThread'], capture started, rss 38 MB, 15 target modules loaded
+  deep zygote dateutil.tz._common: fork point import:dateutil.tz._common after 0.46s (in-process 0.39s), threads ['MainThread'], capture started, rss 36 MB, 6 target modules loaded
+  deep zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.47s (in-process 0.40s), threads ['MainThread'], capture started, rss 36 MB, 8 target modules loaded
+  deep zygote dateutil.tz.tz: fork point import:dateutil.tz.tz after 0.50s (in-process 0.43s), threads ['MainThread'], capture started, rss 36 MB, 4 target modules loaded
+zygotes: 4 of 8 modules with import-time mutants are imported before collection and need their own zygote
+--- dateutil: zygotes done in 5s
+--- dateutil: agree
+  zygote (shared): fork point collection after 0.55s (in-process 0.48s), threads ['MainThread'], capture suspended, rss 37 MB, 9 target modules loaded
+  zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.50s (in-process 0.43s), threads ['MainThread'], capture started, rss 35 MB, 8 target modules loaded
+  deep zygote dateutil.rrule: fork point import:dateutil.rrule after 0.66s (in-process 0.57s), threads ['MainThread'], capture started, rss 38 MB, 15 target modules loaded
+  Z  026529a072 dateutil.rrule:34 ok 2.5s ready 0.59s ran 739 failed 0 probe 1
+  Zd 0212ad64b8 dateutil.rrule:28 ok 8.4s ready 1.35s ran 32 failed 32 probe 34
+  F  6a28ec4dfc dateutil.tz._tzfile:646 ok 17.2s ready 1.42s ran 3090 failed 3 probe 1
+  Zn a20bb5f5cd dateutil.tz._tzfile:646 ok 17.3s ready 1.09s ran 3090 failed 3 probe 0
+  deep zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.69s (in-process 0.59s), threads ['MainThread'], capture started, rss 36 MB, 8 target modules loaded
+  F  0212ad64b8 dateutil.rrule:28 ok 9.7s ready 1.33s ran 32 failed 32 probe 33
+  Z  010d80f3c5 dateutil.rrule:28 ok 8.9s ready 0.80s ran 32 failed 32 probe 33
+  Zd 4f4b14d5b6 dateutil.tz._tzfile:1250 ok 17.9s ready 1.30s ran 3073 failed 14 probe 1
+  Z  5d22f494ea dateutil.relativedelta:104 ok 8.2s ready 0.76s ran 1584 failed 87 probe 1
+  Zd 5b2aa9ce1e dateutil.tz._tzfile:646 ok 18.6s ready 1.37s ran 3090 failed 3 probe 0
+  zygote dateutil.tz._common: fork point import:dateutil.tz._common after 0.66s (in-process 0.58s), threads ['MainThread'], capture started, rss 35 MB, 6 target modules loaded
+  F  70d3544e38 dateutil.rrule:70 ok 15.1s ready 1.82s ran 845 failed 40 probe 50
+  Zd 814041cac9 dateutil.rrule:31 ok 10.4s ready 1.32s ran 739 failed 60 probe 1
+  Z  3e39fe899e dateutil.rrule:28 ok 9.1s ready 0.81s ran 32 failed 32 probe 33
+  Zn 5249235bee dateutil.tz._common:14 ok 22.9s ready 1.35s ran 5318 failed 11 probe 7
+  F  df89cb6322 dateutil.rrule:1484 ok 11.9s ready 1.47s ran 1584 failed 51 probe 1
+  Zd df89cb6322 dateutil.rrule:1484 ok 12.0s ready 1.35s ran 1584 failed 51 probe 1
+  Zn fe76621fd5 dateutil.tz._tzfile:15 ok 88.3s ready 1.14s ran 2614 failed 1175 probe 1
+  F  ac17f46833 dateutil.rrule:35 ok 9.6s ready 1.42s ran 32 failed 32 probe 33
+  Zn 806dd6dc95 dateutil.tz._tzfile:15 ok 99.8s ready 1.10s ran 2614 failed 1412 probe 1
+  Z  cab356e8c1 dateutil.rrule:37 ok 3.7s ready 0.70s ran 739 failed 7 probe 1
+  Z  7de0584841 dateutil.rrule:29 ok 9.0s ready 0.78s ran 32 failed 32 probe 33
+  Z  1d64ef0d58 dateutil.rrule:1484 ok 5.4s ready 0.87s ran 1584 failed 1 probe 1
+  F  09a3b9866a dateutil.rrule:28 ok 5.0s ready 1.34s ran 739 failed 15 probe 1
+  F  8d402cb707 dateutil.rrule:35 ok 9.8s ready 1.48s ran 32 failed 32 probe 33
+  F  89068bfba9 dateutil.rrule:28 ok 5.0s ready 1.36s ran 739 failed 14 probe 1
+  Z  09a3b9866a dateutil.rrule:28 ok 4.3s ready 0.69s ran 739 failed 15 probe 1
+  Zn df89cb6322 dateutil.rrule:1484 ok 11.6s ready 0.88s ran 1584 failed 51 probe 1
+  Zn 8f695c7210 dateutil.tz._tzfile:1254 ok 18.7s ready 1.30s ran 3073 failed 3 probe 1
+  F  2ce1a13580 dateutil.rrule:32 ok 9.8s ready 1.49s ran 32 failed 32 probe 33
+  Z  3cbef54e5c dateutil.rrule:35 ok 9.2s ready 0.81s ran 32 failed 32 probe 33
+  Zd 4b86b5905f dateutil.rrule:28 ok 8.2s ready 1.33s ran 739 failed 14 probe 1
+  Zd d3bfd6bd6a dateutil.tz._tzfile:1214 ok 18.7s ready 1.32s ran 3053 failed 3 probe 1
+  Z  2ce1a13580 dateutil.rrule:32 ok 9.1s ready 0.83s ran 32 failed 32 probe 33
+  Z  157c2a0931 dateutil.rrule:39 ok 3.1s ready 0.77s ran 739 failed 0 probe 1
+  Zn e5e3b2916f dateutil.rrule:28 ok 9.2s ready 0.84s ran 32 failed 32 probe 33
+  Zn cab356e8c1 dateutil.rrule:37 ok 3.6s ready 0.71s ran 739 failed 7 probe 1
+  Zn 5d22f494ea dateutil.relativedelta:104 ok 8.2s ready 0.75s ran 1584 failed 87 probe 1
+  Zn 6752697685 dateutil.tz._tzfile:793 ok 18.7s ready 1.31s ran 3093 failed 5 probe 1
+  F  e5e3b2916f dateutil.rrule:28 ok 9.8s ready 1.44s ran 32 failed 32 probe 33
+  Zd ac17f46833 dateutil.rrule:35 ok 9.7s ready 1.61s ran 32 failed 32 probe 34
+  Zn 136ec80797 dateutil.rrule:28 ok 8.8s ready 0.82s ran 32 failed 32 probe 33
+  Z  8046dc625c dateutil.easter:12 ok 8.3s ready 0.55s ran 920 failed 103 probe 1
+  F  6673e3297f dateutil.tz._tzfile:1202 ok 12.2s ready 1.34s ran 776 failed 15 probe 1
+  F  b4ef753134 dateutil.rrule:32 ok 8.8s ready 1.21s ran 32 failed 32 probe 33
+  Zn 026529a072 dateutil.rrule:34 ok 2.6s ready 0.62s ran 739 failed 0 probe 1
+  Zd e05fee0e47 dateutil.rrule:40 ok 3.1s ready 1.16s ran 739 failed 0 probe 1
+  Z  b4ef753134 dateutil.rrule:32 ok 7.9s ready 0.71s ran 32 failed 32 probe 33
+  F  ace2a8cae8 dateutil.rrule:28 ok 8.5s ready 1.26s ran 32 failed 32 probe 33
+  Z  fb35573971 dateutil.rrule:32 ok 7.7s ready 0.69s ran 32 failed 32 probe 33
+  Zd 6673e3297f dateutil.tz._tzfile:1202 ok 11.0s ready 0.70s ran 776 failed 15 probe 1
+  Zn de9ea1ca40 dateutil.rrule:29 ok 2.6s ready 0.61s ran 739 failed 0 probe 1
+  Zn fffc0c0fcc dateutil.rrule:38 ok 2.6s ready 0.64s ran 739 failed 0 probe 1
+  Zn 9a29a6e1ad dateutil.rrule:29 ok 18.4s ready 0.62s ran 739 failed 22 probe 1
+  Zn fb35573971 dateutil.rrule:32 ok 7.8s ready 0.77s ran 32 failed 32 probe 33
+  Zn 157c2a0931 dateutil.rrule:39 ok 2.6s ready 0.60s ran 739 failed 0 probe 1
+  deep zygote dateutil.tz.tz: fork point import:dateutil.tz.tz after 0.59s (in-process 0.50s), threads ['MainThread'], capture started, rss 35 MB, 4 target modules loaded
+  Zn ac17f46833 dateutil.rrule:35 ok 7.8s ready 0.67s ran 32 failed 32 probe 33
+  Zn ee21de30ea dateutil.rrule:40 ok 3.0s ready 0.65s ran 739 failed 4 probe 1
+  Zd cab356e8c1 dateutil.rrule:37 ok 3.7s ready 1.18s ran 739 failed 7 probe 1
+  Z  85692c67c0 dateutil.rrule:40 ok 2.9s ready 0.61s ran 739 failed 4 probe 1
+  Zd 157c2a0931 dateutil.rrule:39 ok 3.0s ready 1.13s ran 739 failed 0 probe 1
+  Zd 5716f00885 dateutil.tz.tz:31 ok 14.4s ready 1.10s ran 2614 failed 1 probe 1
+  Zn 00361dce73 dateutil.tz._tzfile:1253 ok 15.8s ready 1.14s ran 3073 failed 3 probe 1
+  Zd cec78c87f5 dateutil.tz._tzfile:15 ok 88.1s ready 1.31s ran 2614 failed 1318 probe 1
+  F  8af0a46075 dateutil.rrule:37 ok 5.0s ready 1.16s ran 739 failed 16 probe 1
+  Zn 1d64ef0d58 dateutil.rrule:1484 ok 4.7s ready 0.71s ran 1584 failed 1 probe 1
+  F  4f4b14d5b6 dateutil.tz._tzfile:1250 ok 15.8s ready 1.54s ran 3073 failed 14 probe 1
+  Z  0212ad64b8 dateutil.rrule:28 ok 7.8s ready 0.68s ran 32 failed 32 probe 33
+  Zd ee21de30ea dateutil.rrule:40 ok 3.5s ready 1.19s ran 739 failed 4 probe 1
+  Zn ee7fdec16c dateutil.rrule:32 ok 7.8s ready 0.65s ran 32 failed 32 probe 33
+  Zn 8d0fb0bc39 dateutil.rrule:29 ok 6.1s ready 0.64s ran 739 failed 5 probe 1
+  deep zygote dateutil.relativedelta: fork point import:dateutil.relativedelta after 0.70s (in-process 0.61s), threads ['MainThread'], capture started, rss 38 MB, 12 target modules loaded
+  F  6752697685 dateutil.tz._tzfile:793 ok 16.6s ready 1.61s ran 3093 failed 5 probe 1
+  Zd 5d22f494ea dateutil.relativedelta:104 ok 7.4s ready 1.05s ran 1584 failed 87 probe 1
+  Zn 8afa4c80e1 dateutil.tz._tzfile:646 ok 15.9s ready 1.09s ran 3090 failed 3 probe 0
+  F  136ec80797 dateutil.rrule:28 ok 8.4s ready 1.23s ran 32 failed 32 probe 33
+  Zd 2ce1a13580 dateutil.rrule:32 ok 8.6s ready 1.36s ran 32 failed 32 probe 34
+  Zd ee7fdec16c dateutil.rrule:32 ok 8.6s ready 1.43s ran 32 failed 32 probe 34
+  Zd de9ea1ca40 dateutil.rrule:29 ok 3.1s ready 1.14s ran 739 failed 0 probe 1
+  Zn 010d80f3c5 dateutil.rrule:28 ok 7.9s ready 0.70s ran 32 failed 32 probe 33
+  F  5d22f494ea dateutil.relativedelta:104 ok 7.6s ready 1.19s ran 1584 failed 87 probe 1
+  F  026529a072 dateutil.rrule:34 ok 3.2s ready 1.16s ran 739 failed 0 probe 1
+  Zn 3e39fe899e dateutil.rrule:28 ok 7.8s ready 0.71s ran 32 failed 32 probe 33
+  Zn 2209849e04 dateutil.rrule:38 ok 2.5s ready 0.62s ran 739 failed 0 probe 1
+  Zn b4ef753134 dateutil.rrule:32 ok 7.9s ready 0.66s ran 32 failed 32 probe 33
+  Zd 1d64ef0d58 dateutil.rrule:1484 ok 5.5s ready 1.16s ran 1584 failed 1 probe 1
+  Z  de9ea1ca40 dateutil.rrule:29 ok 3.0s ready 0.73s ran 739 failed 0 probe 1
+  F  7de0584841 dateutil.rrule:29 ok 9.5s ready 1.27s ran 32 failed 32 probe 33
+  F  ee21de30ea dateutil.rrule:40 ok 4.1s ready 1.32s ran 739 failed 4 probe 1
+  Z  18999f1bc7 dateutil.rrule:28 ok 15.2s ready 0.64s ran 739 failed 35 probe 1
+  Zn 8af0a46075 dateutil.rrule:37 ok 5.1s ready 0.70s ran 739 failed 16 probe 1
+  Z  df89cb6322 dateutil.rrule:1484 ok 10.8s ready 0.86s ran 1584 failed 51 probe 1
+  Zn 18999f1bc7 dateutil.rrule:28 ok 15.2s ready 0.67s ran 739 failed 35 probe 1
+  Zn 89068bfba9 dateutil.rrule:28 ok 3.5s ready 0.58s ran 739 failed 14 probe 1
+  F  fb35573971 dateutil.rrule:32 ok 8.4s ready 1.38s ran 32 failed 32 probe 33
+  Zn 45ac820651 dateutil.rrule:29 ok 3.0s ready 0.56s ran 739 failed 7 probe 1
+  Zd a8441aff78 dateutil.relativedelta:105 ok 6.3s ready 1.07s ran 1584 failed 67 probe 1
+  Zd 646b779157 dateutil.rrule:37 ok 2.8s ready 1.06s ran 739 failed 0 probe 1
+  Zd 806dd6dc95 dateutil.tz._tzfile:15 ok 90.3s ready 1.10s ran 2614 failed 1412 probe 1
+  F  a00d238df3 dateutil.rrule:28 ok 3.0s ready 1.11s ran 739 failed 0 probe 1
+  Zn bda7b6171e dateutil.tz._tzfile:1258 ok 15.1s ready 1.08s ran 3073 failed 46 probe 1
+  Zd 3cbef54e5c dateutil.rrule:35 ok 8.1s ready 1.34s ran 32 failed 32 probe 34
+  Zd 9a29a6e1ad dateutil.rrule:29 ok 18.4s ready 1.11s ran 739 failed 22 probe 1
+  Z  8afa4c80e1 dateutil.tz._tzfile:646 ok 15.2s ready 1.09s ran 3090 failed 3 probe 0
+  Zd b4ef753134 dateutil.rrule:32 ok 8.1s ready 1.26s ran 32 failed 32 probe 34
+  F  010d80f3c5 dateutil.rrule:28 ok 8.0s ready 1.13s ran 32 failed 32 probe 33
+  Z  45ac820651 dateutil.rrule:29 ok 3.0s ready 0.57s ran 739 failed 7 probe 1
+  F  1d64ef0d58 dateutil.rrule:1484 ok 4.9s ready 1.21s ran 1584 failed 1 probe 1
+  Zd 8d0fb0bc39 dateutil.rrule:29 ok 6.3s ready 1.09s ran 739 failed 5 probe 1
+  Z  8d402cb707 dateutil.rrule:35 ok 7.3s ready 0.67s ran 32 failed 32 probe 33
+  F  5b2aa9ce1e dateutil.tz._tzfile:646 ok 15.8s ready 1.58s ran 3090 failed 3 probe 0
+  F  85692c67c0 dateutil.rrule:40 ok 3.5s ready 1.10s ran 739 failed 4 probe 1
+  F  00361dce73 dateutil.tz._tzfile:1253 ok 16.0s ready 1.52s ran 3073 failed 3 probe 1
+  Z  e5e3b2916f dateutil.rrule:28 ok 7.4s ready 0.64s ran 32 failed 32 probe 33
+  Zd 8af0a46075 dateutil.rrule:37 ok 4.8s ready 1.09s ran 739 failed 16 probe 1
+  Zn a8441aff78 dateutil.relativedelta:105 ok 5.6s ready 0.62s ran 1584 failed 67 probe 1
+  Z  ace2a8cae8 dateutil.rrule:28 ok 7.3s ready 0.61s ran 32 failed 32 probe 33
+  Zn e05fee0e47 dateutil.rrule:40 ok 2.3s ready 0.55s ran 739 failed 0 probe 1
+  Z  9a29a6e1ad dateutil.rrule:29 ok 17.6s ready 0.57s ran 739 failed 22 probe 1
+  Zn 2ce1a13580 dateutil.rrule:32 ok 7.2s ready 0.66s ran 32 failed 32 probe 33
+  Zn 6a28ec4dfc dateutil.tz._tzfile:646 ok 14.9s ready 1.06s ran 3090 failed 3 probe 1
+  Zn cec78c87f5 dateutil.tz._tzfile:15 ok 78.2s ready 1.08s ran 2614 failed 1318 probe 1
+  F  a8441aff78 dateutil.relativedelta:105 ok 5.9s ready 1.08s ran 1584 failed 67 probe 1
+  Z  6673e3297f dateutil.tz._tzfile:1202 ok 10.3s ready 0.62s ran 776 failed 15 probe 1
+  Z  4b86b5905f dateutil.rrule:28 ok 6.0s ready 0.54s ran 739 failed 14 probe 1
+  Z  59cf519671 dateutil.rrule:28 ok 2.9s ready 0.54s ran 739 failed 7 probe 1
+  F  157c2a0931 dateutil.rrule:39 ok 2.9s ready 1.05s ran 739 failed 0 probe 1
+  Zd 136ec80797 dateutil.rrule:28 ok 7.8s ready 1.23s ran 32 failed 32 probe 34
+  F  3e39fe899e dateutil.rrule:28 ok 7.6s ready 1.08s ran 32 failed 32 probe 33
+  Zn 7de0584841 dateutil.rrule:29 ok 7.1s ready 0.63s ran 32 failed 32 probe 33
+  Z  8f695c7210 dateutil.tz._tzfile:1254 ok 14.6s ready 1.03s ran 3073 failed 3 probe 1
+  Zn 70d3544e38 dateutil.rrule:70 ok 11.2s ready 0.92s ran 845 failed 40 probe 50
+  Z  70d3544e38 dateutil.rrule:70 ok 11.3s ready 0.88s ran 845 failed 40 probe 50
+  Z  5b2aa9ce1e dateutil.tz._tzfile:646 ok 14.7s ready 0.97s ran 3090 failed 3 probe 0
+  Zn ace2a8cae8 dateutil.rrule:28 ok 7.3s ready 0.60s ran 32 failed 32 probe 33
+  Zn 85692c67c0 dateutil.rrule:40 ok 2.7s ready 0.57s ran 739 failed 4 probe 1
+  Zn 59cf519671 dateutil.rrule:28 ok 2.9s ready 0.55s ran 739 failed 7 probe 1
+  Z  ee21de30ea dateutil.rrule:40 ok 2.7s ready 0.56s ran 739 failed 4 probe 1
+  Zd a00d238df3 dateutil.rrule:28 ok 2.9s ready 1.07s ran 739 failed 0 probe 1
+  Zd fb35573971 dateutil.rrule:32 ok 7.8s ready 1.26s ran 32 failed 32 probe 34
+  Zd 478ae0b143 dateutil.relativedelta:104 ok 7.1s ready 1.02s ran 1584 failed 99 probe 1
+  Zd 85692c67c0 dateutil.rrule:40 ok 3.1s ready 1.03s ran 739 failed 4 probe 1
+  F  8f695c7210 dateutil.tz._tzfile:1254 ok 15.3s ready 1.46s ran 3073 failed 3 probe 1
+  Z  89068bfba9 dateutil.rrule:28 ok 3.3s ready 0.54s ran 739 failed 14 probe 1
+  Zd 6752697685 dateutil.tz._tzfile:793 ok 14.7s ready 1.00s ran 3093 failed 5 probe 1
+  F  ee7fdec16c dateutil.rrule:32 ok 7.6s ready 1.10s ran 32 failed 32 probe 33
+  F  cab356e8c1 dateutil.rrule:37 ok 3.4s ready 1.05s ran 739 failed 7 probe 1
+  zygote dateutil.tz.tz: fork point import:dateutil.tz.tz after 0.51s (in-process 0.44s), threads ['MainThread'], capture started, rss 35 MB, 4 target modules loaded
+  Zn 3cbef54e5c dateutil.rrule:35 ok 7.2s ready 0.63s ran 32 failed 32 probe 33
+  Z  16939ee28b dateutil.rrule:35 ok 7.2s ready 0.63s ran 32 failed 32 probe 33
+  Z  a8441aff78 dateutil.relativedelta:105 ok 5.5s ready 0.59s ran 1584 failed 67 probe 1
+  Zn c308af8aaa dateutil.tz.tz:30 ok 13.6s ready 1.16s ran 760 failed 380 probe 1
+  F  9a29a6e1ad dateutil.rrule:29 ok 17.6s ready 1.04s ran 739 failed 22 probe 1
+  F  8046dc625c dateutil.easter:12 ok 8.0s ready 1.02s ran 920 failed 103 probe 1
+  Zd 16939ee28b dateutil.rrule:35 ok 7.7s ready 1.24s ran 32 failed 32 probe 34
+  deep zygote dateutil.tz._common: fork point import:dateutil.tz._common after 0.50s (in-process 0.43s), threads ['MainThread'], capture started, rss 35 MB, 6 target modules loaded
+  Zd 5249235bee dateutil.tz._common:14 ok 17.4s ready 1.01s ran 5318 failed 11 probe 7
+  Zd fffc0c0fcc dateutil.rrule:38 ok 2.8s ready 1.03s ran 739 failed 0 probe 1
+  Zn 8d402cb707 dateutil.rrule:35 ok 6.7s ready 0.60s ran 32 failed 32 probe 33
+  F  cec78c87f5 dateutil.tz._tzfile:15 ok 76.0s ready 1.45s ran 2614 failed 1318 probe 1
+  Z  c308af8aaa dateutil.tz.tz:30 ok 13.0s ready 1.11s ran 760 failed 380 probe 1
+  Zd 6e7994ebbd dateutil.tz.tz:540 ok 14.9s ready 0.92s ran 2705 failed 39 probe 1
+  Z  fe76621fd5 dateutil.tz._tzfile:15 ok 66.7s ready 1.00s ran 2614 failed 1175 probe 1
+  Zd 3e39fe899e dateutil.rrule:28 ok 7.1s ready 1.14s ran 32 failed 32 probe 34
+  Z  806dd6dc95 dateutil.tz._tzfile:15 ok 78.1s ready 1.00s ran 2614 failed 1412 probe 1
+  Z  00361dce73 dateutil.tz._tzfile:1253 ok 13.4s ready 0.95s ran 3073 failed 3 probe 1
+  Z  6e7994ebbd dateutil.tz.tz:540 ok 14.4s ready 0.90s ran 2705 failed 39 probe 1
+  Zd e6e9625ce9 dateutil.rrule:28 ok 7.0s ready 1.15s ran 32 failed 32 probe 34
+  Z  2209849e04 dateutil.rrule:38 ok 2.1s ready 0.49s ran 739 failed 0 probe 1
+  Z  e05fee0e47 dateutil.rrule:40 ok 2.1s ready 0.52s ran 739 failed 0 probe 1
+  F  bda7b6171e dateutil.tz._tzfile:1258 ok 13.9s ready 1.29s ran 3073 failed 46 probe 1
+  F  de9ea1ca40 dateutil.rrule:29 ok 2.6s ready 0.93s ran 739 failed 0 probe 1
+  F  4b86b5905f dateutil.rrule:28 ok 6.1s ready 0.92s ran 739 failed 14 probe 1
+  Zn 16939ee28b dateutil.rrule:35 ok 6.3s ready 0.58s ran 32 failed 32 probe 33
+  Zd 8afa4c80e1 dateutil.tz._tzfile:646 ok 12.5s ready 0.91s ran 3090 failed 3 probe 0
+  Zn 6e7994ebbd dateutil.tz.tz:540 ok 14.0s ready 0.91s ran 2705 failed 39 probe 1
+  Z  6752697685 dateutil.tz._tzfile:793 ok 12.0s ready 0.90s ran 3093 failed 5 probe 1
+  Z  5716f00885 dateutil.tz.tz:31 ok 10.8s ready 0.83s ran 2614 failed 1 probe 1
+  Zn d3bfd6bd6a dateutil.tz._tzfile:1214 ok 11.9s ready 0.84s ran 3053 failed 3 probe 1
+  Zn 0212ad64b8 dateutil.rrule:28 ok 5.7s ready 0.51s ran 32 failed 32 probe 33
+  Zn 478ae0b143 dateutil.relativedelta:104 ok 5.4s ready 0.50s ran 1584 failed 99 probe 1
+  Zn a00d238df3 dateutil.rrule:28 ok 2.0s ready 0.47s ran 739 failed 0 probe 1
+  Zn 5b2aa9ce1e dateutil.tz._tzfile:646 ok 12.3s ready 0.85s ran 3090 failed 3 probe 0
+  F  16939ee28b dateutil.rrule:35 ok 6.6s ready 0.95s ran 32 failed 32 probe 33
+  Z  a00d238df3 dateutil.rrule:28 ok 1.9s ready 0.50s ran 739 failed 0 probe 1
+  F  5249235bee dateutil.tz._common:14 ok 15.4s ready 1.24s ran 5318 failed 11 probe 7
+  Zd 010d80f3c5 dateutil.rrule:28 ok 6.4s ready 1.09s ran 32 failed 32 probe 34
+  Z  cec78c87f5 dateutil.tz._tzfile:15 ok 62.9s ready 0.89s ran 2614 failed 1318 probe 1
+  Z  a20bb5f5cd dateutil.tz._tzfile:646 ok 12.2s ready 0.88s ran 3090 failed 3 probe 0
+  Z  d3bfd6bd6a dateutil.tz._tzfile:1214 ok 12.1s ready 0.81s ran 3053 failed 3 probe 1
+  F  478ae0b143 dateutil.relativedelta:104 ok 5.7s ready 0.86s ran 1584 failed 99 probe 1
+  F  3cbef54e5c dateutil.rrule:35 ok 6.4s ready 0.92s ran 32 failed 32 probe 33
+  Zd 2209849e04 dateutil.rrule:38 ok 2.4s ready 0.96s ran 739 failed 0 probe 1
+  Z  70be34e7cb dateutil.relativedelta:104 ok 3.9s ready 0.53s ran 1584 failed 19 probe 1
+  Zd bda7b6171e dateutil.tz._tzfile:1258 ok 13.4s ready 0.81s ran 3073 failed 46 probe 1
+  Zn 4f4b14d5b6 dateutil.tz._tzfile:1250 ok 12.9s ready 0.81s ran 3073 failed 14 probe 1
+  F  45ac820651 dateutil.rrule:29 ok 2.9s ready 0.94s ran 739 failed 7 probe 1
+  Z  5249235bee dateutil.tz._common:14 ok 16.4s ready 0.91s ran 5318 failed 11 probe 7
+  Zn e6e9625ce9 dateutil.rrule:28 ok 5.8s ready 0.51s ran 32 failed 32 probe 33
+  F  e05fee0e47 dateutil.rrule:40 ok 2.4s ready 0.84s ran 739 failed 0 probe 1
+  Z  bda7b6171e dateutil.tz._tzfile:1258 ok 12.4s ready 0.90s ran 3073 failed 46 probe 1
+  Z  814041cac9 dateutil.rrule:31 ok 6.4s ready 0.45s ran 739 failed 60 probe 1
+  Zd 59cf519671 dateutil.rrule:28 ok 2.7s ready 0.85s ran 739 failed 7 probe 1
+  F  70be34e7cb dateutil.relativedelta:104 ok 4.1s ready 0.88s ran 1584 failed 19 probe 1
+  Zd 45ac820651 dateutil.rrule:29 ok 2.8s ready 0.87s ran 739 failed 7 probe 1
+  F  2209849e04 dateutil.rrule:38 ok 2.3s ready 0.85s ran 739 failed 0 probe 1
+  F  c308af8aaa dateutil.tz.tz:30 ok 11.6s ready 1.32s ran 760 failed 380 probe 1
+  Z  4f4b14d5b6 dateutil.tz._tzfile:1250 ok 11.5s ready 0.84s ran 3073 failed 14 probe 1
+  Z  478ae0b143 dateutil.relativedelta:104 ok 5.2s ready 0.48s ran 1584 failed 99 probe 1
+  F  8d0fb0bc39 dateutil.rrule:29 ok 5.2s ready 0.90s ran 739 failed 5 probe 1
+  Zd 89068bfba9 dateutil.rrule:28 ok 3.1s ready 0.85s ran 739 failed 14 probe 1
+  Zn 814041cac9 dateutil.rrule:31 ok 6.2s ready 0.46s ran 739 failed 60 probe 1
+  Zn 4b86b5905f dateutil.rrule:28 ok 5.1s ready 0.45s ran 739 failed 14 probe 1
+  Zd 00361dce73 dateutil.tz._tzfile:1253 ok 11.9s ready 0.82s ran 3073 failed 3 probe 1
+  Z  ee7fdec16c dateutil.rrule:32 ok 5.7s ready 0.51s ran 32 failed 32 probe 33
+  Z  8af0a46075 dateutil.rrule:37 ok 3.2s ready 0.45s ran 739 failed 16 probe 1
+  F  fe76621fd5 dateutil.tz._tzfile:15 ok 57.1s ready 1.24s ran 2614 failed 1175 probe 1
+  F  5716f00885 dateutil.tz.tz:31 ok 11.2s ready 1.16s ran 2614 failed 1 probe 1
+  Zd 18999f1bc7 dateutil.rrule:28 ok 11.2s ready 0.85s ran 739 failed 35 probe 1
+  Zd 8f695c7210 dateutil.tz._tzfile:1254 ok 11.7s ready 0.79s ran 3073 failed 3 probe 1
+  Zd 8d402cb707 dateutil.rrule:35 ok 6.3s ready 0.98s ran 32 failed 32 probe 34
+  Zd 70be34e7cb dateutil.relativedelta:104 ok 4.1s ready 0.81s ran 1584 failed 19 probe 1
+  Z  6a28ec4dfc dateutil.tz._tzfile:646 ok 11.9s ready 0.80s ran 3090 failed 3 probe 1
+  Zn 646b779157 dateutil.rrule:37 ok 1.8s ready 0.44s ran 739 failed 0 probe 1
+  F  18999f1bc7 dateutil.rrule:28 ok 11.1s ready 0.84s ran 739 failed 35 probe 1
+  Zd 09a3b9866a dateutil.rrule:28 ok 3.1s ready 0.82s ran 739 failed 15 probe 1
+  Zd a20bb5f5cd dateutil.tz._tzfile:646 ok 11.8s ready 0.82s ran 3090 failed 3 probe 0
+  Zd 6a28ec4dfc dateutil.tz._tzfile:646 ok 11.7s ready 0.82s ran 3090 failed 3 probe 1
+  Z  646b779157 dateutil.rrule:37 ok 1.9s ready 0.46s ran 739 failed 0 probe 1
+  Z  fffc0c0fcc dateutil.rrule:38 ok 1.8s ready 0.44s ran 739 failed 0 probe 1
+  Z  8d0fb0bc39 dateutil.rrule:29 ok 4.7s ready 0.45s ran 739 failed 5 probe 1
+  Zd ace2a8cae8 dateutil.rrule:28 ok 6.3s ready 1.03s ran 32 failed 32 probe 34
+  F  646b779157 dateutil.rrule:37 ok 2.3s ready 0.83s ran 739 failed 0 probe 1
+  Z  ac17f46833 dateutil.rrule:35 ok 5.8s ready 0.50s ran 32 failed 32 probe 33
+  F  a20bb5f5cd dateutil.tz._tzfile:646 ok 12.3s ready 1.16s ran 3090 failed 3 probe 0
+  F  814041cac9 dateutil.rrule:31 ok 6.5s ready 0.84s ran 739 failed 60 probe 1
+  Zn 09a3b9866a dateutil.rrule:28 ok 2.7s ready 0.44s ran 739 failed 15 probe 1
+  Zn 8046dc625c dateutil.easter:12 ok 6.0s ready 0.39s ran 920 failed 103 probe 1
+  Zn 5716f00885 dateutil.tz.tz:31 ok 10.9s ready 0.82s ran 2614 failed 1 probe 1
+  Z  136ec80797 dateutil.rrule:28 ok 5.8s ready 0.51s ran 32 failed 32 probe 33
+  F  59cf519671 dateutil.rrule:28 ok 2.8s ready 0.83s ran 739 failed 7 probe 1
+  F  fffc0c0fcc dateutil.rrule:38 ok 2.3s ready 0.83s ran 739 failed 0 probe 1
+  Zn 6673e3297f dateutil.tz._tzfile:1202 ok 8.4s ready 0.50s ran 776 failed 15 probe 1
+  Zd 7de0584841 dateutil.rrule:29 ok 6.4s ready 1.03s ran 32 failed 32 probe 34
+  Zn 70be34e7cb dateutil.relativedelta:104 ok 3.6s ready 0.49s ran 1584 failed 19 probe 1
+  Zd 026529a072 dateutil.rrule:34 ok 2.3s ready 0.86s ran 739 failed 0 probe 1
+  deep zygote dateutil.easter: fork point import:dateutil.easter after 0.48s (in-process 0.42s), threads ['MainThread'], capture started, rss 37 MB, 9 target modules loaded
+  Zd e5e3b2916f dateutil.rrule:28 ok 6.4s ready 1.04s ran 32 failed 32 probe 34
+  Zd 8046dc625c dateutil.easter:12 ok 6.6s ready 0.83s ran 920 failed 103 probe 1
+  F  6e7994ebbd dateutil.tz.tz:540 ok 13.4s ready 1.16s ran 2705 failed 39 probe 1
+  Zd 70d3544e38 dateutil.rrule:70 ok 9.4s ready 1.01s ran 845 failed 40 probe 50
+  Zd c308af8aaa dateutil.tz.tz:30 ok 10.5s ready 0.96s ran 760 failed 380 probe 1
+  F  d3bfd6bd6a dateutil.tz._tzfile:1214 ok 12.1s ready 1.14s ran 3053 failed 3 probe 1
+  Z  e6e9625ce9 dateutil.rrule:28 ok 5.7s ready 0.50s ran 32 failed 32 probe 33
+  F  e6e9625ce9 dateutil.rrule:28 ok 6.2s ready 0.88s ran 32 failed 32 probe 33
+  F  8afa4c80e1 dateutil.tz._tzfile:646 ok 13.9s ready 1.34s ran 3090 failed 3 probe 0
+  Zd fe76621fd5 dateutil.tz._tzfile:15 ok 57.6s ready 0.81s ran 2614 failed 1175 probe 1
+  F  806dd6dc95 dateutil.tz._tzfile:15 ok 64.8s ready 1.09s ran 2614 failed 1412 probe 1
+--- dateutil: agree done in 1257s
+--- dateutil: analyze
+
+== dateutil: 63 sampled import-time mutants; null 16.3s (ready 1.3s); zygote null differs on 0 tests
+F: {'killed': 37, 'unviable': 18, 'survived': 8}
+Z: {'killed': 37, 'unviable': 18, 'survived': 8}
+Zd: {'killed': 37, 'unviable': 18, 'survived': 8}
+Zn: {'killed': 37, 'unviable': 18, 'survived': 8}
+Z vs F: verdict equal 63/63, detection equal 63/63, outcome vectors equal 63/63, collected equal 63/63, probe hits equal 63/63
+Zd vs F: verdict equal 63/63, detection equal 63/63, outcome vectors equal 63/63, collected equal 63/63, probe hits equal 47/63
+Zn vs F: verdict equal 63/63, detection equal 63/63, outcome vectors equal 63/63, collected equal 63/63, probe hits equal 63/63
+F vs Windows G detection equal: 54/63
+VER-3 prefix confirmations: 46 kills; Fc {'confirmed': 46} 109s; Zc {'confirmed': 46} 85s; Zdc {'confirmed': 46} 101s
+--- dateutil: analyze done in 2s

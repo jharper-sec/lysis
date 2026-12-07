@@ -1,0 +1,22 @@
+--- werkzeug: map
+werkzeug: 1866 mutants {'runtime': 1680, 'import-time': 186}
+--- werkzeug: map done in 3s
+--- werkzeug: sample
+sample: 63 of 63 Windows sample ids found; by kind {'class-body': 24, 'module-assign': 29, 'module-other': 5, 'def-header': 5}
+--- werkzeug: sample done in 0s
+--- werkzeug: null
+  zygote (shared): fork point collection after 0.47s (in-process 0.40s), threads ['MainThread'], capture suspended, rss 38 MB, 0 target modules loaded
+null1: ok wall 5.0s ready 1.7s tests 956 failed 0 [] collect_errors 0
+null2: ok wall 5.0s ready 1.7s tests 956 failed 0 [] collect_errors 0
+nullz: ok wall 4.2s ready 1.1s tests 956 failed 0 [] collect_errors 0
+flaky (fresh vs fresh): 0; zygote vs fresh outcome differences: 0; collected same: True
+--- werkzeug: null done in 10s
+--- werkzeug: reach
+reach: ok wall 5.7s tests 956 failed 0 codes 6914 contexts 1043
+--- werkzeug: reach done in 6s
+--- werkzeug: select
+select: mean S2 194 of 956 tests (20%), empty 0, pre fallbacks 0
+--- werkzeug: select done in 1s
+--- werkzeug: zygotes
+zygotes: 0 of 26 modules with import-time mutants are imported before collection and need their own zygote
+--- werkzeug: zygotes done in 0s

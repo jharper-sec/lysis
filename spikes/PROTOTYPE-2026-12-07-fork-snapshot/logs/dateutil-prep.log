@@ -1,0 +1,25 @@
+--- dateutil: map
+dateutil: 3067 mutants {'runtime': 2866, 'import-time': 201}
+--- dateutil: map done in 13s
+--- dateutil: sample
+sample: 63 of 63 Windows sample ids found; by kind {'module-assign': 47, 'class-body': 12, 'module-other': 3, 'def-header': 1}
+--- dateutil: sample done in 0s
+--- dateutil: null
+  zygote (shared): fork point collection after 0.45s (in-process 0.39s), threads ['MainThread'], capture suspended, rss 37 MB, 9 target modules loaded
+null1: ok wall 15.1s ready 1.3s tests 5318 failed 3 ['tests/test_tz.py::test_gettz_link[tzpath-Europe/Monaco-Europe/Paris]', 'tests/test_tzfile.py::test_gettz_local_abbreviation_without_time_zone_data', 'tests/test_tzpath_data.py::test_dst_matches_tzdata_zi[tzpath]'] collect_errors 0
+null2: ok wall 15.1s ready 1.3s tests 5318 failed 3 ['tests/test_tz.py::test_gettz_link[tzpath-Europe/Monaco-Europe/Paris]', 'tests/test_tzfile.py::test_gettz_local_abbreviation_without_time_zone_data', 'tests/test_tzpath_data.py::test_dst_matches_tzdata_zi[tzpath]'] collect_errors 0
+nullz: ok wall 13.2s ready 0.7s tests 5318 failed 4 ['tests/test_easter.py::test_easter_western[easter_date0]', 'tests/test_tz.py::test_gettz_link[tzpath-Europe/Monaco-Europe/Paris]', 'tests/test_tzfile.py::test_gettz_local_abbreviation_without_time_zone_data'] collect_errors 0
+flaky (fresh vs fresh): 0; zygote vs fresh outcome differences: 1; collected same: True
+--- dateutil: null done in 29s
+--- dateutil: reach
+reach: ok wall 16.7s tests 5318 failed 3 codes 6520 contexts 5440
+--- dateutil: reach done in 18s
+--- dateutil: select
+select: mean S2 1489 of 5318 tests (28%), empty 0, pre fallbacks 1
+--- dateutil: select done in 1s
+--- dateutil: zygotes
+  zygote dateutil.tz._common: fork point import:dateutil.tz._common after 0.37s (in-process 0.31s), threads ['MainThread'], capture started, rss 35 MB, 6 target modules loaded
+  zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.37s (in-process 0.32s), threads ['MainThread'], capture started, rss 35 MB, 8 target modules loaded
+  zygote dateutil.tz.tz: fork point import:dateutil.tz.tz after 0.37s (in-process 0.32s), threads ['MainThread'], capture started, rss 35 MB, 4 target modules loaded
+zygotes: 4 of 8 modules with import-time mutants are imported before collection and need their own zygote
+--- dateutil: zygotes done in 1s

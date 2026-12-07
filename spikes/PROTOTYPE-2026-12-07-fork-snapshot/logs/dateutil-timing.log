@@ -1,0 +1,45 @@
+--- dateutil: timing
+  zygote (shared): fork point collection after 0.37s (in-process 0.32s), threads ['MainThread'], capture suspended, rss 37 MB, 9 target modules loaded
+  zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.34s (in-process 0.30s), threads ['MainThread'], capture started, rss 35 MB, 8 target modules loaded
+  deep zygote dateutil.tz._tzfile: fork point import:dateutil.tz._tzfile after 0.34s (in-process 0.29s), threads ['MainThread'], capture started, rss 35 MB, 8 target modules loaded
+  deep zygote dateutil.rrule: fork point import:dateutil.rrule after 0.40s (in-process 0.35s), threads ['MainThread'], capture started, rss 38 MB, 15 target modules loaded
+  timing Z 00361dce73 ok 1.27s ready 0.70s ran 49
+  timing F 00361dce73 ok 1.62s ready 1.01s ran 49
+  timing Zd 00361dce73 ok 1.25s ready 0.70s ran 49
+  timing F 026529a072 ok 1.97s ready 0.70s ran 739
+  timing Z 026529a072 ok 1.57s ready 0.38s ran 739
+  timing Zd 026529a072 ok 1.55s ready 0.35s ran 739
+  timing F 1d64ef0d58 ok 2.48s ready 0.78s ran 1220
+  timing Z 1d64ef0d58 ok 2.14s ready 0.48s ran 1220
+  timing Zd 1d64ef0d58 ok 2.08s ready 0.44s ran 1220
+  timing F 4f4b14d5b6 ok 1.57s ready 0.99s ran 49
+  timing Z 4f4b14d5b6 ok 1.23s ready 0.68s ran 49
+  timing Zd 4f4b14d5b6 ok 1.21s ready 0.66s ran 49
+  timing Z 5b2aa9ce1e ok 1.21s ready 0.67s ran 65
+  timing F 5b2aa9ce1e ok 1.62s ready 0.97s ran 65
+  timing Zd 5b2aa9ce1e ok 1.23s ready 0.68s ran 65
+  timing F 6a28ec4dfc ok 1.57s ready 0.96s ran 65
+  timing Z 6a28ec4dfc ok 1.23s ready 0.67s ran 65
+  timing Zd 6a28ec4dfc ok 1.23s ready 0.67s ran 65
+  timing F 70d3544e38 ok 1.52s ready 0.90s ran 1
+  timing Z 70d3544e38 ok 1.15s ready 0.60s ran 1
+  timing Zd 70d3544e38 ok 1.13s ready 0.57s ran 1
+  timing F 85692c67c0 ok 1.32s ready 0.69s ran 30
+  timing Z 85692c67c0 ok 0.91s ready 0.37s ran 30
+  timing Zd 85692c67c0 ok 0.89s ready 0.34s ran 30
+  timing F 8d402cb707 ok 1.37s ready 0.74s ran 1
+  timing Z 8d402cb707 ok 0.99s ready 0.42s ran 1
+  timing Zd 8d402cb707 ok 1.07s ready 0.48s ran 1
+  timing F ac17f46833 ok 1.37s ready 0.75s ran 1
+  timing Z ac17f46833 ok 0.99s ready 0.42s ran 1
+  timing Zd ac17f46833 ok 1.09s ready 0.48s ran 1
+  timing Z b4ef753134 ok 0.99s ready 0.42s ran 1
+  timing F b4ef753134 ok 1.42s ready 0.78s ran 1
+  timing Zd b4ef753134 ok 1.05s ready 0.49s ran 1
+  timing F e05fee0e47 ok 1.92s ready 0.69s ran 739
+  timing Z e05fee0e47 ok 1.55s ready 0.37s ran 739
+  timing Zd e05fee0e47 ok 1.51s ready 0.35s ran 739
+F: mean wall 1.65s, mean ready 0.83s
+Z: mean wall 1.27s, mean ready 0.52s
+Zd: mean wall 1.28s, mean ready 0.52s
+--- dateutil: timing done in 28s

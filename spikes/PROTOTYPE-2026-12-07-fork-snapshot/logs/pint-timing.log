@@ -1,0 +1,52 @@
+--- pint: timing
+  zygote (shared): fork point collection after 0.52s (in-process 0.48s), threads ['MainThread'], capture suspended, rss 43 MB, 70 target modules loaded
+  zygote pint.compat: fork point import:pint.compat after 0.40s (in-process 0.35s), threads ['MainThread'], capture started, rss 37 MB, 13 target modules loaded
+  deep zygote pint.compat: fork point import:pint.compat after 0.40s (in-process 0.35s), threads ['MainThread'], capture started, rss 37 MB, 13 target modules loaded
+  zygote pint.pint_eval: fork point import:pint.pint_eval after 0.41s (in-process 0.36s), threads ['MainThread'], capture started, rss 42 MB, 15 target modules loaded
+  deep zygote pint.pint_eval: fork point import:pint.pint_eval after 0.42s (in-process 0.37s), threads ['MainThread'], capture started, rss 42 MB, 15 target modules loaded
+  zygote pint.testing: fork point import:pint.testing after 0.51s (in-process 0.46s), threads ['MainThread'], capture started, rss 43 MB, 68 target modules loaded
+  deep zygote pint.testing: fork point import:pint.testing after 0.51s (in-process 0.46s), threads ['MainThread'], capture started, rss 43 MB, 68 target modules loaded
+  zygote pint.facets.numpy.unit: fork point import:pint.facets.numpy.unit after 0.45s (in-process 0.40s), threads ['MainThread'], capture started, rss 42 MB, 39 target modules loaded
+  deep zygote pint.facets.numpy.unit: fork point import:pint.facets.numpy.unit after 0.46s (in-process 0.41s), threads ['MainThread'], capture started, rss 42 MB, 39 target modules loaded
+  zygote pint.delegates.formatter._format_helpers: fork point import:pint.delegates.formatter._format_helpers after 0.47s (in-process 0.42s), threads ['MainThread'], capture started, rss 42 MB, 57 target modules loaded
+  deep zygote pint.delegates.formatter._format_helpers: fork point import:pint.delegates.formatter._format_helpers after 0.48s (in-process 0.43s), threads ['MainThread'], capture started, rss 42 MB, 57 target modules loaded
+  timing Z 063982218b ok 34.63s ready 1.61s ran 2690
+  timing F 063982218b ok 34.98s ready 1.94s ran 2690
+  timing Zd 063982218b ok 34.25s ready 1.41s ran 2690
+  timing F 5338d5e5cf ok 34.24s ready 1.59s ran 2125
+  timing Z 5338d5e5cf ok 34.22s ready 1.27s ran 2125
+  timing Zd 5338d5e5cf ok 34.15s ready 1.22s ran 2125
+  timing Z 66cf987a36 ok 34.28s ready 1.27s ran 2125
+  timing F 66cf987a36 ok 34.64s ready 1.62s ran 2125
+  timing F 6ec84ede97 ok 1.97s ready 1.31s ran 9
+  timing Z 6ec84ede97 ok 1.43s ready 0.84s ran 9
+  timing Zd 6ec84ede97 ok 1.43s ready 0.84s ran 9
+  timing Zd 66cf987a36 ok 34.26s ready 1.25s ran 2125
+  timing F 81c738c828 ok 30.91s ready 1.61s ran 1899
+  timing Z 81c738c828 ok 30.50s ready 1.26s ran 1899
+  timing Zd 81c738c828 ok 30.51s ready 1.24s ran 1899
+  timing F 9582b113fb ok 1.92s ready 1.29s ran 9
+  timing Z 9582b113fb ok 1.45s ready 0.84s ran 9
+  timing Zd 9582b113fb ok 1.45s ready 0.86s ran 9
+  timing F 9df7ed9acd ok 34.63s ready 1.61s ran 2125
+  timing Z 9df7ed9acd ok 34.35s ready 1.28s ran 2125
+  timing Zd 9df7ed9acd ok 34.04s ready 1.26s ran 2125
+  timing F a509dc7de9 ok 34.73s ready 1.78s ran 2690
+  timing Z a509dc7de9 ok 34.44s ready 1.40s ran 2690
+  timing Zd a509dc7de9 ok 34.43s ready 1.34s ran 2690
+  timing F aef2fdc889 ok 34.14s ready 1.61s ran 2023
+  timing Z aef2fdc889 ok 33.75s ready 1.18s ran 2023
+  timing Zd aef2fdc889 ok 34.17s ready 1.20s ran 2023
+  timing F ba87615c70 ok 34.59s ready 1.59s ran 2125
+  timing Z ba87615c70 ok 34.36s ready 1.29s ran 2125
+  timing Zd ba87615c70 ok 34.44s ready 1.27s ran 2125
+  timing F e71f9443df ok 34.64s ready 1.64s ran 2125
+  timing Z e71f9443df ok 34.47s ready 1.27s ran 2125
+  timing Zd e71f9443df ok 34.21s ready 1.25s ran 2125
+  timing F eb93c8f87d ok 34.64s ready 1.62s ran 2125
+  timing Z eb93c8f87d ok 34.13s ready 1.26s ran 2125
+  timing Zd eb93c8f87d ok 34.00s ready 1.23s ran 2125
+F: mean wall 28.84s, mean ready 1.60s
+Z: mean wall 28.50s, mean ready 1.23s
+Zd: mean wall 28.44s, mean ready 1.20s
+--- pint: timing done in 521s

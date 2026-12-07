@@ -1,0 +1,120 @@
+{
+ "modules_sampled": [
+  "more_itertools.more",
+  "more_itertools.recipes"
+ ],
+ "modules_with_import_time_mutants": [
+  "more_itertools.more",
+  "more_itertools.recipes"
+ ],
+ "need_own_zygote": [],
+ "zstats": {
+  "": {
+   "capture": "suspended",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/log.txt",
+    "10": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/#295094 (deleted)",
+    "11": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/log.txt",
+    "12": "/dev/null",
+    "2": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/log.txt",
+    "3": "pipe:[1545978]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "pipe:[1545979]",
+    "7": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/log.txt",
+    "8": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/#295092 (deleted)",
+    "9": "/work/fs/scratch/tmp/mit/zyg-shared-1be78e0433/log.txt"
+   },
+   "marks": {
+    "t_collection": 0.49,
+    "t_conftest": 0.4674,
+    "t_conftest_end": 0.4687,
+    "t_pytest": 0.4058
+   },
+   "modules_loaded": 310,
+   "point": "collection",
+   "ready_wall": 0.5470172000059392,
+   "rss_kb": 36612,
+   "t": 0.49,
+   "targets_loaded": [],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:more_itertools.more": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/#293737 (deleted)",
+    "10": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/#293738 (deleted)",
+    "11": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/log.txt",
+    "12": "/dev/null",
+    "2": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/#293738 (deleted)",
+    "3": "pipe:[1545983]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/log.txt",
+    "7": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/#293737 (deleted)",
+    "8": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3be934c82c/log.txt",
+    "9": "pipe:[1545984]"
+   },
+   "marks": {
+    "t_collection": 0.5639,
+    "t_conftest": 0.5421,
+    "t_conftest_end": 0.5434,
+    "t_pytest": 0.4835
+   },
+   "modules_loaded": 364,
+   "point": "import:more_itertools.more",
+   "ready_wall": 0.8508357390091987,
+   "rss_kb": 47688,
+   "t": 0.7846,
+   "targets_loaded": [
+    "more_itertools"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:more_itertools.recipes": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/#295104 (deleted)",
+    "10": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/log.txt",
+    "11": "/dev/null",
+    "12": "pipe:[1545987]",
+    "2": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/#295107 (deleted)",
+    "3": "pipe:[1545986]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/log.txt",
+    "7": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/#295104 (deleted)",
+    "8": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/log.txt",
+    "9": "/work/fs/scratch/tmp/mit/zygd-more_itertools.-3f03033bbe/#295107 (deleted)"
+   },
+   "marks": {
+    "t_collection": 0.5502,
+    "t_conftest": 0.5266,
+    "t_conftest_end": 0.528,
+    "t_pytest": 0.4653
+   },
+   "modules_loaded": 367,
+   "point": "import:more_itertools.recipes",
+   "ready_wall": 0.8754600499960361,
+   "rss_kb": 48432,
+   "t": 0.8196,
+   "targets_loaded": [
+    "more_itertools",
+    "more_itertools.more"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+--- werkzeug: timing
+  zygote (shared): fork point collection after 0.38s (in-process 0.34s), threads ['MainThread'], capture suspended, rss 38 MB, 0 target modules loaded
+  deep zygote werkzeug.exceptions: fork point import:werkzeug.exceptions after 0.40s (in-process 0.35s), threads ['MainThread'], capture started, rss 38 MB, 3 target modules loaded
+  deep zygote werkzeug.datastructures.file_storage: fork point import:werkzeug.datastructures.file_storage after 0.42s (in-process 0.37s), threads ['MainThread'], capture started, rss 38 MB, 13 target modules loaded
+  deep zygote werkzeug.serving: fork point import:werkzeug.serving after 0.39s (in-process 0.34s), threads ['MainThread'], capture started, rss 38 MB, 1 target modules loaded
+  deep zygote werkzeug.http: fork point import:werkzeug.http after 0.40s (in-process 0.35s), threads ['MainThread'], capture started, rss 38 MB, 4 target modules loaded
+  deep zygote werkzeug.routing.converters: fork point import:werkzeug.routing.converters after 0.53s (in-process 0.48s), threads ['MainThread'], capture started, rss 43 MB, 39 target modules loaded
+  deep zygote werkzeug.debug.repr: fork point import:werkzeug.debug.repr after 0.75s (in-process 0.70s), threads ['MainThread'], capture started, rss 56 MB, 47 target modules loaded
+  timing Z 200aee820f ok 1.07s ready 0.90s ran 212
+  timing F 200aee820f ok 1.47s ready 1.23s ran 212
+  timing Zd 200aee820f ok 1.03s ready 0.87s ran 212
+  timing F 266bb58b13 ok 1.57s ready 1.24s ran 370
+  timing Z 266bb58b13 ok 1.17s ready 0.90s ran 370
+  timing Zd 266bb58b13 ok 1.15s ready 0.88s ran 370
+  timing F 4521f19090 ok 3.38s ready 1.32s ran 820
+  timing Z 4521f19090 ok 2.97s ready 1.01s ran 820
+  timing F 65ef01e358 ok 1.27s ready 0.99s ran 241
+  timing Z 65ef01e358 ok 0.83s ready 0.63s ran 241
+  timing Zd 4521f19090 ok 2.91s ready 0.98s ran 820
+  timing Zd 65ef01e358 ok 0.83s ready 0.64s ran 241
+  timing F 7524bc038d ok 1.22s ready 0.97s ran 241
+  timing Z 7524bc038d ok 0.85s ready 0.65s ran 241
+  timing Zd 7524bc038d ok 0.83s ready 0.63s ran 241
+  timing F 79913b3daf ok 1.92s ready 0.55s ran 30
+  timing Z 79913b3daf ok 1.56s ready 0.23s ran 30
+  timing F b21c31a17b ok 0.62s ready 0.52s ran 5
+  timing Z b21c31a17b ok 0.22s ready 0.19s ran 5
+  timing Zd b21c31a17b ok 0.08s ready 0.03s ran 5
+  timing Zd 79913b3daf ok 1.49s ready 0.16s ran 30
+  timing Z ba3154fd78 ok 1.71s ready 1.68s ran 0
+  timing F ba3154fd78 ok 2.07s ready 1.99s ran 0
+  timing F ea2d559e3c ok 1.27s ready 1.02s ran 241
+  timing Zd ba3154fd78 ok 1.76s ready 1.73s ran 0
+  timing Z ea2d559e3c ok 0.83s ready 0.64s ran 241
+  timing Zd ea2d559e3c ok 0.83s ready 0.63s ran 241
+  timing F f54e5c9d30 ok 2.07s ready 0.55s ran 129
+  timing Z f54e5c9d30 ok 1.70s ready 0.22s ran 129
+  timing F fb54ee2a7e ok 1.27s ready 1.03s ran 241
+  timing Zd f54e5c9d30 ok 1.67s ready 0.16s ran 129
+  timing Z fb54ee2a7e ok 0.85s ready 0.65s ran 241
+  timing Zd fb54ee2a7e ok 0.97s ready 0.68s ran 241
+  timing F fe95e28f2a ok 1.37s ready 1.10s ran 241
+  timing Z fe95e28f2a ok 0.85s ready 0.65s ran 241
+  timing Zd fe95e28f2a ok 0.83s ready 0.63s ran 241
+F: mean wall 1.62s, mean ready 1.04s
+Z: mean wall 1.22s, mean ready 0.70s
+Zd: mean wall 1.20s, mean ready 0.67s
+--- werkzeug: timing done in 28s

@@ -1,0 +1,30 @@
+--- pint: map
+pint: 1622 mutants {'runtime': 1596, 'import-time': 26}
+--- pint: map done in 1s
+--- pint: sample
+sample: 25 of 25 Windows sample ids found; by kind {'module-assign': 13, 'def-header': 9, 'class-body': 3}
+--- pint: sample done in 0s
+--- pint: null
+  zygote (shared): fork point collection after 0.56s (in-process 0.51s), threads ['MainThread'], capture suspended, rss 43 MB, 70 target modules loaded
+null1: ok wall 40.7s ready 2.1s tests 2690 failed 0 [] collect_errors 0
+null2: ok wall 40.6s ready 2.1s tests 2690 failed 0 [] collect_errors 0
+nullz: ok wall 36.2s ready 1.4s tests 2690 failed 0 [] collect_errors 0
+flaky (fresh vs fresh): 0; zygote vs fresh outcome differences: 0; collected same: True
+--- pint: null done in 78s
+--- pint: reach
+reach: ok wall 45.5s tests 2690 failed 0 codes 5650 contexts 2848
+--- pint: reach done in 46s
+--- pint: select
+select: mean S2 1747 of 2690 tests (65%), empty 4, pre fallbacks 4
+--- pint: select done in 1s
+--- pint: zygotes
+  zygote pint.compat: fork point import:pint.compat after 0.52s (in-process 0.46s), threads ['MainThread'], capture started, rss 37 MB, 13 target modules loaded
+  zygote pint.delegates.formatter._format_helpers: fork point import:pint.delegates.formatter._format_helpers after 0.62s (in-process 0.56s), threads ['MainThread'], capture started, rss 42 MB, 57 target modules loaded
+  zygote pint.facets.numpy.numpy_func: fork point import:pint.facets.numpy.numpy_func after 0.61s (in-process 0.54s), threads ['MainThread'], capture started, rss 42 MB, 38 target modules loaded
+  zygote pint.facets.numpy.quantity: fork point import:pint.facets.numpy.quantity after 0.61s (in-process 0.54s), threads ['MainThread'], capture started, rss 42 MB, 37 target modules loaded
+  zygote pint.facets.numpy.unit: fork point import:pint.facets.numpy.unit after 0.60s (in-process 0.54s), threads ['MainThread'], capture started, rss 42 MB, 39 target modules loaded
+  zygote pint.pint_eval: fork point import:pint.pint_eval after 0.58s (in-process 0.51s), threads ['MainThread'], capture started, rss 42 MB, 15 target modules loaded
+  zygote pint.testing: fork point import:pint.testing after 0.67s (in-process 0.61s), threads ['MainThread'], capture started, rss 43 MB, 68 target modules loaded
+  zygote pint.util: fork point import:pint.util after 0.55s (in-process 0.48s), threads ['MainThread'], capture started, rss 42 MB, 14 target modules loaded
+zygotes: 8 of 9 modules with import-time mutants are imported before collection and need their own zygote
+--- pint: zygotes done in 5s

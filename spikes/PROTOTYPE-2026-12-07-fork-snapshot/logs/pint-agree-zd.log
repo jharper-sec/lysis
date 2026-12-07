@@ -1,0 +1,43 @@
+--- pint: agree
+  deep zygote pint.pint_eval: fork point import:pint.pint_eval after 0.55s (in-process 0.48s), threads ['MainThread'], capture started, rss 42 MB, 15 target modules loaded
+  deep zygote pint.testing: fork point import:pint.testing after 0.83s (in-process 0.76s), threads ['MainThread'], capture started, rss 43 MB, 68 target modules loaded
+  Zd 9582b113fb pint.testing:96 ok 7.7s ready 1.49s ran 573 failed 2 probe 1
+  Zd 4f6026eff3 pint.pint_eval:76 ok 54.9s ready 2.08s ran 2125 failed 0 probe 1
+  Zd eb93c8f87d pint.pint_eval:75 ok 55.0s ready 2.07s ran 2125 failed 0 probe 1
+  Zd 6ec84ede97 pint.testing:96 ok 6.9s ready 1.31s ran 573 failed 1 probe 1
+  Zd cb6bf9c6d7 pint.pint_eval:74 ok 54.2s ready 2.03s ran 2125 failed 0 probe 1
+  Zd 5338d5e5cf pint.pint_eval:439 ok 50.8s ready 1.93s ran 2125 failed 0 probe 1
+  Zd 9df7ed9acd pint.pint_eval:81 ok 50.7s ready 1.94s ran 2125 failed 0 probe 1
+  deep zygote pint.util: fork point import:pint.util after 0.63s (in-process 0.56s), threads ['MainThread'], capture started, rss 42 MB, 14 target modules loaded
+  Zd ba87615c70 pint.pint_eval:93 ok 50.8s ready 1.84s ran 2125 failed 0 probe 1
+  Zd f7dd4dbfe9 pint.pint_eval:80 ok 49.9s ready 1.85s ran 2125 failed 10 probe 1
+  deep zygote pint.facets.numpy.unit: fork point import:pint.facets.numpy.unit after 0.66s (in-process 0.59s), threads ['MainThread'], capture started, rss 42 MB, 39 target modules loaded
+  Zd 9232818297 pint.util:719 ok 51.1s ready 2.09s ran 2690 failed 2 probe 1
+  Zd 07b8b165e8 pint.pint_eval:77 ok 62.9s ready 1.81s ran 2125 failed 212 probe 1
+  Zd 66cf987a36 pint.pint_eval:79 ok 49.8s ready 1.83s ran 2125 failed 0 probe 1
+  Zd a509dc7de9 pint.facets.numpy.unit:16 ok 50.8s ready 2.08s ran 2690 failed 0 probe 1
+  Zd ce7e027444 pint.pint_eval:82 ok 52.9s ready 1.80s ran 2125 failed 79 probe 1
+  deep zygote pint.facets.numpy.quantity: fork point import:pint.facets.numpy.quantity after 0.74s (in-process 0.65s), threads ['MainThread'], capture started, rss 42 MB, 37 target modules loaded
+  Zd 17e82039db pint.pint_eval:73 ok 46.6s ready 1.78s ran 2125 failed 0 probe 1
+  Zd e1425a2e47 pint.pint_eval:78 ok 46.9s ready 1.90s ran 2125 failed 1 probe 1
+  Zd 52c5eaf96c pint.facets.numpy.quantity:67 ok 46.7s ready 1.90s ran 2690 failed 0 probe 1
+  deep zygote pint.compat: fork point import:pint.compat after 0.58s (in-process 0.51s), threads ['MainThread'], capture started, rss 37 MB, 13 target modules loaded
+  Zd 81c738c828 pint.pint_eval:83 ok 45.5s ready 1.65s ran 2125 failed 1 probe 1
+  deep zygote pint.delegates.formatter._format_helpers: fork point import:pint.delegates.formatter._format_helpers after 0.64s (in-process 0.58s), threads ['MainThread'], capture started, rss 42 MB, 57 target modules loaded
+  Zd e71f9443df pint.pint_eval:440 ok 45.4s ready 1.64s ran 2125 failed 0 probe 1
+  Zd 063982218b pint.compat:250 ok 45.9s ready 1.90s ran 2690 failed 0 probe 1
+  Zd aef2fdc889 pint.delegates.formatter._format_helpers:113 ok 43.0s ready 1.49s ran 2023 failed 0 probe 1
+--- pint: agree done in 452s
+--- pint: analyze
+
+== pint: 25 sampled import-time mutants; null 40.7s (ready 2.1s); zygote null differs on 0 tests
+F: {'survived': 13, 'no coverage': 4, 'killed': 8}
+Z: {'survived': 13, 'no coverage': 4, 'killed': 8}
+Zd: {'survived': 13, 'no coverage': 4, 'killed': 8}
+Zn: {'survived': 13, 'no coverage': 4, 'killed': 8}
+Z vs F: verdict equal 25/25, detection equal 25/25, outcome vectors equal 21/21, collected equal 21/21, probe hits equal 21/21
+Zd vs F: verdict equal 25/25, detection equal 25/25, outcome vectors equal 21/21, collected equal 21/21, probe hits equal 21/21
+Zn vs F: verdict equal 25/25, detection equal 25/25, outcome vectors equal 21/21, collected equal 21/21, probe hits equal 21/21
+F vs Windows G detection equal: 24/25
+VER-3 prefix confirmations: 8 kills; Fc {'confirmed': 6, 'suspect': 2} 138s; Zc {'confirmed': 6, 'suspect': 2} 133s; Zdc {'confirmed': 6, 'suspect': 2} 144s
+--- pint: analyze done in 1s

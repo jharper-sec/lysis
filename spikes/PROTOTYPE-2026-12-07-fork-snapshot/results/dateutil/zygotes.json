@@ -1,0 +1,435 @@
+{
+ "modules_sampled": [
+  "dateutil.easter",
+  "dateutil.relativedelta",
+  "dateutil.rrule",
+  "dateutil.tz._common",
+  "dateutil.tz._tzfile",
+  "dateutil.tz.tz"
+ ],
+ "modules_with_import_time_mutants": [
+  "dateutil._version",
+  "dateutil.easter",
+  "dateutil.relativedelta",
+  "dateutil.rrule",
+  "dateutil.tz._common",
+  "dateutil.tz._tzfile",
+  "dateutil.tz.tz",
+  "dateutil.tz.win"
+ ],
+ "need_own_zygote": [
+  "dateutil._version",
+  "dateutil.tz._common",
+  "dateutil.tz._tzfile",
+  "dateutil.tz.tz"
+ ],
+ "zstats": {
+  "": {
+   "capture": "suspended",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/log.txt",
+    "10": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/#293735 (deleted)",
+    "11": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/log.txt",
+    "12": "/dev/null",
+    "2": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/log.txt",
+    "3": "pipe:[1462205]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "pipe:[1462206]",
+    "7": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/log.txt",
+    "8": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/#293701 (deleted)",
+    "9": "/work/fs/scratch/tmp/dateutil/zyg-shared-1dc6ab11ad/log.txt"
+   },
+   "marks": {
+    "t_collection": 0.4409,
+    "t_conftest": 0.3678,
+    "t_conftest_end": 0.4147,
+    "t_pytest": 0.2721
+   },
+   "modules_loaded": 343,
+   "point": "collection",
+   "ready_wall": 0.5086119309999049,
+   "rss_kb": 38572,
+   "t": 0.4409,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzfile",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "dateutil.tz._common": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/#293990 (deleted)",
+    "10": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/#294167 (deleted)",
+    "2": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/#294167 (deleted)",
+    "3": "pipe:[1525551]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/#293990 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._com-27833ab6a8/log.txt",
+    "9": "pipe:[1525552]"
+   },
+   "marks": {
+    "t_conftest": 0.3882,
+    "t_pytest": 0.2862
+   },
+   "modules_loaded": 331,
+   "point": "import:dateutil.tz._common",
+   "ready_wall": 0.49079596599767683,
+   "rss_kb": 36920,
+   "t": 0.4226,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "dateutil.tz._tzfile": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/#294174 (deleted)",
+    "12": "pipe:[1462209]",
+    "2": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/#294175 (deleted)",
+    "3": "pipe:[1462208]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/#294174 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz._tzf-b5935cc8e1/#294175 (deleted)"
+   },
+   "marks": {
+    "t_conftest": 0.3644,
+    "t_pytest": 0.2738
+   },
+   "modules_loaded": 333,
+   "point": "import:dateutil.tz._tzfile",
+   "ready_wall": 0.4623435600005905,
+   "rss_kb": 36844,
+   "t": 0.3934,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "dateutil.tz.tz": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/#294181 (deleted)",
+    "15": "pipe:[1462212]",
+    "2": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/#294182 (deleted)",
+    "3": "pipe:[1462211]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/#294181 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zyg-dateutil.tz.tz-b1c9870b7a/#294182 (deleted)"
+   },
+   "marks": {
+    "t_conftest": 0.4185,
+    "t_pytest": 0.3272
+   },
+   "modules_loaded": 329,
+   "point": "import:dateutil.tz.tz",
+   "ready_wall": 0.5077282000056584,
+   "rss_kb": 36740,
+   "t": 0.4418,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._tzpath"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.easter": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/#294189 (deleted)",
+    "10": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/log.txt",
+    "11": "/dev/null",
+    "18": "pipe:[1525555]",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/#294591 (deleted)",
+    "3": "pipe:[1525554]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/#294189 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.easter-83256168c6/#294591 (deleted)"
+   },
+   "marks": {
+    "t_collection": 0.4364,
+    "t_conftest": 0.3663,
+    "t_conftest_end": 0.4118,
+    "t_pytest": 0.2758
+   },
+   "modules_loaded": 344,
+   "point": "import:dateutil.easter",
+   "ready_wall": 0.5085813199984841,
+   "rss_kb": 38648,
+   "t": 0.446,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzfile",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.relativedelta": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/#294598 (deleted)",
+    "10": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/log.txt",
+    "11": "/dev/null",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/#294599 (deleted)",
+    "21": "pipe:[1517160]",
+    "3": "pipe:[1517159]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/#294598 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.relati-37f4df4ed8/#294599 (deleted)"
+   },
+   "marks": {
+    "t_collection": 0.4542,
+    "t_conftest": 0.3771,
+    "t_conftest_end": 0.4256,
+    "t_pytest": 0.2809
+   },
+   "modules_loaded": 348,
+   "point": "import:dateutil.relativedelta",
+   "ready_wall": 0.5538197189962375,
+   "rss_kb": 39536,
+   "t": 0.4866,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.easter",
+    "dateutil.parser",
+    "dateutil.parser._parser",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzfile",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.rrule": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/#294606 (deleted)",
+    "10": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/log.txt",
+    "11": "/dev/null",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/#294607 (deleted)",
+    "24": "pipe:[1516398]",
+    "3": "pipe:[1516397]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/#294606 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.rrule-37df91e8d0/#294607 (deleted)"
+   },
+   "marks": {
+    "t_collection": 0.4294,
+    "t_conftest": 0.3593,
+    "t_conftest_end": 0.4064,
+    "t_pytest": 0.2703
+   },
+   "modules_loaded": 351,
+   "point": "import:dateutil.rrule",
+   "ready_wall": 0.5326440830031061,
+   "rss_kb": 39608,
+   "t": 0.464,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._common",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.easter",
+    "dateutil.parser",
+    "dateutil.parser._parser",
+    "dateutil.parser.isoparser",
+    "dateutil.relativedelta",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzfile",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.tz._common": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/#294613 (deleted)",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/#294614 (deleted)",
+    "27": "pipe:[1523047]",
+    "3": "pipe:[1523046]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/#294613 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._co-c5e92a3929/#294614 (deleted)"
+   },
+   "marks": {
+    "t_conftest": 0.3626,
+    "t_pytest": 0.2674
+   },
+   "modules_loaded": 331,
+   "point": "import:dateutil.tz._common",
+   "ready_wall": 0.4583637399991858,
+   "rss_kb": 36900,
+   "t": 0.3921,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.tz._tzfile": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/#294695 (deleted)",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/#294696 (deleted)",
+    "3": "pipe:[1522469]",
+    "30": "pipe:[1522470]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/#294695 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz._tz-63b39bd7b2/#294696 (deleted)"
+   },
+   "marks": {
+    "t_conftest": 0.3684,
+    "t_pytest": 0.2748
+   },
+   "modules_loaded": 333,
+   "point": "import:dateutil.tz._tzfile",
+   "ready_wall": 0.46550081899476936,
+   "rss_kb": 36912,
+   "t": 0.3991,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._tzdata_impl",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._common",
+    "dateutil.tz._factories",
+    "dateutil.tz._tzpath",
+    "dateutil.tz.tz"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  },
+  "deep:dateutil.tz.tz": {
+   "capture": "started",
+   "fds": {
+    "0": "/dev/null",
+    "1": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/#294705 (deleted)",
+    "2": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/#294706 (deleted)",
+    "3": "pipe:[1544482]",
+    "33": "pipe:[1544483]",
+    "4": "/dev/null",
+    "5": "/dev/null",
+    "6": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/log.txt",
+    "7": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/#294705 (deleted)",
+    "8": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/log.txt",
+    "9": "/work/fs/scratch/tmp/dateutil/zygd-dateutil.tz.tz-516540791f/#294706 (deleted)"
+   },
+   "marks": {
+    "t_conftest": 0.3995,
+    "t_pytest": 0.3023
+   },
+   "modules_loaded": 329,
+   "point": "import:dateutil.tz.tz",
+   "ready_wall": 0.49767628599511227,
+   "rss_kb": 36916,
+   "t": 0.4254,
+   "targets_loaded": [
+    "dateutil",
+    "dateutil._version",
+    "dateutil.tz",
+    "dateutil.tz._tzpath"
+   ],
+   "tasks": 1,
+   "threads": [
+    "MainThread"
+   ]
+  }
+ }
+}

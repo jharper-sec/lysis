@@ -1,0 +1,598 @@
+{
+ "python": "3.10.22",
+ "os": "27.2.1",
+ "crash_reporter_reports_before": 38,
+ "crashes": {
+  "exit 0": {
+   "direct": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "elapsed_s": 0.01,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 0,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": 0,
+    "seen_as": "exit code 0",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 0,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "sys.exit(3)": {
+   "direct": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "elapsed_s": 0.02,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 3,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": 3,
+    "seen_as": "exit code 3",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 3,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "os._exit(139)": {
+   "direct": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "elapsed_s": 0.1,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 139,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": 139,
+    "seen_as": "signal SIGSEGV (128+n)",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 139,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "uncaught exception": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": "RuntimeError: x"
+   },
+   "reaper+reports": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "RuntimeError: x",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "RuntimeError: x",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "null deref (ctypes)": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 1,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "os.abort()": {
+   "direct": {
+    "rc": -6,
+    "seen_as": "signal SIGABRT",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 1,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -6,
+    "seen_as": "signal SIGABRT",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 6,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -6,
+    "seen_as": "signal SIGABRT",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 6,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "raise SIGSEGV": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 1,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "faulthandler._sigfpe": {
+   "direct": {
+    "rc": -8,
+    "seen_as": "signal SIGFPE",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 1,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -8,
+    "seen_as": "signal SIGFPE",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 8,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -8,
+    "seen_as": "signal SIGFPE",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 8,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "raise SIGBUS": {
+   "direct": {
+    "rc": -10,
+    "seen_as": "signal SIGBUS",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 1,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -10,
+    "seen_as": "signal SIGBUS",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 10,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -10,
+    "seen_as": "signal SIGBUS",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 10,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "SIGILL (raise)": {
+   "direct": {
+    "rc": -4,
+    "seen_as": "signal SIGILL",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -4,
+    "seen_as": "signal SIGILL",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 2,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 4,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -4,
+    "seen_as": "signal SIGILL",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 4,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "Python recursion (limit 10**6)": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "C stack overflow": {
+   "direct": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.07,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.11,
+    "new_crash_reports": 1,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -11,
+    "seen_as": "signal SIGSEGV",
+    "elapsed_s": 0.13,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 11,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "SIGKILL self": {
+   "direct": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "SIGTERM self": {
+   "direct": {
+    "rc": -15,
+    "seen_as": "signal SIGTERM",
+    "elapsed_s": 0.03,
+    "new_crash_reports": 0,
+    "stderr_tail": ""
+   },
+   "reaper+reports": {
+    "rc": -15,
+    "seen_as": "signal SIGTERM",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 15,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": -15,
+    "seen_as": "signal SIGTERM",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 15,
+     "worker_exit": null,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "setrlimit(RLIMIT_AS 1 GB)": {
+   "direct": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.02,
+    "new_crash_reports": 0,
+    "stderr_tail": "ValueError: current limit exceeds maximum limit"
+   },
+   "reaper+reports": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.08,
+    "new_crash_reports": 0,
+    "stderr_tail": "ValueError: current limit exceeds maximum limit",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   },
+   "reaper": {
+    "rc": 1,
+    "seen_as": "exit 1",
+    "elapsed_s": 0.09,
+    "new_crash_reports": 0,
+    "stderr_tail": "ValueError: current limit exceeds maximum limit",
+    "report": {
+     "worker_signal": null,
+     "worker_exit": 1,
+     "memory_cap": null,
+     "mode": "resp",
+     "ended_by": "worker exited"
+    }
+   }
+  },
+  "memory cap (reaper 0.5 GB)": {
+   "reaper+reports": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "elapsed_s": 0.19,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "memory_cap": {
+      "footprint_mb": 1030,
+      "procs": 1
+     },
+     "mode": "resp",
+     "ended_by": "memory cap"
+    }
+   },
+   "reaper": {
+    "rc": -9,
+    "seen_as": "signal SIGKILL",
+    "elapsed_s": 0.18,
+    "new_crash_reports": 0,
+    "stderr_tail": "",
+    "report": {
+     "worker_signal": 9,
+     "worker_exit": null,
+     "memory_cap": {
+      "footprint_mb": 1030,
+      "procs": 1
+     },
+     "mode": "resp",
+     "ended_by": "memory cap"
+    }
+   }
+  }
+ }
+}

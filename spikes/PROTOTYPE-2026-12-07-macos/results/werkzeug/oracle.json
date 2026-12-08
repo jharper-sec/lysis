@@ -1,0 +1,1228 @@
+{
+ "copies_restored": true,
+ "elapsed": 3677.934648541999,
+ "results": {
+  "00bdb0659d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1292561670015857,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8016769999994722,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "027e57e79c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.2966444590019819,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8033645420000539,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "076e38782c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 873.6493685829992,
+   "detail": "OSError: [Errno 22] Invalid argument",
+   "failures": [
+    "tests/middleware/test_http_proxy.py::test_http_proxy"
+   ],
+   "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+   "startup": 0.8027572920000239,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception/setup)"
+  },
+  "08066620af": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.588098166997952,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8020219579993864,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "08a3bc52f3": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0033039580011973,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7209447499990347,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "13c786961d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8336572499974864,
+   "detail": "assert 'raise ValueError(\"inner\")' in \"<!doctype html>\\n<html lang=en>\\n  <head>\\n    <title>KeyError: &#39;outer&#39;\\n // Werkzeug Debugger</title>\\n    <...l",
+   "failures": [
+    "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+   ],
+   "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+   "startup": 0.7379814159976377,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "195c7638ff": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.8573184579981898,
+   "detail": "5 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7468469160012319,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "1a0c36f9d0": {
+   "cost": 1210.8604804170027,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "le \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 88 in reader\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1024 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1082 in _bootstrap_inner\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py\", line 729 in readinto\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py\", line 297 in _read_status\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py\", line 336 in begin\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py\", line 1459 in getresponse\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w0/tests/test_serving.py\", line 273 in test_chunked_request\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 187 in pytest_pyfunc_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 1798 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.729121791999205,
+   "ver8": {
+    "cost": 1210.860644708002,
+    "first": {
+     "cost": 1210.8391397090018,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.12499765236862e-06
+   },
+   "verdict": "timeout"
+  },
+  "1d762b19d5": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.9575643749994924,
+   "detail": "http.client.RemoteDisconnected: Remote end closed connection without response",
+   "failures": [
+    "tests/middleware/test_http_proxy.py::test_http_proxy"
+   ],
+   "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+   "startup": 0.7346314169990364,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception/setup)"
+  },
+  "1e2a9f266e": {
+   "cost": 0.7819688749987108,
+   "detail": "collection error: tests/test_debug.py: /debug/__init__.py:31: in <module>\n    from .tbtools import DebugFrameSummary\nsrc/werkzeug/debug/tbtools.py:63: in <module>\n    HEADER\nE   ",
+   "startup": 0.7548978330014506,
+   "verdict": "unviable"
+  },
+  "200aee820f": {
+   "cost": 0.7728319999987434,
+   "detail": "collected set changed: -['tests/test_exceptions.py::test_passing_response[BadRequest]', 'tests/test_exceptions.py::test_response_body[BadRequest]'] +[]",
+   "startup": 0.7421262080024462,
+   "verdict": "killed (collection)"
+  },
+  "2018eb4e34": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8904650840013346,
+   "detail": "KeyError: 'value'",
+   "failures": [
+    "tests/test_serving.py::test_chunked_request[False]"
+   ],
+   "killer": "tests/test_serving.py::test_chunked_request[False]",
+   "startup": 0.7327818340017984,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "222c31c928": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1815682500018738,
+   "detail": "AssertionError: assert None == 'chunked'",
+   "failures": [
+    "tests/test_serving.py::test_streaming_chunked_response"
+   ],
+   "killer": "tests/test_serving.py::test_streaming_chunked_response",
+   "startup": 0.7443611250018876,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "229844ae56": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.602075959002832,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7563335000013467,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "25af744491": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7852875419994234,
+   "detail": "assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+   "failures": [
+    "tests/sansio/test_multipart.py::test_decoder_simple"
+   ],
+   "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+   "startup": 0.7374622499992256,
+   "teardown_error": null,
+   "tests_run": 17,
+   "verdict": "killed (assertion)"
+  },
+  "2901baa81d": {
+   "cost": 1210.8496877920006,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "Timeout (0:20:07)!\nThread 0x000000016c68f000 [Thread-1 (reader)] (most recent call first):\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 88 in reader\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1024 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1082 in _bootstrap_inner\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w3/tests/conftest.py\", line 217 in wait_for_log\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w3/tests/conftest.py\", line 223 in wait_for_reload\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w3/tests/test_serving.py\", line 136 in test_reloader_sys_path\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 187 in pytest_pyfunc_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 1798 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.8184560410008999,
+   "ver8": {
+    "cost": 1210.8498428329985,
+    "first": {
+     "cost": 1210.8024135829983,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.0420008038636297e-06
+   },
+   "verdict": "timeout"
+  },
+  "2a3be36541": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.4393591250009194,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.715398374999495,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "2c79718af7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0085784580005566,
+   "detail": "87 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7150914999983797,
+   "teardown_error": null,
+   "tests_run": 87,
+   "verdict": "survived"
+  },
+  "2dad333b50": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0176046249980573,
+   "detail": "ConnectionResetError: [Errno 54] Connection reset by peer",
+   "failures": [
+    "tests/test_serving.py::test_server[https]"
+   ],
+   "killer": "tests/test_serving.py::test_server[https]",
+   "startup": 0.818037416000152,
+   "teardown_error": null,
+   "tests_run": 1,
+   "ver8": {
+    "cost": 1.0176828750009008,
+    "first": {
+     "cost": 1210.8072889159994,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 4.999965312890708e-07
+   },
+   "verdict": "killed (exception)"
+  },
+  "307f0e3ca5": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.6645172909993562,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7151133340012166,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "358d5d4c4c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.9296857090012054,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7191467080010625,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "3870787dc5": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8537440840009367,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7092911669969908,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "3ecec79476": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.866952541997307,
+   "detail": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "failures": [
+    "tests/test_serving.py::test_chunked_request[False]"
+   ],
+   "killer": "tests/test_serving.py::test_chunked_request[False]",
+   "startup": 0.7153282500003115,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "41a0d5a3d5": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8872667499999807,
+   "detail": "TypeError: '>' not supported between instances of 'int' and 'NoneType'",
+   "failures": [
+    "tests/test_formparser.py::TestFormParser::test_limiting"
+   ],
+   "killer": "tests/test_formparser.py::TestFormParser::test_limiting",
+   "startup": 0.719300958000531,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (exception)"
+  },
+  "439e76974a": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.522323375000269,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7125829169999633,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "450628d8a4": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8760631670011207,
+   "detail": "TypeError: 'NoneType' object is not subscriptable",
+   "failures": [
+    "tests/middleware/test_http_proxy.py::test_http_proxy"
+   ],
+   "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+   "startup": 0.7114030000011553,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "46ee9a1d1f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.2465604999997595,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.721370040999318,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "47217dd83d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0017575409983692,
+   "detail": "Failed: DID NOT RAISE BadRequest",
+   "failures": [
+    "tests/test_wsgi.py::test_get_host_validate_trusted_hosts"
+   ],
+   "killer": "tests/test_wsgi.py::test_get_host_validate_trusted_hosts",
+   "startup": 0.7221200829990266,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (exception)"
+  },
+  "47c3f8217e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.5198609580002085,
+   "detail": "AssertionError: assert 'http://d.test' == 'http://:p@d.test'",
+   "failures": [
+    "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test]"
+   ],
+   "killer": "tests/test_urls.py::test_uri_empty_auth[http://:p@d.test]",
+   "startup": 0.718634832999669,
+   "teardown_error": null,
+   "tests_run": 93,
+   "verdict": "killed (assertion)"
+  },
+  "4845da40d6": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7676872080010071,
+   "detail": "TypeError: '>' not supported between instances of 'int' and 'NoneType'",
+   "failures": [
+    "tests/sansio/test_multipart.py::test_decoder_simple"
+   ],
+   "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+   "startup": 0.7274709589983104,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "4850cffb3e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.476971209001931,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7285650839985465,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "487dfc67a8": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.672336916999484,
+   "detail": "231 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7280303340012324,
+   "teardown_error": null,
+   "tests_run": 231,
+   "verdict": "survived"
+  },
+  "4aa2103f95": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7926476249995176,
+   "detail": "werkzeug.exceptions.BadRequest: 400 Bad Request: input stream exhausted",
+   "failures": [
+    "tests/test_wsgi.py::test_limited_stream"
+   ],
+   "killer": "tests/test_wsgi.py::test_limited_stream",
+   "startup": 0.7253491659976135,
+   "teardown_error": null,
+   "tests_run": 45,
+   "verdict": "killed (exception)"
+  },
+  "4bd93b5a55": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.15132291700138,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7265099590003956,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "59ef4285c2": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7733597080004984,
+   "detail": "NameError: name 'TemporaryFile' is not defined",
+   "failures": [
+    "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+   ],
+   "killer": "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]",
+   "startup": 0.7176739999995334,
+   "teardown_error": null,
+   "tests_run": 4,
+   "verdict": "killed (exception)"
+  },
+  "5b671b2b36": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.278743124999892,
+   "detail": "http.client.IncompleteRead: IncompleteRead(10 bytes read)",
+   "failures": [
+    "tests/test_serving.py::test_streaming_close_response[crash]"
+   ],
+   "killer": "tests/test_serving.py::test_streaming_close_response[crash]",
+   "startup": 0.7375186249992112,
+   "teardown_error": null,
+   "tests_run": 21,
+   "verdict": "killed (exception)"
+  },
+  "609039ea12": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7599795830028597,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7329383750002307,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "60a9e34554": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.004528790999757,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7423885420030274,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "6598cfa6bf": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.498465207998379,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7229434580003726,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "699aa79613": {
+   "cost": 951.744165250002,
+   "detail": "no result within 951s [fresh]",
+   "dump": "Timeout (0:15:47.867399)!\nThread 0x000000016c053000 [Thread-1 (reader)] (most recent call first):\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 88 in reader\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1024 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1082 in _bootstrap_inner\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w2/tests/conftest.py\", line 217 in wait_for_log\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w2/tests/test_serving.py\", line 135 in test_reloader_sys_path\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 187 in pytest_pyfunc_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 1798 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.778465542000049,
+   "ver8": {
+    "cost": 951.7443203330004,
+    "first": {
+     "cost": 951.6671290830018,
+     "detail": "no result within 951s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 5.000001692678779e-07
+   },
+   "verdict": "timeout"
+  },
+  "699d97277c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.2637184590021207,
+   "detail": "93 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8532873750009458,
+   "teardown_error": null,
+   "tests_run": 93,
+   "verdict": "survived"
+  },
+  "6ae296312e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1290770000014163,
+   "detail": "19 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8433395829997608,
+   "teardown_error": null,
+   "tests_run": 19,
+   "verdict": "survived"
+  },
+  "6df6e3e0a7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 7.193845792000502,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8544522500014864,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "6e34aa9df1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.922867250003037,
+   "detail": "64 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8475213329984399,
+   "teardown_error": null,
+   "tests_run": 64,
+   "verdict": "survived"
+  },
+  "6efe5f2879": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.369631625002512,
+   "detail": "42 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8787130419987079,
+   "teardown_error": null,
+   "tests_run": 42,
+   "verdict": "survived"
+  },
+  "71310bf790": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1271239170018816,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8675571669991768,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "72a1a45ea9": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.2250990410029772,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.9135237080008665,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "749779441f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0333587919994898,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8845110420006677,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "767ae02a9f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.190081333003036,
+   "detail": "AssertionError: assert 59855 == '127.0.0.1'",
+   "failures": [
+    "tests/test_serving.py::test_untrusted_host"
+   ],
+   "killer": "tests/test_serving.py::test_untrusted_host",
+   "startup": 0.9040702499987674,
+   "teardown_error": null,
+   "tests_run": 7,
+   "verdict": "killed (assertion)"
+  },
+  "76b0825675": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 7.297825625002588,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.9156960420004907,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "80c223561a": {
+   "cost": 1210.9622725419977,
+   "detail": "no result within 1210s [fresh]",
+   "dump": "ead 0x000000016e52b000 [Thread-1 (reader)] (most recent call first):\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 88 in reader\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1024 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1082 in _bootstrap_inner\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w1/tests/conftest.py\", line 198 in wait_ready\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w1/tests/conftest.py\", line 115 in __enter__\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py\", line 530 in enter_context\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w1/tests/conftest.py\", line 240 in start_dev_server\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/w1/tests/test_serving.py\", line 62 in test_server\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 187 in pytest_pyfunc_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/python.py\", line 1798 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-werkzeug/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.8673891250000452,
+   "ver8": {
+    "cost": 1210.9626116250001,
+    "first": {
+     "cost": 1210.937934624999,
+     "detail": "no result within 1210s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 5.000001692678779e-07
+   },
+   "verdict": "timeout"
+  },
+  "8aa272dfb4": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.718278124997596,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7354659999982687,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "8f539eeda2": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.9594516249999288,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7438984170003096,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "905bae7868": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7717813330018544,
+   "detail": "5 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.74234108300152,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "9411309795": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.624450041999808,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.729202415997861,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "94976bedfa": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.2283930420016986,
+   "detail": "AssertionError: assert None == 'chunked'",
+   "failures": [
+    "tests/test_serving.py::test_streaming_chunked_response"
+   ],
+   "killer": "tests/test_serving.py::test_streaming_chunked_response",
+   "startup": 0.7906496249997872,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "958e83951f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.123882792002405,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.809263249997457,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "9728f28df2": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.925156541998149,
+   "detail": "185 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8248509160002868,
+   "teardown_error": null,
+   "tests_run": 185,
+   "verdict": "survived"
+  },
+  "983489706c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1300375840000925,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8235126250001485,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "98388b2b34": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.0521020000014687,
+   "detail": "6 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8128556660012691,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "9d82e7aac1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.595565833002183,
+   "detail": "22 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8317199999983131,
+   "teardown_error": null,
+   "tests_run": 22,
+   "verdict": "survived"
+  },
+  "a0f6931301": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.9753304589976324,
+   "detail": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "failures": [
+    "tests/test_serving.py::test_chunked_request[False]"
+   ],
+   "killer": "tests/test_serving.py::test_chunked_request[False]",
+   "startup": 0.8095150830013154,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a239f211e0": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.773420790999808,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.823376249998546,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "a37681cccc": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0116974579977978,
+   "detail": "TypeError: expected string or bytes-like object, got 'tuple'",
+   "failures": [
+    "tests/middleware/test_http_proxy.py::test_http_proxy"
+   ],
+   "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+   "startup": 0.8340097089967458,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a480b8b6ed": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.9181204580017948,
+   "detail": "5 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8328683750005439,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "a5096d3fc7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.8782112920016516,
+   "detail": "3 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8181972499987751,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "survived"
+  },
+  "a61d4f4b1b": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.089337583998713,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8297940419979568,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "a793b3f191": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.084724208998523,
+   "detail": "ConnectionResetError: [Errno 54] Connection reset by peer",
+   "failures": [
+    "tests/test_serving.py::test_server[reloader]"
+   ],
+   "killer": "tests/test_serving.py::test_server[reloader]",
+   "startup": 0.7769905839995772,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "a8764305a8": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1237724589991558,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.834269167000457,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "b13377238e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.137920375000249,
+   "detail": "28 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8537906250021479,
+   "teardown_error": null,
+   "tests_run": 28,
+   "verdict": "survived"
+  },
+  "b6d48db3d2": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8881304589995125,
+   "detail": "UserWarning: Current server name 'spam' doesn't match configured server name 'spam'",
+   "failures": [
+    "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]"
+   ],
+   "killer": "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+   "startup": 0.8258520419985871,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "bacc7bd3a6": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.2695314580014383,
+   "detail": "AssertionError: assert None == 'chunked'",
+   "failures": [
+    "tests/test_serving.py::test_streaming_chunked_response"
+   ],
+   "killer": "tests/test_serving.py::test_streaming_chunked_response",
+   "startup": 0.8411196249981003,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (assertion)"
+  },
+  "bd13607bdd": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.6736467920018185,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.822585791000165,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "bf0998dcb9": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.111578791998909,
+   "detail": "6 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7758669579998241,
+   "teardown_error": null,
+   "tests_run": 6,
+   "verdict": "survived"
+  },
+  "bf63fb37a7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.824799624999287,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8088157499987574,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "bf93a7cb9c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 5.000307250000333,
+   "detail": "137 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.831851666996954,
+   "teardown_error": null,
+   "tests_run": 137,
+   "verdict": "survived"
+  },
+  "c0686a554b": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8677330829996208,
+   "detail": "5 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8379863339978328,
+   "teardown_error": null,
+   "tests_run": 5,
+   "verdict": "survived"
+  },
+  "c07dbf946a": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0665210000006482,
+   "detail": "29 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.78218412500064,
+   "teardown_error": null,
+   "tests_run": 29,
+   "verdict": "survived"
+  },
+  "c332cf7882": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1382582919977722,
+   "detail": "37 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8513105419988278,
+   "teardown_error": null,
+   "tests_run": 37,
+   "verdict": "survived"
+  },
+  "c43f22ffc7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.053836749997572,
+   "detail": "http.client.RemoteDisconnected: Remote end closed connection without response",
+   "failures": [
+    "tests/middleware/test_http_proxy.py::test_http_proxy"
+   ],
+   "killer": "tests/middleware/test_http_proxy.py::test_http_proxy",
+   "startup": 0.8433097919987631,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception/setup)"
+  },
+  "c4b6eaa836": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 881.330743749997,
+   "detail": "OSError: [Errno 22] Invalid argument",
+   "failures": [
+    "tests/test_serving.py::test_streaming_chunked_response"
+   ],
+   "killer": "tests/test_serving.py::test_streaming_chunked_response",
+   "startup": 0.8511416669971368,
+   "teardown_error": null,
+   "tests_run": 22,
+   "verdict": "killed (exception)"
+  },
+  "cfada3373c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1123013329997775,
+   "detail": "23 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.8336156670011405,
+   "teardown_error": null,
+   "tests_run": 23,
+   "verdict": "survived"
+  },
+  "d64f17a110": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8554100000001199,
+   "detail": "1 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7820128750026925,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "survived"
+  },
+  "de41fa58b7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.9962030419992516,
+   "detail": "KeyError: 'value'",
+   "failures": [
+    "tests/test_serving.py::test_chunked_request[False]"
+   ],
+   "killer": "tests/test_serving.py::test_chunked_request[False]",
+   "startup": 0.833090957999957,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "e07c636f98": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.8301078750009765,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.815523958997801,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "e1dc6eb3d6": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8264464170024439,
+   "detail": "AssertionError: assert 'bytes 0-97/*' == 'bytes 0-98/*'",
+   "failures": [
+    "tests/test_http.py::TestRange::test_content_range_parsing"
+   ],
+   "killer": "tests/test_http.py::TestRange::test_content_range_parsing",
+   "startup": 0.7784832500001357,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "e53ad57506": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.627534249997552,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7738209999988612,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "e55fddfccf": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.7958424169992213,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7676861670006474,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  },
+  "e82d9e0b79": {
+   "cost": 0.7705907910021779,
+   "detail": "collected set changed: -['tests/test_exceptions.py::test_passing_response[ServiceUnavailable]', 'tests/test_exceptions.py::test_response_body[ServiceUnavailable]'] +[]",
+   "startup": 0.7398341660009464,
+   "verdict": "killed (collection)"
+  },
+  "ecdd6137a4": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.80059112500021,
+   "detail": "assert [Preamble(dat...data=b'    ')] == [Preamble(dat...data=b'    ')]",
+   "failures": [
+    "tests/sansio/test_multipart.py::test_decoder_simple"
+   ],
+   "killer": "tests/sansio/test_multipart.py::test_decoder_simple",
+   "startup": 0.7593786249999539,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (assertion)"
+  },
+  "f0bd139e1e": {
+   "cost": 0.7922422920019017,
+   "detail": "collected set changed: -['tests/test_exceptions.py::test_passing_response[UnsupportedMediaType]', 'tests/test_exceptions.py::test_response_body[UnsupportedMediaType]'] +[]",
+   "startup": 0.7615719999994326,
+   "verdict": "killed (collection)"
+  },
+  "f0d61089ee": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 4.633340249998582,
+   "detail": "24 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.7627064590014925,
+   "teardown_error": null,
+   "tests_run": 24,
+   "verdict": "survived"
+  },
+  "f5ff80e9a4": {
+   "cost": 0.7918125420001161,
+   "detail": "collected set changed: -['tests/test_exceptions.py::test_passing_response[ExpectationFailed]', 'tests/test_exceptions.py::test_response_body[ExpectationFailed]'] +[]",
+   "startup": 0.7637864589996752,
+   "verdict": "killed (collection)"
+  },
+  "fe3bea00c0": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.8650539580012264,
+   "detail": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+   "failures": [
+    "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+   ],
+   "killer": "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+   "startup": 0.7579088749989751,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "ff5c546763": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.0022051250016375,
+   "detail": "2 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.736892542001442,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "survived"
+  }
+ }
+}

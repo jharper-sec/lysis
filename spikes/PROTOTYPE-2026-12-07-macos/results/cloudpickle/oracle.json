@@ -1,0 +1,607 @@
+{
+ "copies_restored": true,
+ "elapsed": 420.47939979200237,
+ "results": {
+  "03a33a875e": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.1234857499985083,
+   "detail": "AssertionError: b'__mp_main__' != b'cloudpickle.cloudpickle'",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "startup": 0.3112039170009666,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "07ac4d0238": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5140444169992406,
+   "detail": "AttributeError: 'str' object has no attribute '__name__'. Did you mean: '__ne__'?",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "startup": 0.3116974999975355,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "0b50ee32ff": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.513734459000261,
+   "detail": "226 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31125274999794783,
+   "teardown_error": null,
+   "tests_run": 226,
+   "verdict": "survived"
+  },
+  "0f5c672941": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 9.702474874997279,
+   "detail": "62 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3114517499998328,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "1117ef2deb": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.576531457998499,
+   "detail": "231 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.25381449999986216,
+   "teardown_error": null,
+   "tests_run": 231,
+   "verdict": "survived"
+  },
+  "1160a0ea34": {
+   "cost": 209.558494334,
+   "detail": "no result within 209s [fresh]",
+   "dump": "4/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1024 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1082 in _bootstrap_inner\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 185 in _is_registered_pickle_by_value\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 258 in _should_pickle_by_reference\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 1093 in _class_reduce\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 1407 in reducer_override\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 1327 in dump\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/cloudpickle/cloudpickle.py\", line 1558 in dumps\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/scratch/c/c0/tests/cloudpickle_file_test.py\", line 29 in test_empty_file\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+   "startup": 0.23672870899827103,
+   "ver8": {
+    "cost": 209.5586122090026,
+    "first": {
+     "cost": 209.60265620800055,
+     "detail": "no result within 209s [fresh]",
+     "verdict": "timeout"
+    },
+    "waited": 1.2919990695081651e-06
+   },
+   "verdict": "timeout"
+  },
+  "12f94680e0": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3451925840017793,
+   "detail": "TypeError: 'collections._tuplegetter' object is not iterable",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "startup": 0.2804660000001604,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "15945f50ac": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 12.278760665998561,
+   "detail": "246 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3106406659971981,
+   "teardown_error": null,
+   "tests_run": 246,
+   "verdict": "survived"
+  },
+  "177cb3fb50": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.103256416001386,
+   "detail": "80 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.30743641699882573,
+   "teardown_error": null,
+   "tests_run": 80,
+   "verdict": "survived"
+  },
+  "20442454da": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 10.448665250001795,
+   "detail": "62 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.28816508399904706,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "2fdde06b08": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5849548339974717,
+   "detail": "_pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "startup": 0.2959745420012041,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "34e9836cdf": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.876112458001444,
+   "detail": "140 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3086087910014612,
+   "teardown_error": null,
+   "tests_run": 140,
+   "verdict": "survived"
+  },
+  "363232cfec": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 12.006261208000069,
+   "detail": "140 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31139654199796496,
+   "teardown_error": null,
+   "tests_run": 140,
+   "verdict": "survived"
+  },
+  "383bbe34f1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 2.5201338329970895,
+   "detail": "26 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.32435049999912735,
+   "teardown_error": null,
+   "tests_run": 26,
+   "verdict": "survived"
+  },
+  "3b5821e3bd": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 10.779100208997988,
+   "detail": "62 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31168433299899334,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "3b66299c55": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3589130840009602,
+   "detail": "TypeError: cannot check importability of function instances",
+   "failures": [
+    "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file"
+   ],
+   "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "startup": 0.3142812500009313,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "45e26d5e35": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3718608339986531,
+   "detail": "AssertionError: 'Hello world!' != 'ello world!'",
+   "failures": [
+    "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode"
+   ],
+   "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode",
+   "startup": 0.3300457909972465,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "510ecf2fac": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.5855051669968816,
+   "detail": "RuntimeError: script errored with output:",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum",
+   "startup": 0.32059520900293137,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "514a4a1e54": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.5356960830031312,
+   "detail": "8 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31388420799703454,
+   "teardown_error": null,
+   "tests_run": 8,
+   "verdict": "survived"
+  },
+  "55008d7817": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.571423417000915,
+   "detail": "85 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3125327500019921,
+   "teardown_error": null,
+   "tests_run": 85,
+   "verdict": "survived"
+  },
+  "5b6dea349d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 12.818609333000495,
+   "detail": "229 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31385341699933633,
+   "teardown_error": null,
+   "tests_run": 229,
+   "verdict": "survived"
+  },
+  "5e5c52da3d": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.351623209000536,
+   "detail": "8 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31559216599998763,
+   "teardown_error": null,
+   "tests_run": 8,
+   "verdict": "survived"
+  },
+  "614d50422b": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.451098249999632,
+   "detail": "79 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31162879199837334,
+   "teardown_error": null,
+   "tests_run": 79,
+   "verdict": "survived"
+  },
+  "69c4e5160f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3709798329982732,
+   "detail": "TypeError: type() takes 1 or 3 arguments",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "startup": 0.316295333999733,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "7e430bb558": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.37532679200012353,
+   "detail": "AssertionError: assert False",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+   "startup": 0.3076696249991073,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "killed (assertion)"
+  },
+  "8527874957": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6135325410032237,
+   "detail": "_pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "startup": 0.31843841600129963,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "92bc3ccba1": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3532889169982809,
+   "detail": "9 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.32111620800060336,
+   "teardown_error": null,
+   "tests_run": 9,
+   "verdict": "survived"
+  },
+  "9ba0cc0b12": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 12.216743792003399,
+   "detail": "140 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.319666415998654,
+   "teardown_error": null,
+   "tests_run": 140,
+   "verdict": "survived"
+  },
+  "a3461064f9": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.497649166998599,
+   "detail": "80 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3153738330001943,
+   "teardown_error": null,
+   "tests_run": 80,
+   "verdict": "survived"
+  },
+  "ab031973a7": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.017056041000615,
+   "detail": "62 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3130115830026625,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "b718b21ede": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3774054999994405,
+   "detail": "IndexError: list index out of range",
+   "failures": [
+    "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file"
+   ],
+   "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "startup": 0.3284112910005206,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "be3a23ec36": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.6158615419990383,
+   "detail": "_pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "startup": 0.3193624169980467,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "be6d73f363": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.520763583001099,
+   "detail": "79 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.31258120799975586,
+   "teardown_error": null,
+   "tests_run": 79,
+   "verdict": "survived"
+  },
+  "cc86e1a22a": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.134002249997138,
+   "detail": "62 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.3140415000016219,
+   "teardown_error": null,
+   "tests_run": 62,
+   "verdict": "survived"
+  },
+  "cde3ad4133": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.36692779200166115,
+   "detail": "_pickle.PicklingError: Cannot pickle files that are not opened for reading: r",
+   "failures": [
+    "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file"
+   ],
+   "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "startup": 0.3142162910007755,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "cea0833f43": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 6.534039375001157,
+   "detail": "ModuleNotFoundError: No module named 'mock_local_folder'",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "startup": 0.32772320799995214,
+   "teardown_error": null,
+   "tests_run": 96,
+   "verdict": "killed (exception)"
+  },
+  "d450c240cf": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.39614220799921895,
+   "detail": "TypeError: 'type' object is not iterable",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "startup": 0.33113191699885647,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "dcdc69e3f3": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.37762937500156113,
+   "detail": "_pickle.PicklingError: Cannot pickle files that map to tty objects",
+   "failures": [
+    "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file"
+   ],
+   "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "startup": 0.32654837500012945,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "e43218bbd3": {
+   "cost": 0.4378082920011366,
+   "detail": "collection error: tests/cloudpickle_file_test.py: e_type = type(float.__new__.__code__)\n                             ^^^^^^^^^^^^^^^^^^^^^^\nE   AttributeError: 'builtin_function_",
+   "startup": 0.41026691700244555,
+   "verdict": "unviable"
+  },
+  "e65bb7fe7a": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.3893765409993648,
+   "detail": "TypeError: cannot pickle '_abc._abc_data' object",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+   "startup": 0.3182518749999872,
+   "teardown_error": null,
+   "tests_run": 8,
+   "verdict": "killed (exception)"
+  },
+  "e99ae2bf9f": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 11.88945641600003,
+   "detail": "229 tests passed [plain source]",
+   "failures": [],
+   "startup": 0.314966166002705,
+   "teardown_error": null,
+   "tests_run": 229,
+   "verdict": "survived"
+  },
+  "eea045ff20": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 1.3697413340014464,
+   "detail": "AssertionError: b'__main__' != b'cloudpickle.cloudpickle'",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "startup": 0.3260222499993688,
+   "teardown_error": null,
+   "tests_run": 2,
+   "verdict": "killed (assertion)"
+  },
+  "eec01dd7ba": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.49152820800009067,
+   "detail": "TypeError: unsupported operand type(s) for +: 'set' and 'set'",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+   "startup": 0.33477908299755654,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  },
+  "ef8088d8ea": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.39912187500158325,
+   "detail": "KeyError: '__firstlineno__'",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+   "startup": 0.32607358300083433,
+   "teardown_error": null,
+   "tests_run": 3,
+   "verdict": "killed (exception)"
+  },
+  "fd873d6c6c": {
+   "activations": 0,
+   "activations_child": null,
+   "child": null,
+   "cost": 0.38506033299927367,
+   "detail": "IndexError: tuple index out of range",
+   "failures": [
+    "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple"
+   ],
+   "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "startup": 0.3200873749992752,
+   "teardown_error": null,
+   "tests_run": 1,
+   "verdict": "killed (exception)"
+  }
+ }
+}

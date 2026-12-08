@@ -1,0 +1,2360 @@
+{
+ "child_cov": {
+  "collection": [],
+  "final_teardown": [],
+  "summary": {
+   "child_hit_procs": 0,
+   "child_hits": 0,
+   "children": 40,
+   "execve": 1,
+   "fork_hit_procs": 0,
+   "forked": 8,
+   "grandchildren": 0,
+   "loaded": 0,
+   "python_spawns": 30,
+   "spawns": 34,
+   "unbootstrapped": 2
+  },
+  "tests_unbootstrapped": [
+   "tests/test_children.py::test_no_site",
+   "tests/test_children.py::test_other_python"
+  ],
+  "tests_with_children": 37
+ },
+ "cov_elapsed": 22.057387124999877,
+ "coverage": {
+  "tests/test_children.py::test_arch_exec": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "55ce8317a4",
+    "d611d2ba35"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.04719000000000051,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_async_exec": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "5d4acb004c",
+    "976e6ee0ff"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.036844375000100626,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_born_server": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "20507de1bd",
+    "e80ee32690"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.032505582999874605,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_daemon": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "d1e9101d72",
+    "d9eb255066"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 3,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 2,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 20.042212874999905,
+   "fixtures": [
+    "function:::tmp_path",
+    "session:::tmp_path_factory"
+   ],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_env_dump": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "7b5a633c4f",
+    "ad1a27a199"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03808479200006332,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_env_explicit": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "90c1cf76d5",
+    "9afe870d42"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03827512499992736,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_env_explicit_nocf": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "3b7822b817",
+    "8320a03042"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "posix_spawn": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03693283400002656,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_env_explicit_spawn": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "76c91216bd",
+    "99e09f63c8"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03814829099997041,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_environ_clear": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "2275c091a0",
+    "3ee5cd163b"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.038526000000047134,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_fs_long_lived": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "1ef2c98bdc",
+    "3e1da0ab20"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.02035745900002439,
+   "fixtures": [
+    "session:tests/test_children.py::fs_pool"
+   ],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_grandchild": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "0e06afc06c",
+    "f88de8dc38"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 2,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 2,
+    "spawn_how": {
+     "fork_exec": 2
+    },
+    "spawns": 2,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.06995841699995253,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_ignore_env": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "954136c07d",
+    "be822777d8"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "E"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.034677040999895326,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_import_child": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "5a57a15e5b"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.038016209000033996,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_inproc": {
+   "call": [
+    "606d4fc9eb",
+    "8906e50378"
+   ],
+   "child_reached": [],
+   "child_reached_wf": [],
+   "dur": 0.00030154099999890605,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": [
+    "606d4fc9eb",
+    "8906e50378"
+   ]
+  },
+  "tests/test_children.py::test_isolated": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "55ac4dccc7",
+    "936602578d"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "IEs"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03315758300004745,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_killed": {
+   "call": [],
+   "child_reached": [
+    "02a7a33363",
+    "07ff084cfd",
+    "b07b25271d"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.033984459000066636,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_long_lived": {
+   "call": [],
+   "child_reached": [
+    "03bfcf4f96",
+    "07ff084cfd",
+    "c62c763de7"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03251608400000805,
+   "fixtures": [
+    "session:tests/test_children.py::server"
+   ],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_fork_pool": {
+   "call": [],
+   "child_reached": [],
+   "child_reached_wf": [
+    "6b4561f73f",
+    "e4d51b8ba6"
+   ],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.003328415999931167,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_fork_process": {
+   "call": [],
+   "child_reached": [],
+   "child_reached_wf": [
+    "3bbc068a2c",
+    "6a3228fbb4"
+   ],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.0048430829999688285,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_forkserver_pool": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "1ecec8fa11",
+    "fdca16955c"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.020334667000042828,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_forkserver_process": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "15b29a8822",
+    "9aa0c51272"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 3,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {
+     "forkserver": 1,
+     "resource_tracker": 1
+    },
+    "loaded": 0,
+    "python_spawns": 2,
+    "spawn_how": {
+     "fork_exec": 2
+    },
+    "spawns": 2,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.052540333000024475,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_spawn_pool": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "56c1ad0de4",
+    "bc97fdaf1d"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.05645829100012634,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_mp_spawn_process": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "244eaef3f0",
+    "67e8657943"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     "s"
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.052815040999803387,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_no_site": {
+   "call": [],
+   "child_reached": [],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 1,
+    "unbootstrapped_exes": [
+     "python"
+    ],
+    "unbootstrapped_kinds": {
+     "no-site": 1
+    }
+   },
+   "dur": 0.0130322080001406,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_os_execve": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "2d2b61bd30",
+    "8b94cbc1b1"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 1,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "execve": 1,
+     "fork_exec": 1
+    },
+    "spawns": 2,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.06452620899995054,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_os_fork": {
+   "call": [],
+   "child_reached": [],
+   "child_reached_wf": [
+    "5aee4c1c98",
+    "758128d109"
+   ],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 1,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.002996041000187688,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_os_system": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "33df81d292",
+    "68e8f1d85f"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03814108300002772,
+   "fixtures": [
+    "function:::tmp_path",
+    "session:::tmp_path_factory"
+   ],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_other_python": {
+   "call": [],
+   "child_reached": [],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 1,
+    "unbootstrapped_exes": [
+     "python3.13"
+    ],
+    "unbootstrapped_kinds": {
+     "other-interpreter": 1
+    }
+   },
+   "dur": 0.014936832999865146,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_posix_spawn_environ": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "0c2b170bb0",
+    "46bde21317"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "posix_spawn": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03570245800005978,
+   "fixtures": [
+    "function:::tmp_path",
+    "session:::tmp_path_factory"
+   ],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_run_c": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "78fd905d19",
+    "cc53e7d6ac"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03571883299991896,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_run_m": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "1089ddcb0d",
+    "30902115d7",
+    "be0818866e",
+    "da4350c7f1"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03560087500000009,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_run_script": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "0adc38817e",
+    "0f60ff4cc5"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.035181083999987095,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_run_spawn": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "26a531beca",
+    "723c24563c"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.035418250000020635,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_run_spawn_nocf": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "39a8568702",
+    "eb28d22264"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "posix_spawn": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.04917658399995162,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_setsid_child": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "9edbc920c1",
+    "d9d4af4042"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.036362457999985054,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_shell_cmd": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "512df8b74e",
+    "eb40ca2dc2"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.039083291999986614,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_shell_env": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "5e0cff09b4",
+    "cf0f77be40"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.040036874999941574,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  },
+  "tests/test_children.py::test_stderr_empty": {
+   "call": [],
+   "child_reached": [
+    "07ff084cfd",
+    "08e859fa8a",
+    "c54395105b"
+   ],
+   "child_reached_wf": [],
+   "children": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 1,
+    "errors": [],
+    "execve": 0,
+    "flags": [
+     ""
+    ],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 1,
+    "spawn_how": {
+     "fork_exec": 1
+    },
+    "spawns": 1,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   },
+   "dur": 0.03661762499996257,
+   "fixtures": [],
+   "msg": null,
+   "passed": true,
+   "reached": []
+  }
+ },
+ "edges": [],
+ "failing": {},
+ "final_teardown_call": [],
+ "fix_reach": {},
+ "order": {
+  "run": {
+   "elapsed": 21.009123541999998,
+   "ff_failures": [],
+   "safe": true,
+   "unsafe": []
+  },
+  "worker": {
+   "elapsed": 21.009123541999998,
+   "ff_failures": [],
+   "safe": true,
+   "unsafe": []
+  }
+ },
+ "passes": {
+  "run": {
+   "fail1": [],
+   "fail2": [],
+   "nonrerun": [],
+   "pass1": {
+    "tests/test_children.py::test_arch_exec": {
+     "dur": 0.036518291999982466,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_async_exec": {
+     "dur": 0.02712016600003153,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_born_server": {
+     "dur": 0.023541750000049433,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_daemon": {
+     "dur": 20.033503041999893,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_dump": {
+     "dur": 0.029513332999840713,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit": {
+     "dur": 0.028608874999918044,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_nocf": {
+     "dur": 0.03097699999989345,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_spawn": {
+     "dur": 0.02868429099999048,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_environ_clear": {
+     "dur": 0.028360541999973066,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_fs_long_lived": {
+     "dur": 0.015727084000218383,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_grandchild": {
+     "dur": 0.055126167000025816,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_ignore_env": {
+     "dur": 0.026294125000049462,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_import_child": {
+     "dur": 0.026373624999905587,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_inproc": {
+     "dur": 0.0004081249999217107,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_isolated": {
+     "dur": 0.025563958000020648,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_killed": {
+     "dur": 0.024156917000027534,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_long_lived": {
+     "dur": 0.023138499999959095,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_pool": {
+     "dur": 0.0032383339998887095,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_process": {
+     "dur": 0.0049232920000577,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_pool": {
+     "dur": 0.016012833000104365,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_process": {
+     "dur": 0.043786375000081534,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_pool": {
+     "dur": 0.047440250000136075,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_process": {
+     "dur": 0.041153749999921274,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_no_site": {
+     "dur": 0.013045375000046988,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_execve": {
+     "dur": 0.049788291000140816,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_fork": {
+     "dur": 0.0025783749999845895,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_system": {
+     "dur": 0.030024624999896332,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_other_python": {
+     "dur": 0.011639457999990555,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_posix_spawn_environ": {
+     "dur": 0.025493500000038694,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_c": {
+     "dur": 0.026360082999872247,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_m": {
+     "dur": 0.027477791999899637,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_script": {
+     "dur": 0.025959584000020186,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn": {
+     "dur": 0.026506165999990117,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn_nocf": {
+     "dur": 0.05628766699987864,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_setsid_child": {
+     "dur": 0.027077916999814988,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_cmd": {
+     "dur": 0.02954879100002472,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_env": {
+     "dur": 0.030833333000146013,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_stderr_empty": {
+     "dur": 0.02781783299997187,
+     "msg": null,
+     "passed": true
+    }
+   },
+   "pass2": {
+    "tests/test_children.py::test_arch_exec": {
+     "dur": 0.035364167000125235,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_async_exec": {
+     "dur": 0.027125625000053333,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_born_server": {
+     "dur": 0.00027625000006992195,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_daemon": {
+     "dur": 20.031475583999963,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_dump": {
+     "dur": 0.02871683400007896,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit": {
+     "dur": 0.02807595800004492,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_nocf": {
+     "dur": 0.030940916999952606,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_spawn": {
+     "dur": 0.027909750000162603,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_environ_clear": {
+     "dur": 0.028576916000019992,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_fs_long_lived": {
+     "dur": 0.015501625000069907,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_grandchild": {
+     "dur": 0.05502750000005108,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_ignore_env": {
+     "dur": 0.026084666999850015,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_import_child": {
+     "dur": 0.025905041999976675,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_inproc": {
+     "dur": 0.0002615000000787404,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_isolated": {
+     "dur": 0.0256329580001875,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_killed": {
+     "dur": 0.02381554200019309,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_long_lived": {
+     "dur": 0.023231458000054772,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_pool": {
+     "dur": 0.0031386250000196014,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_process": {
+     "dur": 0.0033268750000843283,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_pool": {
+     "dur": 0.016249333000132538,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_process": {
+     "dur": 0.010076250000111031,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_pool": {
+     "dur": 0.045902624999826,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_process": {
+     "dur": 0.04013437499997963,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_no_site": {
+     "dur": 0.012922209000180374,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_execve": {
+     "dur": 0.05052700000010191,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_fork": {
+     "dur": 0.002434499999935724,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_system": {
+     "dur": 0.027759041000081197,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_other_python": {
+     "dur": 0.011946374999979525,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_posix_spawn_environ": {
+     "dur": 0.025293500000088898,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_c": {
+     "dur": 0.026101250000010623,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_m": {
+     "dur": 0.02634933300009834,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_script": {
+     "dur": 0.026272416999972847,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn": {
+     "dur": 0.026310250000051383,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn_nocf": {
+     "dur": 0.05177708300016093,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_setsid_child": {
+     "dur": 0.025803540999959296,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_cmd": {
+     "dur": 0.028901958000005834,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_env": {
+     "dur": 0.03133995899997899,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_stderr_empty": {
+     "dur": 0.026088041000093654,
+     "msg": null,
+     "passed": true
+    }
+   },
+   "startup": 0.1457525840000926,
+   "suite1": 21.035448833000146,
+   "suite2": 20.95568445799995,
+   "teardown_errors": [
+    null,
+    null
+   ],
+   "time_wait_delta": 0
+  },
+  "worker": {
+   "fail1": [],
+   "fail2": [],
+   "nonrerun": [],
+   "pass1": {
+    "tests/test_children.py::test_arch_exec": {
+     "dur": 0.029793458000085593,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_async_exec": {
+     "dur": 0.02623762500002158,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_born_server": {
+     "dur": 0.02300366600002235,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_daemon": {
+     "dur": 20.03221941600009,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_dump": {
+     "dur": 0.027744708000000173,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit": {
+     "dur": 0.027982750000091983,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_nocf": {
+     "dur": 0.03184433299998091,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_spawn": {
+     "dur": 0.027485208000143757,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_environ_clear": {
+     "dur": 0.02849241599983543,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_fs_long_lived": {
+     "dur": 0.0152389160000439,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_grandchild": {
+     "dur": 0.05473695800014866,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_ignore_env": {
+     "dur": 0.025145374999965497,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_import_child": {
+     "dur": 0.02605645799985723,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_inproc": {
+     "dur": 0.00034729100002550695,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_isolated": {
+     "dur": 0.025222875000054046,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_killed": {
+     "dur": 0.02385770900013995,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_long_lived": {
+     "dur": 0.022581709000178307,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_pool": {
+     "dur": 0.0032155000001239387,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_process": {
+     "dur": 0.004717000000027838,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_pool": {
+     "dur": 0.01601195800003552,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_process": {
+     "dur": 0.04162741699997241,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_pool": {
+     "dur": 0.045256291999976384,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_process": {
+     "dur": 0.04066520800006401,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_no_site": {
+     "dur": 0.013027958000066064,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_execve": {
+     "dur": 0.049283040999853256,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_fork": {
+     "dur": 0.0025585829998817644,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_system": {
+     "dur": 0.028079832999992504,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_other_python": {
+     "dur": 0.011375625000027867,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_posix_spawn_environ": {
+     "dur": 0.025429791000078694,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_c": {
+     "dur": 0.02507908400002634,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_m": {
+     "dur": 0.026374000000032538,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_script": {
+     "dur": 0.025234540999917954,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn": {
+     "dur": 0.02573541599986129,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn_nocf": {
+     "dur": 0.05169245800016142,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_setsid_child": {
+     "dur": 0.02512354200007394,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_cmd": {
+     "dur": 0.027496417000065776,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_env": {
+     "dur": 0.030508292000149595,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_stderr_empty": {
+     "dur": 0.025880124999957843,
+     "msg": null,
+     "passed": true
+    }
+   },
+   "pass2": {
+    "tests/test_children.py::test_arch_exec": {
+     "dur": 0.03001345899997432,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_async_exec": {
+     "dur": 0.02628279200007455,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_born_server": {
+     "dur": 0.0002562079998824629,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_daemon": {
+     "dur": 20.03047029100003,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_dump": {
+     "dur": 0.02841354199995294,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit": {
+     "dur": 0.02864699999986442,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_nocf": {
+     "dur": 0.031044415999986086,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_env_explicit_spawn": {
+     "dur": 0.028201249999938227,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_environ_clear": {
+     "dur": 0.0282313749999048,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_fs_long_lived": {
+     "dur": 0.0004217919999973674,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_grandchild": {
+     "dur": 0.054013916000030804,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_ignore_env": {
+     "dur": 0.02618016700012049,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_import_child": {
+     "dur": 0.025752166999836845,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_inproc": {
+     "dur": 0.00023758399993312196,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_isolated": {
+     "dur": 0.025228916000060053,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_killed": {
+     "dur": 0.023685375000013664,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_long_lived": {
+     "dur": 0.0002602499998829444,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_pool": {
+     "dur": 0.003013208000083978,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_fork_process": {
+     "dur": 0.0033717080000315036,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_pool": {
+     "dur": 0.015624958999978844,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_forkserver_process": {
+     "dur": 0.009725917000196205,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_pool": {
+     "dur": 0.04659283299997696,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_mp_spawn_process": {
+     "dur": 0.03988212499984911,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_no_site": {
+     "dur": 0.013017541000181154,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_execve": {
+     "dur": 0.04942883300009271,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_fork": {
+     "dur": 0.002563750000035725,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_os_system": {
+     "dur": 0.026739874999975655,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_other_python": {
+     "dur": 0.011513749999949141,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_posix_spawn_environ": {
+     "dur": 0.02470804099993984,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_c": {
+     "dur": 0.02500812500011307,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_m": {
+     "dur": 0.02577704200007247,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_script": {
+     "dur": 0.025516375000051994,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn": {
+     "dur": 0.025721291000081692,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_run_spawn_nocf": {
+     "dur": 0.05418437499997708,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_setsid_child": {
+     "dur": 0.02577704200007247,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_cmd": {
+     "dur": 0.027639375000035216,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_shell_env": {
+     "dur": 0.030933959000094546,
+     "msg": null,
+     "passed": true
+    },
+    "tests/test_children.py::test_stderr_empty": {
+     "dur": 0.02609024999992471,
+     "msg": null,
+     "passed": true
+    }
+   },
+   "startup": 0.13654049999991003,
+   "suite1": 20.99676508399989,
+   "suite2": 20.90274070800001,
+   "teardown_errors": [
+    null,
+    null
+   ],
+   "time_wait_delta": 0
+  }
+ },
+ "ready": {
+  "bypassed": {},
+  "collect_errors": [],
+  "collection_child": {
+   "reached": [],
+   "summary": {
+    "child_hit_procs": 0,
+    "child_hits": 0,
+    "children": 0,
+    "errors": [],
+    "execve": 0,
+    "flags": [],
+    "foreign_hits": [],
+    "fork_hit_procs": 0,
+    "forked": 0,
+    "grandchildren": 0,
+    "infra": {},
+    "loaded": 0,
+    "python_spawns": 0,
+    "spawn_how": {},
+    "spawns": 0,
+    "unbootstrapped": 0,
+    "unbootstrapped_exes": [],
+    "unbootstrapped_kinds": {}
+   }
+  },
+  "import_hits": {},
+  "import_reached": [
+   "07ff084cfd"
+  ],
+  "instrument_errors": {},
+  "instrumented": {
+   "childpkg": 76
+  },
+  "pid": 6891,
+  "ready": true,
+  "session_events": [],
+  "tests": [
+   "tests/test_children.py::test_inproc",
+   "tests/test_children.py::test_import_child",
+   "tests/test_children.py::test_run_script",
+   "tests/test_children.py::test_run_spawn",
+   "tests/test_children.py::test_run_c",
+   "tests/test_children.py::test_run_m",
+   "tests/test_children.py::test_env_explicit",
+   "tests/test_children.py::test_env_explicit_spawn",
+   "tests/test_children.py::test_environ_clear",
+   "tests/test_children.py::test_isolated",
+   "tests/test_children.py::test_ignore_env",
+   "tests/test_children.py::test_no_site",
+   "tests/test_children.py::test_os_system",
+   "tests/test_children.py::test_os_execve",
+   "tests/test_children.py::test_posix_spawn_environ",
+   "tests/test_children.py::test_mp_fork_process",
+   "tests/test_children.py::test_mp_fork_pool",
+   "tests/test_children.py::test_mp_forkserver_process",
+   "tests/test_children.py::test_mp_forkserver_pool",
+   "tests/test_children.py::test_mp_spawn_process",
+   "tests/test_children.py::test_mp_spawn_pool",
+   "tests/test_children.py::test_os_fork",
+   "tests/test_children.py::test_grandchild",
+   "tests/test_children.py::test_killed",
+   "tests/test_children.py::test_long_lived",
+   "tests/test_children.py::test_fs_long_lived",
+   "tests/test_children.py::test_other_python",
+   "tests/test_children.py::test_stderr_empty",
+   "tests/test_children.py::test_env_dump",
+   "tests/test_children.py::test_shell_cmd",
+   "tests/test_children.py::test_shell_env",
+   "tests/test_children.py::test_async_exec",
+   "tests/test_children.py::test_born_server",
+   "tests/test_children.py::test_setsid_child",
+   "tests/test_children.py::test_daemon",
+   "tests/test_children.py::test_run_spawn_nocf",
+   "tests/test_children.py::test_env_explicit_nocf",
+   "tests/test_children.py::test_arch_exec"
+  ]
+ },
+ "scopes": {
+  "function:::tmp_path": "function",
+  "session:::tmp_path_factory": "session",
+  "session:tests/test_children.py::fs_pool": "session",
+  "session:tests/test_children.py::server": "session"
+ },
+ "session_events_cov": [
+  [
+   "session:::tmp_path_factory",
+   ""
+  ],
+  [
+   "session:tests/test_children.py::server",
+   ""
+  ],
+  [
+   "session:tests/test_children.py::fs_pool",
+   ""
+  ]
+ ]
+}

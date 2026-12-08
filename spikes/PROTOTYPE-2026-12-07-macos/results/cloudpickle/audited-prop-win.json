@@ -1,0 +1,3553 @@
+{
+ "elapsed": 525.0958606249987,
+ "events": [
+  {
+   "confirmed": "timeout",
+   "first": "no result within 211s [fresh]",
+   "kind": "ver8",
+   "mutant": "1160a0ea34"
+  }
+ ],
+ "level": "win",
+ "mech": "resp",
+ "monitor": {
+  "enabled": true,
+  "peak_time_wait": 0,
+  "range": 16384,
+  "threshold": 13926.4,
+  "waited": 0.0,
+  "waits": 0
+ },
+ "null_cache": {
+  "42920216d5647cab": {
+   "cost": 7.818841750002321,
+   "failures": [],
+   "n": 62
+  }
+ },
+ "order_safe": true,
+ "pool": 3,
+ "results": {
+  "03a33a875e": {
+   "cost": 0.1315312910010107,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule [warm] AssertionError: b'__mp_main__' != b'cloudpickle.cloudpickle'",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 6008,
+    "activations_child": 104,
+    "activations_parent": 5904,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 104,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.04083191699828603,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule [warm] AssertionError: b'__mp_main__' != b'cloudpickle.cloudpickle'",
+    "elapsed": 0.13123895799799357,
+    "gc_elapsed": 0.0007474579979316331,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005900830001337454,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0008999999990919605,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0007085830002324656,
+     "reverted": 1,
+     "scan_s": 0.0002837920001184102,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "07ac4d0238": {
+   "cost": 0.02719529200112447,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar [warm] AttributeError: 'str' object has no attribute '__name__'. Did you mean: '__ne__'?",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0005600000004051253,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar [warm] AttributeError: 'str' object has no attribute '__name__'. Did you mean: '__ne__'?",
+    "elapsed": 0.02704766599708819,
+    "gc_elapsed": 0.0006035410006006714,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006851670004834887,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0005778330014436506,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005791670009784866,
+     "reverted": 1,
+     "scan_s": 0.00023808300102245994,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "0b50ee32ff": {
+   "cost": 9.932583292000345,
+   "final": {
+    "detail": "226 tests passed, activations=3813 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.20162087499920744,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3813,
+    "activations_child": 114,
+    "activations_parent": 3699,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 10,
+     "child_hits": 114,
+     "children": 31,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 30,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "226 tests passed, activations=3813 [warm]",
+    "elapsed": 9.730575208999653,
+    "gc_elapsed": 0.00406654200196499,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000490541999170091,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0006244579999474809,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0011410839979362208,
+     "reverted": 1,
+     "scan_s": 0.00017912499970407225,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 226,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "0f5c672941": {
+   "cost": 8.888615292002214,
+   "final": {
+    "activations": 33,
+    "activations_child": 32,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 32,
+     "child_hits": 32,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 8.888615292002214,
+    "detail": "62 tests passed, activations=33 [fresh]",
+    "failures": [],
+    "startup": 0.18978312499893946,
+    "teardown_error": null,
+    "tests_run": 62,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "1117ef2deb": {
+   "cost": 9.889633291997598,
+   "final": {
+    "detail": "231 tests passed, activations=3886 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19779820799885783,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3886,
+    "activations_child": 116,
+    "activations_parent": 3770,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 12,
+     "child_hits": 116,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "231 tests passed, activations=3886 [warm]",
+    "elapsed": 9.691383166999003,
+    "gc_elapsed": 0.0038799590001872275,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00044212499778950587,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0072179999988293275,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0010971250012516975,
+     "reverted": 1,
+     "scan_s": 0.00015108300067367963,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 231,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "1160a0ea34": {
+   "cost": 312.7595343749963,
+   "escalation": "timeout",
+   "final": {
+    "cost": 211.73949370899936,
+    "detail": "no result within 211s [fresh]",
+    "dump": "/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/threading.py\", line 1044 in _bootstrap\n\nThread 0x00000002056b5300 (most recent call first):\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/switch.py\", line 21 in hit\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 185 in _is_registered_pickle_by_value\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 258 in _should_pickle_by_reference\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 1093 in _class_reduce\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 1407 in reducer_override\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 1327 in dump\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/cloudpickle/cloudpickle.py\", line 1558 in dumps\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/tests/cloudpickle_test.py\", line 74 in pickle_depickle\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/clones/cloudpickle/tests/cloudpickle_test.py\", line 842 in test_NotImplementedType\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 615 in _callTestMethod\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 669 in run\n  File \"/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/case.py\", line 725 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/unittest.py\", line 408 in runtest\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 184 in pytest_runtest_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 250 in <lambda>\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 361 in from_call\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 249 in call_and_report\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 139 in runtestprotocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/runner.py\", line 118 in pytest_runtest_protocol\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 275 in run_item\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 302 in run_list\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 514 in pytest_runtestloop\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 387 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 333 in wrap_session\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/main.py\", line 380 in pytest_cmdline_main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_execution.py\", line 147 in _multicall\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_manager.py\", line 183 in _hookexec\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/pluggy/_caller.py\", line 197 in __call__\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 262 in _main\n  File \"/private/tmp/claude-501/s/468005108825/scratchpad/work/venv-cloudpickle/lib/python3.14/site-packages/_pytest/config/__init__.py\", line 231 in main\n  File \"/Users/harper/git/lysis/spikes/PROTOTYPE-2026-12-07-macos/lysis_spike/worker.py\", line 557 in main\n  File \"<string>\", line 1 in <module>\n",
+    "startup": 0.17881750000015018,
+    "ver8": {
+     "cost": 211.73959212499904,
+     "first": {
+      "cost": 211.7393633749998,
+      "detail": "no result within 211s [fresh]",
+      "verdict": "timeout"
+     },
+     "waited": 8.33999365568161e-07
+    },
+    "verdict": "timeout"
+   },
+   "path": "warm->fresh",
+   "recycle_cost": 0.1744468329998199,
+   "recycled": true,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "reason": "timeout",
+    "verdict": "timeout"
+   },
+   "warm_cost": 100.84559383299711
+  },
+  "12f94680e0": {
+   "cost": 0.03016587499951129,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass [warm] TypeError: Can only register classes",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 27,
+    "activations_child": 0,
+    "activations_parent": 27,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006729169981554151,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass [warm] TypeError: Can only register classes",
+    "elapsed": 0.02999199999976554,
+    "gc_elapsed": 0.0007062080003379378,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004779580012836959,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.000696708000759827,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005924580000282731,
+     "reverted": 1,
+     "scan_s": 0.00017287499940721318,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "15945f50ac": {
+   "cost": 9.944461292001506,
+   "final": {
+    "detail": "246 tests passed, activations=672 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.17887237499962794,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 672,
+    "activations_child": 140,
+    "activations_parent": 532,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 22,
+     "child_hits": 140,
+     "children": 31,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 30,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "246 tests passed, activations=672 [warm]",
+    "elapsed": 9.765127915998164,
+    "gc_elapsed": 0.003485333996650297,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004403339989949018,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006973250001465203,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0010215840011369437,
+     "reverted": 1,
+     "scan_s": 0.0001504580031905789,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 246,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "177cb3fb50": {
+   "cost": 5.253728208001121,
+   "final": {
+    "detail": "80 tests passed, activations=288 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19736399999965215,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 288,
+    "activations_child": 12,
+    "activations_parent": 276,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 6,
+     "child_hits": 12,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "80 tests passed, activations=288 [warm]",
+    "elapsed": 5.0560314590002235,
+    "gc_elapsed": 0.0011521669985086191,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00045020899779046886,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0070765419986855704,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008779999989201315,
+     "reverted": 1,
+     "scan_s": 0.00015212500147754326,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 80,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "20442454da": {
+   "cost": 9.190448041998025,
+   "final": {
+    "activations": 33,
+    "activations_child": 32,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 32,
+     "child_hits": 32,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 9.190448041998025,
+    "detail": "62 tests passed, activations=33 [fresh]",
+    "failures": [],
+    "startup": 0.20610670799942454,
+    "teardown_error": null,
+    "tests_run": 62,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "2fdde06b08": {
+   "cost": 8.182985750005173,
+   "final": {
+    "activations": 1,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.3641440000028524,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_import [fresh] _pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+    "failures": [
+     "tests/cloudpickle_test.py::CloudPickleTest::test_import"
+    ],
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+    "null_cost": 7.818841750002321,
+    "startup": 0.18957741600024747,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "34e9836cdf": {
+   "cost": 9.581843333999132,
+   "final": {
+    "detail": "140 tests passed, activations=640 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.20279329199911444,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/method",
+   "stratum": "both",
+   "warm": {
+    "activations": 640,
+    "activations_child": 14,
+    "activations_parent": 626,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 8,
+     "child_hits": 14,
+     "children": 27,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 26,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "140 tests passed, activations=640 [warm]",
+    "elapsed": 9.378702333000547,
+    "gc_elapsed": 0.004310583000915358,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006522499970742501,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0009088340011658147,
+     "chain": [
+      "module",
+      "class-body",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0009532500007480849,
+     "reverted": 1,
+     "scan_s": 0.00023149999833549373,
+     "shape": "def/method",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 140,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "363232cfec": {
+   "cost": 9.520856791001279,
+   "final": {
+    "detail": "140 tests passed, activations=640 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.2068847080008709,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 640,
+    "activations_child": 14,
+    "activations_parent": 626,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 8,
+     "child_hits": 14,
+     "children": 27,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 26,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "140 tests passed, activations=640 [warm]",
+    "elapsed": 9.31364704200314,
+    "gc_elapsed": 0.003635375000158092,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006417919976229314,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0009433330014871899,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0011094170004071202,
+     "reverted": 1,
+     "scan_s": 0.00023358299949904904,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 140,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "383bbe34f1": {
+   "cost": 2.3172276670011343,
+   "final": {
+    "detail": "26 tests passed, activations=39626 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.20167412500086357,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 39626,
+    "activations_child": 0,
+    "activations_parent": 39626,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "26 tests passed, activations=39626 [warm]",
+    "elapsed": 2.115305791998253,
+    "gc_elapsed": 0.0011878750010509975,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000444290999439545,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007352958000410581,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0007077909976942465,
+     "reverted": 1,
+     "scan_s": 0.00015566699948976748,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 26,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "3b5821e3bd": {
+   "cost": 9.289372540999466,
+   "final": {
+    "activations": 33,
+    "activations_child": 32,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 32,
+     "child_hits": 32,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 9.289372540999466,
+    "detail": "62 tests passed, activations=33 [fresh]",
+    "failures": [],
+    "startup": 0.19909958300195285,
+    "teardown_error": null,
+    "tests_run": 62,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "3b66299c55": {
+   "cost": 0.026727957996627083,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType [warm] TypeError: cannot check importability of type instances",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.000540834000275936,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType [warm] TypeError: cannot check importability of type instances",
+    "elapsed": 0.02644170799976564,
+    "gc_elapsed": 0.0006321669970930088,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005539170015254058,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007598330012115184,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005952499996055849,
+     "reverted": 1,
+     "scan_s": 0.00021175000074435957,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "45e26d5e35": {
+   "cost": 0.005593833000602899,
+   "final": {
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] AssertionError: 'o world!' != ' world!'",
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0004661670027417131,
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] AssertionError: 'o world!' != ' world!'",
+    "elapsed": 0.005485707999469014,
+    "gc_elapsed": 0.0004611670010490343,
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.000580374999117339,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0014606250006181654,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005737079991376959,
+     "reverted": 1,
+     "scan_s": 0.00020108399985474534,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "510ecf2fac": {
+   "cost": 0.027349916999810375,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum [warm] IndexError: tuple index out of range",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0009607079991837963,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum [warm] IndexError: tuple index out of range",
+    "elapsed": 0.027176708998013055,
+    "gc_elapsed": 0.0007487090006179642,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00047737500062794425,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0004756250018544961,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.000864707999426173,
+     "reverted": 1,
+     "scan_s": 0.00017437499991501682,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "514a4a1e54": {
+   "cost": 1.0499383749993285,
+   "final": {
+    "detail": "8 tests passed, activations=7116 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 7116,
+    "activations_child": 244,
+    "activations_parent": 6872,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 2,
+     "child_hits": 244,
+     "children": 2,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 2,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "8 tests passed, activations=7116 [warm]",
+    "elapsed": 1.049679957999615,
+    "gc_elapsed": 0.0023036659986246377,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0007456249986717012,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.001091083999199327,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006949999988137279,
+     "reverted": 1,
+     "scan_s": 0.00035804199796984904,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "55008d7817": {
+   "cost": 4.910636249998788,
+   "final": {
+    "detail": "85 tests passed, activations=347 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.17953179200048908,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 347,
+    "activations_child": 12,
+    "activations_parent": 335,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 6,
+     "child_hits": 12,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "85 tests passed, activations=347 [warm]",
+    "elapsed": 4.730856333000702,
+    "gc_elapsed": 0.0010859169997274876,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046720799946342595,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006626458001846913,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008092919997579884,
+     "reverted": 1,
+     "scan_s": 0.00016779100042185746,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 85,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5b6dea349d": {
+   "cost": 9.90493379200052,
+   "final": {
+    "detail": "229 tests passed, activations=3882 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19317812499866704,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3882,
+    "activations_child": 114,
+    "activations_parent": 3768,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 10,
+     "child_hits": 114,
+     "children": 31,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 30,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "229 tests passed, activations=3882 [warm]",
+    "elapsed": 9.711334542000259,
+    "gc_elapsed": 0.003565208000509301,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005150409997440875,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007112708000931889,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0010655830010364298,
+     "reverted": 1,
+     "scan_s": 0.0001850829976319801,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 229,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "5e5c52da3d": {
+   "cost": 0.017142749999038642,
+   "final": {
+    "detail": "8 tests passed, activations=26 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 26,
+    "activations_child": 0,
+    "activations_parent": 26,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "8 tests passed, activations=26 [warm]",
+    "elapsed": 0.016989167001156602,
+    "gc_elapsed": 0.0007000000005064066,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004802920011570677,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007370415998593671,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005864999984623864,
+     "reverted": 1,
+     "scan_s": 0.00017816699983086437,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 8,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "614d50422b": {
+   "cost": 5.274937917001807,
+   "final": {
+    "detail": "79 tests passed, activations=287 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19923750000089058,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 287,
+    "activations_child": 12,
+    "activations_parent": 275,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 6,
+     "child_hits": 12,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "79 tests passed, activations=287 [warm]",
+    "elapsed": 5.075442084002134,
+    "gc_elapsed": 0.0011951669985137414,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046441599988611415,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0003651249971881043,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008671670002513565,
+     "reverted": 1,
+     "scan_s": 0.0001569580017530825,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 79,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "69c4e5160f": {
+   "cost": 0.019462584001303185,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved [warm] TypeError: type() takes 1 or 3 arguments",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0005752500001108274,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved [warm] TypeError: type() takes 1 or 3 arguments",
+    "elapsed": 0.019138208001095336,
+    "gc_elapsed": 0.0006572080019395798,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0007442499991157092,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00040708300002734177,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005903750025026966,
+     "reverted": 1,
+     "scan_s": 0.0003711669996846467,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "7e430bb558": {
+   "cost": 0.021026999998866813,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_ [warm] AssertionError: assert False",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0005552500006160699,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_ [warm] AssertionError: assert False",
+    "elapsed": 0.02085766600066563,
+    "gc_elapsed": 0.0005891670007258654,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046733399722143076,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007056659997033421,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005979579982522409,
+     "reverted": 1,
+     "scan_s": 0.0001714589998300653,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "8527874957": {
+   "cost": 0.38234045799981686,
+   "final": {
+    "activations": 1,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.38234045799981686,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_import [fresh] _pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+    "failures": [
+     "tests/cloudpickle_test.py::CloudPickleTest::test_import"
+    ],
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+    "null_cost": 0.0,
+    "startup": 0.20083179200082668,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "92bc3ccba1": {
+   "cost": 0.014855749999696855,
+   "final": {
+    "detail": "9 tests passed, activations=11 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 11,
+    "activations_child": 0,
+    "activations_parent": 11,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "9 tests passed, activations=11 [warm]",
+    "elapsed": 0.014723040996614145,
+    "gc_elapsed": 0.0006719169978168793,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004620830004569143,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007623959001648473,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005732499994337559,
+     "reverted": 1,
+     "scan_s": 0.00016637500084470958,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 9,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "9ba0cc0b12": {
+   "cost": 9.293844458999956,
+   "final": {
+    "detail": "140 tests passed, activations=644 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.1966946669999743,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 644,
+    "activations_child": 14,
+    "activations_parent": 630,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 8,
+     "child_hits": 14,
+     "children": 27,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 26,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "140 tests passed, activations=644 [warm]",
+    "elapsed": 9.096808957998292,
+    "gc_elapsed": 0.003208165999240009,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004762089993164409,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006927582999196602,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0011313750001136214,
+     "reverted": 1,
+     "scan_s": 0.00017895800192491151,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 140,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "a3461064f9": {
+   "cost": 5.239309541000694,
+   "final": {
+    "detail": "80 tests passed, activations=288 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.20174600000245846,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 288,
+    "activations_child": 12,
+    "activations_parent": 276,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 6,
+     "child_hits": 12,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "80 tests passed, activations=288 [warm]",
+    "elapsed": 5.037251749999996,
+    "gc_elapsed": 0.0014181249971443322,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004790419989149086,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0007276249998540152,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0010442499988130294,
+     "reverted": 1,
+     "scan_s": 0.0001694169986876659,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 80,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "ab031973a7": {
+   "cost": 9.315640832999634,
+   "final": {
+    "activations": 33,
+    "activations_child": 32,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 32,
+     "child_hits": 32,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 9.315640832999634,
+    "detail": "62 tests passed, activations=33 [fresh]",
+    "failures": [],
+    "startup": 0.21154991600269568,
+    "teardown_error": null,
+    "tests_run": 62,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "b718b21ede": {
+   "cost": 0.040558542001235764,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType [warm] IndexError: list index out of range",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006237090019567404,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType [warm] IndexError: list index out of range",
+    "elapsed": 0.04027187499741558,
+    "gc_elapsed": 0.0005960419985058252,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00045154199688113295,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006623542001761962,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005765000023529865,
+     "reverted": 1,
+     "scan_s": 0.00016220800171140581,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "be3a23ec36": {
+   "cost": 8.167681541999627,
+   "final": {
+    "activations": 1,
+    "activations_child": 0,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 0.3610605829999258,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_import [fresh] _pickle.PicklingError: Could not pickle object as excessively deep recursion required.",
+    "failures": [
+     "tests/cloudpickle_test.py::CloudPickleTest::test_import"
+    ],
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+    "null_cost": 7.8066209589997015,
+    "startup": 0.18710366600134876,
+    "teardown_error": null,
+    "tests_run": 1,
+    "verdict": "killed (exception)"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "be6d73f363": {
+   "cost": 5.3394095429976005,
+   "final": {
+    "detail": "79 tests passed, activations=287 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19106270900010713,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 287,
+    "activations_child": 12,
+    "activations_parent": 275,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 6,
+     "child_hits": 12,
+     "children": 15,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 14,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "79 tests passed, activations=287 [warm]",
+    "elapsed": 5.148079167000105,
+    "gc_elapsed": 0.0012149589965702035,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005154999998921994,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.000913167001272086,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008262919982371386,
+     "reverted": 1,
+     "scan_s": 0.00019629099915619008,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 79,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "cc86e1a22a": {
+   "cost": 9.221503791999567,
+   "final": {
+    "activations": 33,
+    "activations_child": 32,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 32,
+     "child_hits": 32,
+     "children": 33,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 32,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "cost": 9.221503791999567,
+    "detail": "62 tests passed, activations=33 [fresh]",
+    "failures": [],
+    "startup": 0.20368408300055307,
+    "teardown_error": null,
+    "tests_run": 62,
+    "verdict": "survived"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "cde3ad4133": {
+   "cost": 0.012852125000790693,
+   "final": {
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] _pickle.PicklingError: Cannot pickle files that are not opened for reading: w+",
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006819170012022369,
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] _pickle.PicklingError: Cannot pickle files that are not opened for reading: w+",
+    "elapsed": 0.01270950000252924,
+    "gc_elapsed": 0.0005538750010600779,
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046854099855409004,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0011609169996518176,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006590830016648397,
+     "reverted": 1,
+     "scan_s": 0.00016333399980794638,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "cea0833f43": {
+   "cost": 3.630203498996707,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value [warm] ModuleNotFoundError: No module named 'mock_local_folder'",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.1847884159979003,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 4071,
+    "activations_child": 133,
+    "activations_parent": 3938,
+    "child": {
+     "born_alive": 2,
+     "child_hit_procs": 9,
+     "child_hits": 133,
+     "children": 25,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 24,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.11234054200031096,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value [warm] ModuleNotFoundError: No module named 'mock_local_folder'",
+    "elapsed": 3.4450070839993714,
+    "gc_elapsed": 0.0012449999994714744,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004515830005402677,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.006542750001244713,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0011327920001349412,
+     "reverted": 1,
+     "scan_s": 0.00016145900008268654,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 196,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "d450c240cf": {
+   "cost": 0.04605595799876028,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations [warm] TypeError: 'type' object is not iterable",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.000653582999802893,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations [warm] TypeError: 'type' object is not iterable",
+    "elapsed": 0.04586316700078896,
+    "gc_elapsed": 0.0006410839996533468,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046799999836366624,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00733445899822982,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005699169996660203,
+     "reverted": 1,
+     "scan_s": 0.00016762499944888987,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "dcdc69e3f3": {
+   "cost": 0.022145540999190416,
+   "final": {
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] _pickle.PicklingError: Cannot pickle files that map to tty objects",
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "parent-only",
+   "warm": {
+    "activations": 2,
+    "activations_child": 0,
+    "activations_parent": 2,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006153750000521541,
+    "detail": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek [warm] _pickle.PicklingError: Cannot pickle files that map to tty objects",
+    "elapsed": 0.02201608299947111,
+    "gc_elapsed": 0.000600500003201887,
+    "killer": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00045362500168266706,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.001143625002441695,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0005775829995400272,
+     "reverted": 1,
+     "scan_s": 0.0001564170015626587,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 2,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e43218bbd3": {
+   "cost": 0.33172787499643164,
+   "final": {
+    "cost": 0.33172787499643164,
+    "detail": "collection error: tests/cloudpickle_file_test.py: e_type = type(float.__new__.__code__)\n                             ^^^^^^^^^^^^^^^^^^^^^^\nE   AttributeError: 'builtin_function_",
+    "startup": 0.3011975830013398,
+    "verdict": "unviable"
+   },
+   "path": "fresh-routed",
+   "region": "import-time",
+   "route": "import-time",
+   "shape": null,
+   "stratum": "import-child"
+  },
+  "e65bb7fe7a": {
+   "cost": 0.038023000000976026,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass [warm] TypeError: cannot pickle '_abc._abc_data' object",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 6,
+    "activations_child": 0,
+    "activations_parent": 6,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006620000021939632,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass [warm] TypeError: cannot pickle '_abc._abc_data' object",
+    "elapsed": 0.03785012500156881,
+    "gc_elapsed": 0.0007053749977785628,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005316249989846256,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0009463749993301462,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006104579988459591,
+     "reverted": 1,
+     "scan_s": 0.00018154200006392784,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 6,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "e99ae2bf9f": {
+   "cost": 9.867496958999254,
+   "final": {
+    "detail": "229 tests passed, activations=3882 [warm]",
+    "verdict": "survived"
+   },
+   "path": "warm",
+   "recycle_cost": 0.19254866700066486,
+   "recycled_session": {
+    "activations": {},
+    "born_alive": true,
+    "raised": []
+   },
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 3882,
+    "activations_child": 114,
+    "activations_parent": 3768,
+    "child": {
+     "born_alive": 1,
+     "child_hit_procs": 10,
+     "child_hits": 114,
+     "children": 31,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      "",
+      "s"
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {
+      "resource_tracker": 1
+     },
+     "loaded": 30,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": null,
+    "detail": "229 tests passed, activations=3882 [warm]",
+    "elapsed": 9.674540874999366,
+    "gc_elapsed": 0.0037215000011201482,
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0005622919998131692,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007071332998748403,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0011197080020792782,
+     "reverted": 1,
+     "scan_s": 0.00019608300135587342,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 229,
+    "unraisable": [],
+    "verdict": "survived"
+   }
+  },
+  "eea045ff20": {
+   "cost": 0.14481691699984367,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule [warm] AssertionError: b'__main__' != b'cloudpickle.cloudpickle'",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "verdict": "killed (assertion)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 5908,
+    "activations_child": 20,
+    "activations_parent": 5888,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 1,
+     "child_hits": 20,
+     "children": 1,
+     "errors": [],
+     "execve": 0,
+     "flags": [
+      ""
+     ],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 1,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.03801404199839453,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule [warm] AssertionError: b'__main__' != b'cloudpickle.cloudpickle'",
+    "elapsed": 0.14458233400000609,
+    "gc_elapsed": 0.0006974169991735835,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0004532089988060761,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.00696162499662023,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006292500002018642,
+     "reverted": 1,
+     "scan_s": 0.00015825000082259066,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 5,
+    "unraisable": [],
+    "verdict": "killed (assertion)"
+   }
+  },
+  "eec01dd7ba": {
+   "cost": 0.043503625001903856,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure [warm] TypeError: unsupported operand type(s) for +: 'set' and 'set'",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.001539417000458343,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure [warm] TypeError: unsupported operand type(s) for +: 'set' and 'set'",
+    "elapsed": 0.04334962500070105,
+    "gc_elapsed": 0.0006693750001431908,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00046920800014049746,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.007277249998878688,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006737909970979672,
+     "reverted": 1,
+     "scan_s": 0.00017308300084550865,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "ef8088d8ea": {
+   "cost": 0.031001375002233544,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled [warm] KeyError: '__firstlineno__'",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 14,
+    "activations_child": 0,
+    "activations_parent": 14,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0006265420015552081,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled [warm] KeyError: '__firstlineno__'",
+    "elapsed": 0.030818333001661813,
+    "gc_elapsed": 0.0006670000002486631,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.0006038749997969717,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.0006680830010736827,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0006240830007300247,
+     "reverted": 1,
+     "scan_s": 0.00021591599943349138,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 11,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  },
+  "fd873d6c6c": {
+   "cost": 0.04721083300319151,
+   "final": {
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations [warm] IndexError: tuple index out of range",
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "verdict": "killed (exception)"
+   },
+   "path": "warm",
+   "recycle_cost": 0.0,
+   "region": "runtime",
+   "shape": "def/top",
+   "stratum": "both",
+   "warm": {
+    "activations": 1,
+    "activations_child": 0,
+    "activations_parent": 1,
+    "child": {
+     "born_alive": 0,
+     "child_hit_procs": 0,
+     "child_hits": 0,
+     "children": 0,
+     "errors": [],
+     "execve": 0,
+     "flags": [],
+     "foreign_hits": [],
+     "fork_hit_procs": 0,
+     "forked": 0,
+     "grandchildren": 0,
+     "infra": {},
+     "loaded": 0,
+     "older_alive": 0,
+     "python_spawns": 0,
+     "spawn_how": {},
+     "spawns": 0,
+     "unbootstrapped": 0,
+     "unbootstrapped_exes": [],
+     "unbootstrapped_kinds": {}
+    },
+    "confirm_elapsed": 0.0008385410001210403,
+    "detail": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations [warm] IndexError: tuple index out of range",
+    "elapsed": 0.04700487499940209,
+    "gc_elapsed": 0.0008628329997009132,
+    "killer": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "sess_setup_activations": {},
+    "sess_setup_raised": [],
+    "session_setups": [],
+    "swap": {
+     "activate_s": 0.00047183399874484167,
+     "born_closures_reverted": 0,
+     "born_live_generators": 0,
+     "born_revert_errors": 0,
+     "build_s": 0.008111333001579624,
+     "chain": [
+      "module",
+      "function"
+     ],
+     "direct": 1,
+     "freevars_change": 0,
+     "mismatch": null,
+     "pre_existing_gens": 0,
+     "reach": "direct",
+     "revert_s": 0.0008061250009632204,
+     "reverted": 1,
+     "scan_s": 0.00017079100143746473,
+     "shape": "def/top",
+     "stale_live": 0,
+     "swap_errors": [],
+     "via": 0
+    },
+    "teardown_error": null,
+    "tests_run": 1,
+    "unraisable": [],
+    "verdict": "killed (exception)"
+   }
+  }
+ },
+ "resumed_from": 0,
+ "stats": {
+  "child_procs": 357,
+  "escalated:timeout": 1,
+  "fresh_kill_confirmed_by_null": 3,
+  "null_cost": 15.625462709002022,
+  "null_hits": 1,
+  "null_runs": 2,
+  "recycle:child-born-alive": 15,
+  "recycle:timeout": 1,
+  "routed:import-time": 9,
+  "runs_child_activated": 17,
+  "runs_child_born_alive": 15,
+  "swap_reach:direct": 35,
+  "tree_leftover_procs": 22,
+  "tree_leftover_workers": 22,
+  "tree_peak_mem_mb_max": 612,
+  "ver8_confirmations": 1,
+  "ver8_confirmed_timeout": 1,
+  "warm_recycled": 16,
+  "workers_started": 32
+ },
+ "warm_workers_started": 19,
+ "warmup": [
+  {
+   "elapsed": 0.01385274999847752,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.01369074999820441,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005416167001385475,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.17813370799922268,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.00993462500264286,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.009831666000536643,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.004544833002000814,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.1642005829999107,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.014169208003295353,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.014065833001950523,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.00534249999691383,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.17855370799952652,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.010881583999434952,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.010769459000584902,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.004789332997461315,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.16832033399987267,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011486832998343743,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011378166000213241,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005137874999491032,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18594316699818592,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01169208299688762,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011587583001528401,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005221499999606749,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.1805049169997801,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011297499997453997,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.01119204199858359,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.004963082999893231,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18503299999792944,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011706833996868227,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011583499999687774,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005271333000564482,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18967091599915875,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.012454957999580074,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.012346792002063012,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005288041997118853,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.194093582998903,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.013148500001989305,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.013008124999032589,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.00569095800165087,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18921908300035284,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.014170417001878377,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.014067625001189299,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005371666000428377,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.17857549999826006,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011499666998133762,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011371874999895226,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005070915998658165,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.1729447910001909,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.0117878329983796,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.01166650000232039,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.00523429199893144,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.189416875000461,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.012493624999478925,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.012371832999633625,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005112916998768924,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.180337709000014,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011918791999050882,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011782790999859571,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.005114042000059271,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.1893892500011134,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011672625001665438,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.01155504199778079,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.00501987499956158,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18534554200232378,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.011832958000013605,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.011714249998476589,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.00495500000033644,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.17885916700106463,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.01229987500119023,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.012178792003396666,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.0052177079996909015,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.18658904199764947,
+   "tests": 0
+  },
+  {
+   "elapsed": 0.010153916999115609,
+   "failures": [],
+   "freeze": {
+    "collected": 743,
+    "elapsed": 0.010053083002276253,
+    "frozen": 55033,
+    "index": {
+     "elapsed": 0.004606000002240762,
+     "functions": 72,
+     "keys": 72
+    },
+    "ok": true
+   },
+   "session_setups": [],
+   "startup": 0.16836470799898962,
+   "tests": 0
+  }
+ ]
+}

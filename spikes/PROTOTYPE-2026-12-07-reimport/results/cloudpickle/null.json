@@ -1,0 +1,3402 @@
+{
+ "collected_same": true,
+ "flaky": [],
+ "null1": {
+  "collect_errors": [],
+  "collected": [
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_closed_file",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_pickling_special_file_handles",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_r_mode",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_w_mode",
+   "tests/cloudpickle_test.py::test_extract_class_dict",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_Ellipsis",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_EllipsisType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NoneType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplemented",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test___reduce___returns_string",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abstracts",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_always_use_up_to_date_copyreg",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_attrgetter",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_bound_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classicmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod_descriptor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_slotmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_staticmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_type_constructor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cell_manipulation",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_closure_interacting_with_a_global_variable",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cloudpickle_extract_nested_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_correct_globals_import",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cycle_in_classdict_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass_fields_are_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_items",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_keys",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_values",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_no_package",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_empty_cell_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_extended_arg",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_final_or_classvar_misdetection",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_func_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_module_name",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_qualname",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generator",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generic_subclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generic_type",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_getset_descriptor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_instance_with_slots",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_instancemethods_without_self",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_global_variable",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_itemgetter",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_itertools_count",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_lambda",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_large_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_literal_misdetection",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_load_namespace",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_loads_namespace",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_class_with_type_hints",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_enum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_function_and_class",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_logger",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_mappingproxy",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_method_descriptors",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module_importability",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module_locals_behavior",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocess",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocessing_lock_raises",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_namedtuple",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_nested_lambdas",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_items",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_keys",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_values",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_out_of_band_buffers",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_partial",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickling_file_handles",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_property",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_recursion_during_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_recursive_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_reducer_override_reference_cycle",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_relative_import_inside_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_submodule",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_tornado_coroutine",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_type_hint",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_ufunc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unrelated_faulty_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_weakset_identity_preservation",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_doc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_name",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_Ellipsis",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_EllipsisType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NamedTuple",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NoneType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplemented",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplementedType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test___reduce___returns_string",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc_cache_not_pickled",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abstracts",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_always_use_up_to_date_copyreg",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_attrgetter",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_bound_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classicmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod_descriptor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_slotmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_staticmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_type_constructor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cell_manipulation",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations_abstractclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_no_firstlineno_deletion_",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_interacting_with_a_global_variable",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_none_is_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cloudpickle_extract_nested_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_correct_globals_import",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cycle_in_classdict_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass_fields_are_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_items",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_keys",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_values",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_no_package",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_empty_cell_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_extended_arg",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_final_or_classvar_misdetection",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_func_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_module_name",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_qualname",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generator",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_subclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_type",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_getset_descriptor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_import",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instance_with_slots",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instancemethods_without_self",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_enum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_global_variable",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itemgetter",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itertools_count",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_lambda",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_large_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_literal_misdetection",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_namespace",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_loads_namespace",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_class_with_type_hints",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_enum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_function_and_class",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_intenum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_logger",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_mappingproxy",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_method_descriptors",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_importability",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_locals_behavior",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocess",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocessing_lock_raises",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_namedtuple",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_nested_lambdas",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_items",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_keys",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_values",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_out_of_band_buffers",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_partial",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_importable_typevar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_reraise",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickling_file_handles",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_property",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursion_during_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursive_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_reducer_override_reference_cycle",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_relative_import_inside_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_tornado_coroutine",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_type_hint",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_ufunc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unrelated_faulty_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_weakset_identity_preservation",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_doc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_name",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_dynamic_typevar",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_importable_typevar",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_stdlib_typevar",
+   "tests/cloudpickle_test.py::test_register_pickle_by_value",
+   "tests/cloudpickle_test.py::test_module_level_pickler",
+   "tests/test_backward_compat.py::test_simple_func",
+   "tests/test_backward_compat.py::test_simple_class",
+   "tests/test_backward_compat.py::test_dynamic_module",
+   "tests/test_backward_compat.py::test_simple_enum",
+   "tests/test_backward_compat.py::test_complex_class",
+   "tests/test_backward_compat.py::test_complex_function",
+   "tests/test_backward_compat.py::test_nested_function"
+  ],
+  "cpu_total": 12.25,
+  "dont_write_bytecode": false,
+  "elapsed": 188.54210550000425,
+  "marks": {
+   "collection": [
+    1.5952,
+    0.5938
+   ],
+   "end": [
+    188.5419,
+    12.0625
+   ],
+   "first_test_done": [
+    2.2059,
+    0.875
+   ],
+   "loop_done": [
+    188.4865,
+    12.0156
+   ],
+   "ready": [
+    2.1755,
+    0.8594
+   ],
+   "session": [
+    1.259,
+    0.4062
+   ],
+   "sessionstart": [
+    1.5651,
+    0.5625
+   ]
+  },
+  "mem": [
+   63.2,
+   51.7
+  ],
+  "missing": [],
+  "pid": 96724,
+  "pycache_prefix": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\318599028623\\scratchpad\\pyc\\cloudpickle",
+  "pytest_rc": 0,
+  "rc": 0,
+  "ready_wall": 2.7827882999724243,
+  "results": [
+   {
+    "dur": 0.03018,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_closed_file",
+    "ok": true
+   },
+   {
+    "dur": 0.01024,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+    "ok": true
+   },
+   {
+    "dur": 0.00811,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_pickling_special_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.00942,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.02674,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_r_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.01018,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "ok": true
+   },
+   {
+    "dur": 0.0084,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_w_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.00631,
+    "nid": "tests/cloudpickle_test.py::test_extract_class_dict",
+    "ok": true
+   },
+   {
+    "dur": 0.00613,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_Ellipsis",
+    "ok": true
+   },
+   {
+    "dur": 0.00588,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_EllipsisType",
+    "ok": true
+   },
+   {
+    "dur": 0.01168,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00598,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NoneType",
+    "ok": true
+   },
+   {
+    "dur": 0.00591,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplemented",
+    "ok": true
+   },
+   {
+    "dur": 0.00633,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "ok": true
+   },
+   {
+    "dur": 0.0752,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test___reduce___returns_string",
+    "ok": true
+   },
+   {
+    "dur": 0.0173,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abc",
+    "ok": true
+   },
+   {
+    "dur": 0.00925,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+    "ok": true
+   },
+   {
+    "dur": 0.02185,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abstracts",
+    "ok": true
+   },
+   {
+    "dur": 0.00441,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_always_use_up_to_date_copyreg",
+    "ok": true
+   },
+   {
+    "dur": 0.00653,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_attrgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.00734,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_bound_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00489,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classicmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00417,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00217,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.00548,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00631,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_slotmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00617,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_staticmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01219,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_type_constructor",
+    "ok": true
+   },
+   {
+    "dur": 0.00566,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cell_manipulation",
+    "ok": true
+   },
+   {
+    "dur": 0.00612,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.01277,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "ok": true
+   },
+   {
+    "dur": 0.00996,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "ok": true
+   },
+   {
+    "dur": 0.01063,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01068,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_interacting_with_a_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.01109,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+    "ok": true
+   },
+   {
+    "dur": 0.00626,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cloudpickle_extract_nested_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.00636,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_correct_globals_import",
+    "ok": true
+   },
+   {
+    "dur": 0.01123,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cycle_in_classdict_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.02069,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass",
+    "ok": true
+   },
+   {
+    "dur": 0.01576,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass_fields_are_preserved",
+    "ok": true
+   },
+   {
+    "dur": 4.7192,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+    "ok": true
+   },
+   {
+    "dur": 8.64669,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+    "ok": true
+   },
+   {
+    "dur": 5.00726,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00842,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00746,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00515,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_values",
+    "ok": true
+   },
+   {
+    "dur": 4.57537,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.2559,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 1.29334,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 1.98416,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 2.34056,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_no_package",
+    "ok": true
+   },
+   {
+    "dur": 0.00487,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+    "ok": true
+   },
+   {
+    "dur": 0.00597,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+    "ok": true
+   },
+   {
+    "dur": 0.00488,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_empty_cell_preserved",
+    "ok": true
+   },
+   {
+    "dur": 8.02732,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_extended_arg",
+    "ok": true
+   },
+   {
+    "dur": 0.01507,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_final_or_classvar_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.00863,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_func_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.01015,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.01099,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_module_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00898,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_qualname",
+    "ok": true
+   },
+   {
+    "dur": 0.0125,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generator",
+    "ok": true
+   },
+   {
+    "dur": 6.02291,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generic_subclass",
+    "ok": true
+   },
+   {
+    "dur": 1.59677,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generic_type",
+    "ok": true
+   },
+   {
+    "dur": 0.00704,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_getset_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 1.35023,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+    "ok": true
+   },
+   {
+    "dur": 1.49541,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "ok": true
+   },
+   {
+    "dur": 0.00183,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_instance_with_slots",
+    "ok": true
+   },
+   {
+    "dur": 0.0009,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_instancemethods_without_self",
+    "ok": true
+   },
+   {
+    "dur": 5.8443,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 3.93138,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 5.51651,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls",
+    "ok": true
+   },
+   {
+    "dur": 5.31108,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+    "ok": true
+   },
+   {
+    "dur": 4.32774,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+    "ok": true
+   },
+   {
+    "dur": 3.10408,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+    "ok": true
+   },
+   {
+    "dur": 4.17085,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.01015,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 2.13414,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 22.62504,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function",
+    "ok": true
+   },
+   {
+    "dur": 7.99784,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00978,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_itemgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.01572,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_itertools_count",
+    "ok": true
+   },
+   {
+    "dur": 0.01393,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_lambda",
+    "ok": true
+   },
+   {
+    "dur": 0.65159,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_large_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01334,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_literal_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 4.21399,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+    "ok": true
+   },
+   {
+    "dur": 0.00927,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_load_namespace",
+    "ok": true
+   },
+   {
+    "dur": 0.00575,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_loads_namespace",
+    "ok": true
+   },
+   {
+    "dur": 6.25575,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_class_with_type_hints",
+    "ok": true
+   },
+   {
+    "dur": 0.02034,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 6.38468,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_function_and_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00851,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+    "ok": true
+   },
+   {
+    "dur": 2.28193,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_logger",
+    "ok": true
+   },
+   {
+    "dur": 0.00104,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_mappingproxy",
+    "ok": true
+   },
+   {
+    "dur": 0.0008,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.00079,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_method_descriptors",
+    "ok": true
+   },
+   {
+    "dur": 0.00077,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module",
+    "ok": true
+   },
+   {
+    "dur": 0.0011,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module_importability",
+    "ok": true
+   },
+   {
+    "dur": 2.15947,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module_locals_behavior",
+    "ok": true
+   },
+   {
+    "dur": 0.43236,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocess",
+    "ok": true
+   },
+   {
+    "dur": 0.00295,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocessing_lock_raises",
+    "ok": true
+   },
+   {
+    "dur": 0.01073,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_namedtuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00415,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_nested_lambdas",
+    "ok": true
+   },
+   {
+    "dur": 0.01068,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+    "ok": true
+   },
+   {
+    "dur": 0.00297,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00258,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00092,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.00365,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_out_of_band_buffers",
+    "ok": true
+   },
+   {
+    "dur": 0.00347,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_partial",
+    "ok": true
+   },
+   {
+    "dur": 1.60471,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.9602,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.00377,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.0035,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.48095,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+    "ok": true
+   },
+   {
+    "dur": 0.00326,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00323,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise",
+    "ok": true
+   },
+   {
+    "dur": 0.90113,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+    "ok": true
+   },
+   {
+    "dur": 0.00418,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickling_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.00493,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_property",
+    "ok": true
+   },
+   {
+    "dur": 0.00712,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_recursion_during_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00419,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_recursive_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00325,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_reducer_override_reference_cycle",
+    "ok": true
+   },
+   {
+    "dur": 0.00383,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_relative_import_inside_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00286,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01123,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule",
+    "ok": true
+   },
+   {
+    "dur": 0.01144,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.73962,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_tornado_coroutine",
+    "ok": true
+   },
+   {
+    "dur": 0.00246,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_type_hint",
+    "ok": true
+   },
+   {
+    "dur": 0.0027,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_ufunc",
+    "ok": true
+   },
+   {
+    "dur": 0.00303,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.0027,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_function",
+    "ok": true
+   },
+   {
+    "dur": 0.03148,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unrelated_faulty_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00826,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_weakset_identity_preservation",
+    "ok": true
+   },
+   {
+    "dur": 0.00578,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00715,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_doc",
+    "ok": true
+   },
+   {
+    "dur": 0.00686,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00855,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_Ellipsis",
+    "ok": true
+   },
+   {
+    "dur": 0.00524,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_EllipsisType",
+    "ok": true
+   },
+   {
+    "dur": 0.01131,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NamedTuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00527,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NoneType",
+    "ok": true
+   },
+   {
+    "dur": 0.00354,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplemented",
+    "ok": true
+   },
+   {
+    "dur": 0.004,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplementedType",
+    "ok": true
+   },
+   {
+    "dur": 0.00803,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test___reduce___returns_string",
+    "ok": true
+   },
+   {
+    "dur": 0.01295,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc",
+    "ok": true
+   },
+   {
+    "dur": 0.00442,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc_cache_not_pickled",
+    "ok": true
+   },
+   {
+    "dur": 0.0071,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abstracts",
+    "ok": true
+   },
+   {
+    "dur": 0.00379,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_always_use_up_to_date_copyreg",
+    "ok": true
+   },
+   {
+    "dur": 0.00347,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_attrgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.00353,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_bound_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00408,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classicmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00318,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00189,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.00355,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00335,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_slotmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00329,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_staticmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.0031,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_type_constructor",
+    "ok": true
+   },
+   {
+    "dur": 0.00273,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cell_manipulation",
+    "ok": true
+   },
+   {
+    "dur": 0.00351,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00361,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations_abstractclass",
+    "ok": true
+   },
+   {
+    "dur": 0.00281,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "ok": true
+   },
+   {
+    "dur": 0.00324,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00364,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_interacting_with_a_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00289,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_none_is_preserved",
+    "ok": true
+   },
+   {
+    "dur": 0.00295,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cloudpickle_extract_nested_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.00299,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_correct_globals_import",
+    "ok": true
+   },
+   {
+    "dur": 0.0052,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cycle_in_classdict_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.007,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass",
+    "ok": true
+   },
+   {
+    "dur": 0.00571,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass_fields_are_preserved",
+    "ok": true
+   },
+   {
+    "dur": 1.43836,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+    "ok": true
+   },
+   {
+    "dur": 2.36467,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+    "ok": true
+   },
+   {
+    "dur": 0.85449,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00311,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00371,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00312,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.8737,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.07715,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 0.97525,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 0.58414,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 0.51272,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_no_package",
+    "ok": true
+   },
+   {
+    "dur": 0.00414,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+    "ok": true
+   },
+   {
+    "dur": 0.00419,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+    "ok": true
+   },
+   {
+    "dur": 0.00291,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_empty_cell_preserved",
+    "ok": true
+   },
+   {
+    "dur": 3.66483,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_extended_arg",
+    "ok": true
+   },
+   {
+    "dur": 0.00435,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_final_or_classvar_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.00342,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_func_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.00429,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00435,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_module_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00473,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_qualname",
+    "ok": true
+   },
+   {
+    "dur": 0.00486,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generator",
+    "ok": true
+   },
+   {
+    "dur": 1.01922,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_subclass",
+    "ok": true
+   },
+   {
+    "dur": 1.03072,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_type",
+    "ok": true
+   },
+   {
+    "dur": 0.00348,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_getset_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.51781,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_import",
+    "ok": true
+   },
+   {
+    "dur": 0.45183,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "ok": true
+   },
+   {
+    "dur": 0.00239,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instance_with_slots",
+    "ok": true
+   },
+   {
+    "dur": 0.00104,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instancemethods_without_self",
+    "ok": true
+   },
+   {
+    "dur": 1.39427,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 1.10037,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 1.10647,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls",
+    "ok": true
+   },
+   {
+    "dur": 1.74674,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+    "ok": true
+   },
+   {
+    "dur": 0.98194,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+    "ok": true
+   },
+   {
+    "dur": 1.01442,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+    "ok": true
+   },
+   {
+    "dur": 0.99371,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.00423,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 0.784,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 6.52549,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_function",
+    "ok": true
+   },
+   {
+    "dur": 1.89454,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00577,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itemgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.00766,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itertools_count",
+    "ok": true
+   },
+   {
+    "dur": 0.01185,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_lambda",
+    "ok": true
+   },
+   {
+    "dur": 0.30399,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_large_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.00479,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_literal_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.87652,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+    "ok": true
+   },
+   {
+    "dur": 0.00378,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_namespace",
+    "ok": true
+   },
+   {
+    "dur": 0.0036,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_loads_namespace",
+    "ok": true
+   },
+   {
+    "dur": 2.09114,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_class_with_type_hints",
+    "ok": true
+   },
+   {
+    "dur": 0.02272,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 2.02109,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_function_and_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00438,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_intenum",
+    "ok": true
+   },
+   {
+    "dur": 0.83024,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_logger",
+    "ok": true
+   },
+   {
+    "dur": 0.00166,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_mappingproxy",
+    "ok": true
+   },
+   {
+    "dur": 0.0014,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.00126,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_method_descriptors",
+    "ok": true
+   },
+   {
+    "dur": 0.00125,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00148,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_importability",
+    "ok": true
+   },
+   {
+    "dur": 0.98714,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_locals_behavior",
+    "ok": true
+   },
+   {
+    "dur": 0.51933,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocess",
+    "ok": true
+   },
+   {
+    "dur": 0.00467,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocessing_lock_raises",
+    "ok": true
+   },
+   {
+    "dur": 0.00646,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_namedtuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00559,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_nested_lambdas",
+    "ok": true
+   },
+   {
+    "dur": 0.01716,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+    "ok": true
+   },
+   {
+    "dur": 0.00343,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00308,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00347,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.00387,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_out_of_band_buffers",
+    "ok": true
+   },
+   {
+    "dur": 0.00397,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_partial",
+    "ok": true
+   },
+   {
+    "dur": 2.28084,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 1.54278,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.00351,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00319,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.60805,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+    "ok": true
+   },
+   {
+    "dur": 0.00571,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00391,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_reraise",
+    "ok": true
+   },
+   {
+    "dur": 1.59767,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+    "ok": true
+   },
+   {
+    "dur": 0.00326,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickling_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.00414,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_property",
+    "ok": true
+   },
+   {
+    "dur": 0.00464,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursion_during_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00345,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursive_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00342,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_reducer_override_reference_cycle",
+    "ok": true
+   },
+   {
+    "dur": 0.00518,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_relative_import_inside_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00291,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01358,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule",
+    "ok": true
+   },
+   {
+    "dur": 0.01778,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.02578,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_tornado_coroutine",
+    "ok": true
+   },
+   {
+    "dur": 0.00332,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_type_hint",
+    "ok": true
+   },
+   {
+    "dur": 0.003,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_ufunc",
+    "ok": true
+   },
+   {
+    "dur": 0.00471,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.0039,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_function",
+    "ok": true
+   },
+   {
+    "dur": 0.02913,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unrelated_faulty_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00539,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_weakset_identity_preservation",
+    "ok": true
+   },
+   {
+    "dur": 0.00478,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00537,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_doc",
+    "ok": true
+   },
+   {
+    "dur": 0.00486,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_name",
+    "ok": true
+   },
+   {
+    "dur": 0.0023,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00196,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00197,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_stdlib_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00359,
+    "nid": "tests/cloudpickle_test.py::test_register_pickle_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.00446,
+    "nid": "tests/cloudpickle_test.py::test_module_level_pickler",
+    "ok": true
+   },
+   {
+    "dur": 0.00254,
+    "nid": "tests/test_backward_compat.py::test_simple_func",
+    "ok": true
+   },
+   {
+    "dur": 0.00207,
+    "nid": "tests/test_backward_compat.py::test_simple_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00304,
+    "nid": "tests/test_backward_compat.py::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00221,
+    "nid": "tests/test_backward_compat.py::test_simple_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.00274,
+    "nid": "tests/test_backward_compat.py::test_complex_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00339,
+    "nid": "tests/test_backward_compat.py::test_complex_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00362,
+    "nid": "tests/test_backward_compat.py::test_nested_function",
+    "ok": true
+   }
+  ],
+  "startup": 0.6072882999724243,
+  "status": "ok",
+  "tag": "null1",
+  "variant": "Fc",
+  "wall": 189.14939379997668
+ },
+ "null2": {
+  "collect_errors": [],
+  "collected": [
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_closed_file",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_pickling_special_file_handles",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_r_mode",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+   "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_w_mode",
+   "tests/cloudpickle_test.py::test_extract_class_dict",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_Ellipsis",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_EllipsisType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NoneType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplemented",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+   "tests/cloudpickle_test.py::CloudPickleTest::test___reduce___returns_string",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_abstracts",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_always_use_up_to_date_copyreg",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_attrgetter",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_bound_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classicmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod_descriptor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_slotmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_staticmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_type_constructor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cell_manipulation",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_classmethod",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_closure_interacting_with_a_global_variable",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cloudpickle_extract_nested_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_correct_globals_import",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_cycle_in_classdict_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass_fields_are_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_items",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_keys",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dict_values",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_no_package",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_empty_cell_preserved",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_extended_arg",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_final_or_classvar_misdetection",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_func_globals",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_module_name",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_function_qualname",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generator",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generic_subclass",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_generic_type",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_getset_descriptor",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_instance_with_slots",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_instancemethods_without_self",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_global_variable",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_itemgetter",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_itertools_count",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_lambda",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_large_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_literal_misdetection",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_load_namespace",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_loads_namespace",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_class_with_type_hints",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_enum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_function_and_class",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_logger",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_mappingproxy",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_method_descriptors",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module_importability",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_module_locals_behavior",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocess",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocessing_lock_raises",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_namedtuple",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_nested_lambdas",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_items",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_keys",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_odict_values",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_out_of_band_buffers",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_partial",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_pickling_file_handles",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_property",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_recursion_during_pickling",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_recursive_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_reducer_override_reference_cycle",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_relative_import_inside_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_submodule",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_tornado_coroutine",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_type_hint",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_ufunc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_closure",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_function",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_unrelated_faulty_module",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_weakset_identity_preservation",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_annotations",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_doc",
+   "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_name",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_Ellipsis",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_EllipsisType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NamedTuple",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NoneType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplemented",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplementedType",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test___reduce___returns_string",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc_cache_not_pickled",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abstracts",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_always_use_up_to_date_copyreg",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_attrgetter",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_bound_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classicmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod_descriptor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_slotmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_staticmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_type_constructor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cell_manipulation",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations_abstractclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_no_firstlineno_deletion_",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_classmethod",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_interacting_with_a_global_variable",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_none_is_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cloudpickle_extract_nested_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_correct_globals_import",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cycle_in_classdict_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass_fields_are_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_items",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_keys",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_values",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_no_package",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_empty_cell_preserved",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_extended_arg",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_final_or_classvar_misdetection",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_func_globals",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_module_name",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_qualname",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generator",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_subclass",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_type",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_getset_descriptor",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_import",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instance_with_slots",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instancemethods_without_self",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_enum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_global_variable",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itemgetter",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itertools_count",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_lambda",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_large_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_literal_misdetection",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_namespace",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_loads_namespace",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_class_with_type_hints",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_enum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_function_and_class",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_intenum",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_logger",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_mappingproxy",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_method_descriptors",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_importability",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_locals_behavior",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocess",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocessing_lock_raises",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_namedtuple",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_nested_lambdas",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_items",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_keys",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_values",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_out_of_band_buffers",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_partial",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_importable_typevar",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_reraise",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickling_file_handles",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_property",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursion_during_pickling",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursive_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_reducer_override_reference_cycle",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_relative_import_inside_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_tornado_coroutine",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_type_hint",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_ufunc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_closure",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_function",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unrelated_faulty_module",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_weakset_identity_preservation",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_annotations",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_doc",
+   "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_name",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_dynamic_typevar",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_importable_typevar",
+   "tests/cloudpickle_test.py::test_lookup_module_and_qualname_stdlib_typevar",
+   "tests/cloudpickle_test.py::test_register_pickle_by_value",
+   "tests/cloudpickle_test.py::test_module_level_pickler",
+   "tests/test_backward_compat.py::test_simple_func",
+   "tests/test_backward_compat.py::test_simple_class",
+   "tests/test_backward_compat.py::test_dynamic_module",
+   "tests/test_backward_compat.py::test_simple_enum",
+   "tests/test_backward_compat.py::test_complex_class",
+   "tests/test_backward_compat.py::test_complex_function",
+   "tests/test_backward_compat.py::test_nested_function"
+  ],
+  "cpu_total": 11.8125,
+  "dont_write_bytecode": false,
+  "elapsed": 187.88663329998963,
+  "marks": {
+   "collection": [
+    5.4859,
+    0.5469
+   ],
+   "end": [
+    187.8865,
+    11.7031
+   ],
+   "first_test_done": [
+    6.9997,
+    0.7656
+   ],
+   "loop_done": [
+    187.8274,
+    11.6562
+   ],
+   "ready": [
+    6.9319,
+    0.7656
+   ],
+   "session": [
+    4.4421,
+    0.4375
+   ],
+   "sessionstart": [
+    5.4059,
+    0.5312
+   ]
+  },
+  "mem": [
+   63.3,
+   52.0
+  ],
+  "missing": [],
+  "pid": 37408,
+  "pycache_prefix": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\318599028623\\scratchpad\\pyc\\cloudpickle",
+  "pytest_rc": 0,
+  "rc": 0,
+  "ready_wall": 8.043748100030328,
+  "results": [
+   {
+    "dur": 0.06758,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_closed_file",
+    "ok": true
+   },
+   {
+    "dur": 0.02457,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_empty_file",
+    "ok": true
+   },
+   {
+    "dur": 0.02136,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_pickling_special_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.02522,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_plus_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.03105,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_r_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.01839,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_seek",
+    "ok": true
+   },
+   {
+    "dur": 0.01685,
+    "nid": "tests/cloudpickle_file_test.py::CloudPickleFileTests::test_w_mode",
+    "ok": true
+   },
+   {
+    "dur": 0.00829,
+    "nid": "tests/cloudpickle_test.py::test_extract_class_dict",
+    "ok": true
+   },
+   {
+    "dur": 0.01082,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_Ellipsis",
+    "ok": true
+   },
+   {
+    "dur": 0.02417,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_EllipsisType",
+    "ok": true
+   },
+   {
+    "dur": 0.02557,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NamedTuple",
+    "ok": true
+   },
+   {
+    "dur": 0.01432,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NoneType",
+    "ok": true
+   },
+   {
+    "dur": 0.00988,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplemented",
+    "ok": true
+   },
+   {
+    "dur": 0.00683,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplementedType",
+    "ok": true
+   },
+   {
+    "dur": 0.06945,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test___reduce___returns_string",
+    "ok": true
+   },
+   {
+    "dur": 0.0295,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abc",
+    "ok": true
+   },
+   {
+    "dur": 0.01029,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abc_cache_not_pickled",
+    "ok": true
+   },
+   {
+    "dur": 0.04426,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_abstracts",
+    "ok": true
+   },
+   {
+    "dur": 0.00853,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_always_use_up_to_date_copyreg",
+    "ok": true
+   },
+   {
+    "dur": 0.01657,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_attrgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.02741,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_bound_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01872,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classicmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01081,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00194,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_classmethod_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.0114,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_function",
+    "ok": true
+   },
+   {
+    "dur": 0.01322,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_slotmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00862,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_staticmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01808,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_type_constructor",
+    "ok": true
+   },
+   {
+    "dur": 0.01717,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cell_manipulation",
+    "ok": true
+   },
+   {
+    "dur": 0.01483,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.01143,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_annotations_abstractclass",
+    "ok": true
+   },
+   {
+    "dur": 0.0143,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "ok": true
+   },
+   {
+    "dur": 0.01423,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.01155,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_interacting_with_a_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00543,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+    "ok": true
+   },
+   {
+    "dur": 0.00717,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cloudpickle_extract_nested_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.01177,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_correct_globals_import",
+    "ok": true
+   },
+   {
+    "dur": 0.01245,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_cycle_in_classdict_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.03633,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass",
+    "ok": true
+   },
+   {
+    "dur": 0.02606,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dataclass_fields_are_preserved",
+    "ok": true
+   },
+   {
+    "dur": 3.95138,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+    "ok": true
+   },
+   {
+    "dur": 6.29253,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+    "ok": true
+   },
+   {
+    "dur": 5.1112,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.01573,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00638,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.0075,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dict_values",
+    "ok": true
+   },
+   {
+    "dur": 1.57365,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.60827,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 4.00924,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 1.20518,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 2.55653,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_no_package",
+    "ok": true
+   },
+   {
+    "dur": 0.0239,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+    "ok": true
+   },
+   {
+    "dur": 0.021,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+    "ok": true
+   },
+   {
+    "dur": 0.0226,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_empty_cell_preserved",
+    "ok": true
+   },
+   {
+    "dur": 16.19717,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_extended_arg",
+    "ok": true
+   },
+   {
+    "dur": 0.01697,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_final_or_classvar_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.00587,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_func_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.01728,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.0175,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_module_name",
+    "ok": true
+   },
+   {
+    "dur": 0.01892,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_function_qualname",
+    "ok": true
+   },
+   {
+    "dur": 0.01504,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generator",
+    "ok": true
+   },
+   {
+    "dur": 5.38649,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generic_subclass",
+    "ok": true
+   },
+   {
+    "dur": 1.52436,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_generic_type",
+    "ok": true
+   },
+   {
+    "dur": 0.014,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_getset_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 1.43834,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+    "ok": true
+   },
+   {
+    "dur": 1.4554,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "ok": true
+   },
+   {
+    "dur": 0.00219,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_instance_with_slots",
+    "ok": true
+   },
+   {
+    "dur": 0.00094,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_instancemethods_without_self",
+    "ok": true
+   },
+   {
+    "dur": 3.66934,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 4.83466,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 5.58862,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls",
+    "ok": true
+   },
+   {
+    "dur": 5.47452,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+    "ok": true
+   },
+   {
+    "dur": 2.96106,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+    "ok": true
+   },
+   {
+    "dur": 3.62191,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+    "ok": true
+   },
+   {
+    "dur": 5.57554,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.02015,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 4.64463,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 18.36832,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function",
+    "ok": true
+   },
+   {
+    "dur": 6.25196,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.02069,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_itemgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.01493,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_itertools_count",
+    "ok": true
+   },
+   {
+    "dur": 0.01356,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_lambda",
+    "ok": true
+   },
+   {
+    "dur": 0.76803,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_large_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01844,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_literal_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 3.86836,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+    "ok": true
+   },
+   {
+    "dur": 0.0137,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_load_namespace",
+    "ok": true
+   },
+   {
+    "dur": 0.01592,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_loads_namespace",
+    "ok": true
+   },
+   {
+    "dur": 2.81439,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_class_with_type_hints",
+    "ok": true
+   },
+   {
+    "dur": 0.0443,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 6.55102,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_function_and_class",
+    "ok": true
+   },
+   {
+    "dur": 0.01419,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_intenum",
+    "ok": true
+   },
+   {
+    "dur": 1.53384,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_logger",
+    "ok": true
+   },
+   {
+    "dur": 0.00151,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_mappingproxy",
+    "ok": true
+   },
+   {
+    "dur": 0.00089,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.00081,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_method_descriptors",
+    "ok": true
+   },
+   {
+    "dur": 0.00078,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00115,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module_importability",
+    "ok": true
+   },
+   {
+    "dur": 0.84328,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_module_locals_behavior",
+    "ok": true
+   },
+   {
+    "dur": 0.37959,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocess",
+    "ok": true
+   },
+   {
+    "dur": 0.00466,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocessing_lock_raises",
+    "ok": true
+   },
+   {
+    "dur": 0.01269,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_namedtuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00389,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_nested_lambdas",
+    "ok": true
+   },
+   {
+    "dur": 0.01029,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+    "ok": true
+   },
+   {
+    "dur": 0.00401,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00338,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.0032,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_odict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.00399,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_out_of_band_buffers",
+    "ok": true
+   },
+   {
+    "dur": 0.00327,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_partial",
+    "ok": true
+   },
+   {
+    "dur": 1.54406,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.96704,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.00299,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00281,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.47899,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+    "ok": true
+   },
+   {
+    "dur": 0.0035,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00306,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise",
+    "ok": true
+   },
+   {
+    "dur": 0.87205,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+    "ok": true
+   },
+   {
+    "dur": 0.00335,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_pickling_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.00542,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_property",
+    "ok": true
+   },
+   {
+    "dur": 0.00663,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_recursion_during_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00388,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_recursive_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00303,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_reducer_override_reference_cycle",
+    "ok": true
+   },
+   {
+    "dur": 0.004,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_relative_import_inside_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00349,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01426,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule",
+    "ok": true
+   },
+   {
+    "dur": 0.01347,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.6606,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_tornado_coroutine",
+    "ok": true
+   },
+   {
+    "dur": 0.00324,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_type_hint",
+    "ok": true
+   },
+   {
+    "dur": 0.0027,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_ufunc",
+    "ok": true
+   },
+   {
+    "dur": 0.00365,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00319,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_function",
+    "ok": true
+   },
+   {
+    "dur": 0.02184,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_unrelated_faulty_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00408,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_weakset_identity_preservation",
+    "ok": true
+   },
+   {
+    "dur": 0.00352,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.0037,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_doc",
+    "ok": true
+   },
+   {
+    "dur": 0.00385,
+    "nid": "tests/cloudpickle_test.py::CloudPickleTest::test_wraps_preserves_function_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00387,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_Ellipsis",
+    "ok": true
+   },
+   {
+    "dur": 0.00372,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_EllipsisType",
+    "ok": true
+   },
+   {
+    "dur": 0.02967,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NamedTuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00351,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NoneType",
+    "ok": true
+   },
+   {
+    "dur": 0.0045,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplemented",
+    "ok": true
+   },
+   {
+    "dur": 0.00395,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_NotImplementedType",
+    "ok": true
+   },
+   {
+    "dur": 0.00481,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test___reduce___returns_string",
+    "ok": true
+   },
+   {
+    "dur": 0.00855,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc",
+    "ok": true
+   },
+   {
+    "dur": 0.00544,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abc_cache_not_pickled",
+    "ok": true
+   },
+   {
+    "dur": 0.00739,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_abstracts",
+    "ok": true
+   },
+   {
+    "dur": 0.00341,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_always_use_up_to_date_copyreg",
+    "ok": true
+   },
+   {
+    "dur": 0.00335,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_attrgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.00349,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_bound_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00288,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classicmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00309,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00125,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_classmethod_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.00268,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00293,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_slotmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00305,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_staticmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00363,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_builtin_type_constructor",
+    "ok": true
+   },
+   {
+    "dur": 0.00288,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cell_manipulation",
+    "ok": true
+   },
+   {
+    "dur": 0.00318,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00353,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_annotations_abstractclass",
+    "ok": true
+   },
+   {
+    "dur": 0.00309,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_class_no_firstlineno_deletion_",
+    "ok": true
+   },
+   {
+    "dur": 0.0021,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_classmethod",
+    "ok": true
+   },
+   {
+    "dur": 0.00142,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_interacting_with_a_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00295,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_closure_none_is_preserved",
+    "ok": true
+   },
+   {
+    "dur": 0.00298,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cloudpickle_extract_nested_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.0031,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_correct_globals_import",
+    "ok": true
+   },
+   {
+    "dur": 0.00503,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_cycle_in_classdict_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.0074,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass",
+    "ok": true
+   },
+   {
+    "dur": 0.00527,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dataclass_fields_are_preserved",
+    "ok": true
+   },
+   {
+    "dur": 1.46234,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_dynamic_class_attr_ordering_for_chained_pickling",
+    "ok": true
+   },
+   {
+    "dur": 2.40824,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_pickle_bytes_for_function",
+    "ok": true
+   },
+   {
+    "dur": 0.8855,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_deterministic_str_interning_for_chained_dynamic_class_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.00296,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00275,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00281,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.96659,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_determinist_subworker_tuple_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.08245,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_class_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 1.1013,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_func_deterministic_roundtrip",
+    "ok": true
+   },
+   {
+    "dur": 0.5806,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 0.4887,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_no_package",
+    "ok": true
+   },
+   {
+    "dur": 0.00399,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamic_module_with_unpicklable_builtin",
+    "ok": true
+   },
+   {
+    "dur": 0.00462,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+    "ok": true
+   },
+   {
+    "dur": 0.00317,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_empty_cell_preserved",
+    "ok": true
+   },
+   {
+    "dur": 3.37449,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_extended_arg",
+    "ok": true
+   },
+   {
+    "dur": 0.00401,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_final_or_classvar_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.00469,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_func_globals",
+    "ok": true
+   },
+   {
+    "dur": 0.00406,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00413,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_module_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00514,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_function_qualname",
+    "ok": true
+   },
+   {
+    "dur": 0.00461,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generator",
+    "ok": true
+   },
+   {
+    "dur": 1.15278,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_subclass",
+    "ok": true
+   },
+   {
+    "dur": 1.20947,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_generic_type",
+    "ok": true
+   },
+   {
+    "dur": 0.00381,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_getset_descriptor",
+    "ok": true
+   },
+   {
+    "dur": 0.39082,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_import",
+    "ok": true
+   },
+   {
+    "dur": 0.43159,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_importing_multiprocessing_does_not_impact_whichmodule",
+    "ok": true
+   },
+   {
+    "dur": 0.00179,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instance_with_slots",
+    "ok": true
+   },
+   {
+    "dur": 0.00094,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_instancemethods_without_self",
+    "ok": true
+   },
+   {
+    "dur": 1.14101,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 1.07604,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_dynamic_type_and_stored_remote_instances",
+    "ok": true
+   },
+   {
+    "dur": 1.2756,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls",
+    "ok": true
+   },
+   {
+    "dur": 1.57315,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_memory_leak",
+    "ok": true
+   },
+   {
+    "dur": 0.99224,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactive_remote_function_calls_no_side_effect",
+    "ok": true
+   },
+   {
+    "dur": 1.01992,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_dataclass_with_initvar_and_classvar",
+    "ok": true
+   },
+   {
+    "dur": 1.04152,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.00409,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_keyword_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 0.81545,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_func_with_positional_only_argument",
+    "ok": true
+   },
+   {
+    "dur": 6.25413,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_function",
+    "ok": true
+   },
+   {
+    "dur": 1.76062,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_interactively_defined_global_variable",
+    "ok": true
+   },
+   {
+    "dur": 0.00353,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itemgetter",
+    "ok": true
+   },
+   {
+    "dur": 0.00305,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_itertools_count",
+    "ok": true
+   },
+   {
+    "dur": 0.00392,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_lambda",
+    "ok": true
+   },
+   {
+    "dur": 0.27786,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_large_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.00452,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_literal_misdetection",
+    "ok": true
+   },
+   {
+    "dur": 0.92803,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_dynamic_module_in_grandchild_process",
+    "ok": true
+   },
+   {
+    "dur": 0.00352,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_load_namespace",
+    "ok": true
+   },
+   {
+    "dur": 0.00292,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_loads_namespace",
+    "ok": true
+   },
+   {
+    "dur": 1.16809,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_class_with_type_hints",
+    "ok": true
+   },
+   {
+    "dur": 0.02343,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_enum",
+    "ok": true
+   },
+   {
+    "dur": 3.14139,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_function_and_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00435,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_locally_defined_intenum",
+    "ok": true
+   },
+   {
+    "dur": 0.65035,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_logger",
+    "ok": true
+   },
+   {
+    "dur": 0.0011,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_mappingproxy",
+    "ok": true
+   },
+   {
+    "dur": 0.00082,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.0008,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_method_descriptors",
+    "ok": true
+   },
+   {
+    "dur": 0.00076,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00116,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_importability",
+    "ok": true
+   },
+   {
+    "dur": 0.79798,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_module_locals_behavior",
+    "ok": true
+   },
+   {
+    "dur": 0.40259,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocess",
+    "ok": true
+   },
+   {
+    "dur": 0.0036,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_multiprocessing_lock_raises",
+    "ok": true
+   },
+   {
+    "dur": 0.00649,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_namedtuple",
+    "ok": true
+   },
+   {
+    "dur": 0.00376,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_nested_lambdas",
+    "ok": true
+   },
+   {
+    "dur": 0.01362,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_non_module_object_passing_whichmodule_test",
+    "ok": true
+   },
+   {
+    "dur": 0.00352,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_items",
+    "ok": true
+   },
+   {
+    "dur": 0.00314,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_keys",
+    "ok": true
+   },
+   {
+    "dur": 0.00308,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_odict_values",
+    "ok": true
+   },
+   {
+    "dur": 0.00303,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_out_of_band_buffers",
+    "ok": true
+   },
+   {
+    "dur": 0.00443,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_partial",
+    "ok": true
+   },
+   {
+    "dur": 3.14587,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_installed_packages_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 1.61294,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_constructs_from_module_registered_for_pickling_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.00312,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00371,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_memoization",
+    "ok": true
+   },
+   {
+    "dur": 0.7261,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_dynamic_typevar_tracking",
+    "ok": true
+   },
+   {
+    "dur": 0.00472,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00367,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_reraise",
+    "ok": true
+   },
+   {
+    "dur": 1.12275,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickle_various_versions_of_the_same_function_with_different_pickling_method",
+    "ok": true
+   },
+   {
+    "dur": 0.00534,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_pickling_file_handles",
+    "ok": true
+   },
+   {
+    "dur": 0.00717,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_property",
+    "ok": true
+   },
+   {
+    "dur": 0.00651,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursion_during_pickling",
+    "ok": true
+   },
+   {
+    "dur": 0.0038,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_recursive_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00509,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_reducer_override_reference_cycle",
+    "ok": true
+   },
+   {
+    "dur": 0.00457,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_relative_import_inside_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00537,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_sliced_and_non_contiguous_memoryview",
+    "ok": true
+   },
+   {
+    "dur": 0.01794,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule",
+    "ok": true
+   },
+   {
+    "dur": 0.02225,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_submodule_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.03685,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_tornado_coroutine",
+    "ok": true
+   },
+   {
+    "dur": 0.00232,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_type_hint",
+    "ok": true
+   },
+   {
+    "dur": 0.00338,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_ufunc",
+    "ok": true
+   },
+   {
+    "dur": 0.00427,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_closure",
+    "ok": true
+   },
+   {
+    "dur": 0.00356,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unhashable_function",
+    "ok": true
+   },
+   {
+    "dur": 0.02892,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_unrelated_faulty_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00462,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_weakset_identity_preservation",
+    "ok": true
+   },
+   {
+    "dur": 0.00507,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_annotations",
+    "ok": true
+   },
+   {
+    "dur": 0.00465,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_doc",
+    "ok": true
+   },
+   {
+    "dur": 0.00428,
+    "nid": "tests/cloudpickle_test.py::Protocol2CloudPickleTest::test_wraps_preserves_function_name",
+    "ok": true
+   },
+   {
+    "dur": 0.00189,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_dynamic_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00132,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_importable_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00225,
+    "nid": "tests/cloudpickle_test.py::test_lookup_module_and_qualname_stdlib_typevar",
+    "ok": true
+   },
+   {
+    "dur": 0.00329,
+    "nid": "tests/cloudpickle_test.py::test_register_pickle_by_value",
+    "ok": true
+   },
+   {
+    "dur": 0.0015,
+    "nid": "tests/cloudpickle_test.py::test_module_level_pickler",
+    "ok": true
+   },
+   {
+    "dur": 0.00163,
+    "nid": "tests/test_backward_compat.py::test_simple_func",
+    "ok": true
+   },
+   {
+    "dur": 0.0015,
+    "nid": "tests/test_backward_compat.py::test_simple_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00177,
+    "nid": "tests/test_backward_compat.py::test_dynamic_module",
+    "ok": true
+   },
+   {
+    "dur": 0.00167,
+    "nid": "tests/test_backward_compat.py::test_simple_enum",
+    "ok": true
+   },
+   {
+    "dur": 0.00196,
+    "nid": "tests/test_backward_compat.py::test_complex_class",
+    "ok": true
+   },
+   {
+    "dur": 0.00145,
+    "nid": "tests/test_backward_compat.py::test_complex_function",
+    "ok": true
+   },
+   {
+    "dur": 0.00321,
+    "nid": "tests/test_backward_compat.py::test_nested_function",
+    "ok": true
+   }
+  ],
+  "startup": 1.111848100030329,
+  "status": "ok",
+  "tag": "null2",
+  "variant": "Fc",
+  "wall": 188.99848140001995
+ }
+}

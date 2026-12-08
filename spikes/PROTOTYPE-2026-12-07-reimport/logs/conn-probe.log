@@ -1,0 +1,31 @@
+--- conn: warm
+  Fc collect cold: ok wall 25.86s ready 0.00s collected 0 errors 0  in <module>
+    from connexion.utils import is_json_mimetype
+connexion\utils.py:17: in <module>
+    from connexion.exceptions import TypeValidationError
+connexion\exceptions.py:7: in <module>
+    from jsonschema.exceptions import ValidationError
+E   ModuleNotFoundError: No module named 'jsonschema'
+
+  Fc collect warm: ok wall 6.08s ready 0.00s collected 0 errors 0  in <module>
+    from connexion.utils import is_json_mimetype
+connexion\utils.py:17: in <module>
+    from connexion.exceptions import TypeValidationError
+connexion\exceptions.py:7: in <module>
+    from jsonschema.exceptions import ValidationError
+E   ModuleNotFoundError: No module named 'jsonschema'
+
+--- conn: warm done in 42s
+--- conn: null
+  null1: ok wall 5.2s ready 0.0s tests 0 failed 0 [] collect_errors 0
+  null2: ok wall 14.1s ready 0.0s tests 0 failed 0 [] collect_errors 0
+  flaky (null1 vs null2): 0 []
+--- conn: null done in 16s
+--- conn: rnull
+  R13 session 0: ok wall 5.7s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 4 kept_new 313 threads [] children [] mem [60.2, 45.9]
+  R13 session 1: ok wall 0.4s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 3 kept_new 0 threads [] children [] mem [60.3, 46.2]
+  R13 session 2: ok wall 0.3s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 3 kept_new 0 threads [] children [] mem [60.2, 45.9]
+  Rall session 0: ok wall 13.4s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 4 kept_new 0 threads [] children [] mem [60.1, 45.8]
+  Rall session 1: ok wall 10.6s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 26 kept_new 0 threads [] children [] mem [72.5, 58.8]
+  Rall session 2: ok wall 9.0s ready 0.00s tests 0 diff-vs-null 0 [] collected-same True rebound 26 kept_new 0 threads [] children [] mem [81.6, 67.3]
+--- conn: rnull done in 40s

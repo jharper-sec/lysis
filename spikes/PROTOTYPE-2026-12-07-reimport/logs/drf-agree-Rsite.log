@@ -1,0 +1,64 @@
+--- drf: agree
+  Rsite fc6aa95aa0 ok 5.2s ready 2.38s ran 39 failed 1 probe 1 served_before 1
+  Rsite d6cd3b095b ok 20.9s ready 5.09s ran 1664 failed 0 probe 0 served_before 1
+  Rsite d88afa9c9e ok 10.1s ready 3.46s ran 358 failed 0 probe 1 served_before 2
+  Rsite fed156faff ok 15.3s ready 6.25s ran 358 failed 0 probe 1 served_before 3
+  Rsite e1912d67bb ok 14.8s ready 6.12s ran 358 failed 0 probe 1 served_before 4
+  Rsite 6bfb86294d ok 54.3s ready 17.53s ran 1664 failed 0 probe 1 served_before 1
+  Rsite f2e3cbed48 ok 11.7s ready 3.57s ran 377 failed 0 probe 1 served_before 5
+  Rsite 010e28118c ok 27.0s ready 9.35s ran 584 failed 0 probe 3 served_before 2
+  Rsite 660b5c9f1d ok 21.8s ready 4.94s ran 1435 failed 1 probe 1 served_before 3
+  Rsite2 canary after 5 mutants: clean [] wall 22.6s mem [310.7, 302.1] threads 0 children 0
+  Rsite c39706b56d ok 4.9s ready 2.26s ran 23 failed 0 probe 1 served_before 5
+  Rsite df1ea49e5c ok 26.5s ready 5.46s ran 1664 failed 0 probe 1 served_before 7
+  Rsite 08e7fe0775 ok 55.8s ready 16.85s ran 1664 failed 1 probe 1 served_before 1
+  Rsite 57c2bbcc8c ok 25.1s ready 5.83s ran 1664 failed 0 probe 1 served_before 6
+  Rsite c55215f90c ok 13.9s ready 3.35s ran 434 failed 0 probe 1 served_before 8
+  Rsite 9a29ca16e7 ok 24.3s ready 6.01s ran 1664 failed 0 probe 1 served_before 9
+  Rsite abfe67d766 ok 15.8s ready 3.52s ran 809 failed 0 probe 1 served_before 10
+  Rsite faa5d94c16 ok 14.9s ready 4.94s ran 369 failed 1 probe 1 served_before 7
+  Rsite2 canary after 4 mutants: clean [] wall 21.0s mem [512.9, 505.0] threads 0 children 0
+  Rsite0 canary after 5 mutants: clean [] wall 20.4s mem [412.1, 404.6] threads 0 children 0
+  Rsite dd095baea8 ok 42.0s ready 11.92s ran 1435 failed 8 probe 1 served_before 3
+  Rsite b09acde638 ok 48.4s ready 16.10s ran 1435 failed 7 probe 1 served_before 3
+  Rsite a2c82501aa ok 7.8s ready 4.25s ran 7 failed 0 probe 1 served_before 5
+  Rsite e46a452e3b ok 24.5s ready 5.16s ran 1664 failed 0 probe 1 served_before 10
+  Rsite bcbbc87f4f ok 17.7s ready 6.32s ran 283 failed 0 probe 1 served_before 6
+  Rsite 2b5b847d3d ok 17.1s ready 4.43s ran 434 failed 0 probe 1 served_before 11
+  Rsite 436b178eb2 ok 15.2s ready 3.74s ran 179 failed 61 probe 1 served_before 12
+  Rsite1 canary after 5 mutants: clean [] wall 48.6s mem [359.2, 351.2] threads 0 children 0
+  Rsite d72305e6d0 ok 37.9s ready 8.56s ran 1435 failed 6 probe 1 served_before 5
+  Rsite e55ed2b1d8 ok 3.6s ready 0.00s ran 0 failed 0 probe 2 served_before 14
+  Rsite0 canary after 4 mutants: clean [] wall 28.7s mem [594.7, 588.0] threads 0 children 0
+  Rsite 8e069567f6 ok 52.3s ready 14.00s ran 1664 failed 0 probe 1 served_before 8
+  Rsite ddb355c2a1 ok 53.7s ready 14.71s ran 1664 failed 0 probe 1 served_before 7
+  Rsite e7177d666a ok 53.7s ready 15.62s ran 1664 failed 0 probe 1 served_before 8
+  Rsite 27b60b0a5e ok 31.2s ready 12.13s ran 316 failed 2 probe 1 served_before 9
+  Rsite e932d43721 ok 21.4s ready 6.96s ran 435 failed 0 probe 1 served_before 11
+  Rsite3 canary after 5 mutants: clean [] wall 35.5s mem [491.9, 484.5] threads 0 children 0
+  Rsite c915000b6f ok 8.7s ready 2.84s ran 16 failed 2 probe 1 served_before 12
+  Rsite d2b15c80f0 ok 10.8s ready 4.07s ran 63 failed 1 probe 1 served_before 10
+  Rsite1 canary after 4 mutants: clean [] wall 29.6s mem [586.8, 579.7] threads 0 children 0
+  Rsite 51374b7715 ok 35.3s ready 9.63s ran 1664 failed 0 probe 1 served_before 12
+  Rsite 6ae706eed9 ok 39.1s ready 7.68s ran 1664 failed 0 probe 1 served_before 13
+  Rsite e2e59986e2 ok 34.2s ready 11.93s ran 309 failed 2 probe 1 served_before 14
+  Rsite3 canary after 4 mutants: clean [] wall 48.7s mem [736.0, 730.2] threads 0 children 0
+--- drf: agree done in 809s
+--- drf: analyze
+  R13: raw {'tool error': 36}
+      final {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12} escalated {'not clean': 36}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 8; mem at end [[90.2, 82.2], [90.4, 82.5], [90.4, 82.3], [90.4, 82.3]]; threads [0, 0, 0, 0]; wall mean 0.21s
+  Rall: raw {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12}
+      final {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[741.0, 734.5], [725.3, 719.2], [621.0, 614.0], [895.3, 889.8]]; threads [0, 0, 0, 0]; wall mean 14.34s
+  Rsite: raw {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12}
+      final {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[594.7, 588.0], [586.8, 579.7], [512.9, 505.0], [736.0, 730.2]]; threads [0, 0, 0, 0]; wall mean 25.47s
+  Fc: {'survived': 22, 'not activated': 1, 'unviable': 1, 'killed': 12} wall mean 17.21s
+--- drf: analyze done in 2s

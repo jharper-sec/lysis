@@ -1,0 +1,66 @@
+{
+ "collected_same": true,
+ "flaky": [],
+ "null1": {
+  "cpu_total": 2.4375,
+  "dont_write_bytecode": false,
+  "elapsed": 4.5580493999877945,
+  "log_tail": "ImportError while loading conftest 'C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\connexion\\tests\\conftest.py'.\ntests\\conftest.py:5: in <module>\n    from connexion import AsyncApp, FlaskApp\nconnexion\\__init__.py:10: in <module>\n    from .apps import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\__init__.py:6: in <module>\n    from .abstract import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\abstract.py:13: in <module>\n    from connexion.lifecycle import ConnexionRequest, ConnexionResponse\nconnexion\\lifecycle.py:14: in <module>\n    from connexion.utils import is_json_mimetype\nconnexion\\utils.py:17: in <module>\n    from connexion.exceptions import TypeValidationError\nconnexion\\exceptions.py:7: in <module>\n    from jsonschema.exceptions import ValidationError\nE   ModuleNotFoundError: No module named 'jsonschema'\n",
+  "marks": {
+   "end": [
+    4.5579,
+    2.3125
+   ],
+   "session": [
+    0.9144,
+    0.4688
+   ]
+  },
+  "mem": [
+   59.4,
+   44.8
+  ],
+  "pid": 113320,
+  "pycache_prefix": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\318599028623\\scratchpad\\pyc\\conn",
+  "pytest_rc": 4,
+  "rc": 0,
+  "ready_wall": null,
+  "results": [],
+  "startup": 0.6753558999917004,
+  "status": "ok",
+  "tag": "null1",
+  "variant": "Fc",
+  "wall": 5.233405299979495
+ },
+ "null2": {
+  "cpu_total": 2.671875,
+  "dont_write_bytecode": false,
+  "elapsed": 13.074083299987251,
+  "log_tail": "ImportError while loading conftest 'C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\connexion\\tests\\conftest.py'.\ntests\\conftest.py:5: in <module>\n    from connexion import AsyncApp, FlaskApp\nconnexion\\__init__.py:10: in <module>\n    from .apps import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\__init__.py:6: in <module>\n    from .abstract import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\abstract.py:13: in <module>\n    from connexion.lifecycle import ConnexionRequest, ConnexionResponse\nconnexion\\lifecycle.py:14: in <module>\n    from connexion.utils import is_json_mimetype\nconnexion\\utils.py:17: in <module>\n    from connexion.exceptions import TypeValidationError\nconnexion\\exceptions.py:7: in <module>\n    from jsonschema.exceptions import ValidationError\nE   ModuleNotFoundError: No module named 'jsonschema'\n",
+  "marks": {
+   "end": [
+    13.0739,
+    2.5625
+   ],
+   "session": [
+    3.5358,
+    0.5781
+   ]
+  },
+  "mem": [
+   59.5,
+   45.1
+  ],
+  "pid": 70376,
+  "pycache_prefix": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\318599028623\\scratchpad\\pyc\\conn",
+  "pytest_rc": 4,
+  "rc": 0,
+  "ready_wall": null,
+  "results": [],
+  "startup": 1.049735700013116,
+  "status": "ok",
+  "tag": "null2",
+  "variant": "Fc",
+  "wall": 14.123819000000367
+ }
+}

@@ -1,0 +1,21 @@
+--- star: warm
+  Fc collect cold: ok wall 33.87s ready 33.71s collected 1358 errors 1 tests/middleware/test_opentelemetry.py: on313\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+  Fc collect warm: ok wall 6.46s ready 6.30s collected 1358 errors 1 tests/middleware/test_opentelemetry.py: on313\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+--- star: warm done in 44s
+--- star: null
+  null1: ok wall 99.0s ready 5.2s tests 1358 failed 0 [] collect_errors 1
+  null2: ok wall 124.9s ready 17.3s tests 1358 failed 0 [] collect_errors 1
+  flaky (null1 vs null2): 0 []
+--- star: null done in 127s
+--- star: rnull
+  Rall session 0: ok wall 37.6s ready 2.86s tests 1358 diff-vs-null 0 [] collected-same True rebound 4 kept_new 0 threads ['Trio thread 0', 'Trio thread 1'] children [] mem [95.7, 81.4]
+  R13 session 0: ok wall 38.9s ready 3.01s tests 1358 diff-vs-null 0 [] collected-same True rebound 4 kept_new 344 threads ['Trio thread 0', 'Trio thread 1'] children [] mem [95.4, 81.2]
+  Rall session 1: ok wall 39.6s ready 1.85s tests 1345 diff-vs-null 19 ['tests/middleware/test_wsgi.py::test_build_environ', 'tests/middleware/test_wsgi.py::test_build_environ_encoding', 'tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]'] collected-same False rebound 28 kept_new 0 threads ['Trio thread 0', 'Trio thread 1'] children [] mem [135.4, 119.8]
+  R13 session 1: ok wall 43.9s ready 1.21s tests 1345 diff-vs-null 19 ['tests/middleware/test_wsgi.py::test_build_environ', 'tests/middleware/test_wsgi.py::test_build_environ_encoding', 'tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]'] collected-same False rebound 4 kept_new 0 threads ['Trio thread 1', 'Trio thread 3'] children [] mem [118.8, 104.4]
+  Rall session 2: ok wall 42.5s ready 2.04s tests 1345 diff-vs-null 19 ['tests/middleware/test_wsgi.py::test_build_environ', 'tests/middleware/test_wsgi.py::test_build_environ_encoding', 'tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]'] collected-same False rebound 28 kept_new 0 threads ['Trio thread 1', 'Trio thread 2'] children [] mem [176.9, 161.3]
+  R13 session 2: ok wall 45.1s ready 1.81s tests 1345 diff-vs-null 19 ['tests/middleware/test_wsgi.py::test_build_environ', 'tests/middleware/test_wsgi.py::test_build_environ_encoding', 'tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]'] collected-same False rebound 4 kept_new 0 threads ['Trio thread 4', 'Trio thread 6'] children [] mem [137.6, 122.3]
+--- star: rnull done in 129s

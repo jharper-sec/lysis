@@ -1,0 +1,17 @@
+--- dot: warm
+  Fc collect cold: ok wall 35.82s ready 35.41s collected 1186 errors 0  
+  Fc collect warm: ok wall 33.47s ready 32.89s collected 1186 errors 0  
+--- dot: warm done in 70s
+--- dot: null
+  null1: ok wall 91.7s ready 8.6s tests 1186 failed 0 [] collect_errors 0
+  null2: ok wall 121.7s ready 36.9s tests 1186 failed 0 [] collect_errors 0
+  flaky (null1 vs null2): 0 []
+--- dot: null done in 127s
+--- dot: rnull
+  Rall session 0: ok wall 50.2s ready 5.91s tests 1186 diff-vs-null 0 [] collected-same True rebound 2 kept_new 0 threads [] children [] mem [117.9, 104.4]
+  R13 session 0: ok wall 68.5s ready 6.48s tests 1186 diff-vs-null 0 [] collected-same True rebound 2 kept_new 1013 threads [] children [] mem [116.0, 101.3]
+  Rall session 1: ok wall 56.1s ready 3.90s tests 1186 diff-vs-null 68 ['tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token', 'tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed', 'tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params'] collected-same True rebound 42 kept_new 0 threads [] children [] mem [182.9, 168.2]
+  R13 session 1: ok wall 72.5s ready 3.37s tests 1186 diff-vs-null 160 ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] collected-same True rebound 4 kept_new 0 threads [] children [] mem [153.4, 138.6]
+  Rall session 2: ok wall 54.4s ready 3.99s tests 1186 diff-vs-null 68 ['tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token', 'tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed', 'tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params'] collected-same True rebound 42 kept_new 0 threads [] children [] mem [242.1, 228.1]
+  R13 session 2: ok wall 59.5s ready 1.66s tests 1186 diff-vs-null 164 ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] collected-same True rebound 4 kept_new 0 threads [] children [] mem [157.4, 143.7]
+--- dot: rnull done in 202s

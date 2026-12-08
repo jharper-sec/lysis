@@ -1,0 +1,52 @@
+--- werkzeug: reach
+  reach: ok wall 35.1s tests 981 failed 0 codes 7424 contexts 1073
+--- werkzeug: reach done in 36s
+--- werkzeug: sample
+  sample: 43 of 184 reached import-time (186 total); by kind {'class-body': 16, 'module-assign': 19, 'module-other': 4, 'def-header': 4}
+--- werkzeug: sample done in 0s
+--- werkzeug: select
+  266bb58b13 class-body    werkzeug.datastructures.file_storage:104 S2=393
+  a480b8b6ed module-assign werkzeug.debug:41 S2=1
+  f9940e9fdd module-assign werkzeug.debug.tbtools:63 S2=1
+  d2bb02ceaa module-assign werkzeug.debug.tbtools:96 S2=0
+  d08e1f15ae class-body    werkzeug.exceptions:302 S2=99
+  0aa8868e19 class-body    werkzeug.exceptions:357 S2=263
+  9973fed82e class-body    werkzeug.exceptions:422 S2=99
+  f0bd139e1e class-body    werkzeug.exceptions:518 S2=192
+  bdb1439114 class-body    werkzeug.exceptions:605 S2=99
+  5aeb8a991b class-body    werkzeug.exceptions:618 S2=99
+  36d6d13db3 class-body    werkzeug.exceptions:772 S2=137
+  72bc374fc9 module-assign werkzeug.http:67 S2=242
+  8af943df18 module-assign werkzeug.http:68 S2=242
+  b7546beb11 module-assign werkzeug.http:70 S2=242
+  bf63fb37a7 module-assign werkzeug.http:72 S2=242
+  08f43b75e4 module-assign werkzeug.http:78 S2=242
+  ea2d559e3c module-assign werkzeug.http:79 S2=242
+  080e6918e7 module-assign werkzeug.http:83 S2=242
+  5a6b887dc8 module-assign werkzeug.http:88 S2=242
+  3c7e18150e module-assign werkzeug.http:90 S2=242
+  6bc1d34eec module-assign werkzeug.http:101 S2=242
+  3f1a5deb6a module-assign werkzeug.http:103 S2=242
+  f57bb07afe module-assign werkzeug.http:109 S2=242
+  84a2603547 module-other  werkzeug.http:1322 S2=433
+  ba3154fd78 module-other  werkzeug.http:1322 S2=433
+  581a8ed278 def-header    werkzeug.http:1336 S2=29
+  343fdd1fc1 class-body    werkzeug.middleware.http_proxy:86 S2=1
+  2e70bec385 module-other  werkzeug.middleware.profiler:23 S2=1
+  7880cd802a module-other  werkzeug.middleware.profiler:23 S2=1
+  59f8b7f010 class-body    werkzeug.middleware.proxy_fix:95 S2=17
+  453be81ffa class-body    werkzeug.middleware.proxy_fix:96 S2=17
+  f54e5c9d30 class-body    werkzeug.routing.converters:124 S2=129
+  370e303338 class-body    werkzeug.routing.converters:133 S2=129
+  c0a9876daf module-assign werkzeug.security:13 S2=21
+  862fc85fbc def-header    werkzeug.security:89 S2=19
+  de55cb06b1 class-body    werkzeug.serving:897 S2=0
+  7bbb490156 def-header    werkzeug.test:57 S2=267
+  58aaca6ca5 class-body    werkzeug.test:285 S2=295
+  0bea07f643 module-assign werkzeug.urls:54 S2=504
+  106a79e220 module-assign werkzeug.urls:54 S2=504
+  afe5274d64 module-assign werkzeug.urls:58 S2=104
+  87c20ee292 def-header    werkzeug.utils:236 S2=104
+  b780418c71 class-body    werkzeug.wrappers.request:102 S2=368
+  mean S2 178 of 981 tests (18%); whole-suite fallbacks 0/43
+--- werkzeug: select done in 2s

@@ -1,0 +1,184 @@
+{
+ "report": {
+  "Fc": {
+   "killed": 11,
+   "timeout": 4
+  },
+  "Fc_wall_mean": 616.29,
+  "R13": {
+   "canaries": 0,
+   "canaries_failed": 0,
+   "canary_wall_sum": 0,
+   "children_last": [],
+   "confirm_fresh_wall_sum": 0,
+   "confirm_worker_wall_sum": 0,
+   "escalated": {},
+   "final": {},
+   "final_detection_diff": [],
+   "fresh_confirmation_would_confirm_false_kill": [],
+   "kills_in_worker_unconfirmed": 0,
+   "mem_last": [],
+   "probe_diff": [],
+   "raw": {},
+   "raw_detection_diff": [],
+   "same_verdict_collected_diff": [],
+   "same_verdict_outcome_diff": [],
+   "threads_last": [],
+   "wall_mean": null
+  },
+  "R13c": {
+   "canaries": 4,
+   "canaries_failed": 3,
+   "canary_wall_sum": 2442.5,
+   "children_last": [
+    3,
+    3,
+    30,
+    14
+   ],
+   "confirm_fresh_wall_sum": 1158.3,
+   "confirm_worker_wall_sum": 1123.6,
+   "escalated": {
+    "VER-3 suspect": 8,
+    "not clean": 5
+   },
+   "final": {
+    "killed": 11,
+    "timeout": 4
+   },
+   "final_detection_diff": [],
+   "fresh_confirmation_would_confirm_false_kill": [],
+   "kills_in_worker_unconfirmed": 8,
+   "mem_last": [
+    [
+     49.1,
+     40.2
+    ],
+    [
+     48.8,
+     39.1
+    ],
+    [
+     290.1,
+     288.4
+    ],
+    [
+     78.0,
+     69.9
+    ]
+   ],
+   "probe_diff": [],
+   "raw": {
+    "killed": 10,
+    "timeout": 5
+   },
+   "raw_detection_diff": [],
+   "same_verdict_collected_diff": [],
+   "same_verdict_outcome_diff": [
+    "3d1df25f75",
+    "c6ff7d9b3f",
+    "f9ddc37e96",
+    "1636ffb2b8",
+    "2298d1e2d9",
+    "bdad517940"
+   ],
+   "threads_last": [
+    13,
+    13,
+    30,
+    30
+   ],
+   "wall_mean": 640.57
+  },
+  "flaky": [
+   "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_decorated_results_callback",
+   "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_error_decorated_callback",
+   "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+   "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_decorated_results_callback",
+   "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_error_decorated_callback",
+   "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_timeout_decorated_callback",
+   "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_different_process"
+  ],
+  "n": 16,
+  "null_wall": 266.8745165000146,
+  "runnable": 15,
+  "suite": 423
+ },
+ "rows": {
+  "1031af5441": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "1636ffb2b8": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "2298d1e2d9": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "2c80174a67": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "2dcbc9b4c6": {
+   "Fc": "timeout",
+   "R13c": "timeout",
+   "R13c_final": "timeout"
+  },
+  "3514966a31": {
+   "Fc": "timeout",
+   "R13c": "timeout",
+   "R13c_final": "timeout"
+  },
+  "3664d1c451": {
+   "Fc": "killed",
+   "R13c": "timeout",
+   "R13c_final": "killed"
+  },
+  "3d1df25f75": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "432d1fb6b7": {
+   "Fc": "timeout",
+   "R13c": "timeout",
+   "R13c_final": "timeout"
+  },
+  "479f860ce3": {
+   "Fc": "timeout",
+   "R13c": "timeout",
+   "R13c_final": "timeout"
+  },
+  "48f65b374b": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "bdad517940": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "c6ff7d9b3f": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "d7a6b0f2db": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  },
+  "f9ddc37e96": {
+   "Fc": "killed",
+   "R13c": "killed",
+   "R13c_final": "killed"
+  }
+ }
+}

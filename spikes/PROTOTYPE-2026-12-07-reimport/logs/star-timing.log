@@ -1,0 +1,53 @@
+--- star: timing
+  timing R13c 224b053a4d ok wall 10.88s ready 0.83s cpu 8.16s ran 373
+  timing Fc   224b053a4d ok wall 12.73s ready 2.67s cpu 9.69s ran 373
+  timing Fc   236bf16067 ok wall 2.54s ready 1.94s cpu 1.92s ran 9
+  timing Rsite 236bf16067 ok wall 1.35s ready 0.79s cpu 1.09s ran 9
+  timing Rsite 224b053a4d ok wall 11.66s ready 1.51s cpu 9.16s ran 373
+  timing R13c 236bf16067 ok wall 0.74s ready 0.20s cpu 0.61s ran 9
+  timing R13c 688d4e6d44 ok wall 12.03s ready 1.05s cpu 9.97s ran 585
+  timing Fc   73e2f409db ok wall 11.63s ready 2.98s cpu 8.73s ran 318
+  timing Fc   688d4e6d44 ok wall 14.32s ready 3.15s cpu 11.67s ran 585
+  timing Rsite 73e2f409db ok wall 10.31s ready 1.64s cpu 8.19s ran 318
+  timing Rsite 688d4e6d44 ok wall 12.91s ready 1.80s cpu 10.75s ran 585
+  timing R13c 77e5d0b64f ok wall 12.01s ready 1.33s cpu 10.27s ran 585
+  timing R13c 73e2f409db ok wall 9.12s ready 0.89s cpu 7.58s ran 318
+  timing Fc   77e5d0b64f ok wall 13.23s ready 3.00s cpu 10.83s ran 585
+  timing Rsite 77e5d0b64f ok wall 12.57s ready 1.72s cpu 10.92s ran 585
+  timing Fc   916455a5cf ok wall 26.99s ready 2.98s cpu 23.92s ran 1116
+  timing R13c 916455a5cf ok wall 25.12s ready 1.09s cpu 22.22s ran 1116
+  timing Rsite 916455a5cf ok wall 25.73s ready 1.66s cpu 22.62s ran 1116
+  timing R13c 99f23b0029 ok wall 4.71s ready 0.29s cpu 4.31s ran 127
+  timing Fc   99f23b0029 ok wall 6.33s ready 2.26s cpu 5.33s ran 127
+  timing Rsite 99f23b0029 ok wall 5.19s ready 0.86s cpu 4.81s ran 127
+  timing Fc   d838b01d1c ok wall 29.95s ready 3.38s cpu 24.33s ran 1206
+  timing R13c d838b01d1c ok wall 27.94s ready 1.11s cpu 23.47s ran 1206
+  timing Fc   f7993b7cad ok wall 13.10s ready 3.09s cpu 10.09s ran 393
+  timing Rsite f7993b7cad ok wall 11.50s ready 1.94s cpu 8.64s ran 393
+  timing Rsite d838b01d1c ok wall 28.47s ready 2.09s cpu 23.98s ran 1206
+  timing R13c f883aaa472 ok wall 0.89s ready 0.20s cpu 0.81s ran 9
+  timing R13c f7993b7cad ok wall 9.94s ready 1.17s cpu 7.92s ran 393
+  timing Fc   f883aaa472 ok wall 2.21s ready 1.65s cpu 1.69s ran 9
+  timing Rsite f883aaa472 ok wall 1.29s ready 0.61s cpu 1.06s ran 9
+--- star: timing done in 199s
+--- star: analyze
+  R13: raw {'unviable': 8, 'survived': 10, 'killed': 7}
+      final {'killed': 10, 'survived': 15} escalated {'canary': 14, 'VER-3 suspect': 1}
+      raw detection differs 5 ['224b053a4d', '6953cfc586', 'be5b253290', '90edd8b3cc']; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 1
+      canaries 8 failed 8; mem at end [[112.3, 97.4], [122.7, 107.9], [104.4, 88.6], [118.4, 103.4]]; threads [2, 2, 2, 2]; wall mean 22.96s
+  R13c: raw {'killed': 10, 'survived': 15}
+      final {'killed': 10, 'survived': 15} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[118.4, 103.5], [139.8, 126.5], [141.9, 128.1], [150.3, 134.5]]; threads [2, 1, 2, 2]; wall mean 24.64s
+  Rsite: raw {'killed': 10, 'survived': 15}
+      final {'killed': 10, 'survived': 15} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[153.1, 138.5], [147.5, 132.4], [149.7, 134.9], [143.2, 128.0]]; threads [2, 2, 2, 2]; wall mean 37.14s
+  Fc: {'killed': 10, 'survived': 15} wall mean 29.38s
+  timing Fc: {'n': 10, 'wall_mean': 13.302, 'wall_median': 12.916, 'ready_median': 2.982, 'cpu_mean': 10.82}
+  timing R13c: {'n': 10, 'wall_mean': 11.338, 'wall_median': 10.41, 'ready_median': 0.971, 'cpu_mean': 9.531}
+  timing Rsite: {'n': 10, 'wall_mean': 12.097, 'wall_median': 11.58, 'ready_median': 1.651, 'cpu_mean': 10.123}
+--- star: analyze done in 0s

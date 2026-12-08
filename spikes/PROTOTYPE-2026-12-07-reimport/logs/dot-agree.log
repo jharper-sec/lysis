@@ -1,0 +1,132 @@
+--- dot: agree
+  Fc b081abeef2 crashed 6.6s ready 0.00s ran 0 failed 0 probe None
+  Fc b786a71c3b crashed 6.6s ready 0.00s ran 0 failed 0 probe None
+  Fc 35dbc822a2 crashed 5.1s ready 0.00s ran 0 failed 0 probe None
+  Fc 928be68bb6 ok 20.7s ready 4.31s ran 12 failed 0 probe 1
+  Fc ed3f925023 ok 20.9s ready 4.34s ran 12 failed 0 probe 1
+  Fc 24e31cb9ea ok 43.0s ready 9.02s ran 541 failed 5 probe 1
+  Fc d27d06973a ok 56.2s ready 9.12s ran 1186 failed 0 probe 1
+  Fc a8361dc846 ok 54.4s ready 7.01s ran 1186 failed 0 probe 1
+  Fc dde0ff6df8 ok 47.9s ready 12.91s ran 50 failed 2 probe 1
+  Fc 80efe920e5 ok 112.5s ready 15.58s ran 1186 failed 0 probe 1
+  Fc bb1b1301f8 ok 118.3s ready 15.77s ran 1186 failed 0 probe 1
+  Fc 3aedb8b3d0 ok 66.7s ready 7.06s ran 1186 failed 1 probe 1
+  Fc 077c5fed5d ok 66.7s ready 10.09s ran 1186 failed 0 probe 1
+  Fc f6bf8bd507 ok 62.5s ready 11.56s ran 1186 failed 0 probe 1
+  Fc c47b9719ed ok 60.1s ready 7.61s ran 1186 failed 0 probe 1
+  Fc 1c21ff1537 ok 111.8s ready 16.77s ran 1186 failed 0 probe 1
+  Fc dadd372141 crashed 10.8s ready 0.00s ran 0 failed 0 probe None
+  Fc df7a5f8ecd crashed 11.2s ready 0.00s ran 0 failed 0 probe None
+  Fc 05e5ed5229 ok 56.0s ready 8.00s ran 1186 failed 1 probe 1
+  Fc 3d0972d7d6 ok 113.8s ready 19.61s ran 1186 failed 0 probe 1
+  Fc afa538d935 ok 113.1s ready 22.27s ran 1186 failed 0 probe 1
+  Fc 8298f8be96 ok 42.0s ready 13.37s ran 57 failed 17 probe 1
+  R13 35dbc822a2 ok 1.7s ready 1.20s ran 0 failed 0 probe 2 served_before 1
+  R13 b786a71c3b ok 0.9s ready 0.37s ran 0 failed 0 probe 2 served_before 2
+  R13 dde0ff6df8 ok 22.0s ready 0.75s ran 50 failed 5 probe 1 served_before 3
+  R13 b081abeef2 ok 1.1s ready 0.44s ran 0 failed 0 probe 2 served_before 5
+  R13 24e31cb9ea ok 76.8s ready 2.46s ran 541 failed 68 probe 1 served_before 1
+  R13 8298f8be96 ok 6.7s ready 0.28s ran 57 failed 8 probe 1 served_before 3
+  R13 a8361dc846 ok 75.1s ready 3.49s ran 1186 failed 164 probe 1 served_before 6
+  R13 f6bf8bd507 ok 173.6s ready 5.27s ran 1186 failed 93 probe 1 served_before 1
+  R13 3d0972d7d6 ok 174.2s ready 5.14s ran 1186 failed 93 probe 1 served_before 1
+  R132 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] wall 61.2s mem [156.5, 142.7] threads 0 children 0
+  R13 80efe920e5 ok 64.0s ready 2.83s ran 1186 failed 161 probe 1 served_before 5
+  R132 canary after 0 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 90.6s mem [149.0, 134.0] threads 0 children 0
+  R13 3aedb8b3d0 ok 101.9s ready 3.32s ran 1186 failed 162 probe 1 served_before 3
+  R13 05e5ed5229 ok 101.8s ready 3.42s ran 1186 failed 162 probe 1 served_before 3
+  R13 077c5fed5d ok 73.4s ready 2.52s ran 1186 failed 164 probe 1 served_before 7
+  R13 928be68bb6 ok 2.6s ready 0.32s ran 12 failed 3 probe 1 served_before 9
+  R130 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] wall 79.7s mem [169.7, 155.8] threads 0 children 0
+  R13 df7a5f8ecd ok 1.6s ready 0.00s ran 0 failed 0 probe 1 served_before 1
+  R13 c47b9719ed ok 136.0s ready 5.89s ran 1186 failed 164 probe 1 served_before 5
+  R13 1c21ff1537 ok 135.7s ready 5.84s ran 1186 failed 164 probe 1 served_before 5
+  R13 ed3f925023 ok 4.8s ready 0.70s ran 12 failed 3 probe 1 served_before 7
+  R13 dadd372141 ok 0.5s ready 0.00s ran 0 failed 0 probe 1 served_before 9
+  R13 afa538d935 ok 107.5s ready 4.94s ran 1186 failed 164 probe 1 served_before 7
+  R130 canary after 1 mutants: DIFFERS ['tests/test_admin.py::test_access_token_admin_does_not_expose_token', 'tests/test_admin.py::test_access_token_admin_revoke_action_revokes_token_family', 'tests/test_admin.py::test_access_token_admin_revoke_action_without_refresh_token_deletes'] wall 275.0s mem None threads 0 children 0
+  R131 canary after 5 mutants: DIFFERS ['tests/test_admin.py::test_access_token_admin_does_not_expose_token', 'tests/test_admin.py::test_access_token_admin_revoke_action_revokes_token_family', 'tests/test_admin.py::test_access_token_admin_revoke_action_without_refresh_token_deletes'] wall 275.0s mem None threads 0 children 0
+  R13 bb1b1301f8 ok 152.9s ready 6.09s ran 1186 failed 164 probe 1 served_before 9
+  R13 d27d06973a ok 158.6s ready 6.67s ran 1186 failed 93 probe 1 served_before 1
+  R133 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] wall 186.3s mem [173.4, 159.6] threads 0 children 0
+  R131 canary after 1 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret'] wall 109.7s mem [162.1, 147.4] threads 0 children 0
+  R133 canary after 0 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 143.3s mem [148.8, 134.0] threads 0 children 0
+  R13c 35dbc822a2 ok 2.1s ready 1.50s ran 0 failed 0 probe 2 served_before 1
+  R13c b786a71c3b ok 1.2s ready 0.56s ran 0 failed 0 probe 2 served_before 2
+  R13c dde0ff6df8 ok 24.0s ready 0.89s ran 50 failed 5 probe 1 served_before 3
+  R13c b081abeef2 ok 1.3s ready 0.56s ran 0 failed 0 probe 2 served_before 5
+  R13c 24e31cb9ea ok 100.4s ready 4.19s ran 541 failed 68 probe 1 served_before 1
+  R13c f6bf8bd507 ok 112.7s ready 3.68s ran 1186 failed 93 probe 1 served_before 1
+  R13c 8298f8be96 ok 10.1s ready 0.19s ran 57 failed 23 probe 1 served_before 3
+  R13c 3d0972d7d6 ok 133.7s ready 4.90s ran 1186 failed 93 probe 1 served_before 1
+  R13c a8361dc846 ok 91.0s ready 3.86s ran 1186 failed 93 probe 1 served_before 6
+  R13c 3aedb8b3d0 ok 86.9s ready 4.12s ran 1186 failed 94 probe 1 served_before 3
+  R13c2 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 96.0s mem [157.6, 144.9] threads 0 children 0
+  R13c 80efe920e5 ok 153.7s ready 6.76s ran 1186 failed 93 probe 1 served_before 5
+  R13c 05e5ed5229 ok 152.5s ready 6.31s ran 1186 failed 94 probe 1 served_before 3
+  R13c c47b9719ed ok 92.1s ready 3.64s ran 1186 failed 93 probe 1 served_before 5
+  R13c ed3f925023 ok 3.0s ready 0.44s ran 12 failed 3 probe 1 served_before 7
+  R13c2 canary after 0 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 177.8s mem [147.3, 134.4] threads 0 children 0
+  R13c dadd372141 ok 0.7s ready 0.00s ran 0 failed 0 probe 1 served_before 9
+  R13c 077c5fed5d ok 152.1s ready 7.42s ran 1186 failed 93 probe 1 served_before 7
+  R13c 1c21ff1537 ok 151.2s ready 6.80s ran 1186 failed 93 probe 1 served_before 5
+  R13c 928be68bb6 ok 6.0s ready 1.11s ran 12 failed 3 probe 1 served_before 9
+  R13c1 canary after 5 mutants: DIFFERS ['tests/test_admin.py::test_access_token_admin_revoke_action_revokes_token_family', 'tests/test_admin.py::test_access_token_admin_revoke_action_without_refresh_token_deletes', 'tests/test_admin.py::test_refresh_token_admin_revoke_action_revokes_token_family'] wall 271.3s mem [160.7, 145.7] threads 0 children 0
+  R13c0 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 157.7s mem [163.7, 148.4] threads 0 children 0
+  R13c df7a5f8ecd ok 1.5s ready 0.00s ran 0 failed 0 probe 1 served_before 1
+  R13c afa538d935 ok 159.3s ready 7.47s ran 1186 failed 93 probe 1 served_before 7
+  R13c d27d06973a ok 117.5s ready 3.70s ran 1186 failed 93 probe 1 served_before 1
+  R13c1 canary after 1 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 101.9s mem [155.1, 140.6] threads 0 children 0
+  R13c bb1b1301f8 ok 163.4s ready 6.03s ran 1186 failed 93 probe 1 served_before 9
+  R13c0 canary after 1 mutants: DIFFERS ['tests/test_admin.py::test_access_token_admin_does_not_expose_token', 'tests/test_admin.py::test_access_token_admin_revoke_action_revokes_token_family', 'tests/test_admin.py::test_access_token_admin_revoke_action_without_refresh_token_deletes'] wall 275.0s mem None threads 0 children 0
+  R13c3 canary after 5 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 137.8s mem [170.0, 155.9] threads 0 children 0
+  R13c3 canary after 0 mutants: DIFFERS ['tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests', 'tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens'] wall 121.5s mem [148.4, 134.1] threads 0 children 0
+  Rsite 35dbc822a2 ok 2.6s ready 0.00s ran 0 failed 0 probe None served_before 1
+  Rsite b786a71c3b ok 3.2s ready 0.00s ran 0 failed 0 probe None served_before 2
+  Rsite dde0ff6df8 ok 30.7s ready 4.03s ran 50 failed 2 probe 1 served_before 3
+  Rsite b081abeef2 ok 2.6s ready 0.00s ran 0 failed 0 probe None served_before 5
+  Rsite a8361dc846 ok 59.3s ready 7.25s ran 1186 failed 0 probe 1 served_before 6
+  Rsite 3d0972d7d6 ok 163.3s ready 20.84s ran 1186 failed 0 probe 1 served_before 1
+  Rsite f6bf8bd507 ok 164.8s ready 20.72s ran 1186 failed 0 probe 1 served_before 1
+  Rsite 24e31cb9ea ok 60.3s ready 6.76s ran 541 failed 5 probe 1 served_before 1
+  Rsite2 canary after 5 mutants: clean [] wall 60.8s mem [288.2, 274.2] threads 0 children 0
+  Rsite2 canary after 0 mutants: clean [] wall 57.0s mem [334.5, 321.0] threads 0 children 0
+  Rsite 8298f8be96 ok 10.0s ready 3.37s ran 57 failed 17 probe 1 served_before 3
+  Rsite 80efe920e5 ok 59.1s ready 7.74s ran 1186 failed 0 probe 1 served_before 5
+  Rsite 077c5fed5d ok 64.4s ready 7.39s ran 1186 failed 0 probe 1 served_before 6
+  Rsite 3aedb8b3d0 ok 134.1s ready 23.17s ran 1186 failed 1 probe 1 served_before 2
+  Rsite 928be68bb6 ok 6.3s ready 2.48s ran 12 failed 0 probe 1 served_before 7
+  Rsite0 canary after 5 mutants: clean [] wall 58.4s mem [381.3, 367.8] threads 0 children 0
+  Rsite df7a5f8ecd ok 3.5s ready 0.00s ran 0 failed 0 probe None served_before 9
+  Rsite c47b9719ed ok 127.2s ready 20.16s ran 1186 failed 0 probe 1 served_before 4
+  Rsite0 canary after 1 mutants: clean [] wall 61.9s mem [439.5, 425.8] threads 0 children 0
+  Rsite ed3f925023 ok 18.3s ready 11.15s ran 12 failed 0 probe 1 served_before 5
+  Rsite dadd372141 ok 7.6s ready 0.00s ran 0 failed 0 probe None served_before 6
+  Rsite 05e5ed5229 ok 137.5s ready 22.62s ran 1186 failed 1 probe 1 served_before 2
+  Rsite1 canary after 5 mutants: clean [] wall 110.6s mem [355.7, 341.5] threads 0 children 0
+  Rsite 1c21ff1537 ok 117.6s ready 21.27s ran 1186 failed 0 probe 1 served_before 4
+  Rsite d27d06973a ok 121.1s ready 22.98s ran 1186 failed 0 probe 1 served_before 8
+  Rsite afa538d935 ok 118.4s ready 19.23s ran 1186 failed 0 probe 1 served_before 5
+  Rsite1 canary after 1 mutants: clean [] wall 120.2s mem [441.5, 428.0] threads 0 children 0
+  Rsite bb1b1301f8 ok 117.7s ready 24.59s ran 1186 failed 0 probe 1 served_before 6
+  Rsite3 canary after 5 mutants: clean [] wall 88.1s mem [409.6, 395.2] threads 0 children 0
+  Rsite3 canary after 0 mutants: clean [] wall 93.7s mem [454.5, 441.1] threads 0 children 0
+--- dot: agree done in 4324s
+--- dot: analyze
+  R13: raw {'killed': 17, 'unviable': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'VER-3 suspect': 16, 'canary': 6}
+      raw detection differs 12 ['928be68bb6', 'ed3f925023', 'd27d06973a', '80efe920e5']; FINAL differs 0 []
+      same verdict but outcomes differ 5, collected 0, probe 0; fresh VER-3 would confirm a false kill: 12
+      canaries 8 failed 8; mem at end [None, [162.1, 147.4], [149.0, 134.0], [148.8, 134.0]]; threads [0, 0, 0, 0]; wall mean 71.51s
+  R13c: raw {'killed': 17, 'unviable': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'VER-3 suspect': 15, 'canary': 7}
+      raw detection differs 12 ['928be68bb6', 'ed3f925023', 'd27d06973a', '80efe920e5']; FINAL differs 0 []
+      same verdict but outcomes differ 5, collected 0, probe 0; fresh VER-3 would confirm a false kill: 12
+      canaries 8 failed 8; mem at end [None, [155.1, 140.6], [147.3, 134.4], [148.4, 134.1]]; threads [0, 0, 0, 0]; wall mean 78.01s
+  Rsite: raw {'survived': 12, 'crashed': 5, 'killed': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'not clean': 5}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[439.5, 425.8], [441.5, 428.0], [334.5, 321.0], [454.5, 441.1]]; threads [0, 0, 0, 0]; wall mean 69.53s
+  Fc: {'survived': 12, 'crashed': 5, 'killed': 5} wall mean 54.85s
+--- dot: analyze done in 1s

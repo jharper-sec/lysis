@@ -1,0 +1,17 @@
+{
+ "cold": {
+  "log_tail": "ImportError while loading conftest 'C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\connexion\\tests\\conftest.py'.\ntests\\conftest.py:5: in <module>\n    from connexion import AsyncApp, FlaskApp\nconnexion\\__init__.py:10: in <module>\n    from .apps import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\__init__.py:6: in <module>\n    from .abstract import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\abstract.py:13: in <module>\n    from connexion.lifecycle import ConnexionRequest, ConnexionResponse\nconnexion\\lifecycle.py:14: in <module>\n    from connexion.utils import is_json_mimetype\nconnexion\\utils.py:17: in <module>\n    from connexion.exceptions import TypeValidationError\nconnexion\\exceptions.py:7: in <module>\n    from jsonschema.exceptions import ValidationError\nE   ModuleNotFoundError: No module named 'jsonschema'\n",
+  "ready_wall": null,
+  "startup": 1.1162133000034373,
+  "status": "ok",
+  "wall": 25.863270300003933
+ },
+ "pyc_in_project": 0,
+ "warm": {
+  "log_tail": "ImportError while loading conftest 'C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\connexion\\tests\\conftest.py'.\ntests\\conftest.py:5: in <module>\n    from connexion import AsyncApp, FlaskApp\nconnexion\\__init__.py:10: in <module>\n    from .apps import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\__init__.py:6: in <module>\n    from .abstract import AbstractApp  # NOQA\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nconnexion\\apps\\abstract.py:13: in <module>\n    from connexion.lifecycle import ConnexionRequest, ConnexionResponse\nconnexion\\lifecycle.py:14: in <module>\n    from connexion.utils import is_json_mimetype\nconnexion\\utils.py:17: in <module>\n    from connexion.exceptions import TypeValidationError\nconnexion\\exceptions.py:7: in <module>\n    from jsonschema.exceptions import ValidationError\nE   ModuleNotFoundError: No module named 'jsonschema'\n",
+  "ready_wall": null,
+  "startup": 0.7387231000175234,
+  "status": "ok",
+  "wall": 6.083444200019585
+ }
+}

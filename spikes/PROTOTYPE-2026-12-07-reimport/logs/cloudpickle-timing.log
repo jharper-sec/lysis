@@ -1,0 +1,40 @@
+--- cloudpickle: timing
+  timing R13c 0f5c672941 ok wall 48.41s ready 0.16s cpu 9.00s ran 212
+  timing Fc   0f5c672941 ok wall 49.59s ready 1.22s cpu 9.75s ran 212
+  timing R13c 20442454da ok wall 43.37s ready 0.16s cpu 8.36s ran 139
+  timing Fc   20442454da ok wall 44.63s ready 1.18s cpu 8.86s ran 139
+  timing R13c 2fdde06b08 ok wall 56.31s ready 0.14s cpu 9.12s ran 212
+  timing Fc   2fdde06b08 ok wall 58.50s ready 1.34s cpu 10.31s ran 212
+  timing R13c 3b5821e3bd ok wall 42.99s ready 0.15s cpu 8.03s ran 139
+  timing R13c 8527874957 ok wall 0.55s ready 0.15s cpu 0.50s ran 1
+  timing Fc   3b5821e3bd ok wall 44.60s ready 1.15s cpu 9.22s ran 139
+  timing Fc   8527874957 ok wall 1.48s ready 1.20s cpu 1.11s ran 1
+  timing R13c ab031973a7 ok wall 44.81s ready 0.15s cpu 8.42s ran 139
+  timing Fc   ab031973a7 ok wall 46.19s ready 1.20s cpu 9.05s ran 139
+  timing R13c be3a23ec36 ok wall 49.06s ready 0.16s cpu 9.19s ran 212
+  timing Fc   be3a23ec36 ok wall 50.57s ready 1.55s cpu 9.91s ran 212
+  timing R13c cc86e1a22a ok wall 44.48s ready 0.15s cpu 8.45s ran 139
+  timing R13c e43218bbd3 ok wall 0.45s ready 0.32s cpu 0.38s ran 0
+  timing Fc   cc86e1a22a ok wall 44.06s ready 1.25s cpu 9.09s ran 139
+  timing Fc   e43218bbd3 ok wall 1.20s ready 1.18s cpu 1.03s ran 0
+--- cloudpickle: timing done in 343s
+--- cloudpickle: analyze
+  R13: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[71.4, 61.6], [70.6, 60.3], [74.3, 62.1], [68.5, 58.0]]; threads [8, 6, 4, 4]; wall mean 184.75s
+  R13c: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[71.0, 59.2], [69.2, 57.7], [75.0, 64.3], [69.8, 59.1]]; threads [8, 6, 4, 4]; wall mean 222.86s
+  Rsite: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[70.7, 60.1], [70.3, 59.9], [74.9, 62.8], [68.7, 57.4]]; threads [8, 6, 4, 4]; wall mean 258.11s
+  Fc: {'unviable': 1, 'survived': 7, 'killed': 1} wall mean 177.4s
+  timing Fc: {'n': 9, 'wall_mean': 37.868, 'wall_median': 44.631, 'ready_median': 1.2, 'cpu_mean': 7.592}
+  timing R13c: {'n': 9, 'wall_mean': 36.715, 'wall_median': 44.485, 'ready_median': 0.151, 'cpu_mean': 6.828}
+--- cloudpickle: analyze done in 0s

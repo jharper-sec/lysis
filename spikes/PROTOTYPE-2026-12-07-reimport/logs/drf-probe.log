@@ -1,0 +1,43 @@
+--- drf: warm
+  Fc collect cold: ok wall 13.85s ready 13.70s collected 1664 errors 0  
+  Fc collect warm: ok wall 4.01s ready 3.88s collected 1664 errors 0  
+--- drf: warm done in 19s
+--- drf: null
+  null1: ok wall 15.6s ready 4.2s tests 1664 failed 0 [] collect_errors 0
+  null2: ok wall 15.7s ready 4.2s tests 1664 failed 0 [] collect_errors 0
+  flaky (null1 vs null2): 0 []
+--- drf: null done in 16s
+--- drf: rnull
+  R13 session 0: ok wall 14.7s ready 3.51s tests 1664 diff-vs-null 0 [] collected-same True rebound 2 kept_new 780 threads [] children [] mem [113.1, 104.8]
+  Rall session 0: ok wall 14.7s ready 3.50s tests 1664 diff-vs-null 0 [] collected-same True rebound 2 kept_new 0 threads [] children [] mem [113.2, 104.9]
+  R13 session 1: ok wall 0.2s ready 0.00s tests 0 diff-vs-null 1664 ['tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials', 'tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing', 'tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_contain_spaces'] collected-same False rebound 3 kept_new 0 threads [] children [] mem [113.4, 104.9]
+    log:      settings.configure(
+    INTERNALERROR>     ~~~~~~~~~~~~~~~~~~^
+    INTERNALERROR>         DEBUG_PROPAGATE_EXCEPTIONS=True,
+    INTERNALERROR>         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    INTERNALERROR>     ...<38 lines>...
+    INTERNALERROR>         ),
+    INTERNALERROR>         ^^
+    INTERNALERROR>     )
+    INTERNALERROR>     ^
+    INTERNALERROR>   File "C:\Users\jonny\AppData\Local\Temp\claude\s\684692927917\scratchpad\venv-drf\Lib\site-packages\django\conf\__init__.py", line 118, in configure
+    INTERNALERROR>     raise RuntimeError("Settings already configured.")
+    INTERNALERROR> RuntimeError: Settings already configured.
+    
+  R13 session 2: ok wall 0.2s ready 0.00s tests 0 diff-vs-null 1664 ['tests/authentication/test_authentication.py::BasicAuthTests::test_decoding_of_utf8_credentials', 'tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_are_missing', 'tests/authentication/test_authentication.py::BasicAuthTests::test_fail_post_if_credentials_contain_spaces'] collected-same False rebound 3 kept_new 0 threads [] children [] mem [113.4, 104.9]
+    log:      settings.configure(
+    INTERNALERROR>     ~~~~~~~~~~~~~~~~~~^
+    INTERNALERROR>         DEBUG_PROPAGATE_EXCEPTIONS=True,
+    INTERNALERROR>         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    INTERNALERROR>     ...<38 lines>...
+    INTERNALERROR>         ),
+    INTERNALERROR>         ^^
+    INTERNALERROR>     )
+    INTERNALERROR>     ^
+    INTERNALERROR>   File "C:\Users\jonny\AppData\Local\Temp\claude\s\684692927917\scratchpad\venv-drf\Lib\site-packages\django\conf\__init__.py", line 118, in configure
+    INTERNALERROR>     raise RuntimeError("Settings already configured.")
+    INTERNALERROR> RuntimeError: Settings already configured.
+    
+  Rall session 1: ok wall 13.9s ready 3.14s tests 1664 diff-vs-null 0 [] collected-same True rebound 45 kept_new 0 threads [] children [] mem [166.2, 157.4]
+  Rall session 2: ok wall 14.5s ready 3.03s tests 1664 diff-vs-null 0 [] collected-same True rebound 45 kept_new 0 threads [] children [] mem [222.5, 213.8]
+--- drf: rnull done in 45s

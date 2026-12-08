@@ -1,0 +1,1516 @@
+{
+ "R13": [
+  {
+   "added_attrs_n": 51,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.modules:271->1284",
+    "sys.path_importer_cache:33->194",
+    "encodings._cache:2->4",
+    "_ctypes._pointer_type_cache:3->21",
+    "ctypes._pointer_type_cache:3->21",
+    "re._cache:42->420",
+    "re._cache2:42->256",
+    "linecache.cache:0->30",
+    "threading._threading_atexits:0->1",
+    "typing._cleanups:9->11",
+    "typing._caches:8->10",
+    "pygments.formatters._formatter_cache:0->1",
+    "pygments.lexers._lexer_cache:0->3",
+    "gettext._translations:0->6",
+    "platform._sys_version_cache:0->1",
+    "logging._handlerList:1->11"
+   ],
+   "grown_n": 16,
+   "i": 0,
+   "kept_new": [
+    "_asyncio",
+    "_cffi_backend",
+    "_compat_pickle",
+    "_contextvars",
+    "_csv",
+    "_elementtree",
+    "_markupbase",
+    "_overlapped",
+    "_pickle",
+    "_pytest._argcomplete",
+    "_pytest.faulthandler",
+    "_pytest.helpconfig",
+    "_pytest.junitxml",
+    "_pytest.pastebin",
+    "_pytest.setuponly",
+    "_pytest.setupplan",
+    "_pytest.skipping",
+    "_pytest.terminalprogress",
+    "_pytest.threadexception",
+    "_pytest.tracemalloc",
+    "_pytest.unittest",
+    "_pytest.unraisableexception",
+    "_pytest.warnings",
+    "_queue",
+    "_socket",
+    "_sqlite3",
+    "_ssl",
+    "_statistics",
+    "_sysconfig",
+    "_zoneinfo",
+    "annotated_types",
+    "asgiref",
+    "asgiref.current_thread_executor",
+    "asgiref.local",
+    "asgiref.sync",
+    "asyncio",
+    "asyncio.base_events",
+    "asyncio.base_futures",
+    "asyncio.base_subprocess",
+    "asyncio.base_tasks",
+    "asyncio.constants",
+    "asyncio.coroutines",
+    "asyncio.events",
+    "asyncio.exceptions",
+    "asyncio.format_helpers",
+    "asyncio.futures",
+    "asyncio.locks",
+    "asyncio.log",
+    "asyncio.mixins",
+    "asyncio.proactor_events",
+    "asyncio.protocols",
+    "asyncio.queues",
+    "asyncio.runners",
+    "asyncio.selector_events",
+    "asyncio.sslproto",
+    "asyncio.staggered",
+    "asyncio.streams",
+    "asyncio.subprocess",
+    "asyncio.taskgroups",
+    "asyncio.tasks"
+   ],
+   "kept_new_n": 1013,
+   "log_tail": "",
+   "mem": [
+    116.0,
+    101.3
+   ],
+   "meta_changed": [],
+   "purge_s": 0.2463,
+   "purged": 152,
+   "ready": 6.4819,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir"
+   ],
+   "rebound_n": 2,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 68.46055860002525
+  },
+  {
+   "added_attrs_n": 0,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_wrong_auth_type",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_fails_when_redirect_uri_does_not_match",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_malicious_redirect_uri",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_public",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_bad_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_non_rotating_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_deleted_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_request_body_params",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_request_body_params_client_typo",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_token_request_redirect_uri_mismatch_does_not_leak_the_grant_uri",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow_custom_redirect_uri_scheme",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_redirection_uri_with_querystring",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt_default",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_rejects_unregistered_query_parameters",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client_custom_redirect_uri_scheme",
+    "tests/test_authorization_code.py::TestDefaultScopes::test_pre_auth_default_scopes"
+   ],
+   "diff_n": 160,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow",
+     "AssertionError: 'code=' not found in 'http://example.org?error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow_custom_redirect_uri_scheme",
+     "AssertionError: 'code=' not found in 'custom-scheme://example.com?error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_redirection_uri_with_querystring",
+     "AssertionError: 'code=' not found in 'http://example.com?foo=bar&error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt_default",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_rejects_unregistered_query_parameters",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client_custom_redirect_uri_scheme",
+     "AssertionError: 400 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeView::test_prompt_none_combined_with_other_values_is_rejected",
+     "AssertionError: 'invalid_request' not found in ['login_required']"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_wrong_auth_type",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_fails_when_redirect_uri_does_not_match",
+     "KeyError: 'code'"
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:192->203",
+    "re._cache:420->421",
+    "linecache.cache:0->67",
+    "inspect.modulesbyfile:0->2630",
+    "inspect._filesbymodname:0->1371",
+    "logging._handlerList:11->15"
+   ],
+   "grown_n": 6,
+   "i": 1,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    153.4,
+    138.6
+   ],
+   "meta_changed": [],
+   "purge_s": 0.3485,
+   "purged": 142,
+   "ready": 3.3748,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch",
+    "django.contrib.sites.models.SITE_CACHE"
+   ],
+   "rebound_n": 4,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 72.48904490002315
+  },
+  {
+   "added_attrs_n": 0,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestAuthorizationCodeProtectedResource::test_resource_access_allowed",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_wrong_auth_type",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_fails_when_redirect_uri_does_not_match",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_malicious_redirect_uri",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_public",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_bad_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_non_rotating_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_deleted_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_request_body_params",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_request_body_params_client_typo",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_token_request_redirect_uri_mismatch_does_not_leak_the_grant_uri",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow_custom_redirect_uri_scheme",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_redirection_uri_with_querystring",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt_default",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_rejects_unregistered_query_parameters",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client",
+    "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client_custom_redirect_uri_scheme",
+    "tests/test_authorization_code.py::TestDefaultScopes::test_pre_auth_default_scopes"
+   ],
+   "diff_n": 164,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestRegressionIssue315::test_request_is_not_overwritten",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow",
+     "AssertionError: 'code=' not found in 'http://example.org?error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_allow_custom_redirect_uri_scheme",
+     "AssertionError: 'code=' not found in 'custom-scheme://example.com?error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_code_post_auth_redirection_uri_with_querystring",
+     "AssertionError: 'code=' not found in 'http://example.com?foo=bar&error=invalid_request&error_description=Code+challenge+required.&state=random_state_string'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_approval_prompt_default",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_default_redirect",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_rejects_unregistered_query_parameters",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client",
+     "AssertionError: 302 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeView::test_pre_auth_valid_client_custom_redirect_uri_scheme",
+     "AssertionError: 400 != 200"
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeView::test_prompt_none_combined_with_other_values_is_rejected",
+     "AssertionError: 'invalid_request' not found in ['login_required']"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_bad_secret",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_basic_auth_wrong_auth_type",
+     "KeyError: 'code'"
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_code_exchange_fails_when_redirect_uri_does_not_match",
+     "KeyError: 'code'"
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:202->203",
+    "linecache.cache:0->63",
+    "logging._handlerList:11->15"
+   ],
+   "grown_n": 3,
+   "i": 2,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    157.4,
+    143.7
+   ],
+   "meta_changed": [],
+   "purge_s": 0.3566,
+   "purged": 142,
+   "ready": 1.66,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch",
+    "django.contrib.sites.models.SITE_CACHE"
+   ],
+   "rebound_n": 4,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 59.518581499985885
+  }
+ ],
+ "R13c": [
+  {
+   "added_attrs_n": 51,
+   "caches_cleared": 69,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.modules:271->1284",
+    "sys.path_importer_cache:33->194",
+    "encodings._cache:2->4",
+    "_ctypes._pointer_type_cache:3->21",
+    "ctypes._pointer_type_cache:3->21",
+    "re._cache:42->420",
+    "re._cache2:42->256",
+    "linecache.cache:0->30",
+    "threading._threading_atexits:0->1",
+    "typing._cleanups:9->11",
+    "typing._caches:8->10",
+    "pygments.formatters._formatter_cache:0->1",
+    "pygments.lexers._lexer_cache:0->3",
+    "gettext._translations:0->6",
+    "platform._sys_version_cache:0->1",
+    "logging._handlerList:1->11"
+   ],
+   "grown_n": 16,
+   "i": 0,
+   "kept_new": [
+    "_asyncio",
+    "_cffi_backend",
+    "_compat_pickle",
+    "_contextvars",
+    "_csv",
+    "_elementtree",
+    "_markupbase",
+    "_overlapped",
+    "_pickle",
+    "_pytest._argcomplete",
+    "_pytest.faulthandler",
+    "_pytest.helpconfig",
+    "_pytest.junitxml",
+    "_pytest.pastebin",
+    "_pytest.setuponly",
+    "_pytest.setupplan",
+    "_pytest.skipping",
+    "_pytest.terminalprogress",
+    "_pytest.threadexception",
+    "_pytest.tracemalloc",
+    "_pytest.unittest",
+    "_pytest.unraisableexception",
+    "_pytest.warnings",
+    "_queue",
+    "_socket",
+    "_sqlite3",
+    "_ssl",
+    "_statistics",
+    "_sysconfig",
+    "_zoneinfo",
+    "annotated_types",
+    "asgiref",
+    "asgiref.current_thread_executor",
+    "asgiref.local",
+    "asgiref.sync",
+    "asyncio",
+    "asyncio.base_events",
+    "asyncio.base_futures",
+    "asyncio.base_subprocess",
+    "asyncio.base_tasks",
+    "asyncio.constants",
+    "asyncio.coroutines",
+    "asyncio.events",
+    "asyncio.exceptions",
+    "asyncio.format_helpers",
+    "asyncio.futures",
+    "asyncio.locks",
+    "asyncio.log",
+    "asyncio.mixins",
+    "asyncio.proactor_events",
+    "asyncio.protocols",
+    "asyncio.queues",
+    "asyncio.runners",
+    "asyncio.selector_events",
+    "asyncio.sslproto",
+    "asyncio.staggered",
+    "asyncio.streams",
+    "asyncio.subprocess",
+    "asyncio.taskgroups",
+    "asyncio.tasks"
+   ],
+   "kept_new_n": 1013,
+   "log_tail": "",
+   "mem": [
+    118.8,
+    104.8
+   ],
+   "meta_changed": [],
+   "purge_s": 0.4522,
+   "purged": 152,
+   "purged_alive_n": 151,
+   "ready": 5.565,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir"
+   ],
+   "rebound_n": 2,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 49.10698969999794
+  },
+  {
+   "added_attrs_n": 0,
+   "caches_cleared": 69,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+    "tests/test_bcp_rfc9700.py::TestHashedRefreshTokenRotation::test_rotation_with_hashed_storage",
+    "tests/test_cimd.py::test_clearcimdapplications_prunes_only_dead_expired_cimd_rows[1]",
+    "tests/test_cimd.py::test_clearcimdapplications_prunes_only_dead_expired_cimd_rows[None]",
+    "tests/test_django_checks.py::DjangoChecksTestCase::test_checks_pass",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+    "tests/test_hybrid.py::test_claims_passed_to_code_generation",
+    "tests/test_hybrid.py::test_id_token_nonce_in_token_response",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_skip_authorization_completely",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_deletes_orphaned_refresh_tokens",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_reclaims_refresh_token_at_expiry_boundary",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_tokens_with_tokens",
+    "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period"
+   ],
+   "diff_n": 93,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+     "ValueError: Cannot query \"RefreshToken #21\": Must be \"RefreshToken\" instance."
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:192->203",
+    "re._cache:0->178",
+    "re._cache2:0->178",
+    "linecache.cache:0->61",
+    "inspect.modulesbyfile:0->2634",
+    "inspect._filesbymodname:0->1373",
+    "logging._handlerList:11->15"
+   ],
+   "grown_n": 7,
+   "i": 1,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    153.8,
+    141.8
+   ],
+   "meta_changed": [],
+   "purge_s": 0.4197,
+   "purged": 143,
+   "purged_alive_n": 1,
+   "ready": 1.5121,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch",
+    "django.contrib.sites.models.SITE_CACHE"
+   ],
+   "rebound_n": 4,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 70.86810920000426
+  },
+  {
+   "added_attrs_n": 0,
+   "caches_cleared": 69,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+    "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+    "tests/test_bcp_rfc9700.py::TestHashedRefreshTokenRotation::test_rotation_with_hashed_storage",
+    "tests/test_cimd.py::test_clearcimdapplications_prunes_only_dead_expired_cimd_rows[1]",
+    "tests/test_cimd.py::test_clearcimdapplications_prunes_only_dead_expired_cimd_rows[None]",
+    "tests/test_django_checks.py::DjangoChecksTestCase::test_checks_pass",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+    "tests/test_hybrid.py::test_claims_passed_to_code_generation",
+    "tests/test_hybrid.py::test_id_token_nonce_in_token_response",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_skip_authorization_completely",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_deletes_orphaned_refresh_tokens",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_reclaims_refresh_token_at_expiry_boundary",
+    "tests/test_models.py::TestClearExpired::test_clear_expired_tokens_with_tokens",
+    "tests/test_models.py::TestClearRevoked::test_clear_revoked_tokens_with_grace_period"
+   ],
+   "diff_n": 93,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_fail_repeating_requests",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_invalidates_old_tokens",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_no_scopes",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_grace_period_with_reuse_protection",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_repeating_requests_revokes_old_token",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_grace_period_long_token",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_with_long_token",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_refresh_within_grace_period_when_descendant_refresh_token_is_gone",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_family_revocation_is_constant_in_family_size",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_reuse_protection_stale_token_within_grace_period_is_rejected",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_with_rotation",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ],
+    [
+     "tests/test_authorization_code.py::TestAuthorizationCodeTokenView::test_revoked_refresh_token_not_honored_in_grace_period_without_rotation",
+     "ValueError: Cannot query \"RefreshToken #40\": Must be \"RefreshToken\" instance."
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:202->203",
+    "re._cache:0->178",
+    "re._cache2:0->178",
+    "linecache.cache:0->61",
+    "logging._handlerList:11->15"
+   ],
+   "grown_n": 5,
+   "i": 2,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    159.3,
+    145.8
+   ],
+   "meta_changed": [],
+   "purge_s": 0.4028,
+   "purged": 143,
+   "purged_alive_n": 1,
+   "ready": 1.9874,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch",
+    "django.contrib.sites.models.SITE_CACHE"
+   ],
+   "rebound_n": 4,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 63.248491399979685
+  }
+ ],
+ "Rall": [
+  {
+   "added_attrs_n": 51,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.path_importer_cache:33->194",
+    "encodings._cache:2->4",
+    "_ctypes._pointer_type_cache:3->21",
+    "ctypes._pointer_type_cache:3->21",
+    "re._cache:42->420",
+    "re._cache2:42->256",
+    "linecache.cache:0->30",
+    "threading._threading_atexits:0->1",
+    "typing._cleanups:9->11",
+    "typing._caches:8->10",
+    "pygments.formatters._formatter_cache:0->1",
+    "pygments.lexers._lexer_cache:0->3",
+    "gettext._translations:0->6",
+    "platform._sys_version_cache:0->1",
+    "logging._handlerList:1->11"
+   ],
+   "grown_n": 15,
+   "i": 0,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    117.9,
+    104.4
+   ],
+   "meta_changed": [],
+   "purge_s": 0.216,
+   "purged": 1165,
+   "ready": 5.9095,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir"
+   ],
+   "rebound_n": 2,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 50.198959500005
+  },
+  {
+   "added_attrs_n": 0,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_id_token_code_post_auth_allow",
+    "tests/test_hybrid.py::test_claims_passed_to_code_generation",
+    "tests/test_hybrid.py::test_id_token_nonce_in_token_response",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_deny",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_skip_authorization_completely",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_post_auth_deny",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_skip_authorization_completely",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_skip_authorization_completely_missing_nonce",
+    "tests/test_models.py::test_application_key",
+    "tests/test_models.py::test_clear_expired_id_tokens",
+    "tests/test_models.py::test_id_token_methods",
+    "tests/test_oauth2_validators.py::test_validate_id_token_app_removed",
+    "tests/test_oauth2_validators.py::test_validate_id_token_bad_token_no_aud",
+    "tests/test_oauth2_validators.py::test_validate_id_token_expired_jwt",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info_cache_control_header",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info_multiple_rsa_keys",
+    "tests/test_oidc_views.py::test_load_id_token_accept_expired",
+    "tests/test_oidc_views.py::test_load_id_token_deny_expired",
+    "tests/test_oidc_views.py::test_load_id_token_wrong_aud",
+    "tests/test_oidc_views.py::test_must_prompt[False]",
+    "tests/test_oidc_views.py::test_must_prompt[True]"
+   ],
+   "diff_n": 68,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_id_token_code_post_auth_allow",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:192->193",
+    "_ctypes._pointer_type_cache:21->30",
+    "ctypes._pointer_type_cache:21->30",
+    "linecache.cache:0->54",
+    "threading._threading_atexits:1->2",
+    "inspect.modulesbyfile:0->2606",
+    "inspect._filesbymodname:0->1360",
+    "typing._cleanups:11->13",
+    "typing._caches:10->12"
+   ],
+   "grown_n": 9,
+   "i": 1,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    182.9,
+    168.2
+   ],
+   "meta_changed": [],
+   "purge_s": 0.3507,
+   "purged": 1157,
+   "ready": 3.8992,
+   "rebound": [
+    "encodings.idna",
+    "ctypes.wintypes",
+    "importlib.readers",
+    "_pytest._argcomplete",
+    "_pytest.helpconfig",
+    "_pytest.unittest",
+    "_pytest.skipping",
+    "_pytest.pastebin",
+    "_pytest.junitxml",
+    "_pytest.setuponly",
+    "_pytest.setupplan",
+    "_pytest.tracemalloc",
+    "_pytest.unraisableexception",
+    "_pytest.threadexception",
+    "_pytest.warnings",
+    "_pytest.faulthandler",
+    "_pytest.terminalprogress",
+    "html.parser",
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "importlib.resources._adapters",
+    "email._parseaddr",
+    "email.utils",
+    "email.errors",
+    "email.quoprimime",
+    "email.base64mime",
+    "email.encoders",
+    "email.charset",
+    "email.header",
+    "email._policybase",
+    "email._encoded_words",
+    "email.iterators",
+    "email.message",
+    "email.feedparser",
+    "email.parser",
+    "email.headerregistry",
+    "email.mime",
+    "email.contentmanager",
+    "email.policy",
+    "logging.handlers",
+    "logging.config",
+    "lysis_spike.switch"
+   ],
+   "rebound_n": 42,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 56.09203479997814
+  },
+  {
+   "added_attrs_n": 0,
+   "children": [],
+   "collected_same": true,
+   "diff": [
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_id_token_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridProtectedResource::test_resource_access_allowed",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+    "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+    "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token",
+    "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+    "tests/test_hybrid.py::TestHybridView::test_id_token_code_post_auth_allow",
+    "tests/test_hybrid.py::test_claims_passed_to_code_generation",
+    "tests/test_hybrid.py::test_id_token_nonce_in_token_response",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_post_auth_deny",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_access_token_and_id_token_skip_authorization_completely",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_post_auth_allow",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_post_auth_deny",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_skip_authorization_completely",
+    "tests/test_implicit.py::TestOpenIDConnectImplicitFlow::test_id_token_skip_authorization_completely_missing_nonce",
+    "tests/test_models.py::test_application_key",
+    "tests/test_models.py::test_clear_expired_id_tokens",
+    "tests/test_models.py::test_id_token_methods",
+    "tests/test_oauth2_validators.py::test_validate_id_token_app_removed",
+    "tests/test_oauth2_validators.py::test_validate_id_token_bad_token_no_aud",
+    "tests/test_oauth2_validators.py::test_validate_id_token_expired_jwt",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info_cache_control_header",
+    "tests/test_oidc_views.py::TestJwksInfoView::test_get_jwks_info_multiple_rsa_keys",
+    "tests/test_oidc_views.py::test_load_id_token_accept_expired",
+    "tests/test_oidc_views.py::test_load_id_token_deny_expired",
+    "tests/test_oidc_views.py::test_load_id_token_wrong_aud",
+    "tests/test_oidc_views.py::test_must_prompt[False]",
+    "tests/test_oidc_views.py::test_must_prompt[True]"
+   ],
+   "diff_n": 68,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeTokenView::test_id_token_public",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeHSAlgorithm::test_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_authorization_code.py::TestOIDCAuthorizationCodeProtectedResource::test_id_token_resource_access_allowed",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_allow_custom_redirect_uri_scheme_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_code_post_auth_redirection_uri_with_querystring_code_id_token_token",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridView::test_id_token_code_post_auth_allow",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_id_token_code_exchange_succeed_when_redirect_uri_match_with_multiple_query_params",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ],
+    [
+     "tests/test_hybrid.py::TestHybridTokenView::test_id_token_public",
+     "TypeError: Expected instance of hashes.HashAlgorithm."
+    ]
+   ],
+   "grown": [
+    "sys.path_importer_cache:192->193",
+    "_ctypes._pointer_type_cache:30->39",
+    "ctypes._pointer_type_cache:30->39",
+    "linecache.cache:0->54",
+    "threading._threading_atexits:2->3",
+    "typing._cleanups:13->15",
+    "typing._caches:12->14"
+   ],
+   "grown_n": 7,
+   "i": 2,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    242.1,
+    228.1
+   ],
+   "meta_changed": [],
+   "purge_s": 0.5028,
+   "purged": 1157,
+   "ready": 3.9938,
+   "rebound": [
+    "encodings.idna",
+    "ctypes.wintypes",
+    "importlib.readers",
+    "_pytest._argcomplete",
+    "_pytest.helpconfig",
+    "_pytest.unittest",
+    "_pytest.skipping",
+    "_pytest.pastebin",
+    "_pytest.junitxml",
+    "_pytest.setuponly",
+    "_pytest.setupplan",
+    "_pytest.tracemalloc",
+    "_pytest.unraisableexception",
+    "_pytest.threadexception",
+    "_pytest.warnings",
+    "_pytest.faulthandler",
+    "_pytest.terminalprogress",
+    "html.parser",
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "importlib.resources._adapters",
+    "email._parseaddr",
+    "email.utils",
+    "email.errors",
+    "email.quoprimime",
+    "email.base64mime",
+    "email.encoders",
+    "email.charset",
+    "email.header",
+    "email._policybase",
+    "email._encoded_words",
+    "email.iterators",
+    "email.message",
+    "email.feedparser",
+    "email.parser",
+    "email.headerregistry",
+    "email.mime",
+    "email.contentmanager",
+    "email.policy",
+    "logging.handlers",
+    "logging.config",
+    "lysis_spike.switch"
+   ],
+   "rebound_n": 42,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "killed",
+   "wall": 54.41453310000361
+  }
+ ],
+ "Rsite": [
+  {
+   "added_attrs_n": 51,
+   "caches_cleared": 32,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.modules:271->594",
+    "sys.path_importer_cache:33->194",
+    "encodings._cache:2->4",
+    "_ctypes._pointer_type_cache:3->21",
+    "ctypes._pointer_type_cache:3->21",
+    "re._cache:42->420",
+    "re._cache2:42->256",
+    "linecache.cache:0->30",
+    "threading._threading_atexits:0->1",
+    "typing._cleanups:9->11",
+    "typing._caches:8->10",
+    "pygments.formatters._formatter_cache:0->1",
+    "pygments.lexers._lexer_cache:0->3",
+    "gettext._translations:0->6",
+    "platform._sys_version_cache:0->1",
+    "logging._handlerList:1->11"
+   ],
+   "grown_n": 16,
+   "i": 0,
+   "kept_new": [
+    "_asyncio",
+    "_cffi_backend",
+    "_compat_pickle",
+    "_contextvars",
+    "_csv",
+    "_elementtree",
+    "_markupbase",
+    "_overlapped",
+    "_pickle",
+    "_pytest._argcomplete",
+    "_pytest.faulthandler",
+    "_pytest.helpconfig",
+    "_pytest.junitxml",
+    "_pytest.pastebin",
+    "_pytest.setuponly",
+    "_pytest.setupplan",
+    "_pytest.skipping",
+    "_pytest.terminalprogress",
+    "_pytest.threadexception",
+    "_pytest.tracemalloc",
+    "_pytest.unittest",
+    "_pytest.unraisableexception",
+    "_pytest.warnings",
+    "_queue",
+    "_socket",
+    "_sqlite3",
+    "_ssl",
+    "_statistics",
+    "_sysconfig",
+    "_zoneinfo",
+    "asyncio",
+    "asyncio.base_events",
+    "asyncio.base_futures",
+    "asyncio.base_subprocess",
+    "asyncio.base_tasks",
+    "asyncio.constants",
+    "asyncio.coroutines",
+    "asyncio.events",
+    "asyncio.exceptions",
+    "asyncio.format_helpers",
+    "asyncio.futures",
+    "asyncio.locks",
+    "asyncio.log",
+    "asyncio.mixins",
+    "asyncio.proactor_events",
+    "asyncio.protocols",
+    "asyncio.queues",
+    "asyncio.runners",
+    "asyncio.selector_events",
+    "asyncio.sslproto",
+    "asyncio.staggered",
+    "asyncio.streams",
+    "asyncio.subprocess",
+    "asyncio.taskgroups",
+    "asyncio.tasks",
+    "asyncio.threads",
+    "asyncio.timeouts",
+    "asyncio.transports",
+    "asyncio.trsock",
+    "asyncio.windows_events"
+   ],
+   "kept_new_n": 323,
+   "log_tail": "",
+   "mem": [
+    115.4,
+    100.6
+   ],
+   "meta_changed": [],
+   "purge_s": 0.3261,
+   "purged": 842,
+   "purged_alive_n": 745,
+   "ready": 11.8088,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir"
+   ],
+   "rebound_n": 2,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 68.15718499998911
+  },
+  {
+   "added_attrs_n": 0,
+   "caches_cleared": 34,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.path_importer_cache:192->193",
+    "_ctypes._pointer_type_cache:21->22",
+    "ctypes._pointer_type_cache:21->22",
+    "re._cache:0->229",
+    "re._cache2:0->229",
+    "linecache.cache:0->30",
+    "typing._cleanups:11->13",
+    "typing._caches:10->12",
+    "logging._handlerList:11->8"
+   ],
+   "grown_n": 9,
+   "i": 1,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    159.0,
+    144.6
+   ],
+   "meta_changed": [],
+   "purge_s": 0.4149,
+   "purged": 822,
+   "purged_alive_n": 730,
+   "ready": 4.7686,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch"
+   ],
+   "rebound_n": 3,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 48.72463779998361
+  },
+  {
+   "added_attrs_n": 0,
+   "caches_cleared": 36,
+   "children": [],
+   "collected_same": true,
+   "diff": [],
+   "diff_n": 0,
+   "env_changed": [
+    [
+     "DJANGO_SETTINGS_MODULE",
+     "tests.settings"
+    ]
+   ],
+   "fails": [],
+   "grown": [
+    "sys.path_importer_cache:192->193",
+    "_ctypes._pointer_type_cache:22->23",
+    "ctypes._pointer_type_cache:22->23",
+    "re._cache:0->229",
+    "re._cache2:0->229",
+    "linecache.cache:0->30",
+    "typing._cleanups:13->15",
+    "typing._caches:12->14"
+   ],
+   "grown_n": 8,
+   "i": 2,
+   "kept_new": [],
+   "kept_new_n": 0,
+   "log_tail": "",
+   "mem": [
+    203.8,
+    190.9
+   ],
+   "meta_changed": [],
+   "purge_s": 0.4874,
+   "purged": 822,
+   "purged_alive_n": 730,
+   "ready": 4.6936,
+   "rebound": [
+    "tempfile._name_sequence",
+    "tempfile.tempdir",
+    "lysis_spike.switch"
+   ],
+   "rebound_n": 3,
+   "restarts": 0,
+   "root_handlers": 0,
+   "status": "ok",
+   "tests": 1186,
+   "thread_names": [],
+   "verdict": "not activated",
+   "wall": 38.07658860000083
+  }
+ ]
+}

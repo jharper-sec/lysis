@@ -1,0 +1,42 @@
+--- dot: timing
+  timing Rsite 05e5ed5229 ok wall 42.13s ready 3.64s cpu 39.39s ran 1180
+  timing Fc   05e5ed5229 ok wall 43.46s ready 5.17s cpu 40.23s ran 1180
+  timing Rsite 1c21ff1537 ok wall 33.19s ready 4.08s cpu 30.30s ran 1186
+  timing Fc   1c21ff1537 ok wall 45.83s ready 5.86s cpu 42.08s ran 1186
+  timing Rsite 24e31cb9ea ok wall 16.40s ready 3.69s cpu 14.91s ran 395
+  timing Fc   24e31cb9ea ok wall 28.46s ready 4.98s cpu 26.05s ran 395
+  timing Rsite 3d0972d7d6 ok wall 35.61s ready 4.18s cpu 31.95s ran 1186
+  timing Rsite 80efe920e5 ok wall 36.31s ready 4.92s cpu 32.39s ran 1186
+  timing Fc   3d0972d7d6 ok wall 47.89s ready 6.89s cpu 42.83s ran 1186
+  timing Rsite 8298f8be96 ok wall 4.03s ready 1.30s cpu 3.44s ran 4
+  timing Rsite a8361dc846 ok wall 35.20s ready 4.19s cpu 33.02s ran 1186
+  timing Rsite b786a71c3b ok wall 1.76s ready 0.00s cpu 1.52s ran 0
+  timing Fc   80efe920e5 ok wall 46.44s ready 5.96s cpu 42.19s ran 1186
+  timing Fc   8298f8be96 ok wall 13.92s ready 2.61s cpu 13.09s ran 4
+  timing Rsite d27d06973a ok wall 34.12s ready 3.72s cpu 31.83s ran 1186
+  timing Fc   a8361dc846 ok wall 43.69s ready 4.92s cpu 40.89s ran 1186
+  timing Fc   b786a71c3b crashed wall 2.36s ready 0.00s cpu 0.00s ran 0
+  timing Rsite f6bf8bd507 ok wall 34.29s ready 3.81s cpu 32.09s ran 1186
+  timing Fc   d27d06973a ok wall 40.34s ready 4.98s cpu 37.58s ran 1186
+  timing Fc   f6bf8bd507 ok wall 42.18s ready 4.84s cpu 38.27s ran 1186
+--- dot: timing done in 360s
+--- dot: analyze
+  R13: raw {'killed': 17, 'unviable': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'VER-3 suspect': 16, 'canary': 6}
+      raw detection differs 12 ['928be68bb6', 'ed3f925023', 'd27d06973a', '80efe920e5']; FINAL differs 0 []
+      same verdict but outcomes differ 5, collected 0, probe 0; fresh VER-3 would confirm a false kill: 12
+      canaries 8 failed 8; mem at end [None, [162.1, 147.4], [149.0, 134.0], [148.8, 134.0]]; threads [0, 0, 0, 0]; wall mean 71.51s
+  R13c: raw {'killed': 17, 'unviable': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'VER-3 suspect': 15, 'canary': 7}
+      raw detection differs 12 ['928be68bb6', 'ed3f925023', 'd27d06973a', '80efe920e5']; FINAL differs 0 []
+      same verdict but outcomes differ 5, collected 0, probe 0; fresh VER-3 would confirm a false kill: 12
+      canaries 8 failed 8; mem at end [None, [155.1, 140.6], [147.3, 134.4], [148.4, 134.1]]; threads [0, 0, 0, 0]; wall mean 78.01s
+  Rsite: raw {'survived': 12, 'crashed': 5, 'killed': 5}
+      final {'survived': 12, 'crashed': 5, 'killed': 5} escalated {'not clean': 5}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 8 failed 0; mem at end [[439.5, 425.8], [441.5, 428.0], [334.5, 321.0], [454.5, 441.1]]; threads [0, 0, 0, 0]; wall mean 69.53s
+  Fc: {'survived': 12, 'crashed': 5, 'killed': 5} wall mean 54.85s
+  timing Fc: {'n': 9, 'wall_mean': 39.133, 'wall_median': 43.455, 'ready_median': 4.984, 'cpu_mean': 35.911}
+  timing Rsite: {'n': 9, 'wall_mean': 30.142, 'wall_median': 34.288, 'ready_median': 3.813, 'cpu_mean': 27.701}
+--- dot: analyze done in 1s

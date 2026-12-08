@@ -1,0 +1,17 @@
+--- werkzeug: warm
+  Fc collect cold: ok wall 20.20s ready 19.98s collected 981 errors 0  
+  Fc collect warm: ok wall 10.10s ready 9.91s collected 981 errors 0  
+--- werkzeug: warm done in 41s
+--- werkzeug: null
+  null1: ok wall 113.1s ready 3.6s tests 981 failed 0 [] collect_errors 0
+  null2: ok wall 128.8s ready 11.3s tests 981 failed 0 [] collect_errors 0
+  flaky (null1 vs null2): 0 []
+--- werkzeug: null done in 132s
+--- werkzeug: rnull
+  R13 session 0: ok wall 43.0s ready 1.19s tests 981 diff-vs-null 0 [] collected-same True rebound 5 kept_new 225 threads [] children [] mem [99.5, 82.9]
+  Rall session 0: ok wall 43.5s ready 1.36s tests 981 diff-vs-null 0 [] collected-same True rebound 5 kept_new 0 threads [] children [] mem [98.9, 83.7]
+  R13 session 1: ok wall 48.8s ready 0.69s tests 981 diff-vs-null 0 [] collected-same True rebound 6 kept_new 0 threads [] children [] mem [102.9, 86.8]
+  Rall session 1: ok wall 55.0s ready 2.00s tests 981 diff-vs-null 1 ['tests/test_serving.py::test_ssl_dev_cert'] collected-same True rebound 30 kept_new 0 threads [] children [] mem [106.3, 91.2]
+  R13 session 2: ok wall 46.7s ready 0.65s tests 981 diff-vs-null 0 [] collected-same True rebound 6 kept_new 0 threads [] children [] mem [107.8, 91.1]
+  Rall session 2: ok wall 50.2s ready 1.72s tests 981 diff-vs-null 1 ['tests/test_serving.py::test_ssl_dev_cert'] collected-same True rebound 30 kept_new 0 threads [] children [] mem [110.6, 93.6]
+--- werkzeug: rnull done in 150s

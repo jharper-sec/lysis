@@ -1,0 +1,53 @@
+--- drf: map
+drf: 89 import-time mutants; by unit kind {'class-body': 14, 'module-assign': 67, 'module-other': 8}
+--- drf: map done in 10s
+--- drf: reach
+  reach: ok wall 141.5s tests 1664 failed 0 codes 14034 contexts 2043
+--- drf: reach done in 144s
+--- drf: sample
+  sample: 41 of 87 reached import-time (89 total); by kind {'module-assign': 31, 'module-other': 4, 'class-body': 6}
+--- drf: sample done in 0s
+--- drf: select
+  d6cd3b095b module-assign rest_framework.compat:52 S2=1664 (pre fallback; 1664 without)
+  e46a452e3b module-other  rest_framework.compat:106 S2=1664 (pre fallback; 1664 without)
+  e1912d67bb module-other  rest_framework.compat:141 S2=358
+  e55ed2b1d8 module-other  rest_framework.compat:141 S2=358
+  fed156faff module-other  rest_framework.compat:141 S2=358
+  6bfb86294d class-body    rest_framework.fields:890 S2=1664 (pre fallback; 1664 without)
+  df1ea49e5c class-body    rest_framework.fields:996 S2=1664 (pre fallback; 1664 without)
+  2b5b847d3d class-body    rest_framework.negotiation:25 S2=434
+  c55215f90c class-body    rest_framework.negotiation:26 S2=434
+  e932d43721 class-body    rest_framework.negotiation:27 S2=435
+  c39706b56d class-body    rest_framework.pagination:544 S2=23
+  0d4c365282 module-assign rest_framework.status:33 S2=0
+  c915000b6f module-assign rest_framework.status:35 S2=16
+  bfea081817 module-assign rest_framework.status:36 S2=0
+  5cbce5e38f module-assign rest_framework.status:37 S2=0
+  004cf1bd57 module-assign rest_framework.status:42 S2=0
+  5ab784652d module-assign rest_framework.status:44 S2=0
+  05c8572b14 module-assign rest_framework.status:46 S2=0
+  9d53260013 module-assign rest_framework.status:48 S2=0
+  bd7e513449 module-assign rest_framework.status:50 S2=0
+  58d7e5a7a7 module-assign rest_framework.status:51 S2=0
+  a5c362465e module-assign rest_framework.status:52 S2=0
+  faa5d94c16 module-assign rest_framework.status:54 S2=369
+  c0269c8238 module-assign rest_framework.status:55 S2=0
+  d72305e6d0 module-assign rest_framework.status:56 S2=1435
+  bcbbc87f4f module-assign rest_framework.status:58 S2=283
+  f2e3cbed48 module-assign rest_framework.status:59 S2=377
+  fa9009c95b module-assign rest_framework.status:60 S2=0
+  aaa5f57325 module-assign rest_framework.status:61 S2=0
+  4cc5cb791f module-assign rest_framework.status:62 S2=0
+  963c5beade module-assign rest_framework.status:63 S2=0
+  958deb9264 module-assign rest_framework.status:66 S2=0
+  99b520d24f module-assign rest_framework.status:67 S2=0
+  d5398683f3 module-assign rest_framework.status:69 S2=0
+  5ebfef476d module-assign rest_framework.status:71 S2=0
+  a091828201 module-assign rest_framework.status:74 S2=0
+  8ca1eeec3d module-assign rest_framework.status:77 S2=0
+  9416489e1a module-assign rest_framework.status:78 S2=0
+  edc7cab5e9 module-assign rest_framework.status:83 S2=0
+  7888ffd4fd module-assign rest_framework.status:89 S2=0
+  70df6e5cef module-assign rest_framework.status:92 S2=0
+  mean S2 281 of 1664 tests (17%); whole-suite fallbacks 4/41
+--- drf: select done in 3s

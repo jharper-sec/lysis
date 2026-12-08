@@ -1,0 +1,2015 @@
+{
+ "R13": {
+  "0": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "14ce0f14d1",
+     "f7993b7cad",
+     "224b053a4d",
+     "03edbfdf2e",
+     "236bf16067"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "re._cache:342->345",
+     "linecache.cache:0->22",
+     "threading._active:2->3",
+     "inspect.modulesbyfile:1258->1260",
+     "inspect._filesbymodname:635->636",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 7,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     110.4,
+     94.7
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.2849,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 11",
+     "Trio thread 13"
+    ],
+    "wall": 72.16227369999979
+   },
+   {
+    "added_attrs_n": 12,
+    "after": [
+     "99f23b0029",
+     "e8e99105c9"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 15,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.modules:612->615",
+     "sys.path_importer_cache:74->75",
+     "encodings._cache:6->7",
+     "re._cache:248->343",
+     "re._cache2:248->256",
+     "linecache.cache:0->22",
+     "threading._active:2->3",
+     "inspect.modulesbyfile:1100->1258",
+     "inspect._filesbymodname:556->635",
+     "logging._handlerList:9->13"
+    ],
+    "grown_n": 10,
+    "kept_new": [
+     "_strptime",
+     "anyio._core._fileio",
+     "encodings.cp1252"
+    ],
+    "kept_new_n": 3,
+    "mem": [
+     112.3,
+     97.4
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.2322,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 1,
+    "root_handlers": 0,
+    "served": 4,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 2",
+     "Trio thread 3"
+    ],
+    "wall": 41.81063620001078
+   }
+  ],
+  "1": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "688d4e6d44",
+     "8a984e767d",
+     "6f7861da43",
+     "916455a5cf",
+     "d8f6acc0e5"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "re._cache:343->345",
+     "linecache.cache:0->22",
+     "threading._active:2->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 5,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     135.5,
+     120.7
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.358,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 7,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 7",
+     "Trio thread 9"
+    ],
+    "wall": 58.00467070000013
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "77e5d0b64f"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "re._cache:343->345",
+     "linecache.cache:0->22",
+     "inspect.modulesbyfile:1258->1260",
+     "inspect._filesbymodname:635->636",
+     "logging._handlerList:9->13"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     122.7,
+     107.9
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.2899,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 1,
+    "root_handlers": 0,
+    "served": 3,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 8"
+    ],
+    "wall": 52.04271290000179
+   }
+  ],
+  "2": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "81383af9f0",
+     "90edd8b3cc",
+     "6953cfc586",
+     "005504cd38",
+     "6efa35a171"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "re._cache:345->347",
+     "linecache.cache:0->22",
+     "threading._active:1->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 5,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     132.5,
+     117.6
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.3505,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 7",
+     "Trio thread 8"
+    ],
+    "wall": 57.03706689999672
+   },
+   {
+    "added_attrs_n": 12,
+    "after": [
+     "37b21009d3"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 15,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.modules:612->615",
+     "sys.path_importer_cache:74->75",
+     "encodings._cache:6->7",
+     "re._cache:248->343",
+     "re._cache2:248->256",
+     "linecache.cache:0->22",
+     "threading._active:2->3",
+     "inspect.modulesbyfile:1100->1258",
+     "inspect._filesbymodname:556->635",
+     "logging._handlerList:5->9"
+    ],
+    "grown_n": 10,
+    "kept_new": [
+     "_strptime",
+     "anyio._core._fileio",
+     "encodings.cp1252"
+    ],
+    "kept_new_n": 3,
+    "mem": [
+     104.4,
+     88.6
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.453,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 1,
+    "root_handlers": 0,
+    "served": 3,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 4",
+     "Trio thread 6"
+    ],
+    "wall": 71.72804040001938
+   }
+  ],
+  "3": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "f883aaa472",
+     "6edb3b56c1",
+     "fdd7de8530",
+     "d838b01d1c",
+     "be5b253290"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "re._cache:345->347",
+     "linecache.cache:0->22",
+     "threading._active:2->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 5,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     148.9,
+     133.5
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.6835,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 9,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 15",
+     "Trio thread 16"
+    ],
+    "wall": 74.39694850001251
+   },
+   {
+    "added_attrs_n": 3,
+    "after": [
+     "73e2f409db"
+    ],
+    "children": [],
+    "diff": [
+     "tests/middleware/test_wsgi.py::test_build_environ",
+     "tests/middleware/test_wsgi.py::test_build_environ_encoding",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/app/users-/users]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app-/application-/application]",
+     "tests/middleware/test_wsgi.py::test_build_environ_root_path[/app/-/app/users-users]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exc_info[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_exception[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_get[trio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[asyncio]",
+     "tests/middleware/test_wsgi.py::test_wsgi_post[trio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+     "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+     "tests/test_concurrency.py::test_run_until_first_complete[trio]"
+    ],
+    "diff_n": 19,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_async_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: async generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_applications.py::test_app_sync_gen_lifespan[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: generator function lifespans are deprecated, use an @contextlib.asynccontextmanager function instead"
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[asyncio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ],
+     [
+      "tests/test_concurrency.py::test_run_until_first_complete[trio]",
+      "starlette.exceptions.StarletteDeprecationWarning: run_until_first_complete is deprecated and will be removed in a future version."
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:74->75",
+     "encodings._cache:5->7",
+     "re._cache:308->343",
+     "linecache.cache:0->22",
+     "threading._active:1->3",
+     "logging._handlerList:13->17",
+     "_strptime._regex_cache:1->2"
+    ],
+    "grown_n": 7,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     118.4,
+     103.4
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.2622,
+    "purged": 68,
+    "purged_alive_n": 42,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 1,
+    "root_handlers": 0,
+    "served": 4,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 4",
+     "Trio thread 5"
+    ],
+    "wall": 47.81263719999697
+   }
+  ]
+ },
+ "R13c": {
+  "0": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "14ce0f14d1",
+     "f7993b7cad",
+     "224b053a4d",
+     "03edbfdf2e",
+     "236bf16067"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:1->3",
+     "inspect.modulesbyfile:1262->1264",
+     "inspect._filesbymodname:637->638",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 8,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     111.1,
+     95.2
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.3618,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 11",
+     "Trio thread 8"
+    ],
+    "wall": 53.32817160000559
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "99f23b0029",
+     "e8e99105c9"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:2->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     118.4,
+     103.5
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.3956,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 13,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 14",
+     "Trio thread 8"
+    ],
+    "wall": 47.41937479999615
+   }
+  ],
+  "1": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "688d4e6d44",
+     "8a984e767d",
+     "6f7861da43",
+     "916455a5cf",
+     "d8f6acc0e5"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:2->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     135.1,
+     120.9
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.4352,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 16",
+     "Trio thread 17"
+    ],
+    "wall": 55.1567196000251
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "77e5d0b64f"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:1->2",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     139.8,
+     126.5
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.8807,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 11,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 25"
+    ],
+    "wall": 79.54209800000535
+   }
+  ],
+  "2": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "81383af9f0",
+     "90edd8b3cc",
+     "6953cfc586",
+     "005504cd38",
+     "6efa35a171"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:1->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     130.6,
+     115.1
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.4515,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 10",
+     "Trio thread 9"
+    ],
+    "wall": 46.310538399993675
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "37b21009d3"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:2->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     141.9,
+     128.1
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.4465,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 12",
+     "Trio thread 13"
+    ],
+    "wall": 56.41025139999692
+   }
+  ],
+  "3": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "f883aaa472",
+     "6edb3b56c1",
+     "fdd7de8530",
+     "d838b01d1c",
+     "be5b253290"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 5,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     147.6,
+     132.2
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.8234,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 15",
+     "Trio thread 16"
+    ],
+    "wall": 51.6458861999854
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "73e2f409db"
+    ],
+    "caches_cleared": 29,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "re._cache:0->198",
+     "re._cache2:0->198",
+     "linecache.cache:0->18",
+     "threading._active:1->3",
+     "logging._handlerList:13->17"
+    ],
+    "grown_n": 6,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     150.3,
+     134.5
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.6311,
+    "purged": 70,
+    "purged_alive_n": 44,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 15,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 13,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 23",
+     "Trio thread 25"
+    ],
+    "wall": 81.64580949998344
+   }
+  ]
+ },
+ "Rsite": {
+  "0": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "14ce0f14d1",
+     "f7993b7cad",
+     "224b053a4d",
+     "03edbfdf2e",
+     "236bf16067"
+    ],
+    "caches_cleared": 45,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:48->53",
+     "ctypes._c_functype_cache:30->32",
+     "ctypes._pointer_type_cache:48->53",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:1->3",
+     "inspect.modulesbyfile:1262->1264",
+     "inspect._filesbymodname:637->638",
+     "typing._cleanups:27->29",
+     "typing._caches:26->28",
+     "logging._handlerList:17->13"
+    ],
+    "grown_n": 13,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     145.1,
+     129.2
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.326,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 2",
+     "Trio thread 3"
+    ],
+    "wall": 63.10280100000091
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "99f23b0029",
+     "e8e99105c9"
+    ],
+    "caches_cleared": 51,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:63->68",
+     "ctypes._c_functype_cache:36->38",
+     "ctypes._pointer_type_cache:63->68",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:2->3",
+     "typing._cleanups:33->35",
+     "typing._caches:32->34"
+    ],
+    "grown_n": 10,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     153.1,
+     138.5
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.4291,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 13,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 2",
+     "Trio thread 3"
+    ],
+    "wall": 56.36416080000345
+   }
+  ],
+  "1": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "688d4e6d44",
+     "8a984e767d",
+     "6f7861da43",
+     "916455a5cf",
+     "d8f6acc0e5"
+    ],
+    "caches_cleared": 41,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:38->43",
+     "ctypes._c_functype_cache:26->28",
+     "ctypes._pointer_type_cache:38->43",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:2->3",
+     "typing._cleanups:23->25",
+     "typing._caches:22->24"
+    ],
+    "grown_n": 10,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     149.5,
+     134.2
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.3659,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 4"
+    ],
+    "wall": 61.94848040002398
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "77e5d0b64f"
+    ],
+    "caches_cleared": 47,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:53->58",
+     "ctypes._c_functype_cache:32->34",
+     "ctypes._pointer_type_cache:53->58",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:1->3",
+     "typing._cleanups:29->31",
+     "typing._caches:28->30",
+     "logging._handlerList:9->13"
+    ],
+    "grown_n": 11,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     147.5,
+     132.4
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.6579,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 11,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 4"
+    ],
+    "wall": 67.37769769999431
+   }
+  ],
+  "2": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "81383af9f0",
+     "90edd8b3cc",
+     "6953cfc586",
+     "005504cd38",
+     "6efa35a171"
+    ],
+    "caches_cleared": 41,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:38->43",
+     "ctypes._c_functype_cache:26->28",
+     "ctypes._pointer_type_cache:38->43",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:1->3",
+     "typing._cleanups:23->25",
+     "typing._caches:22->24"
+    ],
+    "grown_n": 10,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     145.3,
+     130.2
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.5,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 4"
+    ],
+    "wall": 78.56139610000537
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "37b21009d3"
+    ],
+    "caches_cleared": 45,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:48->53",
+     "ctypes._c_functype_cache:30->32",
+     "ctypes._pointer_type_cache:48->53",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:2->3",
+     "typing._cleanups:27->29",
+     "typing._caches:26->28"
+    ],
+    "grown_n": 10,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     149.7,
+     134.9
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.5692,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 5"
+    ],
+    "wall": 78.89898239998729
+   }
+  ],
+  "3": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "f883aaa472",
+     "6edb3b56c1",
+     "fdd7de8530",
+     "d838b01d1c",
+     "be5b253290"
+    ],
+    "caches_cleared": 45,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": false,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:48->53",
+     "ctypes._c_functype_cache:30->32",
+     "ctypes._pointer_type_cache:48->53",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "typing._cleanups:27->29",
+     "typing._caches:26->28",
+     "logging._handlerList:9->13"
+    ],
+    "grown_n": 10,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     141.4,
+     126.6
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.7873,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 10,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 3",
+     "Trio thread 4"
+    ],
+    "wall": 60.44414430001052
+   },
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "73e2f409db"
+    ],
+    "caches_cleared": 51,
+    "children": [],
+    "diff": [],
+    "diff_n": 0,
+    "env_changed": [
+     [
+      "TESTING",
+      "True"
+     ]
+    ],
+    "fails": [],
+    "final": true,
+    "grown": [
+     "sys.path_importer_cache:72->73",
+     "_ctypes._pointer_type_cache:63->68",
+     "ctypes._c_functype_cache:36->38",
+     "ctypes._pointer_type_cache:63->68",
+     "re._cache:0->238",
+     "re._cache2:0->238",
+     "linecache.cache:0->88",
+     "threading._active:1->3",
+     "typing._cleanups:33->35",
+     "typing._caches:32->34",
+     "logging._handlerList:9->13"
+    ],
+    "grown_n": 11,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     143.2,
+     128.0
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.437,
+    "purged": 252,
+    "purged_alive_n": 218,
+    "rebound": [
+     "builtins.dir",
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "platform._uname_cache",
+     "lysis_spike.switch",
+     "urllib.parse._hextobyte",
+     "urllib.parse._typeprog",
+     "urllib.parse._hostprog",
+     "asyncio.events._event_loop_policy",
+     "mimetypes.inited",
+     "mimetypes._db",
+     "mimetypes.suffix_map",
+     "mimetypes.encodings_map",
+     "mimetypes.types_map",
+     "mimetypes.common_types",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 16,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 13,
+    "status": "ok",
+    "thread_names": [
+     "Trio thread 2",
+     "Trio thread 3"
+    ],
+    "wall": 59.439827099995455
+   }
+  ]
+ }
+}

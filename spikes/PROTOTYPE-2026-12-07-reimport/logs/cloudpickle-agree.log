@@ -1,0 +1,68 @@
+--- cloudpickle: agree
+  Fc e43218bbd3 ok 10.9s ready 10.69s ran 0 failed 0 probe 2
+  Fc 8527874957 ok 120.5s ready 4.29s ran 212 failed 211 probe 1
+  Fc 2fdde06b08 ok 213.1s ready 4.44s ran 212 failed 0 probe 1
+  Fc be3a23ec36 ok 230.5s ready 12.69s ran 212 failed 0 probe 1
+  Fc 0f5c672941 ok 248.7s ready 11.38s ran 212 failed 0 probe 1
+  Fc 20442454da ok 204.7s ready 10.56s ran 139 failed 0 probe 1
+  Fc 3b5821e3bd ok 196.7s ready 10.35s ran 139 failed 0 probe 1
+  Fc cc86e1a22a ok 179.8s ready 2.97s ran 139 failed 0 probe 1
+  Fc ab031973a7 ok 191.8s ready 10.42s ran 139 failed 0 probe 1
+  R13 e43218bbd3 ok 1.4s ready 1.21s ran 0 failed 0 probe 2 served_before 1
+  R13 0f5c672941 ok 192.7s ready 0.31s ran 212 failed 0 probe 1 served_before 1
+  R13 ab031973a7 ok 195.6s ready 0.23s ran 139 failed 0 probe 1 served_before 2
+  R13 3b5821e3bd ok 200.8s ready 0.28s ran 139 failed 0 probe 1 served_before 1
+  R13 8527874957 ok 230.1s ready 0.62s ran 212 failed 211 probe 1 served_before 1
+  R13 20442454da ok 186.7s ready 0.22s ran 139 failed 0 probe 1 served_before 2
+  R13 2fdde06b08 ok 212.9s ready 0.20s ran 212 failed 0 probe 1 served_before 2
+  R13 cc86e1a22a ok 188.2s ready 0.91s ran 139 failed 0 probe 1 served_before 3
+  R133 canary after 2 mutants: clean [] wall 358.1s mem [68.5, 58.0] threads 4 children 0
+  R13 be3a23ec36 ok 254.3s ready 0.30s ran 212 failed 0 probe 1 served_before 3
+  R131 canary after 2 mutants: clean [] wall 395.9s mem [70.6, 60.3] threads 6 children 0
+  R132 canary after 2 mutants: clean [] wall 384.7s mem [74.3, 62.1] threads 4 children 0
+  R130 canary after 3 mutants: clean [] wall 357.6s mem [71.4, 61.6] threads 8 children 0
+  R13c e43218bbd3 ok 1.1s ready 0.90s ran 0 failed 0 probe 2 served_before 1
+  R13c ab031973a7 ok 218.8s ready 0.24s ran 139 failed 0 probe 1 served_before 2
+  R13c 0f5c672941 ok 222.0s ready 0.43s ran 212 failed 0 probe 1 served_before 1
+  R13c 3b5821e3bd ok 217.3s ready 1.11s ran 139 failed 0 probe 1 served_before 1
+  R13c 8527874957 ok 242.1s ready 0.65s ran 212 failed 211 probe 1 served_before 1
+  R13c 20442454da ok 268.8s ready 0.33s ran 139 failed 0 probe 1 served_before 2
+  R13c 2fdde06b08 ok 283.7s ready 0.88s ran 212 failed 0 probe 1 served_before 2
+  R13c cc86e1a22a ok 258.4s ready 0.72s ran 139 failed 0 probe 1 served_before 3
+  R13c3 canary after 2 mutants: clean [] wall 474.3s mem [69.8, 59.1] threads 4 children 0
+  R13c be3a23ec36 ok 293.5s ready 0.57s ran 212 failed 0 probe 1 served_before 3
+  R13c1 canary after 2 mutants: clean [] wall 502.9s mem [69.2, 57.7] threads 6 children 0
+  R13c2 canary after 2 mutants: clean [] wall 513.3s mem [75.0, 64.3] threads 4 children 0
+  R13c0 canary after 3 mutants: clean [] wall 449.6s mem [71.0, 59.2] threads 8 children 0
+  Rsite e43218bbd3 ok 3.4s ready 2.80s ran 0 failed 0 probe 2 served_before 1
+  Rsite 3b5821e3bd ok 279.4s ready 0.34s ran 139 failed 0 probe 1 served_before 1
+  Rsite 0f5c672941 ok 291.4s ready 0.32s ran 212 failed 0 probe 1 served_before 1
+  Rsite ab031973a7 ok 290.8s ready 0.67s ran 139 failed 0 probe 1 served_before 2
+  Rsite 8527874957 ok 312.9s ready 1.26s ran 212 failed 211 probe 1 served_before 1
+  Rsite 20442454da ok 271.2s ready 0.29s ran 139 failed 0 probe 1 served_before 2
+  Rsite 2fdde06b08 ok 319.1s ready 0.42s ran 212 failed 0 probe 1 served_before 2
+  Rsite cc86e1a22a ok 273.5s ready 0.67s ran 139 failed 0 probe 1 served_before 3
+  Rsite3 canary after 2 mutants: clean [] wall 502.6s mem [68.7, 57.4] threads 4 children 0
+  Rsite be3a23ec36 ok 281.3s ready 0.45s ran 212 failed 0 probe 1 served_before 3
+  Rsite1 canary after 2 mutants: clean [] wall 416.5s mem [70.3, 59.9] threads 6 children 0
+  Rsite2 canary after 2 mutants: clean [] wall 450.5s mem [74.9, 62.8] threads 4 children 0
+  Rsite0 canary after 3 mutants: clean [] wall 391.7s mem [70.7, 60.1] threads 8 children 0
+--- cloudpickle: agree done in 3912s
+--- cloudpickle: analyze
+  R13: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[71.4, 61.6], [70.6, 60.3], [74.3, 62.1], [68.5, 58.0]]; threads [8, 6, 4, 4]; wall mean 184.75s
+  R13c: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[71.0, 59.2], [69.2, 57.7], [75.0, 64.3], [69.8, 59.1]]; threads [8, 6, 4, 4]; wall mean 222.86s
+  Rsite: raw {'unviable': 1, 'survived': 7, 'killed': 1}
+      final {'unviable': 1, 'survived': 7, 'killed': 1} escalated {}
+      raw detection differs 0 []; FINAL differs 0 []
+      same verdict but outcomes differ 0, collected 0, probe 0; fresh VER-3 would confirm a false kill: 0
+      canaries 4 failed 0; mem at end [[70.7, 60.1], [70.3, 59.9], [74.9, 62.8], [68.7, 57.4]]; threads [8, 6, 4, 4]; wall mean 258.11s
+  Fc: {'unviable': 1, 'survived': 7, 'killed': 1} wall mean 177.4s
+--- cloudpickle: analyze done in 0s

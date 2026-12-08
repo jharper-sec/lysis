@@ -1,0 +1,17 @@
+--- cloudpickle: warm
+  Fc collect cold: ok wall 15.55s ready 15.42s collected 274 errors 0  
+  Fc collect warm: ok wall 4.22s ready 4.13s collected 274 errors 0  
+--- cloudpickle: warm done in 24s
+--- cloudpickle: null
+  null1: ok wall 189.1s ready 2.8s tests 274 failed 0 [] collect_errors 0
+  null2: ok wall 189.0s ready 8.0s tests 274 failed 0 [] collect_errors 0
+  flaky (null1 vs null2): 0 []
+--- cloudpickle: null done in 190s
+--- cloudpickle: rnull
+  R13 session 0: ok wall 109.2s ready 0.51s tests 274 diff-vs-null 0 [] collected-same True rebound 2 kept_new 128 threads ['Tornado selector', 'Tornado selector'] children [] mem [63.4, 52.8]
+  Rall session 0: ok wall 110.6s ready 0.96s tests 274 diff-vs-null 0 [] collected-same True rebound 2 kept_new 0 threads ['Tornado selector', 'Tornado selector'] children [] mem [63.3, 51.8]
+  R13 session 1: ok wall 80.2s ready 0.15s tests 274 diff-vs-null 0 [] collected-same True rebound 63 kept_new 0 threads ['Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector'] children [] mem [66.9, 55.7]
+  Rall session 1: ok wall 80.6s ready 0.46s tests 274 diff-vs-null 0 [] collected-same True rebound 19 kept_new 0 threads ['Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector'] children [] mem [71.2, 60.0]
+  R13 session 2: ok wall 77.4s ready 0.11s tests 274 diff-vs-null 0 [] collected-same True rebound 63 kept_new 0 threads ['Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector'] children [] mem [67.8, 59.1]
+  Rall session 2: ok wall 78.5s ready 0.29s tests 274 diff-vs-null 0 [] collected-same True rebound 19 kept_new 0 threads ['Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector', 'Tornado selector'] children [] mem [75.9, 64.7]
+--- cloudpickle: rnull done in 272s

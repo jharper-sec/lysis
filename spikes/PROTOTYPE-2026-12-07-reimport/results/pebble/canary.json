@@ -1,0 +1,775 @@
+{
+ "R13c": {
+  "0": [
+   {
+    "added_attrs_n": 16,
+    "after": [
+     "2298d1e2d9",
+     "bdad517940",
+     "3d1df25f75",
+     "3514966a31"
+    ],
+    "caches_cleared": 22,
+    "children": [
+     [
+      25880,
+      "python.exe"
+     ],
+     [
+      47072,
+      "python.exe"
+     ],
+     [
+      151596,
+      "python.exe"
+     ]
+    ],
+    "diff": [
+     "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback"
+    ],
+    "diff_n": 1,
+    "fails": [
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_different_process",
+      "AssertionError: 1 != 2"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_orphan_tasks",
+      "AssertionError: False is not true"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback",
+      "AssertionError: RuntimeError not raised"
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.modules:272->381",
+     "sys.path_importer_cache:33->47",
+     "re._cache:42->71",
+     "re._cache2:42->71",
+     "linecache.cache:0->8",
+     "threading._active:1->14",
+     "threading._threading_atexits:0->1",
+     "inspect.modulesbyfile:0->710",
+     "inspect._filesbymodname:0->362",
+     "logging._handlerList:1->5"
+    ],
+    "grown_n": 10,
+    "kept_new": [
+     "_asyncio",
+     "_compat_pickle",
+     "_contextvars",
+     "_elementtree",
+     "_multiprocessing",
+     "_overlapped",
+     "_pickle",
+     "_pytest._argcomplete",
+     "_pytest.faulthandler",
+     "_pytest.helpconfig",
+     "_pytest.junitxml",
+     "_pytest.pastebin",
+     "_pytest.setuponly",
+     "_pytest.setupplan",
+     "_pytest.skipping",
+     "_pytest.terminalprogress",
+     "_pytest.threadexception",
+     "_pytest.tracemalloc",
+     "_pytest.unittest",
+     "_pytest.unraisableexception",
+     "_pytest.warnings",
+     "_queue",
+     "_socket",
+     "_ssl",
+     "array",
+     "asyncio",
+     "asyncio.base_events",
+     "asyncio.base_futures",
+     "asyncio.base_subprocess",
+     "asyncio.base_tasks",
+     "asyncio.constants",
+     "asyncio.coroutines",
+     "asyncio.events",
+     "asyncio.exceptions",
+     "asyncio.format_helpers",
+     "asyncio.futures",
+     "asyncio.locks",
+     "asyncio.log",
+     "asyncio.mixins",
+     "asyncio.proactor_events",
+     "asyncio.protocols",
+     "asyncio.queues",
+     "asyncio.runners",
+     "asyncio.selector_events",
+     "asyncio.sslproto",
+     "asyncio.staggered",
+     "asyncio.streams",
+     "asyncio.subprocess",
+     "asyncio.taskgroups",
+     "asyncio.tasks",
+     "asyncio.threads",
+     "asyncio.timeouts",
+     "asyncio.transports",
+     "asyncio.trsock",
+     "asyncio.windows_events",
+     "asyncio.windows_utils",
+     "base64",
+     "cmd",
+     "code",
+     "codeop"
+    ],
+    "kept_new_n": 109,
+    "mem": [
+     49.1,
+     40.2
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.4744,
+    "purged": 35,
+    "purged_alive_n": 31,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir"
+    ],
+    "rebound_n": 2,
+    "restarts": 1,
+    "root_handlers": 0,
+    "served": 1,
+    "status": "ok",
+    "thread_names": [
+     "Thread-1 (task_scheduler_loop)",
+     "Thread-15 (worker_thread)",
+     "Thread-16 (pool_manager_loop)",
+     "Thread-2 (pool_manager_loop)",
+     "Thread-3 (message_manager_loop)",
+     "Thread-36 (task_scheduler_loop)",
+     "Thread-37 (pool_manager_loop)",
+     "Thread-38 (message_manager_loop)",
+     "Thread-58 (task_scheduler_loop)",
+     "Thread-59 (pool_manager_loop)",
+     "Thread-60 (message_manager_loop)",
+     "Thread-73 (worker_thread)",
+     "Thread-74 (pool_manager_loop)"
+    ],
+    "wall": 621.8449293999874
+   }
+  ],
+  "1": [
+   {
+    "added_attrs_n": 16,
+    "after": [
+     "3664d1c451",
+     "d7a6b0f2db",
+     "1636ffb2b8",
+     "432d1fb6b7"
+    ],
+    "caches_cleared": 22,
+    "children": [
+     [
+      80924,
+      "python.exe"
+     ],
+     [
+      31516,
+      "python.exe"
+     ],
+     [
+      12576,
+      "python.exe"
+     ]
+    ],
+    "diff": [
+     "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback"
+    ],
+    "diff_n": 1,
+    "fails": [
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_different_process",
+      "AssertionError: 1 != 2"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_orphan_tasks",
+      "AssertionError: False is not true"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback",
+      "AssertionError: RuntimeError not raised"
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "sys.modules:272->381",
+     "sys.path_importer_cache:33->47",
+     "re._cache:42->71",
+     "re._cache2:42->71",
+     "linecache.cache:0->8",
+     "threading._active:1->14",
+     "threading._threading_atexits:0->1",
+     "inspect.modulesbyfile:0->710",
+     "inspect._filesbymodname:0->362",
+     "logging._handlerList:1->5"
+    ],
+    "grown_n": 10,
+    "kept_new": [
+     "_asyncio",
+     "_compat_pickle",
+     "_contextvars",
+     "_elementtree",
+     "_multiprocessing",
+     "_overlapped",
+     "_pickle",
+     "_pytest._argcomplete",
+     "_pytest.faulthandler",
+     "_pytest.helpconfig",
+     "_pytest.junitxml",
+     "_pytest.pastebin",
+     "_pytest.setuponly",
+     "_pytest.setupplan",
+     "_pytest.skipping",
+     "_pytest.terminalprogress",
+     "_pytest.threadexception",
+     "_pytest.tracemalloc",
+     "_pytest.unittest",
+     "_pytest.unraisableexception",
+     "_pytest.warnings",
+     "_queue",
+     "_socket",
+     "_ssl",
+     "array",
+     "asyncio",
+     "asyncio.base_events",
+     "asyncio.base_futures",
+     "asyncio.base_subprocess",
+     "asyncio.base_tasks",
+     "asyncio.constants",
+     "asyncio.coroutines",
+     "asyncio.events",
+     "asyncio.exceptions",
+     "asyncio.format_helpers",
+     "asyncio.futures",
+     "asyncio.locks",
+     "asyncio.log",
+     "asyncio.mixins",
+     "asyncio.proactor_events",
+     "asyncio.protocols",
+     "asyncio.queues",
+     "asyncio.runners",
+     "asyncio.selector_events",
+     "asyncio.sslproto",
+     "asyncio.staggered",
+     "asyncio.streams",
+     "asyncio.subprocess",
+     "asyncio.taskgroups",
+     "asyncio.tasks",
+     "asyncio.threads",
+     "asyncio.timeouts",
+     "asyncio.transports",
+     "asyncio.trsock",
+     "asyncio.windows_events",
+     "asyncio.windows_utils",
+     "base64",
+     "cmd",
+     "code",
+     "codeop"
+    ],
+    "kept_new_n": 109,
+    "mem": [
+     48.8,
+     39.1
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.2775,
+    "purged": 35,
+    "purged_alive_n": 31,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir"
+    ],
+    "rebound_n": 2,
+    "restarts": 2,
+    "root_handlers": 0,
+    "served": 1,
+    "status": "ok",
+    "thread_names": [
+     "Thread-1 (task_scheduler_loop)",
+     "Thread-15 (worker_thread)",
+     "Thread-16 (pool_manager_loop)",
+     "Thread-2 (pool_manager_loop)",
+     "Thread-3 (message_manager_loop)",
+     "Thread-36 (task_scheduler_loop)",
+     "Thread-37 (pool_manager_loop)",
+     "Thread-38 (message_manager_loop)",
+     "Thread-58 (task_scheduler_loop)",
+     "Thread-59 (pool_manager_loop)",
+     "Thread-60 (message_manager_loop)",
+     "Thread-73 (worker_thread)",
+     "Thread-74 (pool_manager_loop)"
+    ],
+    "wall": 609.4347550999955
+   }
+  ],
+  "2": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "479f860ce3",
+     "2dcbc9b4c6",
+     "f9ddc37e96",
+     "1031af5441"
+    ],
+    "caches_cleared": 22,
+    "children": [
+     [
+      84440,
+      "python.exe"
+     ],
+     [
+      106796,
+      "python.exe"
+     ],
+     [
+      4544,
+      "python.exe"
+     ],
+     [
+      159248,
+      "python.exe"
+     ],
+     [
+      23932,
+      "python.exe"
+     ],
+     [
+      23196,
+      "python.exe"
+     ],
+     [
+      39408,
+      "python.exe"
+     ],
+     [
+      100188,
+      "python.exe"
+     ],
+     [
+      132380,
+      "python.exe"
+     ],
+     [
+      115548,
+      "python.exe"
+     ],
+     [
+      153724,
+      "python.exe"
+     ],
+     [
+      116340,
+      "python.exe"
+     ],
+     [
+      110744,
+      "python.exe"
+     ],
+     [
+      140680,
+      "python.exe"
+     ],
+     [
+      106088,
+      "python.exe"
+     ],
+     [
+      135016,
+      "python.exe"
+     ],
+     [
+      62648,
+      "python.exe"
+     ],
+     [
+      19048,
+      "python.exe"
+     ],
+     [
+      48384,
+      "python.exe"
+     ],
+     [
+      82712,
+      "python.exe"
+     ],
+     [
+      118548,
+      "python.exe"
+     ],
+     [
+      82920,
+      "python.exe"
+     ],
+     [
+      144428,
+      "python.exe"
+     ],
+     [
+      127704,
+      "python.exe"
+     ],
+     [
+      60856,
+      "python.exe"
+     ],
+     [
+      33536,
+      "python.exe"
+     ],
+     [
+      105316,
+      "python.exe"
+     ],
+     [
+      156520,
+      "python.exe"
+     ],
+     [
+      156816,
+      "python.exe"
+     ],
+     [
+      145608,
+      "python.exe"
+     ]
+    ],
+    "diff": [
+     "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback"
+    ],
+    "diff_n": 1,
+    "fails": [
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_different_process",
+      "AssertionError: 1 != 2"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_orphan_tasks",
+      "AssertionError: False is not true"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_stop_stopped_callback",
+      "AssertionError: RuntimeError not raised"
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "re._cache:4->28",
+     "re._cache2:4->28",
+     "linecache.cache:4->11",
+     "threading._active:288->301",
+     "logging._handlerList:17->21",
+     "multiprocessing.process._children:89->92",
+     "multiprocessing.util._finalizer_registry:92->94"
+    ],
+    "grown_n": 7,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     290.1,
+     288.4
+    ],
+    "meta_changed": [],
+    "ok": false,
+    "purge_s": 0.6846,
+    "purged": 32,
+    "purged_alive_n": 27,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "lysis_spike.switch"
+    ],
+    "rebound_n": 3,
+    "restarts": 2,
+    "root_handlers": 0,
+    "served": 5,
+    "status": "ok",
+    "thread_names": [
+     "Thread-1 (task_scheduler_loop)",
+     "Thread-100 (task_scheduler_loop)",
+     "Thread-101 (pool_manager_loop)",
+     "Thread-102 (message_manager_loop)",
+     "Thread-103 (task_scheduler_loop)",
+     "Thread-104 (pool_manager_loop)",
+     "Thread-105 (message_manager_loop)",
+     "Thread-106 (task_scheduler_loop)",
+     "Thread-107 (pool_manager_loop)",
+     "Thread-108 (message_manager_loop)",
+     "Thread-109 (task_scheduler_loop)",
+     "Thread-110 (pool_manager_loop)",
+     "Thread-111 (message_manager_loop)",
+     "Thread-112 (task_scheduler_loop)",
+     "Thread-113 (pool_manager_loop)",
+     "Thread-114 (message_manager_loop)",
+     "Thread-115 (task_scheduler_loop)",
+     "Thread-116 (pool_manager_loop)",
+     "Thread-117 (message_manager_loop)",
+     "Thread-118 (task_scheduler_loop)",
+     "Thread-119 (pool_manager_loop)",
+     "Thread-120 (message_manager_loop)",
+     "Thread-121 (task_scheduler_loop)",
+     "Thread-122 (pool_manager_loop)",
+     "Thread-123 (message_manager_loop)",
+     "Thread-124 (task_scheduler_loop)",
+     "Thread-125 (pool_manager_loop)",
+     "Thread-126 (message_manager_loop)",
+     "Thread-127 (task_scheduler_loop)",
+     "Thread-128 (pool_manager_loop)"
+    ],
+    "wall": 612.4493930000172
+   }
+  ],
+  "3": [
+   {
+    "added_attrs_n": 0,
+    "after": [
+     "2c80174a67",
+     "48f65b374b",
+     "c6ff7d9b3f"
+    ],
+    "caches_cleared": 22,
+    "children": [
+     [
+      145476,
+      "python.exe"
+     ],
+     [
+      34836,
+      "python.exe"
+     ],
+     [
+      56572,
+      "python.exe"
+     ],
+     [
+      33108,
+      "python.exe"
+     ],
+     [
+      45292,
+      "python.exe"
+     ],
+     [
+      48592,
+      "python.exe"
+     ],
+     [
+      137800,
+      "python.exe"
+     ],
+     [
+      41724,
+      "python.exe"
+     ],
+     [
+      88916,
+      "python.exe"
+     ],
+     [
+      104336,
+      "python.exe"
+     ],
+     [
+      30432,
+      "python.exe"
+     ],
+     [
+      33908,
+      "python.exe"
+     ],
+     [
+      144056,
+      "python.exe"
+     ],
+     [
+      102544,
+      "python.exe"
+     ]
+    ],
+    "diff": [],
+    "diff_n": 0,
+    "fails": [
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_forkserver.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_decorated_results_callback",
+      "AssertionError: 0 != 2"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_error_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_concurrent_process_spawn.py::TestProcessConcurrent::test_timeout_decorated_callback",
+      "AssertionError: False is not true : None"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_different_process",
+      "AssertionError: 1 != 2"
+     ],
+     [
+      "test/test_process_pool_spawn.py::TestProcessPool::test_process_pool_orphan_tasks",
+      "AssertionError: False is not true"
+     ]
+    ],
+    "final": true,
+    "grown": [
+     "re._cache:4->29",
+     "re._cache2:4->29",
+     "linecache.cache:4->11",
+     "threading._active:50->63",
+     "logging._handlerList:29->33",
+     "multiprocessing.process._children:11->14",
+     "multiprocessing.util._finalizer_registry:12->14"
+    ],
+    "grown_n": 7,
+    "kept_new": [],
+    "kept_new_n": 0,
+    "mem": [
+     78.0,
+     69.9
+    ],
+    "meta_changed": [],
+    "ok": true,
+    "purge_s": 0.8026,
+    "purged": 32,
+    "purged_alive_n": 27,
+    "rebound": [
+     "tempfile._name_sequence",
+     "tempfile.tempdir",
+     "lysis_spike.switch",
+     "asyncio.events._event_loop_policy",
+     "pkgutil._NAME_PATTERN"
+    ],
+    "rebound_n": 5,
+    "restarts": 0,
+    "root_handlers": 0,
+    "served": 8,
+    "status": "ok",
+    "thread_names": [
+     "Thread-1 (task_scheduler_loop)",
+     "Thread-1298 (task_scheduler_loop)",
+     "Thread-1299 (pool_manager_loop)",
+     "Thread-1300 (message_manager_loop)",
+     "Thread-1312 (worker_thread)",
+     "Thread-1313 (pool_manager_loop)",
+     "Thread-1324 (task_scheduler_loop)",
+     "Thread-1325 (pool_manager_loop)",
+     "Thread-1326 (message_manager_loop)",
+     "Thread-1338 (worker_thread)",
+     "Thread-1339 (pool_manager_loop)",
+     "Thread-1359 (task_scheduler_loop)",
+     "Thread-1360 (pool_manager_loop)",
+     "Thread-1361 (message_manager_loop)",
+     "Thread-1381 (task_scheduler_loop)",
+     "Thread-1382 (pool_manager_loop)",
+     "Thread-1383 (message_manager_loop)",
+     "Thread-1396 (worker_thread)",
+     "Thread-1397 (pool_manager_loop)",
+     "Thread-16 (pool_manager_loop)",
+     "Thread-18 (worker_thread)",
+     "Thread-2 (pool_manager_loop)",
+     "Thread-3 (message_manager_loop)",
+     "Thread-38 (task_scheduler_loop)",
+     "Thread-39 (pool_manager_loop)",
+     "Thread-40 (message_manager_loop)",
+     "Thread-459 (task_scheduler_loop)",
+     "Thread-460 (pool_manager_loop)",
+     "Thread-461 (message_manager_loop)",
+     "Thread-473 (worker_thread)"
+    ],
+    "wall": 598.7937756000028
+   }
+  ]
+ }
+}

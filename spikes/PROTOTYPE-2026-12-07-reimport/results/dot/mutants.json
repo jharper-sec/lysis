@@ -1,0 +1,4074 @@
+[
+ {
+  "after": "_username_field == 'email'",
+  "before": "_username_field != 'email'",
+  "col": 17,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "ed3f925023",
+  "kind": "module-other",
+  "line": 28,
+  "module": "oauth2_provider.admin",
+  "op": "compare-boundary",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "USER_SEARCH_FIELDS"
+   ],
+   "cls": "",
+   "hi": 29,
+   "kind": "module-other",
+   "lo": 28,
+   "reads": [
+    "_username_field",
+    "has_email"
+   ]
+  }
+ },
+ {
+  "after": "has_email or _username_field != 'email'",
+  "before": "has_email and _username_field != 'email'",
+  "col": 3,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "928be68bb6",
+  "kind": "module-other",
+  "line": 28,
+  "module": "oauth2_provider.admin",
+  "op": "boolean",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "USER_SEARCH_FIELDS"
+   ],
+   "cls": "",
+   "hi": 29,
+   "kind": "module-other",
+   "lo": 28,
+   "reads": [
+    "_username_field",
+    "has_email"
+   ]
+  }
+ },
+ {
+  "after": "USER_SEARCH_FIELDS -= ('user__email',)",
+  "before": "USER_SEARCH_FIELDS += ('user__email',)",
+  "col": 4,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "d8c9eca8fc",
+  "kind": "module-assign",
+  "line": 29,
+  "module": "oauth2_provider.admin",
+  "op": "augmented-assign",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "USER_SEARCH_FIELDS"
+   ],
+   "cls": "",
+   "hi": 29,
+   "kind": "module-assign",
+   "lo": 29,
+   "reads": []
+  }
+ },
+ {
+  "after": "17",
+  "before": "16",
+  "col": 18,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "464c5f1829",
+  "kind": "module-assign",
+  "line": 35,
+  "module": "oauth2_provider.admin",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "MASK_MIN_LENGTH"
+   ],
+   "cls": "",
+   "hi": 35,
+   "kind": "module-assign",
+   "lo": 35,
+   "reads": []
+  }
+ },
+ {
+  "after": "5",
+  "before": "4",
+  "col": 21,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "f31a323621",
+  "kind": "module-assign",
+  "line": 36,
+  "module": "oauth2_provider.admin",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "MASK_SUFFIX_LENGTH"
+   ],
+   "cls": "",
+   "hi": 36,
+   "kind": "module-assign",
+   "lo": 36,
+   "reads": []
+  }
+ },
+ {
+  "after": "('name',) - (('user__email',) if has_email else ())",
+  "before": "('name',) + (('user__email',) if has_email else ())",
+  "col": 20,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "dcd78beaea",
+  "kind": "class-body",
+  "line": 72,
+  "module": "oauth2_provider.admin",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "ApplicationAdmin",
+  "unit": {
+   "binds": [
+    "ApplicationAdmin",
+    "search_fields"
+   ],
+   "cls": "ApplicationAdmin",
+   "hi": 72,
+   "kind": "class-body",
+   "lo": 72,
+   "reads": [
+    "has_email"
+   ]
+  }
+ },
+ {
+  "after": "('application__client_id', 'application__name') - USER_SEARCH_FIELDS",
+  "before": "('application__client_id', 'application__name') + USER_SEARCH_FIELDS",
+  "col": 20,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "3420d0e573",
+  "kind": "class-body",
+  "line": 88,
+  "module": "oauth2_provider.admin",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "AccessTokenAdmin",
+  "unit": {
+   "binds": [
+    "AccessTokenAdmin",
+    "search_fields"
+   ],
+   "cls": "AccessTokenAdmin",
+   "hi": 88,
+   "kind": "class-body",
+   "lo": 88,
+   "reads": [
+    "USER_SEARCH_FIELDS"
+   ]
+  }
+ },
+ {
+  "after": "('application__client_id', 'application__name') - USER_SEARCH_FIELDS",
+  "before": "('application__client_id', 'application__name') + USER_SEARCH_FIELDS",
+  "col": 20,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "b081abeef2",
+  "kind": "class-body",
+  "line": 145,
+  "module": "oauth2_provider.admin",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "GrantAdmin",
+  "unit": {
+   "binds": [
+    "GrantAdmin",
+    "search_fields"
+   ],
+   "cls": "GrantAdmin",
+   "hi": 145,
+   "kind": "class-body",
+   "lo": 145,
+   "reads": [
+    "USER_SEARCH_FIELDS"
+   ]
+  }
+ },
+ {
+  "after": "('application__client_id', 'application__name') - USER_SEARCH_FIELDS",
+  "before": "('application__client_id', 'application__name') + USER_SEARCH_FIELDS",
+  "col": 20,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "b786a71c3b",
+  "kind": "class-body",
+  "line": 177,
+  "module": "oauth2_provider.admin",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "IDTokenAdmin",
+  "unit": {
+   "binds": [
+    "IDTokenAdmin",
+    "search_fields"
+   ],
+   "cls": "IDTokenAdmin",
+   "hi": 177,
+   "kind": "class-body",
+   "lo": 177,
+   "reads": [
+    "USER_SEARCH_FIELDS"
+   ]
+  }
+ },
+ {
+  "after": "('application__client_id', 'application__name') - USER_SEARCH_FIELDS",
+  "before": "('application__client_id', 'application__name') + USER_SEARCH_FIELDS",
+  "col": 20,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\admin.py",
+  "id": "35dbc822a2",
+  "kind": "class-body",
+  "line": 191,
+  "module": "oauth2_provider.admin",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "RefreshTokenAdmin",
+  "unit": {
+   "binds": [
+    "RefreshTokenAdmin",
+    "search_fields"
+   ],
+   "cls": "RefreshTokenAdmin",
+   "hi": 191,
+   "kind": "class-body",
+   "lo": 191,
+   "reads": [
+    "USER_SEARCH_FIELDS"
+   ]
+  }
+ },
+ {
+  "after": "401",
+  "before": "400",
+  "col": 18,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\exceptions.py",
+  "id": "24e31cb9ea",
+  "kind": "class-body",
+  "line": 27,
+  "module": "oauth2_provider.exceptions",
+  "op": "number",
+  "region": "import-time",
+  "scope": "OIDCError",
+  "unit": {
+   "binds": [
+    "OIDCError",
+    "status_code"
+   ],
+   "cls": "OIDCError",
+   "hi": 27,
+   "kind": "class-body",
+   "lo": 27,
+   "reads": []
+  }
+ },
+ {
+  "after": "303",
+  "before": "302",
+  "col": 18,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\http.py",
+  "id": "c32c67451e",
+  "kind": "class-body",
+  "line": 15,
+  "module": "oauth2_provider.http",
+  "op": "number",
+  "region": "import-time",
+  "scope": "OAuth2ResponseRedirect",
+  "unit": {
+   "binds": [
+    "OAuth2ResponseRedirect",
+    "status_code"
+   ],
+   "cls": "OAuth2ResponseRedirect",
+   "hi": 15,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": []
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 126,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "1c33aeb067",
+  "kind": "class-body",
+  "line": 29,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 60,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "50ce1e18db",
+  "kind": "class-body",
+  "line": 31,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 73,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "af7c0ccf74",
+  "kind": "class-body",
+  "line": 32,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 121,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "b5fe4ff609",
+  "kind": "class-body",
+  "line": 33,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 53,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "90802b217c",
+  "kind": "class-body",
+  "line": 34,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 67,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "c543cdbe47",
+  "kind": "class-body",
+  "line": 49,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 66,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "9e2cf22fce",
+  "kind": "class-body",
+  "line": 68,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 61,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "3f277514b6",
+  "kind": "class-body",
+  "line": 70,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 54,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0001_initial.py",
+  "id": "b72aaa8762",
+  "kind": "class-body",
+  "line": 86,
+  "module": "oauth2_provider.migrations.0001_initial",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 105,
+   "kind": "class-body",
+   "lo": 24,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "BigAutoField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "SET_NULL",
+    "TextField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "set",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "129",
+  "before": "128",
+  "col": 70,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0002_auto_20190406_1805.py",
+  "id": "e4606cd78e",
+  "kind": "class-body",
+  "line": 16,
+  "module": "oauth2_provider.migrations.0002_auto_20190406_1805",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 23,
+   "kind": "class-body",
+   "lo": 12,
+   "reads": [
+    "AddField",
+    "CharField",
+    "migrations",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "11",
+  "before": "10",
+  "col": 118,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0002_auto_20190406_1805.py",
+  "id": "34d1febca2",
+  "kind": "class-body",
+  "line": 21,
+  "module": "oauth2_provider.migrations.0002_auto_20190406_1805",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 23,
+   "kind": "class-body",
+   "lo": 12,
+   "reads": [
+    "AddField",
+    "CharField",
+    "migrations",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 172,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0004_auto_20200902_2022.py",
+  "id": "1af23770eb",
+  "kind": "class-body",
+  "line": 21,
+  "module": "oauth2_provider.migrations.0004_auto_20200902_2022",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 60,
+   "kind": "class-body",
+   "lo": 17,
+   "reads": [
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "OneToOneField",
+    "TextField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "oauth2_settings",
+    "settings",
+    "uuid",
+    "uuid4"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 265,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0004_auto_20200902_2022.py",
+  "id": "41aebdde4f",
+  "kind": "class-body",
+  "line": 26,
+  "module": "oauth2_provider.migrations.0004_auto_20200902_2022",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 60,
+   "kind": "class-body",
+   "lo": 17,
+   "reads": [
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "OneToOneField",
+    "TextField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "oauth2_settings",
+    "settings",
+    "uuid",
+    "uuid4"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 58,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0004_auto_20200902_2022.py",
+  "id": "2542c28c36",
+  "kind": "class-body",
+  "line": 53,
+  "module": "oauth2_provider.migrations.0004_auto_20200902_2022",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 60,
+   "kind": "class-body",
+   "lo": 17,
+   "reads": [
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AddField",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "OneToOneField",
+    "TextField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "oauth2_settings",
+    "settings",
+    "uuid",
+    "uuid4"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 222,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0006_alter_application_client_secret.py",
+  "id": "01ff2ded5b",
+  "kind": "class-body",
+  "line": 41,
+  "module": "oauth2_provider.migrations.0006_alter_application_client_secret",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 44,
+   "kind": "class-body",
+   "lo": 37,
+   "reads": [
+    "AlterField",
+    "ClientSecretField",
+    "RunPython",
+    "forwards_func",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "reverse_func"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 61,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0008_alter_accesstoken_token.py",
+  "id": "5d01c6f495",
+  "kind": "class-body",
+  "line": 15,
+  "module": "oauth2_provider.migrations.0008_alter_accesstoken_token",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 17,
+   "kind": "class-body",
+   "lo": 11,
+   "reads": [
+    "AlterField",
+    "CharField",
+    "migrations",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 94,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0012_add_token_checksum.py",
+  "id": "7d70374adc",
+  "kind": "class-body",
+  "line": 56,
+  "module": "oauth2_provider.migrations.0012_add_token_checksum",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 69,
+   "kind": "class-body",
+   "lo": 52,
+   "reads": [
+    "AddField",
+    "AlterField",
+    "RunPython",
+    "TextField",
+    "TokenChecksumField",
+    "forwards_func",
+    "migrations",
+    "models",
+    "noop",
+    "oauth2_provider"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 84,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0012_add_token_checksum.py",
+  "id": "1253ab0e0e",
+  "kind": "class-body",
+  "line": 67,
+  "module": "oauth2_provider.migrations.0012_add_token_checksum",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 69,
+   "kind": "class-body",
+   "lo": 52,
+   "reads": [
+    "AddField",
+    "AlterField",
+    "RunPython",
+    "TextField",
+    "TokenChecksumField",
+    "forwards_func",
+    "migrations",
+    "models",
+    "noop",
+    "oauth2_provider"
+   ]
+  }
+ },
+ {
+  "after": "45",
+  "before": "44",
+  "col": 330,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "61db4f58b7",
+  "kind": "class-body",
+  "line": 19,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 60,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "714e8ef500",
+  "kind": "class-body",
+  "line": 25,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 58,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "2675e7ca40",
+  "kind": "class-body",
+  "line": 26,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 54,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "d6e3a35101",
+  "kind": "class-body",
+  "line": 27,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 57,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "6ef7648437",
+  "kind": "class-body",
+  "line": 28,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 238,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "978ef0cc5e",
+  "kind": "class-body",
+  "line": 30,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 73,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0013_alter_application_authorization_grant_type_device.py",
+  "id": "2fed5953f8",
+  "kind": "class-body",
+  "line": 31,
+  "module": "oauth2_provider.migrations.0013_alter_application_authorization_grant_type_device",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 41,
+   "kind": "class-body",
+   "lo": 15,
+   "reads": [
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BigAutoField",
+    "CASCADE",
+    "CharField",
+    "CreateModel",
+    "DateTimeField",
+    "ForeignKey",
+    "IntegerField",
+    "UniqueConstraint",
+    "db",
+    "deletion",
+    "django",
+    "migrations",
+    "models",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 202,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0014_alter_help_text.py",
+  "id": "ca4dea405b",
+  "kind": "class-body",
+  "line": 18,
+  "module": "oauth2_provider.migrations.0014_alter_help_text",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 20,
+   "kind": "class-body",
+   "lo": 14,
+   "reads": [
+    "AlterField",
+    "ClientSecretField",
+    "generate_client_secret",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 94,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0015_refreshtoken_token_checksum.py",
+  "id": "6a3395f62c",
+  "kind": "class-body",
+  "line": 45,
+  "module": "oauth2_provider.migrations.0015_refreshtoken_token_checksum",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 68,
+   "kind": "class-body",
+   "lo": 40,
+   "reads": [
+    "AddField",
+    "AlterField",
+    "AlterUniqueTogether",
+    "RunPython",
+    "TextField",
+    "TokenChecksumField",
+    "forwards_func",
+    "migrations",
+    "models",
+    "noop",
+    "oauth2_provider",
+    "set"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 84,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0015_refreshtoken_token_checksum.py",
+  "id": "bed63c46d9",
+  "kind": "class-body",
+  "line": 62,
+  "module": "oauth2_provider.migrations.0015_refreshtoken_token_checksum",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 68,
+   "kind": "class-body",
+   "lo": 40,
+   "reads": [
+    "AddField",
+    "AlterField",
+    "AlterUniqueTogether",
+    "RunPython",
+    "TextField",
+    "TokenChecksumField",
+    "forwards_func",
+    "migrations",
+    "models",
+    "noop",
+    "oauth2_provider",
+    "set"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0019_application_registration_source.py",
+  "id": "c52fdeba40",
+  "kind": "class-body",
+  "line": 45,
+  "module": "oauth2_provider.migrations.0019_application_registration_source",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 53,
+   "kind": "class-body",
+   "lo": 33,
+   "reads": [
+    "AddField",
+    "CharField",
+    "RemoveField",
+    "RunPython",
+    "forwards_set_dcr_source",
+    "migrations",
+    "models",
+    "reverse_set_dcr_created"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 116,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0020_cimd_application_fields.py",
+  "id": "fb77ef1439",
+  "kind": "class-body",
+  "line": 22,
+  "module": "oauth2_provider.migrations.0020_cimd_application_fields",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 24,
+   "kind": "class-body",
+   "lo": 13,
+   "reads": [
+    "AddField",
+    "AlterField",
+    "CharField",
+    "DateTimeField",
+    "generate_client_id",
+    "generators",
+    "migrations",
+    "models",
+    "oauth2_provider"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 42,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "1384ceb86e",
+  "kind": "class-body",
+  "line": 86,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "d8c2b37a74",
+  "kind": "class-body",
+  "line": 117,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "45",
+  "before": "44",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "3a15ee0f78",
+  "kind": "class-body",
+  "line": 143,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "aba1e3e134",
+  "kind": "class-body",
+  "line": 164,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "7c276c5244",
+  "kind": "class-body",
+  "line": 177,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "f8552f146d",
+  "kind": "class-body",
+  "line": 186,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 58,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "a05622b9d6",
+  "kind": "class-body",
+  "line": 203,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "55ac38e161",
+  "kind": "class-body",
+  "line": 235,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 42,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "d8f4c34821",
+  "kind": "class-body",
+  "line": 265,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "c3cb525d15",
+  "kind": "class-body",
+  "line": 271,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "c304bd8b7e",
+  "kind": "class-body",
+  "line": 281,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "46319a618f",
+  "kind": "class-body",
+  "line": 305,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "ba484f0c97",
+  "kind": "class-body",
+  "line": 324,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "2be3eceb6a",
+  "kind": "class-body",
+  "line": 343,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "129",
+  "before": "128",
+  "col": 51,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "1150b3e7d1",
+  "kind": "class-body",
+  "line": 349,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "11",
+  "before": "10",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "c3c9f51023",
+  "kind": "class-body",
+  "line": 359,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 51,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "a689ada0c1",
+  "kind": "class-body",
+  "line": 377,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 27,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\migrations\\0021_translatable_field_labels.py",
+  "id": "d58db7ab36",
+  "kind": "class-body",
+  "line": 502,
+  "module": "oauth2_provider.migrations.0021_translatable_field_labels",
+  "op": "number",
+  "region": "import-time",
+  "scope": "Migration",
+  "unit": {
+   "binds": [
+    "Migration",
+    "operations"
+   ],
+   "cls": "Migration",
+   "hi": 527,
+   "kind": "class-body",
+   "lo": 19,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "AUTH_USER_MODEL",
+    "AlterField",
+    "BooleanField",
+    "CASCADE",
+    "CharField",
+    "ClientSecretField",
+    "DateTimeField",
+    "ForeignKey",
+    "ID_TOKEN_MODEL",
+    "IntegerField",
+    "OneToOneField",
+    "REFRESH_TOKEN_MODEL",
+    "ResourceJSONField",
+    "SET_NULL",
+    "TextField",
+    "TokenChecksumField",
+    "UUIDField",
+    "db",
+    "deletion",
+    "django",
+    "generate_client_id",
+    "generate_client_secret",
+    "generators",
+    "list",
+    "migrations",
+    "models",
+    "oauth2_provider",
+    "oauth2_settings",
+    "settings"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "4b1d947852",
+  "kind": "class-body",
+  "line": 198,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "client_id"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 199,
+   "kind": "class-body",
+   "lo": 197,
+   "reads": [
+    "CharField",
+    "_",
+    "generate_client_id",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "451f9a76f5",
+  "kind": "class-body",
+  "line": 220,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "client_type"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 220,
+   "kind": "class-body",
+   "lo": 220,
+   "reads": [
+    "CLIENT_TYPES",
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "45",
+  "before": "44",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "5fef695f84",
+  "kind": "class-body",
+  "line": 222,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "authorization_grant_type"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 223,
+   "kind": "class-body",
+   "lo": 221,
+   "reads": [
+    "CharField",
+    "GRANT_TYPES",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "d27d06973a",
+  "kind": "class-body",
+  "line": 225,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "client_secret"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 231,
+   "kind": "class-body",
+   "lo": 224,
+   "reads": [
+    "ClientSecretField",
+    "_",
+    "generate_client_secret"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 39,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "9ea6bdd6c9",
+  "kind": "class-body",
+  "line": 233,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "name"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 233,
+   "kind": "class-body",
+   "lo": 233,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "80efe920e5",
+  "kind": "class-body",
+  "line": 239,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "algorithm"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 240,
+   "kind": "class-body",
+   "lo": 238,
+   "reads": [
+    "ALGORITHM_TYPES",
+    "CharField",
+    "NO_ALGORITHM",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "33",
+  "before": "32",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "bb1b1301f8",
+  "kind": "class-body",
+  "line": 248,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractApplication",
+  "unit": {
+   "binds": [
+    "AbstractApplication",
+    "registration_source"
+   ],
+   "cls": "AbstractApplication",
+   "hi": 253,
+   "kind": "class-body",
+   "lo": 247,
+   "reads": [
+    "CharField",
+    "MANUAL",
+    "RegistrationSource",
+    "_",
+    "choices",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 39,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "a8361dc846",
+  "kind": "class-body",
+  "line": 525,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractGrant",
+  "unit": {
+   "binds": [
+    "AbstractGrant",
+    "code"
+   ],
+   "cls": "AbstractGrant",
+   "hi": 525,
+   "kind": "class-body",
+   "lo": 525,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "129",
+  "before": "128",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "36a5f73b01",
+  "kind": "class-body",
+  "line": 537,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractGrant",
+  "unit": {
+   "binds": [
+    "AbstractGrant",
+    "code_challenge"
+   ],
+   "cls": "AbstractGrant",
+   "hi": 538,
+   "kind": "class-body",
+   "lo": 536,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "11",
+  "before": "10",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "bfffd9af15",
+  "kind": "class-body",
+  "line": 540,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractGrant",
+  "unit": {
+   "binds": [
+    "AbstractGrant",
+    "code_challenge_method"
+   ],
+   "cls": "AbstractGrant",
+   "hi": 545,
+   "kind": "class-body",
+   "lo": 539,
+   "reads": [
+    "CODE_CHALLENGE_METHODS",
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "256",
+  "before": "255",
+  "col": 40,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "8dd366cc53",
+  "kind": "class-body",
+  "line": 547,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractGrant",
+  "unit": {
+   "binds": [
+    "AbstractGrant",
+    "nonce"
+   ],
+   "cls": "AbstractGrant",
+   "hi": 547,
+   "kind": "class-body",
+   "lo": 547,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "d85e3cb9fd",
+  "kind": "class-body",
+  "line": 625,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractAccessToken",
+  "unit": {
+   "binds": [
+    "AbstractAccessToken",
+    "token_checksum"
+   ],
+   "cls": "AbstractAccessToken",
+   "hi": 630,
+   "kind": "class-body",
+   "lo": 624,
+   "reads": [
+    "TokenChecksumField",
+    "_"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "0f5253996f",
+  "kind": "class-body",
+  "line": 768,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractRefreshToken",
+  "unit": {
+   "binds": [
+    "AbstractRefreshToken",
+    "token_checksum"
+   ],
+   "cls": "AbstractRefreshToken",
+   "hi": 771,
+   "kind": "class-body",
+   "lo": 767,
+   "reads": [
+    "TokenChecksumField",
+    "_"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "f37776131a",
+  "kind": "class-body",
+  "line": 1024,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractDeviceGrant",
+  "unit": {
+   "binds": [
+    "AbstractDeviceGrant",
+    "device_code"
+   ],
+   "cls": "AbstractDeviceGrant",
+   "hi": 1024,
+   "kind": "class-body",
+   "lo": 1024,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 44,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "abea81e8ed",
+  "kind": "class-body",
+  "line": 1025,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractDeviceGrant",
+  "unit": {
+   "binds": [
+    "AbstractDeviceGrant",
+    "user_code"
+   ],
+   "cls": "AbstractDeviceGrant",
+   "hi": 1025,
+   "kind": "class-body",
+   "lo": 1025,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 43,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "e8f4f97879",
+  "kind": "class-body",
+  "line": 1027,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractDeviceGrant",
+  "unit": {
+   "binds": [
+    "AbstractDeviceGrant",
+    "interval"
+   ],
+   "cls": "AbstractDeviceGrant",
+   "hi": 1027,
+   "kind": "class-body",
+   "lo": 1027,
+   "reads": [
+    "IntegerField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "65",
+  "before": "64",
+  "col": 19,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "b0ebc3d996",
+  "kind": "class-body",
+  "line": 1030,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractDeviceGrant",
+  "unit": {
+   "binds": [
+    "AbstractDeviceGrant",
+    "status"
+   ],
+   "cls": "AbstractDeviceGrant",
+   "hi": 1035,
+   "kind": "class-body",
+   "lo": 1029,
+   "reads": [
+    "AUTHORIZATION_PENDING",
+    "CharField",
+    "DEVICE_FLOW_STATUS",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "101",
+  "before": "100",
+  "col": 44,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "136f71ae95",
+  "kind": "class-body",
+  "line": 1036,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "AbstractDeviceGrant",
+  "unit": {
+   "binds": [
+    "AbstractDeviceGrant",
+    "client_id"
+   ],
+   "cls": "AbstractDeviceGrant",
+   "hi": 1036,
+   "kind": "class-body",
+   "lo": 1036,
+   "reads": [
+    "CharField",
+    "_",
+    "models"
+   ]
+  }
+ },
+ {
+  "after": "257",
+  "before": "256",
+  "col": 25,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "80b6b1e343",
+  "kind": "module-assign",
+  "line": 1315,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "_MAX_LOGGED_URI_LENGTH"
+   ],
+   "cls": "",
+   "hi": 1315,
+   "kind": "module-assign",
+   "lo": 1315,
+   "reads": []
+  }
+ },
+ {
+  "after": "11",
+  "before": "10",
+  "col": 25,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\models.py",
+  "id": "17d2749b8a",
+  "kind": "module-assign",
+  "line": 1316,
+  "module": "oauth2_provider.models",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "_MAX_LOGGED_CANDIDATES"
+   ],
+   "cls": "",
+   "hi": 1316,
+   "kind": "module-assign",
+   "lo": 1316,
+   "reads": []
+  }
+ },
+ {
+  "after": "81",
+  "before": "80",
+  "col": 33,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\oauth2_validators.py",
+  "id": "d3cde9a8b9",
+  "kind": "module-assign",
+  "line": 59,
+  "module": "oauth2_provider.oauth2_validators",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "_SCHEME_DEFAULT_PORTS"
+   ],
+   "cls": "",
+   "hi": 59,
+   "kind": "module-assign",
+   "lo": 59,
+   "reads": []
+  }
+ },
+ {
+  "after": "444",
+  "before": "443",
+  "col": 46,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\oauth2_validators.py",
+  "id": "dde0ff6df8",
+  "kind": "module-assign",
+  "line": 59,
+  "module": "oauth2_provider.oauth2_validators",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "_SCHEME_DEFAULT_PORTS"
+   ],
+   "cls": "",
+   "hi": 59,
+   "kind": "module-assign",
+   "lo": 59,
+   "reads": []
+  }
+ },
+ {
+  "after": "129",
+  "before": "128",
+  "col": 38,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "3aedb8b3d0",
+  "kind": "module-assign",
+  "line": 44,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "61",
+  "before": "60",
+  "col": 41,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "775fc74f70",
+  "kind": "module-assign",
+  "line": 62,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "36001",
+  "before": "36000",
+  "col": 35,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "aa22fa85d2",
+  "kind": "module-assign",
+  "line": 63,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "36001",
+  "before": "36000",
+  "col": 31,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "85fd956ff6",
+  "kind": "module-assign",
+  "line": 64,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "1",
+  "before": "0",
+  "col": 42,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "e645b9ccbd",
+  "kind": "module-assign",
+  "line": 66,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 28,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "c1375cc2c8",
+  "kind": "module-assign",
+  "line": 74,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "3601",
+  "before": "3600",
+  "col": 33,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "077c5fed5d",
+  "kind": "module-assign",
+  "line": 92,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "36001",
+  "before": "36000",
+  "col": 45,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "22f72fa95b",
+  "kind": "module-assign",
+  "line": 121,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "10001",
+  "before": "10000",
+  "col": 39,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "f6bf8bd507",
+  "kind": "module-assign",
+  "line": 163,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "1",
+  "before": "0",
+  "col": 43,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "02f08ed518",
+  "kind": "module-assign",
+  "line": 164,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "6",
+  "before": "5",
+  "col": 34,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "7f5d4c479d",
+  "kind": "module-assign",
+  "line": 176,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "17",
+  "before": "16",
+  "col": 30,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "2cc2047ff2",
+  "kind": "module-assign",
+  "line": 177,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "1025",
+  "before": "1024",
+  "col": 35,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "6a4b7652c0",
+  "kind": "module-assign",
+  "line": 177,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "16 / 1024",
+  "before": "16 * 1024",
+  "col": 30,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "885ce12d81",
+  "kind": "module-assign",
+  "line": 177,
+  "module": "oauth2_provider.settings",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "301",
+  "before": "300",
+  "col": 37,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "1c21ff1537",
+  "kind": "module-assign",
+  "line": 178,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "86401",
+  "before": "86400",
+  "col": 37,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "c47b9719ed",
+  "kind": "module-assign",
+  "line": 179,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "61",
+  "before": "60",
+  "col": 36,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "3d0972d7d6",
+  "kind": "module-assign",
+  "line": 180,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "11",
+  "before": "10",
+  "col": 35,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\settings.py",
+  "id": "afa538d935",
+  "kind": "module-assign",
+  "line": 181,
+  "module": "oauth2_provider.settings",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "DEFAULTS"
+   ],
+   "cls": "",
+   "hi": 204,
+   "kind": "module-assign",
+   "lo": 41,
+   "reads": [
+    "ACCESS_TOKEN_MODEL",
+    "APPLICATION_MODEL",
+    "DEVICE_GRANT_MODEL",
+    "GRANT_MODEL",
+    "ID_TOKEN_MODEL",
+    "REFRESH_TOKEN_MODEL",
+    "set_oauthlib_user_to_device_request_user",
+    "user_code_generator"
+   ]
+  }
+ },
+ {
+  "after": "metadata_urlpatterns - base_urlpatterns",
+  "before": "metadata_urlpatterns + base_urlpatterns",
+  "col": 4,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\urls.py",
+  "id": "e18c8b16d0",
+  "kind": "module-assign",
+  "line": 116,
+  "module": "oauth2_provider.urls",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "urlpatterns"
+   ],
+   "cls": "",
+   "hi": 117,
+   "kind": "module-assign",
+   "lo": 115,
+   "reads": [
+    "base_urlpatterns",
+    "dcr_urlpatterns",
+    "management_urlpatterns",
+    "metadata_urlpatterns",
+    "oidc_urlpatterns"
+   ]
+  }
+ },
+ {
+  "after": "metadata_urlpatterns + base_urlpatterns - management_urlpatterns",
+  "before": "metadata_urlpatterns + base_urlpatterns + management_urlpatterns",
+  "col": 4,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\urls.py",
+  "id": "12db308898",
+  "kind": "module-assign",
+  "line": 116,
+  "module": "oauth2_provider.urls",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "urlpatterns"
+   ],
+   "cls": "",
+   "hi": 117,
+   "kind": "module-assign",
+   "lo": 115,
+   "reads": [
+    "base_urlpatterns",
+    "dcr_urlpatterns",
+    "management_urlpatterns",
+    "metadata_urlpatterns",
+    "oidc_urlpatterns"
+   ]
+  }
+ },
+ {
+  "after": "metadata_urlpatterns + base_urlpatterns + management_urlpatterns - oidc_urlpatterns",
+  "before": "metadata_urlpatterns + base_urlpatterns + management_urlpatterns + oidc_urlpatterns",
+  "col": 4,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\urls.py",
+  "id": "d77c3a428e",
+  "kind": "module-assign",
+  "line": 116,
+  "module": "oauth2_provider.urls",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "urlpatterns"
+   ],
+   "cls": "",
+   "hi": 117,
+   "kind": "module-assign",
+   "lo": 115,
+   "reads": [
+    "base_urlpatterns",
+    "dcr_urlpatterns",
+    "management_urlpatterns",
+    "metadata_urlpatterns",
+    "oidc_urlpatterns"
+   ]
+  }
+ },
+ {
+  "after": "metadata_urlpatterns + base_urlpatterns + management_urlpatterns + oidc_urlpatterns - dcr_urlpatterns",
+  "before": "metadata_urlpatterns + base_urlpatterns + management_urlpatterns + oidc_urlpatterns + dcr_urlpatterns",
+  "col": 4,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\urls.py",
+  "id": "745246d30d",
+  "kind": "module-assign",
+  "line": 116,
+  "module": "oauth2_provider.urls",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "urlpatterns"
+   ],
+   "cls": "",
+   "hi": 117,
+   "kind": "module-assign",
+   "lo": 115,
+   "reads": [
+    "base_urlpatterns",
+    "dcr_urlpatterns",
+    "management_urlpatterns",
+    "metadata_urlpatterns",
+    "oidc_urlpatterns"
+   ]
+  }
+ },
+ {
+  "after": "9",
+  "before": "8",
+  "col": 48,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\utils.py",
+  "id": "05e5ed5229",
+  "kind": "def-header",
+  "line": 69,
+  "module": "oauth2_provider.utils",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "user_code_generator"
+   ],
+   "cls": "",
+   "hi": 111,
+   "kind": "def-header",
+   "lo": 69,
+   "reads": []
+  }
+ },
+ {
+  "after": "'(?:' - URLValidator.host_re",
+  "before": "'(?:' + URLValidator.host_re",
+  "col": 9,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\validators.py",
+  "id": "df7a5f8ecd",
+  "kind": "class-body",
+  "line": 14,
+  "module": "oauth2_provider.validators",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "URIValidator",
+  "unit": {
+   "binds": [
+    "URIValidator",
+    "host_re"
+   ],
+   "cls": "URIValidator",
+   "hi": 15,
+   "kind": "class-body",
+   "lo": 13,
+   "reads": [
+    "URLValidator",
+    "dotless_domain_re",
+    "host_re",
+    "ipv4_re",
+    "ipv6_re",
+    "join"
+   ]
+  }
+ },
+ {
+  "after": "dotless_domain_re - ')'",
+  "before": "dotless_domain_re + ')'",
+  "col": 84,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\validators.py",
+  "id": "dadd372141",
+  "kind": "class-body",
+  "line": 14,
+  "module": "oauth2_provider.validators",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "URIValidator",
+  "unit": {
+   "binds": [
+    "URIValidator",
+    "host_re"
+   ],
+   "cls": "URIValidator",
+   "hi": 15,
+   "kind": "class-body",
+   "lo": 13,
+   "reads": [
+    "URLValidator",
+    "dotless_domain_re",
+    "host_re",
+    "ipv4_re",
+    "ipv6_re",
+    "join"
+   ]
+  }
+ },
+ {
+  "after": "scheme_re - host_re",
+  "before": "scheme_re + host_re",
+  "col": 23,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\validators.py",
+  "id": "7dff6111c8",
+  "kind": "class-body",
+  "line": 18,
+  "module": "oauth2_provider.validators",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "URIValidator",
+  "unit": {
+   "binds": [
+    "URIValidator",
+    "regex"
+   ],
+   "cls": "URIValidator",
+   "hi": 18,
+   "kind": "class-body",
+   "lo": 18,
+   "reads": [
+    "IGNORECASE",
+    "compile",
+    "host_re",
+    "path_re",
+    "port_re",
+    "re",
+    "scheme_re"
+   ]
+  }
+ },
+ {
+  "after": "scheme_re + host_re - port_re",
+  "before": "scheme_re + host_re + port_re",
+  "col": 23,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\validators.py",
+  "id": "d3094b86fd",
+  "kind": "class-body",
+  "line": 18,
+  "module": "oauth2_provider.validators",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "URIValidator",
+  "unit": {
+   "binds": [
+    "URIValidator",
+    "regex"
+   ],
+   "cls": "URIValidator",
+   "hi": 18,
+   "kind": "class-body",
+   "lo": 18,
+   "reads": [
+    "IGNORECASE",
+    "compile",
+    "host_re",
+    "path_re",
+    "port_re",
+    "re",
+    "scheme_re"
+   ]
+  }
+ },
+ {
+  "after": "scheme_re + host_re + port_re - path_re",
+  "before": "scheme_re + host_re + port_re + path_re",
+  "col": 23,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\validators.py",
+  "id": "f48438785d",
+  "kind": "class-body",
+  "line": 18,
+  "module": "oauth2_provider.validators",
+  "op": "arithmetic",
+  "region": "import-time",
+  "scope": "URIValidator",
+  "unit": {
+   "binds": [
+    "URIValidator",
+    "regex"
+   ],
+   "cls": "URIValidator",
+   "hi": 18,
+   "kind": "class-body",
+   "lo": 18,
+   "reads": [
+    "IGNORECASE",
+    "compile",
+    "host_re",
+    "path_re",
+    "port_re",
+    "re",
+    "scheme_re"
+   ]
+  }
+ },
+ {
+  "after": "401",
+  "before": "400",
+  "col": 47,
+  "file": "C:\\Users\\jonny\\AppData\\Local\\Temp\\claude\\s\\844112927846\\scratchpad\\clones\\dot\\oauth2_provider\\views\\dynamic_client_registration.py",
+  "id": "8298f8be96",
+  "kind": "def-header",
+  "line": 53,
+  "module": "oauth2_provider.views.dynamic_client_registration",
+  "op": "number",
+  "region": "import-time",
+  "scope": "<module>",
+  "unit": {
+   "binds": [
+    "_error_response"
+   ],
+   "cls": "",
+   "hi": 66,
+   "kind": "def-header",
+   "lo": 53,
+   "reads": []
+  }
+ }
+]

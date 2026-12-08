@@ -1,0 +1,221 @@
+{
+ "n": 2565,
+ "agree": 2560,
+ "table": {
+  "lysis detected / oracle detected": 1540,
+  "lysis detected / oracle undetected": 1,
+  "lysis undetected / oracle detected": 4,
+  "lysis undetected / oracle undetected": 1020
+ },
+ "exact": [
+  [
+   [
+    "killed (assertion)",
+    "killed"
+   ],
+   738
+  ],
+  [
+   [
+    "killed (exception)",
+    "killed"
+   ],
+   724
+  ],
+  [
+   [
+    "survived",
+    "survived"
+   ],
+   510
+  ],
+  [
+   [
+    "no coverage",
+    "survived"
+   ],
+   481
+  ],
+  [
+   [
+    "killed (collection)",
+    "killed (collection)"
+   ],
+   36
+  ],
+  [
+   [
+    "not activated",
+    "survived"
+   ],
+   29
+  ],
+  [
+   [
+    "unviable",
+    "killed (collection)"
+   ],
+   23
+  ],
+  [
+   [
+    "timeout",
+    "timeout"
+   ],
+   10
+  ],
+  [
+   [
+    "killed (exception)",
+    "timeout"
+   ],
+   7
+  ],
+  [
+   [
+    "survived",
+    "killed"
+   ],
+   2
+  ],
+  [
+   [
+    "killed (assertion)",
+    "timeout"
+   ],
+   2
+  ],
+  [
+   [
+    "survived",
+    "killed (collection)"
+   ],
+   1
+  ],
+  [
+   [
+    "no coverage",
+    "killed (collection)"
+   ],
+   1
+  ],
+  [
+   [
+    "timeout",
+    "survived"
+   ],
+   1
+  ]
+ ],
+ "disagreements": [
+  {
+   "id": "134973f0d42c",
+   "lysis": "survived",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 4.99,
+    "failed": [
+     "tests/test_debug.py::test_get_machine_id"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/__init__.py:96",
+   "change": "match is not None -> match is None",
+   "plan": "function body"
+  },
+  {
+   "id": "7078902618de",
+   "lysis": "survived",
+   "path": "fresh",
+   "oracle": "killed (collection)",
+   "o": {
+    "verdict": "killed (collection)",
+    "wall": 5.21,
+    "failed": [
+     "tests/test_exceptions.py::test_abort_description_markup",
+     "tests/test_exceptions.py::test_aborter_custom",
+     "tests/test_exceptions.py::test_aborter_general[test0]",
+     "tests/test_exceptions.py::test_aborter_general[test10]",
+     "tests/test_exceptions.py::test_aborter_general[test11]"
+    ],
+    "n_failed": 22,
+    "collect_errors": [],
+    "coll_diff": [
+     "tests/test_exceptions.py::test_passing_response[BadGateway]",
+     "tests/test_exceptions.py::test_passing_response[BadRequest]",
+     "tests/test_exceptions.py::test_passing_response[Conflict]",
+     "tests/test_exceptions.py::test_passing_response[ExpectationFailed]",
+     "tests/test_exceptions.py::test_passing_response[FailedDependency]"
+    ]
+   },
+   "kind": "body",
+   "where": "src/werkzeug/exceptions.py:844",
+   "change": "obj.code is None -> obj.code is not None",
+   "plan": "body point runs during collection"
+  },
+  {
+   "id": "b72e74924629",
+   "lysis": "survived",
+   "path": "fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.48,
+    "failed": [
+     "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_dumping",
+     "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "module",
+   "where": "src/werkzeug/http.py:1321",
+   "change": "1 -> 2",
+   "plan": "import-time (module); selected (1 changed names)"
+  },
+  {
+   "id": "4a5f1f2a09cc",
+   "lysis": "no coverage",
+   "path": "fresh",
+   "oracle": "killed (collection)",
+   "o": {
+    "verdict": "killed (collection)",
+    "wall": 1.98,
+    "failed": [],
+    "n_failed": 0,
+    "collect_errors": [
+     "tests/test_test.py::TestResponse"
+    ],
+    "coll_diff": []
+   },
+   "kind": "class",
+   "where": "src/werkzeug/test.py:1339",
+   "change": "False -> True",
+   "plan": "import-time (class); selected (0 changed names)"
+  },
+  {
+   "id": "b347a7fbbe44",
+   "lysis": "timeout",
+   "path": "fresh",
+   "oracle": "survived",
+   "o": {
+    "verdict": "survived",
+    "wall": 5.79,
+    "failed": [],
+    "n_failed": 0,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "module",
+   "where": "src/werkzeug/testapp.py:191",
+   "change": "__name__ == \"__main__\" -> __name__ != '__main__'",
+   "plan": "import-time (module); selected (1 changed names)"
+  }
+ ]
+}

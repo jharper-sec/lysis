@@ -1,0 +1,1534 @@
+{
+ "n": 2565,
+ "agree": 2502,
+ "table": {
+  "lysis detected / oracle detected": 1482,
+  "lysis detected / oracle undetected": 1,
+  "lysis undetected / oracle detected": 62,
+  "lysis undetected / oracle undetected": 1020
+ },
+ "exact": [
+  [
+   [
+    "killed (assertion)",
+    "killed"
+   ],
+   738
+  ],
+  [
+   [
+    "killed (exception)",
+    "killed"
+   ],
+   666
+  ],
+  [
+   [
+    "survived",
+    "survived"
+   ],
+   510
+  ],
+  [
+   [
+    "no coverage",
+    "survived"
+   ],
+   481
+  ],
+  [
+   [
+    "not activated",
+    "killed"
+   ],
+   58
+  ],
+  [
+   [
+    "killed (collection)",
+    "killed (collection)"
+   ],
+   36
+  ],
+  [
+   [
+    "not activated",
+    "survived"
+   ],
+   29
+  ],
+  [
+   [
+    "unviable",
+    "killed (collection)"
+   ],
+   23
+  ],
+  [
+   [
+    "timeout",
+    "timeout"
+   ],
+   10
+  ],
+  [
+   [
+    "killed (exception)",
+    "timeout"
+   ],
+   7
+  ],
+  [
+   [
+    "survived",
+    "killed"
+   ],
+   2
+  ],
+  [
+   [
+    "killed (assertion)",
+    "timeout"
+   ],
+   2
+  ],
+  [
+   [
+    "survived",
+    "killed (collection)"
+   ],
+   1
+  ],
+  [
+   [
+    "no coverage",
+    "killed (collection)"
+   ],
+   1
+  ],
+  [
+   [
+    "timeout",
+    "survived"
+   ],
+   1
+  ]
+ ],
+ "disagreements": [
+  {
+   "id": "f0ef61d6e444",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 4.49,
+    "failed": [
+     "tests/test_serving.py::test_exclude_patterns[_find_stat_paths]",
+     "tests/test_serving.py::test_exclude_patterns[_find_watchdog_paths]"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/_reloader.py:49",
+   "change": "name is None or name.startswith(_ignore_ -> name is None and name.startswith(_ignore",
+   "plan": "function body"
+  },
+  {
+   "id": "051fbc258624",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 4.72,
+    "failed": [
+     "tests/test_serving.py::test_exclude_patterns[_find_watchdog_paths]"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/_reloader.py:158",
+   "change": "path + (prefix,) -> path - (prefix,)",
+   "plan": "function body"
+  },
+  {
+   "id": "fda1872922fd",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 4.89,
+    "failed": [
+     "tests/test_http.py::TestHTTPUtility::test_etags"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/datastructures/etag.py:69",
+   "change": "[f'\"{x}\"' for x in self._strong] + [f'W/ -> [f'\"{x}\"' for x in self._strong] - [f'W/",
+   "plan": "function body"
+  },
+  {
+   "id": "e4a10b95473e",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.08,
+    "failed": [
+     "tests/test_datastructures.py::TestFileStorage::test_bytes_proper_sentinel[data0]",
+     "tests/test_datastructures.py::TestFileStorage::test_bytes_proper_sentinel[data1]",
+     "tests/test_datastructures.py::TestFileStorage::test_mimetype_always_lowercase",
+     "tests/test_datastructures.py::TestFileStorage::test_proxy_can_access_stream_attrs[BytesIO]",
+     "tests/test_datastructures.py::TestFileStorage::test_proxy_can_access_stream_attrs[SpooledTemporaryFile]"
+    ],
+    "n_failed": 9,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/datastructures/file_storage.py:45",
+   "change": "filename and filename.startswith(\"<\") an -> filename or filename.startswith('<') or ",
+   "plan": "function body"
+  },
+  {
+   "id": "c160728a6784",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.01,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/__init__.py:161",
+   "change": "pin is not None and pin.replace(\"-\", \"\") -> pin is not None or pin.replace('-', '').",
+   "plan": "function body"
+  },
+  {
+   "id": "52632c130b71",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.0,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/__init__.py:451",
+   "change": "not val or \"|\" not in val -> not val and '|' not in val",
+   "plan": "function body"
+  },
+  {
+   "id": "134973f0d42c",
+   "lysis": "survived",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 4.99,
+    "failed": [
+     "tests/test_debug.py::test_get_machine_id"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/__init__.py:96",
+   "change": "match is not None -> match is None",
+   "plan": "function body"
+  },
+  {
+   "id": "4ab92ba72560",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.03,
+    "failed": [
+     "tests/test_debug.py::test_console_closure_variables"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/console.py:164",
+   "change": "self.buffer + [source] -> self.buffer - [source]",
+   "plan": "function body"
+  },
+  {
+   "id": "31121a575d76",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.0,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_debug_dump",
+     "tests/test_debug.py::TestDebugHelpers::test_object_dumping"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/repr.py:278",
+   "change": "OBJECT_DUMP_HTML % {\n            \"title\" -> OBJECT_DUMP_HTML // {'title': escape(tit",
+   "plan": "function body"
+  },
+  {
+   "id": "80b2a23b367c",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.05,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_debug_help"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/repr.py:78",
+   "change": "HELP_HTML % {\"title\": title, \"text\": tex -> HELP_HTML // {'title': title, 'text': te",
+   "plan": "function body"
+  },
+  {
+   "id": "fc673124baa6",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.05,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+     "tests/test_debug.py::test_missing_source_lines"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:320",
+   "change": "SUMMARY_HTML % {\n            \"classes\":  -> SUMMARY_HTML // {'classes': classes, 'ti",
+   "plan": "function body"
+  },
+  {
+   "id": "5d3f47d71c48",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.05,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:338",
+   "change": "PAGE_HTML % {\n            \"evalex\": \"tru -> PAGE_HTML // {'evalex': 'true' if evalex",
+   "plan": "function body"
+  },
+  {
+   "id": "8d435585a408",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.06,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception",
+     "tests/test_debug.py::test_missing_source_lines"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:432",
+   "change": "FRAME_HTML % {\n            \"id\": id(self -> FRAME_HTML // {'id': id(self), 'filename",
+   "plan": "function body"
+  },
+  {
+   "id": "6a7bafd70f27",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.04,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:411",
+   "change": "\" \" * prefix -> ' ' / prefix",
+   "plan": "function body"
+  },
+  {
+   "id": "ebe3822109f7",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.1,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:412",
+   "change": "' ' * (colno - prefix) -> ' ' / (colno - prefix)",
+   "plan": "function body"
+  },
+  {
+   "id": "961508a50f79",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.07,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:412",
+   "change": "'^' * (end_colno - colno) -> '^' / (end_colno - colno)",
+   "plan": "function body"
+  },
+  {
+   "id": "73245e39e912",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.06,
+    "failed": [
+     "tests/test_debug.py::TestDebugHelpers::test_exc_divider_found_on_chained_exception"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/debug/tbtools.py:418",
+   "change": "\" \" * prefix -> ' ' / prefix",
+   "plan": "function body"
+  },
+  {
+   "id": "7078902618de",
+   "lysis": "survived",
+   "path": "fresh",
+   "oracle": "killed (collection)",
+   "o": {
+    "verdict": "killed (collection)",
+    "wall": 5.21,
+    "failed": [
+     "tests/test_exceptions.py::test_abort_description_markup",
+     "tests/test_exceptions.py::test_aborter_custom",
+     "tests/test_exceptions.py::test_aborter_general[test0]",
+     "tests/test_exceptions.py::test_aborter_general[test10]",
+     "tests/test_exceptions.py::test_aborter_general[test11]"
+    ],
+    "n_failed": 22,
+    "collect_errors": [],
+    "coll_diff": [
+     "tests/test_exceptions.py::test_passing_response[BadGateway]",
+     "tests/test_exceptions.py::test_passing_response[BadRequest]",
+     "tests/test_exceptions.py::test_passing_response[Conflict]",
+     "tests/test_exceptions.py::test_passing_response[ExpectationFailed]",
+     "tests/test_exceptions.py::test_passing_response[FailedDependency]"
+    ]
+   },
+   "kind": "body",
+   "where": "src/werkzeug/exceptions.py:844",
+   "change": "obj.code is None -> obj.code is not None",
+   "plan": "body point runs during collection"
+  },
+  {
+   "id": "b72e74924629",
+   "lysis": "survived",
+   "path": "fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.48,
+    "failed": [
+     "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_dumping",
+     "tests/test_http.py::TestHTTPUtility::test_cookie_unicode_keys"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "module",
+   "where": "src/werkzeug/http.py:1321",
+   "change": "1 -> 2",
+   "plan": "import-time (module); selected (1 changed names)"
+  },
+  {
+   "id": "6c2397d06e6e",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.43,
+    "failed": [
+     "tests/middleware/test_dispatcher.py::test_dispatcher"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/middleware/dispatcher.py:79",
+   "change": "original_script_name + script -> original_script_name - script",
+   "plan": "function body"
+  },
+  {
+   "id": "164ee94c059d",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.61,
+    "failed": [
+     "tests/middleware/test_lint.py::test_lint_middleware",
+     "tests/middleware/test_lint.py::test_lint_middleware_check_environ[PATH_INFO-test-'PATH_INFO' does not start with a slash:]",
+     "tests/middleware/test_lint.py::test_lint_middleware_check_environ[wsgi.version-value0-Environ is not a WSGI 1.0 environ.]",
+     "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers0-Header list is not a list.]",
+     "tests/middleware/test_lint.py::test_lint_middleware_http_headers[headers1-Header items must be 2-item tuples.]"
+    ],
+    "n_failed": 8,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/middleware/lint.py:283",
+   "change": "script_name and script_name[0] != \"/\" -> script_name or script_name[0] != '/'",
+   "plan": "function body"
+  },
+  {
+   "id": "451240940c09",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.14,
+    "failed": [
+     "tests/test_routing.py::test_alias_redirects",
+     "tests/test_routing.py::test_complex_routing_rules",
+     "tests/test_routing.py::test_defaults",
+     "tests/test_routing.py::test_double_defaults[/aaa]",
+     "tests/test_routing.py::test_double_defaults[]"
+    ],
+    "n_failed": 14,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/converters.py:161",
+   "change": "self.min is not None and value_num < sel -> self.min is not None or value_num < self",
+   "plan": "function body"
+  },
+  {
+   "id": "fbbaf0b2668c",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.1,
+    "failed": [
+     "tests/test_routing.py::test_alias_redirects",
+     "tests/test_routing.py::test_complex_routing_rules",
+     "tests/test_routing.py::test_defaults",
+     "tests/test_routing.py::test_double_defaults[/aaa]",
+     "tests/test_routing.py::test_double_defaults[]"
+    ],
+    "n_failed": 14,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/converters.py:162",
+   "change": "self.max is not None and value_num > sel -> self.max is not None or value_num > self",
+   "plan": "function body"
+  },
+  {
+   "id": "896145805702",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.63,
+    "failed": [
+     "tests/test_routing.py::test_error_message_suggestion",
+     "tests/test_routing.py::test_error_message_without_suggested_rule"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/exceptions.py:129",
+   "change": "self.suggested.arguments.union(\n         -> self.suggested.arguments.union(set(self.",
+   "plan": "function body"
+  },
+  {
+   "id": "8bc4730381a7",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.63,
+    "failed": [
+     "tests/test_routing.py::test_error_message_suggestion",
+     "tests/test_routing.py::test_error_message_without_suggested_rule",
+     "tests/test_routing.py::test_finding_closest_match_by_endpoint",
+     "tests/test_routing.py::test_finding_closest_match_by_method",
+     "tests/test_routing.py::test_finding_closest_match_by_values"
+    ],
+    "n_failed": 5,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/exceptions.py:102",
+   "change": "0.01 * bool(rule.methods and self.method -> 0.01 / bool(rule.methods and self.method",
+   "plan": "function body"
+  },
+  {
+   "id": "a025df604a8f",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.61,
+    "failed": [
+     "tests/test_routing.py::test_finding_closest_match_by_endpoint",
+     "tests/test_routing.py::test_finding_closest_match_by_method",
+     "tests/test_routing.py::test_finding_closest_match_by_values"
+    ],
+    "n_failed": 3,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/exceptions.py:102",
+   "change": "rule.methods and self.method in rule.met -> rule.methods or self.method in rule.meth",
+   "plan": "function body"
+  },
+  {
+   "id": "89909b154858",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.05,
+    "failed": [
+     "tests/test_routing.py::test_allowed_methods_querying",
+     "tests/test_routing.py::test_basic_routing",
+     "tests/test_routing.py::test_dispatch",
+     "tests/test_routing.py::test_environ_defaults",
+     "tests/test_routing.py::test_environ_nonascii_pathinfo"
+    ],
+    "n_failed": 12,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/matcher.py:181",
+   "change": "rv is None or rv[0].merge_slashes is Fal -> rv is None and rv[0].merge_slashes is Fa",
+   "plan": "function body"
+  },
+  {
+   "id": "078d8a48b33a",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 7.87,
+    "failed": [
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty]"
+    ],
+    "n_failed": 62,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/matcher.py:92",
+   "change": "rule.methods is not None and method not  -> rule.methods is not None or method not i",
+   "plan": "function body"
+  },
+  {
+   "id": "dedb4077988c",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.65,
+    "failed": [
+     "tests/test_routing.py::test_strict_slashes_false",
+     "tests/test_routing.py::test_strict_slashes_leaves_dont_consume"
+    ],
+    "n_failed": 2,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/matcher.py:160",
+   "change": "rule.methods is not None and method not  -> rule.methods is not None or method not i",
+   "plan": "function body"
+  },
+  {
+   "id": "a70ecbb4035a",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.81,
+    "failed": [
+     "tests/test_routing.py::test_alias_redirects",
+     "tests/test_routing.py::test_allowed_methods_querying",
+     "tests/test_routing.py::test_anyconverter",
+     "tests/test_routing.py::test_complex_routing_rules",
+     "tests/test_routing.py::test_converter_with_tuples"
+    ],
+    "n_failed": 31,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/matcher.py:148",
+   "change": "values + groups -> values - groups",
+   "plan": "function body"
+  },
+  {
+   "id": "1b4e17052fc3",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.88,
+    "failed": [
+     "tests/test_routing.py::test_basic_routing",
+     "tests/test_routing.py::test_dispatch",
+     "tests/test_routing.py::test_empty_path_info",
+     "tests/test_routing.py::test_host_matching",
+     "tests/test_routing.py::test_merge_slashes_match"
+    ],
+    "n_failed": 9,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/matcher.py:105",
+   "change": "rule.methods is None or method in rule.m -> rule.methods is None and method in rule.",
+   "plan": "function body"
+  },
+  {
+   "id": "9b56a6e76e7b",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 9.29,
+    "failed": [
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty]"
+    ],
+    "n_failed": 127,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:811",
+   "change": "pargs + kargs -> pargs - kargs",
+   "plan": "function body"
+  },
+  {
+   "id": "1ee2c78eadfc",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.87,
+    "failed": [
+     "tests/test_routing.py::test_complex_routing_rules",
+     "tests/test_routing.py::test_converter_with_tuples",
+     "tests/test_routing.py::test_nested_regex_groups",
+     "tests/test_routing.py::test_part_isolating_default",
+     "tests/test_routing.py::test_strict_slashes_redirect"
+    ],
+    "n_failed": 5,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:677",
+   "change": "content[:-1] + \"(?<!/)(/?)\" -> content[:-1] - '(?<!/)(/?)'",
+   "plan": "function body"
+  },
+  {
+   "id": "457b535929c6",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.68,
+    "failed": [
+     "tests/test_routing.py::test_rule_templates"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:202",
+   "change": "self.path + rule.rule -> self.path - rule.rule",
+   "plan": "function body"
+  },
+  {
+   "id": "a21bddeb4639",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.67,
+    "failed": [
+     "tests/test_routing.py::test_rule_templates"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:227",
+   "change": "self.prefix + rule.endpoint -> self.prefix - rule.endpoint",
+   "plan": "function body"
+  },
+  {
+   "id": "dbbfa5cee7b7",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.73,
+    "failed": [
+     "tests/test_routing.py::test_rule_websocket_methods"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:499",
+   "change": "methods - {\"GET\", \"HEAD\", \"OPTIONS\"} -> methods + {'GET', 'HEAD', 'OPTIONS'}",
+   "plan": "function body"
+  },
+  {
+   "id": "2d4b591d28e5",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 9.33,
+    "failed": [
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty]"
+    ],
+    "n_failed": 127,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:803",
+   "change": "dom_ops + url_ops -> dom_ops - url_ops",
+   "plan": "function body"
+  },
+  {
+   "id": "6cb0df15a8c8",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 8.06,
+    "failed": [
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty]"
+    ],
+    "n_failed": 67,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/routing/rules.py:778",
+   "change": "ret[-1].value + p.value -> ret[-1].value - p.value",
+   "plan": "function body"
+  },
+  {
+   "id": "e8740c46185a",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.78,
+    "failed": [
+     "tests/middleware/test_shared_data.py::test_shared_data_middleware",
+     "tests/test_http.py::TestHTTPUtility::test_is_resource_modified",
+     "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests",
+     "tests/test_send_file.py::test_content_encoding[False]",
+     "tests/test_send_file.py::test_content_encoding[True]"
+    ],
+    "n_failed": 36,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/http.py:63",
+   "change": "if_range is not None and if_range.date i -> if_range is not None or if_range.date is",
+   "plan": "function body"
+  },
+  {
+   "id": "bacaee6c7ba1",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.49,
+    "failed": [
+     "tests/middleware/test_shared_data.py::test_shared_data_middleware",
+     "tests/test_http.py::TestHTTPUtility::test_is_resource_modified",
+     "tests/test_http.py::TestHTTPUtility::test_is_resource_modified_for_range_requests",
+     "tests/test_send_file.py::test_content_encoding[False]",
+     "tests/test_send_file.py::test_content_encoding[True]"
+    ],
+    "n_failed": 27,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/http.py:74",
+   "change": "if_range is not None and if_range.etag i -> if_range is not None or if_range.etag is",
+   "plan": "function body"
+  },
+  {
+   "id": "b5ca830436c4",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.54,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 49,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:111",
+   "change": "rb\"%s?--%s(--[^\\S\\n\\r]*%s?|[^\\S\\n\\r]*%s) -> b'%s?--%s(--[^\\\\S\\\\n\\\\r]*%s?|[^\\\\S\\\\n\\\\r",
+   "plan": "function body"
+  },
+  {
+   "id": "e403cb5643e5",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.56,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 49,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:120",
+   "change": "rb\"%s--%s(--[^\\S\\n\\r]*%s?|[^\\S\\n\\r]*%s)\" -> b'%s--%s(--[^\\\\S\\\\n\\\\r]*%s?|[^\\\\S\\\\n\\\\r]",
+   "plan": "function body"
+  },
+  {
+   "id": "a490a9465dbf",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.38,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 48,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:131",
+   "change": "self.max_form_memory_size is not None\n   -> self.max_form_memory_size is not None or",
+   "plan": "function body"
+  },
+  {
+   "id": "2bc127aa9016",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.95,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 23,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:277",
+   "change": "b\"\\r\\n--\" + self.boundary -> b'\\r\\n--' - self.boundary",
+   "plan": "function body"
+  },
+  {
+   "id": "f49167b09117",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.47,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 46,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:248",
+   "change": "b\"--\" + self.boundary -> b'--' - self.boundary",
+   "plan": "function body"
+  },
+  {
+   "id": "e92c22918d93",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.02,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:315",
+   "change": "b\"\\r\\n--\" + self.boundary + b\"\\r\\n\" -> b'\\r\\n--' + self.boundary - b'\\r\\n'",
+   "plan": "function body"
+  },
+  {
+   "id": "df5bf639f889",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.01,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:316",
+   "change": "b'Content-Disposition: form-data; name=\" -> b'Content-Disposition: form-data; name=\"",
+   "plan": "function body"
+  },
+  {
+   "id": "66a6e47d9b9d",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.28,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_chunked_boundaries",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n\\r]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r\\n]",
+     "tests/sansio/test_multipart.py::test_decoder_data_start_with_different_newline_positions[-A\\r]"
+    ],
+    "n_failed": 46,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:194",
+   "change": "self.max_parts is not None and self._par -> self.max_parts is not None or self._part",
+   "plan": "function body"
+  },
+  {
+   "id": "000a507a267f",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.98,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:315",
+   "change": "b\"\\r\\n--\" + self.boundary -> b'\\r\\n--' - self.boundary",
+   "plan": "function body"
+  },
+  {
+   "id": "b3a7be52ecbd",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.9,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-3000]"
+    ],
+    "n_failed": 10,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:318",
+   "change": "b'; filename=\"%s\"' % event.filename.enco -> b'; filename=\"%s\"' // event.filename.enc",
+   "plan": "function body"
+  },
+  {
+   "id": "8f645e5dcf1e",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.93,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 11,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:328",
+   "change": "b\"\\r\\n\" + event.data -> b'\\r\\n' - event.data",
+   "plan": "function body"
+  },
+  {
+   "id": "ad66dc7ac221",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.0,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:335",
+   "change": "b\"\\r\\n--\" + self.boundary + b\"--\\r\\n\" +  -> b'\\r\\n--' + self.boundary + b'--\\r\\n' - ",
+   "plan": "function body"
+  },
+  {
+   "id": "ffe82e11ba72",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.99,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:335",
+   "change": "b\"\\r\\n--\" + self.boundary + b\"--\\r\\n\" -> b'\\r\\n--' + self.boundary - b'--\\r\\n'",
+   "plan": "function body"
+  },
+  {
+   "id": "bdd12e226978",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.0,
+    "failed": [
+     "tests/sansio/test_multipart.py::test_decoder_simple",
+     "tests/sansio/test_multipart.py::test_empty_field",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-100]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[False-3000]",
+     "tests/test_formparser.py::TestFormParser::test_default_stream_factory[True-100]"
+    ],
+    "n_failed": 13,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/multipart.py:335",
+   "change": "b\"\\r\\n--\" + self.boundary -> b'\\r\\n--' - self.boundary",
+   "plan": "function body"
+  },
+  {
+   "id": "d7fedb843bb8",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 9.77,
+    "failed": [
+     "tests/middleware/test_profiler.py::test_filename_format_function",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]"
+    ],
+    "n_failed": 141,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/request.py:140",
+   "change": "\"/\" + path.lstrip(\"/\") -> '/' - path.lstrip('/')",
+   "plan": "function body"
+  },
+  {
+   "id": "dadb8537d2e3",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 8.83,
+    "failed": [
+     "tests/middleware/test_profiler.py::test_filename_format_function",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]"
+    ],
+    "n_failed": 124,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/sansio/utils.py:55",
+   "change": "port_str and not (1 <= int(port_str) <=  -> port_str or not 1 <= int(port_str) <= 65",
+   "plan": "function body"
+  },
+  {
+   "id": "4a5f1f2a09cc",
+   "lysis": "no coverage",
+   "path": "fresh",
+   "oracle": "killed (collection)",
+   "o": {
+    "verdict": "killed (collection)",
+    "wall": 1.98,
+    "failed": [],
+    "n_failed": 0,
+    "collect_errors": [
+     "tests/test_test.py::TestResponse"
+    ],
+    "coll_diff": []
+   },
+   "kind": "class",
+   "where": "src/werkzeug/test.py:1339",
+   "change": "False -> True",
+   "plan": "import-time (class); selected (0 changed names)"
+  },
+  {
+   "id": "5dff468203d5",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 6.34,
+    "failed": [
+     "tests/test_test.py::test_builder_from_environ",
+     "tests/test_test.py::test_cookie_across_redirect",
+     "tests/test_test.py::test_environ_builder_paths",
+     "tests/test_test.py::test_follow_external_redirect",
+     "tests/test_test.py::test_follow_external_redirect_on_same_subdomain"
+    ],
+    "n_failed": 16,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/test.py:446",
+   "change": "urlunsplit((scheme, host, script_root, \" -> urlunsplit((scheme, host, script_root, '",
+   "plan": "function body"
+  },
+  {
+   "id": "b06c8d14a38d",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.97,
+    "failed": [
+     "tests/test_test.py::test_cookie_across_redirect",
+     "tests/test_test.py::test_cookie_default_path",
+     "tests/test_test.py::test_cookie_for_different_path",
+     "tests/test_test.py::test_cookie_forging",
+     "tests/test_test.py::test_cookiejar_stores_cookie"
+    ],
+    "n_failed": 9,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/test.py:1467",
+   "change": "self.expires is not None and self.expire -> self.expires is not None or self.expires",
+   "plan": "function body"
+  },
+  {
+   "id": "b347a7fbbe44",
+   "lysis": "timeout",
+   "path": "fresh",
+   "oracle": "survived",
+   "o": {
+    "verdict": "survived",
+    "wall": 5.79,
+    "failed": [],
+    "n_failed": 0,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "module",
+   "where": "src/werkzeug/testapp.py:191",
+   "change": "__name__ == \"__main__\" -> __name__ != '__main__'",
+   "plan": "import-time (module); selected (1 changed names)"
+  },
+  {
+   "id": "25310932c340",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.76,
+    "failed": [
+     "tests/test_utils.py::test_find_modules"
+    ],
+    "n_failed": 1,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/utils.py:635",
+   "change": "basename + modname -> basename - modname",
+   "plan": "function body"
+  },
+  {
+   "id": "4d1cb4e04139",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 7.17,
+    "failed": [
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[all]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[for]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[host]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore 0]",
+     "tests/middleware/test_proxy_fix.py::test_proxy_fix[ignore empty]"
+    ],
+    "n_failed": 55,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/wrappers/request.py:205",
+   "change": "args[:-2] + (request,) -> args[:-2] - (request,)",
+   "plan": "function body"
+  },
+  {
+   "id": "9a66e13c6d83",
+   "lysis": "not activated",
+   "path": "warm->fresh",
+   "oracle": "killed",
+   "o": {
+    "verdict": "killed",
+    "wall": 5.81,
+    "failed": [
+     "tests/test_wrappers.py::test_range_request_basic",
+     "tests/test_wrappers.py::test_range_request_out_of_bound",
+     "tests/test_wsgi.py::test_range_wrapper"
+    ],
+    "n_failed": 3,
+    "collect_errors": [],
+    "coll_diff": []
+   },
+   "kind": "body",
+   "where": "src/werkzeug/wsgi.py:386",
+   "change": "hasattr(iterable, \"seekable\") and iterab -> hasattr(iterable, 'seekable') or iterabl",
+   "plan": "function body"
+  }
+ ]
+}
